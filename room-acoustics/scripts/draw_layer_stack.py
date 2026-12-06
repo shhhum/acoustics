@@ -82,6 +82,7 @@ def draw(lang):
     ax.axis("off")
     fig.subplots_adjust(0.02, 0.02, 0.98, 0.98)
     fig.savefig(OUT / t["file"], facecolor=BG)
+    fig.savefig(OUT / t["file"].replace(".png", "_transparent.png"), transparent=True)
     plt.close(fig)
 
 

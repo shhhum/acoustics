@@ -114,6 +114,7 @@ def plot_en(f, res):
                  fontsize=12, color="#555", y=0.02, va="bottom")
     fig.tight_layout(rect=(0, 0.05, 1, 1))
     fig.savefig(OUT / "reflection_transmission.png")
+    fig.savefig(OUT / "reflection_transmission_transparent.png", transparent=True)
     plt.close(fig)
 
 
@@ -133,6 +134,7 @@ def plot_zh_tw(f, res):
                  fontsize=11, color="#555", y=0.012, va="bottom")
     fig.tight_layout(rect=(0, 0.035, 1, 1), h_pad=2.0)
     fig.savefig(OUT / "reflection_transmission_zh-TW.png")
+    fig.savefig(OUT / "reflection_transmission_zh-TW_transparent.png", transparent=True)
     plt.close(fig)
 
 
