@@ -73,30 +73,67 @@ def main():
     for c in (160, 100):
         print(c, "warnings:", res[c]["warnings"])
 
-    col = {160: "#1f4e79", 100: "#d9822b"}
-    lab = {160: "40K × 200 mm + 160K × 25 mm", 100: "40K × 200 mm + 100K × 25 mm"}
-    plt.rcParams.update({"font.size": 13, "font.family": "Helvetica Neue", "axes.spines.top": False, "axes.spines.right": False})
-    fig, (a1, a2) = plt.subplots(1, 2, figsize=(15, 6), dpi=200)
-    for c in (160, 100):
-        a1.semilogx(f, 100 * np.array(res[c]["energy"]["reflected"]), color=col[c], lw=2.6, label=lab[c])
-        a2.semilogx(f, res[c]["TL"]["field"], color=col[c], lw=2.6, label=lab[c])
-    a1.set(title="Reflected back into the room", ylabel="% of incident sound energy", ylim=(0, 100))
-    a2.set(title="Transmission loss (room to venue)", ylabel="dB (higher = less leaks out)", ylim=(0, None))
-    ticks = [20, 50, 100, 200, 500, 1000, 2000, 5000, 10000]
-    for a in (a1, a2):
+    plot_en(f, res)
+    plot_zh_tw(f, res)
+    print("\nwrote", OUT)
+
+
+COL = {160: "#1f4e79", 100: "#d9822b"}
+LAB = {160: "40K × 200 mm + 160K × 25 mm", 100: "40K × 200 mm + 100K × 25 mm"}
+TICKS = [20, 50, 100, 200, 500, 1000, 2000, 5000, 10000]
+
+
+def _style(axes):
+    for a in axes:
         a.set_xlim(20, 10000)
-        a.set_xticks(ticks, [str(t) if t < 1000 else f"{t // 1000}k" for t in ticks])
+        a.set_xticks(TICKS, [str(t) if t < 1000 else f"{t // 1000}k" for t in TICKS])
         a.minorticks_off()
-        a.set_xlabel("Frequency (Hz)")
         a.grid(True, color="#e3e3e3", lw=0.8)
         a.set_axisbelow(True)
         a.title.set_fontweight("bold")
+
+
+def _curves(a1, a2, f, res):
+    for c in (160, 100):
+        a1.semilogx(f, 100 * np.array(res[c]["energy"]["reflected"]), color=COL[c], lw=2.6, label=LAB[c])
+        a2.semilogx(f, res[c]["TL"]["field"], color=COL[c], lw=2.6, label=LAB[c])
+    a1.set_ylim(0, 100)
+    a2.set_ylim(0, None)
+
+
+def plot_en(f, res):
+    """Side by side, English."""
+    plt.rcParams.update({"font.size": 13, "font.family": "Helvetica Neue", "axes.spines.top": False, "axes.spines.right": False})
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(15, 6), dpi=200)
+    _curves(a1, a2, f, res)
+    a1.set(title="Reflected back into the room", ylabel="% of incident sound energy", xlabel="Frequency (Hz)")
+    a2.set(title="Transmission loss (room to venue)", ylabel="dB (higher = less leaks out)", xlabel="Frequency (Hz)")
+    _style((a1, a2))
     a1.legend(frameon=False, loc="upper right")
     fig.suptitle("Wall: fabric 3 mm | 40K rockwool 200 mm | dense cap 25 mm | plywood 6 mm   (diffuse-field, venue behind)",
                  fontsize=12, color="#555", y=0.02, va="bottom")
     fig.tight_layout(rect=(0, 0.05, 1, 1))
     fig.savefig(OUT / "reflection_transmission.png")
-    print("\nwrote", OUT)
+    plt.close(fig)
+
+
+def plot_zh_tw(f, res):
+    """Stacked, shared x-axis, Traditional Chinese (added 2026-12-06 for the presentation)."""
+    plt.rcParams.update({"font.size": 13, "font.family": ["PingFang TC", "Heiti TC", "Arial Unicode MS"],
+                         "axes.unicode_minus": False, "axes.spines.top": False, "axes.spines.right": False})
+    fig, (a1, a2) = plt.subplots(2, 1, figsize=(10, 10.5), dpi=200, sharex=True)
+    _curves(a1, a2, f, res)
+    a1.set(title="反射回室內的聲能", ylabel="佔入射聲能比例（%）")
+    a2.set(title="穿透損失（室內 → 場館）", ylabel="dB（越高＝外洩越少）", xlabel="頻率（Hz）")
+    _style((a1, a2))
+    a1.tick_params(labelbottom=True)
+    a1.legend(frameon=False, loc="upper right")
+    fig.align_ylabels((a1, a2))
+    fig.suptitle("牆體：布料 3 mm｜40K 岩棉 200 mm｜高密度背層 25 mm｜夾板 6 mm（擴散聲場入射，牆後為場館空間）",
+                 fontsize=11, color="#555", y=0.012, va="bottom")
+    fig.tight_layout(rect=(0, 0.035, 1, 1), h_pad=2.0)
+    fig.savefig(OUT / "reflection_transmission_zh-TW.png")
+    plt.close(fig)
 
 
 if __name__ == "__main__":
