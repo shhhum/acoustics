@@ -7,9 +7,8 @@
   (room physics, drivers, three 00 Simulator groups, amps/DSP, build), then three adversarial reviewers.
   Workflow script: `scripts/workflow-first-pass.js`. Full unedited reports: `reports/01…10`.
   Scratch models the agents wrote: `scripts/` (not unit-tested; two independent modal sums agree within ~1 dB).
-- **Status:** first pass. Brief used a 2.9 m ceiling and no stack-height limit. A follow-up pass
-  (2.84 m acoustic height after the 60 mm filled raised floor; 2.0 m speaker stack in 2.1 m corners;
-  Fb 29 vs 34 Hz; horn retry at the corrected tuning) is running and will be appended as an addendum.
+- **Status:** first pass (2.9 m ceiling, no stack-height limit) plus a same-day follow-up — see
+  "Addendum" at the end, which **supersedes** the first-pass tuning, box volume and placement.
 
 ## Evidence base and its limits
 
@@ -86,3 +85,63 @@
 Build one vented 21SW152 box; in the finished room measure seat-averaged response at 28/40/59 Hz against the model,
 59 Hz decay, room-to-venue level difference at club level, port noise at the limiter ceiling, a rattle sweep
 (6 mm ply, overhead FRP grating and LED fixtures), and T/S of the delivered drivers.
+
+## Addendum (2026-12-08, follow-up pass) — supersedes tuning, volume and placement above
+
+New constraints from Andrew: floor raised 60 mm on a filled slab (cable channels only are hollow) → acoustic
+height ≈ 2.84 m; FRP grating / LED structures at 2.10–2.38 m; speakers go in the two front corners where clear
+height is 2.10 m, total stack 2.00 m. Four more Opus agents (layout/tuning model, corner cabinet in the simulator,
+horn retry, adversarial review): `reports/11…14`, scripts and raw simulator output in `scripts/followup/`,
+workflow in `scripts/workflow-followup.js`. Simulator drafts: corner plinth `cmxeffuuz000ljp06aifd1m8b` rev 20;
+horn retry `cmxeffjev000djp06ogkfmjpr` rev 12.
+
+**Control reproduced first:** the room model at 2.90 m returned the first-pass G at all 18 frequencies; 2.84 m
+changes it by ≤ 1 dB. Vertical mode moves 59.1 → 60.4 Hz (Q ≈ 11.6, assumes ceiling α 0.03 — unverified).
+
+1. **Tuning resolved: Fb 34 Hz.** Simulator: +3.2 dB at 40 Hz, −2.6 dB at 30 Hz, −5.6 dB at 25 Hz vs Fb 29; the room
+   covers 25–30 Hz. In-room (flat ±3 dB, 28–80 Hz, cut-only EQ): +1.8 dB for corner layouts, tie with the canceller
+   layout; needs a broad −3/−4 dB cut instead of a −10…−12.5 dB notch. Protection high-pass must be **27 Hz BW4**
+   (24 Hz lets an Fb 34 box exceed 15 mm at 25 Hz).
+2. **Volume: 300 L net is enough** (350 L buys 0.3–0.8 dB — negative result for size).
+3. **Sealed rejected as the main mode** (0–2 dB above target with cones at the limit), but a gasketed **port plug**
+   (≈370 L sealed, group delay 20/11 ms at 30/40 Hz) is the right ambient-session mode at low level.
+4. **Placement: corner stacks alone are the weak point.** With subs only in the front corners, the worst tenth of
+   listening positions sit 9.5–13 dB below the average at 40 Hz (11–15 dB at 45–50 Hz); more drivers do not fix it.
+   Adding a **rear-corner pair as an inverted, delayed canceller** (start −2.5 dB, 18 ms; optimum robust to ±30 % wall
+   impedance, but ±3 ms destroys it → set on site) cuts that to 3.3–5.3 dB at 40 Hz and 5–10 dB at 45–50 Hz, and
+   25–50 Hz decay from 0.46 s to 0.20 s. It works below ~50 Hz only. A single rear sub is not a useful compromise.
+   Cost: ~6 dB of seat-average headroom vs all four drivers in the front corners.
+5. **Cabinet (1×21SW152-4, 300 L net, Fb 34 Hz, 18 mm birch, 408 L gross):** 640 × 656 × 1175 mm + 25 mm feet
+   (1.2 m sub, leaves ~0.78 m for the top) or 705 × 717 × 975 mm (1.0 m sub). Slot 604 × 177 mm, centre-line length
+   651 mm (L-shaped), 16.6–17.3 m/s peak at 90 V, pipe resonance ~264 Hz. ~88 kg. Mounting the driver high (~0.9 m)
+   in the 1.2 m box takes ~3 dB off the 60 Hz vertical mode for listeners lying on the floor.
+   At 90 Vrms, half-space 1 m (simulated): 123.6 / 128.6 / 128.3 / 126.6 / 126.2 / 126.5 dB at 30/35/40/50/60/80 Hz.
+6. **Expected system (4 boxes, canceller layout, 4 × 2 kW/4 Ω):** ≈125–126 dB flat seat average, worst-tenth
+   positions ≈120–122 dB at 40 Hz at that limit — about 6 dB above the 119 dB target.
+7. **Horn retry (genuine: 20+ variants, valid fold):** tapped horn "TH-35", 21SW152-4, 3.0 m path, 458 L net,
+   folds to 800 × 800 × 1200 mm (768 L ext.); F3 33.6 Hz; +7.4 dB per driver at 40 Hz vs the 350 L/Fb 29 vented
+   reference, −1 to −3 dB at 30 Hz, −7 dB at 25 Hz; 140 dB peak at 191 Hz (needs LR4 ≤ 90 Hz), 28 Hz high-pass.
+   **Per external litre it ties** a 2×21 vented 600 L box (134.2 dB vs 132.9 dB at 40 Hz at 90 V) and is 6–7 dB
+   weaker at 25–30 Hz; driver buried behind an airtight hatch; forces a 1.2 m sub. Rejected for this target.
+   Paraflex cannot be folded by the tool (est. ≥ 820 L ext.); offset-driver 580 L and 2.8 dB less — negative results.
+8. **Mounting:** opposed push-push in a corner needs ≥ 150 mm to the rockwool wall (100 mm: −0.3 dB) and makes the
+   wall-side driver unserviceable in place; front-firing magnet-out push-pull pairs do not fit the baffle. Neither is
+   recommended. Single front-firing boxes on M10 steel cone feet in **fixed** cups (reaction ≤ ~430 N at the operating
+   point; friction alone is marginal), feet ≥ 50 mm off cable-channel covers; no thin rubber pads (bounce at 29–37 Hz).
+   Top speaker on an elastomer pad **plus a positive restraint** (strap), ≥ 50 mm below the grating.
+
+**Corrections recorded by the follow-up review**
+- Horn-retry runs were driven at 99.1 Vrms, not 90 V (simulator sets V = √(P·Znom)); absolute SPLs in report 12 are
+  0.83 dB high and "V for 15 mm" 10 % low. Horn-vs-reference differences are unaffected.
+- The lumped box model reads ~0.9 dB hot vs the simulator; flat-max figures above are already corrected.
+- Report 13's 2×21 box: plugged volume is ~715 L, not 790 L, and its 1.0 m version cannot hold two staggered drivers.
+- Port velocity differs ~30 % between the two lumped models; the simulator figures are used.
+
+**Still unverified:** canceller delay/gain (model treats walls as purely resistive), ceiling absorption with the
+grating, floor-slot end correction (Fb may land 1–2 Hz low → impedance sweep), Taiwan pricing, neighbour/low-frequency
+noise limits, all nonlinear behaviour.
+
+**Prototype plan:** build one box; confirm Fb by impedance sweep and check port noise; place it in each of the four
+corners in turn and measure transfer functions at ~25 positions at lying and seated heights; combine layouts and
+canceller delay/gain offline before building the other three. Then the rattle sweep (20–200 Hz, dwells at
+27.7 / 29.6 / 40.5 / 55.3 / 59.1 / 60.4 Hz) on the grating and LED fixtures.
