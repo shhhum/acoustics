@@ -1,0 +1,26 @@
+old* 3h b4 (2/corner z.25+.90)                 Fb34: flat 131.5 (raw 132.4) | p10@40 116.8 avg@40 129.7 | p10@45/50 115.8/116.8 | x_pk max 28-80 12.2 mm, <28 12.6 mm @ 26.5 | PEQ 29.5/-1.0/Q2
+old* 3h b4 (2/corner z.25+.90)                 Fb29: flat 128.1 (raw 129.0) | p10@40 112.4 avg@40 125.3 | p10@45/50 112.6/114.4 | x_pk max 28-80 11.0 mm, <28 5.3 mm @ 20.5 | PEQ 26.0/-9.5/Q2; 61.5/-6.5/Q11
+old* 3h c4 (corners + rear canceller -0.75)    Fb34: flat 124.9 (raw 125.8) | p10@40 121.2 avg@40 126.2 | p10@45/50 115.9/111.7 | x_pk max 28-80 14.5 mm, <28 14.8 mm @ 27.0 | PEQ 78.0/-3.0/Q1.4
+old* 3h c4 (corners + rear canceller -0.75)    Fb29: flat 123.9 (raw 124.8) | p10@40 118.4 avg@40 123.4 | p10@45/50 113.9/110.3 | x_pk max 28-80 13.6 mm, <28 11.3 mm @ 24.0 | PEQ 78.5/-4.5/Q2.8
+old* 2h b4 (2/corner z.25+.90)                 Fb34: flat 130.8 (raw 131.7) | p10@40 116.0 avg@40 128.8 | p10@45/50 115.9/116.4 | x_pk max 28-80 10.8 mm, <28 10.5 mm @ 25.0 | PEQ 31.0/-4.0/Q2
+old* 2h b4 (2/corner z.25+.90)                 Fb29: flat 129.9 (raw 130.8) | p10@40 114.7 avg@40 127.4 | p10@45/50 114.6/115.3 | x_pk max 28-80 12.8 mm, <28 9.1 mm @ 22.5 | PEQ 27.5/-11.0/Q8
+old* 2h c4 (corners + rear canceller -0.75)    Fb34: flat 125.5 (raw 126.4) | p10@40 122.4 avg@40 126.7 | p10@45/50 118.8/115.9 | x_pk max 28-80 15.0 mm, <28 15.4 mm @ 26.5 | PEQ 63.0/-2.0/Q1; 36.5/-1.0/Q11
+old* 2h c4 (corners + rear canceller -0.75)    Fb29: flat 124.8 (raw 125.7) | p10@40 119.5 avg@40 123.8 | p10@45/50 116.7/114.6 | x_pk max 28-80 13.3 mm, <28 10.8 mm @ 24.0 | PEQ none
+P    3h b4 (2/corner z.25+.90)                 Fb34: flat 131.0 (raw 131.9) | p10@40 117.5 avg@40 129.1 | p10@45/50 114.8/118.1 | x_pk max 28-80 11.2 mm, <28 9.8 mm @ 24.0 | PEQ 29.5/-5.5/Q2.8; 61.0/-1.5/Q11
+P    3h b4 (2/corner z.25+.90)                 Fb29: flat 127.4 (raw 128.3) | p10@40 113.0 avg@40 124.6 | p10@45/50 111.5/115.6 | x_pk max 28-80 10.2 mm, <28 5.5 mm @ 21.0 | PEQ 27.5/-11.0/Q2; 59.5/-4.0/Q11
+P    3h c4 (corners + rear canceller -0.75)    Fb34: flat 124.7 (raw 125.6) | p10@40 118.1 avg@40 125.6 | p10@45/50 114.6/110.7 | x_pk max 28-80 15.0 mm, <28 15.6 mm @ 26.5 | PEQ 80.0/-7.5/Q0.7; 34.5/-1.5/Q11
+P    3h c4 (corners + rear canceller -0.75)    Fb29: flat 125.8 (raw 126.7) | p10@40 116.3 avg@40 123.8 | p10@45/50 114.1/111.3 | x_pk max 28-80 13.5 mm, <28 11.1 mm @ 24.0 | PEQ 82.0/-5.0/Q4
+P    2h b4 (2/corner z.25+.90)                 Fb34: flat 130.0 (raw 130.9) | p10@40 115.6 avg@40 127.7 | p10@45/50 115.0/117.1 | x_pk max 28-80 9.7 mm, <28 8.3 mm @ 24.5 | PEQ 30.0/-6.0/Q1.4; 57.5/-2.5/Q11
+P    2h b4 (2/corner z.25+.90)                 Fb29: flat 129.4 (raw 130.3) | p10@40 114.9 avg@40 127.0 | p10@45/50 114.4/116.7 | x_pk max 28-80 12.2 mm, <28 8.8 mm @ 22.5 | PEQ 29.0/-11.5/Q5.6; 59.0/-1.5/Q11
+P    2h c4 (corners + rear canceller -0.75)    Fb34: flat 124.3 (raw 125.2) | p10@40 121.7 avg@40 126.3 | p10@45/50 117.9/113.0 | x_pk max 28-80 13.9 mm, <28 14.4 mm @ 26.5 | PEQ 37.0/-3.0/Q0.7; 63.0/-7.5/Q4
+P    2h c4 (corners + rear canceller -0.75)    Fb29: flat 126.2 (raw 127.1) | p10@40 119.5 avg@40 124.1 | p10@45/50 116.6/112.7 | x_pk max 28-80 13.3 mm, <28 10.8 mm @ 24.0 | PEQ none
+R    3h b4 (2/corner z.25+.90)                 Fb34: flat 130.9 (raw 131.8) | p10@40 117.4 avg@40 129.0 | p10@45/50 114.7/118.0 | x_pk max 28-80 11.0 mm, <28 9.4 mm @ 24.5 | PEQ 29.0/-4.5/Q2; 62.0/-2.5/Q11
+R    3h b4 (2/corner z.25+.90)                 Fb29: flat 127.4 (raw 128.3) | p10@40 113.1 avg@40 124.6 | p10@45/50 111.5/115.6 | x_pk max 28-80 10.2 mm, <28 5.5 mm @ 21.0 | PEQ 27.5/-11.0/Q2; 59.5/-4.0/Q11
+R    3h c4 (corners + rear canceller -0.75)    Fb34: flat 124.9 (raw 125.8) | p10@40 118.3 avg@40 125.6 | p10@45/50 114.7/110.8 | x_pk max 28-80 15.0 mm, <28 15.6 mm @ 26.0 | PEQ 78.0/-7.0/Q0.7; 34.5/-2.5/Q11
+R    3h c4 (corners + rear canceller -0.75)    Fb29: flat 125.7 (raw 126.6) | p10@40 116.5 avg@40 123.8 | p10@45/50 114.1/111.3 | x_pk max 28-80 13.5 mm, <28 11.1 mm @ 24.0 | PEQ 78.0/-3.5/Q4
+R    2h b4 (2/corner z.25+.90)                 Fb34: flat 130.0 (raw 130.9) | p10@40 115.8 avg@40 127.7 | p10@45/50 115.1/117.0 | x_pk max 28-80 9.7 mm, <28 8.3 mm @ 24.5 | PEQ 30.0/-6.0/Q1.4; 57.5/-2.5/Q11
+R    2h b4 (2/corner z.25+.90)                 Fb29: flat 128.7 (raw 129.6) | p10@40 114.1 avg@40 126.0 | p10@45/50 113.9/116.1 | x_pk max 28-80 11.1 mm, <28 6.4 mm @ 21.0 | PEQ 27.5/-11.0/Q2.8; 59.5/-3.5/Q11
+R    2h c4 (corners + rear canceller -0.75)    Fb34: flat 124.2 (raw 125.1) | p10@40 121.1 avg@40 126.0 | p10@45/50 117.6/112.4 | x_pk max 28-80 13.3 mm, <28 13.8 mm @ 26.5 | PEQ 37.0/-3.0/Q0.7; 61.5/-7.0/Q4
+R    2h c4 (corners + rear canceller -0.75)    Fb29: flat 126.2 (raw 127.1) | p10@40 119.3 avg@40 124.2 | p10@45/50 116.7/112.7 | x_pk max 28-80 13.3 mm, <28 10.8 mm @ 24.0 | PEQ none
+decay old*: corners T60 0.45 s, canceller 0.22 s (5x5x3 seats)
+decay P: corners T60 0.48 s, canceller 0.26 s (5x5x3 seats)
