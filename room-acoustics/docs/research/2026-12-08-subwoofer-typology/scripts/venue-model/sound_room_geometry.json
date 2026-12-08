@@ -1,0 +1,29 @@
+{
+  "source": "night_snacks_interior_model.fbx (ASCII FBX 7.7, metres, Y up), supplied by the owner 2026-12-08; extracted with fbx_parse.py (world-space bounding boxes of named nodes under Model/Sound_Room)",
+  "model_axes": "x = front-to-back (front wall at x=0.74), y = up, z = side-to-side",
+  "front_wall": "west long wall (x=0.74), identified from the owner's render SoundRoom+White.png: it carries the louver light installation; wall build-up 0.48 m deep (other walls 0.23 m)",
+  "inner_finished_m": {"width_along_front_wall": 6.24, "depth_front_to_back": 5.81, "floor_to_slab": 2.84},
+  "floor": {"raised_by": 0.06, "top_at_model_y": 0.26},
+  "openings": [
+    {"wall": "side wall z=5.73 (to transition room / entrance, curtained)", "from_front_m": [2.91, 3.88], "centre_from_front_m": 3.39, "width_m": 0.97, "clear_height_m": 2.16},
+    {"wall": "side wall z=11.97 (to bar; three neighbouring wall panels and the threshold are named 'Removable')", "from_front_m": [2.91, 3.88], "centre_from_front_m": 3.39, "width_m": 0.97, "clear_height_m": 2.16}
+  ],
+  "rear_wall": "east long wall (x=6.55), solid, 0.23 m build-up, hallway behind",
+  "ceiling": {
+    "side_soffits": "boxed beams/covers along BOTH side walls, each 1.0 m deep (from the side wall) over the full room depth; underside 2.13 m above the floor",
+    "cross_beam": "0.28 m wide, 3.37-3.65 m from the front wall, runs side to side; underside 2.28 m above the floor",
+    "frp_grating": "2.40 m above the floor, 5.6 x 4.1 m field between the soffits",
+    "led_bars": "2.61 m above the floor (above the grating)",
+    "slab": "2.84 m above the floor"
+  },
+  "front_wall_recess": {"what": "louver installation with LED strips", "width_m": 1.94, "centred": true, "height_above_floor_m": [0.78, 2.05], "depth_m": 0.25},
+  "neighbours": {"behind_front_wall": "building perimeter (columns/exterior)", "side_z_low": "transition room then lobby", "side_z_high": "bar", "behind_rear_wall": "hallway"},
+  "differences_from_study_assumptions": [
+    "room 6.24 x 5.81 m (assumed 6.2 x 5.8): negligible",
+    "openings centred 3.39 m from the front (assumed 2.8 m); near edge is 2.91 m",
+    "opening 0.97 x 2.16 m each, 4.19 m2 total (assumed 1.0 x 2.1, 4.2 m2): same area",
+    "rear wall solid: assumption confirmed",
+    "2.13 m height limit applies along the whole length of both side walls (1.0 m deep band), not only in the corners",
+    "front wall is 0.48 m deep and has a 1.94 m wide central recess: not in the study model"
+  ]
+}

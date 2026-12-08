@@ -176,7 +176,7 @@ reviewer's own driver code reproduced both the control and the corrected results
 **What changed physically.** The front pair now cancels the 27.7 Hz width mode and drives the 29.6 Hz depth mode. The
 canceller still removes the depth modes, but the second width mode (55.3 Hz) is driven by both pairs and its tail sets
 the 40–50 Hz residual, so the benefit at 40–45 Hz is smaller and at 50 Hz is gone. The side openings sit 0.1 m from the
-node of the 29.6 Hz depth mode, so they are quiet (−9 to −10 dB re the positions at 28–40 Hz); removing the rear
+node of the 29.6 Hz depth mode, so they are quiet (−9 to −10 dB re the positions at 28–40 Hz) **[retracted — see Addendum 3: openings are 0.49 m from the node, about −4 dB at 28 Hz]**; removing the rear
 opening cuts leakage through openings by ~4 dB (~1.5 dB total if walls leak as much as openings).
 
 **New negative result (reviewer).** At full output the canceller does **not** raise the worst tenth of positions:
@@ -197,3 +197,21 @@ measurements should decide between the two layouts, possibly per preset.
 
 **Model limit:** openings are folded into the wall admittance with β 0.12 (close to the wall's own); a real doorway is
 more open, so the 29.6 Hz depth mode may ring more than modelled and opening effects are under-stated.
+
+## Addendum 3 (2026-12-08) — exact geometry from the owner's venue model; one sentence of Addendum 2 retracted
+
+The owner supplied the venue's 3-D model. Geometry extracted with `scripts/venue-model/fbx_parse.py`
+(`sound_room_geometry.json`); placement model re-run in `scripts/venue-exact/` with the control reproduced
+first (byte-identical). Full table: `reports/17-venue-model-exact-geometry.md`.
+
+- Room is 6.24 m wide × 5.81 m deep × 2.84 m; rear wall solid (assumption confirmed). Openings are centred
+  3.39 m from the front wall (assumed 2.8 m), 0.97 × 2.16 m each (same area).
+- The 2.13 m height limit is a 1.0 m deep soffit along the whole of both side walls, not only the corners.
+  Front wall is 0.48 m deep with a 1.94 m wide central recess. Neither is in the acoustic model.
+- In-room results move by ≤ 0.4 dB and ≤ 0.02 s, below the robustness spread. No recommendation changes.
+  Canceller optimum unchanged (−2.75 dB, 17.75 ms on a fine grid; flat within 0.1 of the objective).
+- **Retracted:** Addendum 2's "openings are 0.1 m from the node of the 29.6 Hz depth mode, so they are quiet
+  (−9 to −10 dB at 28–40 Hz)". They are 0.49 m from it: about −4 dB at 28 Hz and −13 dB at 40 Hz with
+  front corners only. Leak index 25–80 Hz: +1.2 dB (front corners), −0.4 dB (canceller), was +2.2.
+- Unconfirmed: which long wall is the front (taken as the louver wall, from the owner's render); whether the
+  "Removable" bar-side panels are ever opened during sessions (not modelled).
