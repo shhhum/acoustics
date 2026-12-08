@@ -1,0 +1,140 @@
+[
+ {
+  "name": "K1 2-way: 12NDL76 vented 50 L + DE980TN/ME90",
+  "scores": {
+   "club": 0.2,
+   "lowlevel": 4,
+   "evenness": 5,
+   "build": 8,
+   "cost": 8.5,
+   "fit": 10
+  },
+  "score_sum": 35.7,
+  "lowest_band_sens_ff_2p83V": 94.3,
+  "lowest_band_maxspl_ff_peak": 120.8,
+  "min_margin_dB": {
+   "2pt": -5.7,
+   "4pt": -0.5,
+   "fill": -3.3
+  },
+  "cost_eur_per_stack": 722,
+  "channels_per_stack": 2,
+  "top_height_m": 0.78,
+  "first_null_deg": 36.3
+ },
+ {
+  "name": "K2 3-way horn-mid: 2x12NW100 110 L + 8NSM64 horn + DE980TN/ME90",
+  "scores": {
+   "club": 6.6,
+   "lowlevel": 6,
+   "evenness": 5,
+   "build": 6,
+   "cost": 5.0,
+   "fit": 7
+  },
+  "score_sum": 35.6,
+  "lowest_band_sens_ff_2p83V": 94.0,
+  "lowest_band_maxspl_ff_peak": 127.3,
+  "min_margin_dB": {
+   "2pt": 1.9,
+   "4pt": 7.4,
+   "fill": 4.3
+  },
+  "cost_eur_per_stack": 1252,
+  "channels_per_stack": 3,
+  "top_height_m": 1.0,
+  "first_null_deg": 41.3
+ },
+ {
+  "name": "K3 coax 3-way: 2x12NW100 110 L + DCX464 on ME464",
+  "scores": {
+   "club": 6.2,
+   "lowlevel": 8,
+   "evenness": 8,
+   "build": 8,
+   "cost": 1.1,
+   "fit": 7
+  },
+  "score_sum": 38.3,
+  "lowest_band_sens_ff_2p83V": 95.4,
+  "lowest_band_maxspl_ff_peak": 127.3,
+  "min_margin_dB": {
+   "2pt": 1.4,
+   "4pt": 6.9,
+   "fill": 3.9
+  },
+  "cost_eur_per_stack": 1839,
+  "channels_per_stack": 3,
+  "top_height_m": 1.0,
+  "first_null_deg": null
+ },
+ {
+  "name": "K4 MEH3b: 2x10NW64 + 4x6NSM51 + 1.4in CD",
+  "scores": {
+   "club": 4.5,
+   "lowlevel": 7,
+   "evenness": 6,
+   "build": 2,
+   "cost": 3.0,
+   "fit": 8
+  },
+  "score_sum": 30.5,
+  "lowest_band_sens_ff_2p83V": 98.8,
+  "lowest_band_maxspl_ff_peak": 127.3,
+  "min_margin_dB": {
+   "2pt": -0.6,
+   "4pt": 4.9,
+   "fill": 1.7
+  },
+  "cost_eur_per_stack": 1550,
+  "channels_per_stack": 3,
+  "top_height_m": 0.7,
+  "first_null_deg": null
+ },
+ {
+  "name": "K5 coax 2-way: 15CXN88 vented 90 L",
+  "scores": {
+   "club": 2.2,
+   "lowlevel": 6,
+   "evenness": 7,
+   "build": 10,
+   "cost": 8.7,
+   "fit": 10
+  },
+  "score_sum": 43.9,
+  "lowest_band_sens_ff_2p83V": 94.8,
+  "lowest_band_maxspl_ff_peak": 124.5,
+  "min_margin_dB": {
+   "2pt": -3.4,
+   "4pt": 1.4,
+   "fill": -1.2
+  },
+  "cost_eur_per_stack": 700,
+  "channels_per_stack": 2,
+  "top_height_m": 0.78,
+  "first_null_deg": null
+ },
+ {
+  "name": "K0 hi-fi DR 3-way (reference): 15NW100 + 8MDN51 + TW29BN dome",
+  "scores": {
+   "club": 0,
+   "lowlevel": 5,
+   "evenness": 4,
+   "build": 8,
+   "cost": 7.8,
+   "fit": 9
+  },
+  "score_sum": 33.8,
+  "lowest_band_sens_ff_2p83V": 91.2,
+  "lowest_band_maxspl_ff_peak": 124.5,
+  "min_margin_dB": {
+   "2pt": -6.5,
+   "4pt": -3.4,
+   "fill": -5.1
+  },
+  "cost_eur_per_stack": 837,
+  "channels_per_stack": 3,
+  "top_height_m": 0.78,
+  "first_null_deg": 26.1
+ }
+]

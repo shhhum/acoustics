@@ -1,0 +1,14 @@
+2pt                  bbA1.6 std 1.83 rng 8.3 | req F 129.0 | hot +6.9 cen +0.5 rear -2.6 | dly max 11.2 >10 0.5m2 | echo10/20/30 0.1/0.0/0.0 | frontloc 1.00 rearE 0.00 | spill -3.1
+4pt_equal            bbA1.6 std 1.61 rng 11.2 | req F 124.1 | hot +3.2 cen -0.6 rear -2.2 | dly max 14.0 >10 3.6m2 | echo10/20/30 0.2/0.0/0.0 | frontloc 0.39 rearE 0.56 | spill -4.3
+4pt_fill_g-3_d0      bbA1.6 std 1.41 rng 9.6 | req F 125.4 | hot +4.6 cen -0.2 rear -2.3 | dly max 15.8 >10 4.0m2 | echo10/20/30 1.5/0.0/0.0 | frontloc 0.39 rearE 0.43 | spill -3.9
+4pt_fill_g-3_d5      bbA1.6 std 1.41 rng 9.6 | req F 125.4 | hot +4.6 cen -0.2 rear -2.3 | dly max 16.3 >10 5.5m2 | echo10/20/30 0.5/0.0/0.0 | frontloc 0.70 rearE 0.43 | spill -3.9
+4pt_fill_g-3_d10     bbA1.6 std 1.41 rng 9.6 | req F 125.4 | hot +4.6 cen -0.2 rear -2.3 | dly max 21.3 >10 10.4m2 | echo10/20/30 6.5/0.0/0.0 | frontloc 0.93 rearE 0.43 | spill -3.9
+4pt_fill_g-3_d15     bbA1.6 std 1.41 rng 9.6 | req F 125.4 | hot +4.6 cen -0.2 rear -2.3 | dly max 26.3 >10 13.5m2 | echo10/20/30 11.7/0.6/0.0 | frontloc 0.93 rearE 0.43 | spill -3.9
+4pt_fill_g-6_d0      bbA1.6 std 1.35 rng 7.9 | req F 126.5 | hot +5.5 cen +0.0 rear -2.4 | dly max 16.7 >10 4.8m2 | echo10/20/30 3.2/0.0/0.0 | frontloc 0.39 rearE 0.31 | spill -3.6
+4pt_fill_g-6_d5      bbA1.6 std 1.35 rng 7.9 | req F 126.5 | hot +5.5 cen +0.0 rear -2.4 | dly max 13.0 >10 2.4m2 | echo10/20/30 0.1/0.0/0.0 | frontloc 0.70 rearE 0.31 | spill -3.6
+4pt_fill_g-6_d10     bbA1.6 std 1.35 rng 7.9 | req F 126.5 | hot +5.5 cen +0.0 rear -2.4 | dly max 18.0 >10 7.6m2 | echo10/20/30 0.1/0.0/0.0 | frontloc 0.95 rearE 0.31 | spill -3.6
+4pt_fill_g-6_d15     bbA1.6 std 1.35 rng 7.9 | req F 126.5 | hot +5.5 cen +0.0 rear -2.4 | dly max 23.0 >10 11.4m2 | echo10/20/30 8.3/0.0/0.0 | frontloc 0.96 rearE 0.31 | spill -3.6
+4pt_fill_g-10_d0     bbA1.6 std 1.45 rng 6.8 | req F 127.4 | hot +6.3 cen +0.3 rear -2.5 | dly max 17.7 >10 5.3m2 | echo10/20/30 4.4/0.0/0.0 | frontloc 0.39 rearE 0.19 | spill -3.3
+4pt_fill_g-10_d5     bbA1.6 std 1.45 rng 6.8 | req F 127.4 | hot +6.3 cen +0.3 rear -2.5 | dly max 12.7 >10 1.4m2 | echo10/20/30 0.5/0.0/0.0 | frontloc 0.70 rearE 0.19 | spill -3.3
+4pt_fill_g-10_d10    bbA1.6 std 1.45 rng 6.8 | req F 127.4 | hot +6.3 cen +0.3 rear -2.5 | dly max 11.2 >10 0.5m2 | echo10/20/30 0.1/0.0/0.0 | frontloc 0.96 rearE 0.19 | spill -3.3
+4pt_fill_g-10_d15    bbA1.6 std 1.45 rng 6.8 | req F 127.4 | hot +6.3 cen +0.3 rear -2.5 | dly max 15.0 >10 8.4m2 | echo10/20/30 2.2/0.0/0.0 | frontloc 0.99 rearE 0.19 | spill -3.3

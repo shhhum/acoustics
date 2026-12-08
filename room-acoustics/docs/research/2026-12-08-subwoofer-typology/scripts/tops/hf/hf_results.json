@@ -1,0 +1,2502 @@
+{
+ "hiss": [
+  {
+   "driver": "compression 1.4in on horn 110 dB",
+   "noise_dbu": -66,
+   "pad_db": 0,
+   "spl_1m5": 29.0,
+   "spl_5m": 18.6
+  },
+  {
+   "driver": "compression 1.4in on horn 110 dB",
+   "noise_dbu": -66,
+   "pad_db": 10,
+   "spl_1m5": 19.0,
+   "spl_5m": 8.6
+  },
+  {
+   "driver": "compression 1.4in on horn 110 dB",
+   "noise_dbu": -70,
+   "pad_db": 0,
+   "spl_1m5": 25.0,
+   "spl_5m": 14.6
+  },
+  {
+   "driver": "compression 1.4in on horn 110 dB",
+   "noise_dbu": -70,
+   "pad_db": 10,
+   "spl_1m5": 15.0,
+   "spl_5m": 4.6
+  },
+  {
+   "driver": "compression 1.4in on horn 110 dB",
+   "noise_dbu": -76,
+   "pad_db": 0,
+   "spl_1m5": 19.0,
+   "spl_5m": 8.6
+  },
+  {
+   "driver": "compression 1.4in on horn 110 dB",
+   "noise_dbu": -76,
+   "pad_db": 10,
+   "spl_1m5": 9.0,
+   "spl_5m": -1.4
+  },
+  {
+   "driver": "compression 1.4in on horn 110 dB",
+   "noise_dbu": -85,
+   "pad_db": 0,
+   "spl_1m5": 10.0,
+   "spl_5m": -0.4
+  },
+  {
+   "driver": "compression 1.4in on horn 110 dB",
+   "noise_dbu": -85,
+   "pad_db": 10,
+   "spl_1m5": 0.0,
+   "spl_5m": -10.4
+  },
+  {
+   "driver": "compression 1.4in on horn 110 dB",
+   "noise_dbu": -95,
+   "pad_db": 0,
+   "spl_1m5": 0.0,
+   "spl_5m": -10.4
+  },
+  {
+   "driver": "compression 1.4in on horn 110 dB",
+   "noise_dbu": -95,
+   "pad_db": 10,
+   "spl_1m5": -10.0,
+   "spl_5m": -20.4
+  },
+  {
+   "driver": "DCX464 HF 111.4 dB",
+   "noise_dbu": -66,
+   "pad_db": 0,
+   "spl_1m5": 30.4,
+   "spl_5m": 20.0
+  },
+  {
+   "driver": "DCX464 HF 111.4 dB",
+   "noise_dbu": -66,
+   "pad_db": 10,
+   "spl_1m5": 20.4,
+   "spl_5m": 10.0
+  },
+  {
+   "driver": "DCX464 HF 111.4 dB",
+   "noise_dbu": -70,
+   "pad_db": 0,
+   "spl_1m5": 26.4,
+   "spl_5m": 16.0
+  },
+  {
+   "driver": "DCX464 HF 111.4 dB",
+   "noise_dbu": -70,
+   "pad_db": 10,
+   "spl_1m5": 16.4,
+   "spl_5m": 6.0
+  },
+  {
+   "driver": "DCX464 HF 111.4 dB",
+   "noise_dbu": -76,
+   "pad_db": 0,
+   "spl_1m5": 20.4,
+   "spl_5m": 10.0
+  },
+  {
+   "driver": "DCX464 HF 111.4 dB",
+   "noise_dbu": -76,
+   "pad_db": 10,
+   "spl_1m5": 10.4,
+   "spl_5m": -0.0
+  },
+  {
+   "driver": "DCX464 HF 111.4 dB",
+   "noise_dbu": -85,
+   "pad_db": 0,
+   "spl_1m5": 11.4,
+   "spl_5m": 1.0
+  },
+  {
+   "driver": "DCX464 HF 111.4 dB",
+   "noise_dbu": -85,
+   "pad_db": 10,
+   "spl_1m5": 1.4,
+   "spl_5m": -9.0
+  },
+  {
+   "driver": "DCX464 HF 111.4 dB",
+   "noise_dbu": -95,
+   "pad_db": 0,
+   "spl_1m5": 1.4,
+   "spl_5m": -9.0
+  },
+  {
+   "driver": "DCX464 HF 111.4 dB",
+   "noise_dbu": -95,
+   "pad_db": 10,
+   "spl_1m5": -8.6,
+   "spl_5m": -19.0
+  },
+  {
+   "driver": "compression 108 dB",
+   "noise_dbu": -66,
+   "pad_db": 0,
+   "spl_1m5": 27.0,
+   "spl_5m": 16.6
+  },
+  {
+   "driver": "compression 108 dB",
+   "noise_dbu": -66,
+   "pad_db": 10,
+   "spl_1m5": 17.0,
+   "spl_5m": 6.6
+  },
+  {
+   "driver": "compression 108 dB",
+   "noise_dbu": -70,
+   "pad_db": 0,
+   "spl_1m5": 23.0,
+   "spl_5m": 12.6
+  },
+  {
+   "driver": "compression 108 dB",
+   "noise_dbu": -70,
+   "pad_db": 10,
+   "spl_1m5": 13.0,
+   "spl_5m": 2.6
+  },
+  {
+   "driver": "compression 108 dB",
+   "noise_dbu": -76,
+   "pad_db": 0,
+   "spl_1m5": 17.0,
+   "spl_5m": 6.6
+  },
+  {
+   "driver": "compression 108 dB",
+   "noise_dbu": -76,
+   "pad_db": 10,
+   "spl_1m5": 7.0,
+   "spl_5m": -3.4
+  },
+  {
+   "driver": "compression 108 dB",
+   "noise_dbu": -85,
+   "pad_db": 0,
+   "spl_1m5": 8.0,
+   "spl_5m": -2.4
+  },
+  {
+   "driver": "compression 108 dB",
+   "noise_dbu": -85,
+   "pad_db": 10,
+   "spl_1m5": -2.0,
+   "spl_5m": -12.4
+  },
+  {
+   "driver": "compression 108 dB",
+   "noise_dbu": -95,
+   "pad_db": 0,
+   "spl_1m5": -2.0,
+   "spl_5m": -12.4
+  },
+  {
+   "driver": "compression 108 dB",
+   "noise_dbu": -95,
+   "pad_db": 10,
+   "spl_1m5": -12.0,
+   "spl_5m": -22.4
+  },
+  {
+   "driver": "AMT on horn 104 dB",
+   "noise_dbu": -66,
+   "pad_db": 0,
+   "spl_1m5": 23.0,
+   "spl_5m": 12.6
+  },
+  {
+   "driver": "AMT on horn 104 dB",
+   "noise_dbu": -66,
+   "pad_db": 10,
+   "spl_1m5": 13.0,
+   "spl_5m": 2.6
+  },
+  {
+   "driver": "AMT on horn 104 dB",
+   "noise_dbu": -70,
+   "pad_db": 0,
+   "spl_1m5": 19.0,
+   "spl_5m": 8.6
+  },
+  {
+   "driver": "AMT on horn 104 dB",
+   "noise_dbu": -70,
+   "pad_db": 10,
+   "spl_1m5": 9.0,
+   "spl_5m": -1.4
+  },
+  {
+   "driver": "AMT on horn 104 dB",
+   "noise_dbu": -76,
+   "pad_db": 0,
+   "spl_1m5": 13.0,
+   "spl_5m": 2.6
+  },
+  {
+   "driver": "AMT on horn 104 dB",
+   "noise_dbu": -76,
+   "pad_db": 10,
+   "spl_1m5": 3.0,
+   "spl_5m": -7.4
+  },
+  {
+   "driver": "AMT on horn 104 dB",
+   "noise_dbu": -85,
+   "pad_db": 0,
+   "spl_1m5": 4.0,
+   "spl_5m": -6.4
+  },
+  {
+   "driver": "AMT on horn 104 dB",
+   "noise_dbu": -85,
+   "pad_db": 10,
+   "spl_1m5": -6.0,
+   "spl_5m": -16.4
+  },
+  {
+   "driver": "AMT on horn 104 dB",
+   "noise_dbu": -95,
+   "pad_db": 0,
+   "spl_1m5": -6.0,
+   "spl_5m": -16.4
+  },
+  {
+   "driver": "AMT on horn 104 dB",
+   "noise_dbu": -95,
+   "pad_db": 10,
+   "spl_1m5": -16.0,
+   "spl_5m": -26.4
+  },
+  {
+   "driver": "dome 92 dB (2.83V, 8ohm)",
+   "noise_dbu": -66,
+   "pad_db": 0,
+   "spl_1m5": 11.0,
+   "spl_5m": 0.6
+  },
+  {
+   "driver": "dome 92 dB (2.83V, 8ohm)",
+   "noise_dbu": -66,
+   "pad_db": 10,
+   "spl_1m5": 1.0,
+   "spl_5m": -9.4
+  },
+  {
+   "driver": "dome 92 dB (2.83V, 8ohm)",
+   "noise_dbu": -70,
+   "pad_db": 0,
+   "spl_1m5": 7.0,
+   "spl_5m": -3.4
+  },
+  {
+   "driver": "dome 92 dB (2.83V, 8ohm)",
+   "noise_dbu": -70,
+   "pad_db": 10,
+   "spl_1m5": -3.0,
+   "spl_5m": -13.4
+  },
+  {
+   "driver": "dome 92 dB (2.83V, 8ohm)",
+   "noise_dbu": -76,
+   "pad_db": 0,
+   "spl_1m5": 1.0,
+   "spl_5m": -9.4
+  },
+  {
+   "driver": "dome 92 dB (2.83V, 8ohm)",
+   "noise_dbu": -76,
+   "pad_db": 10,
+   "spl_1m5": -9.0,
+   "spl_5m": -19.4
+  },
+  {
+   "driver": "dome 92 dB (2.83V, 8ohm)",
+   "noise_dbu": -85,
+   "pad_db": 0,
+   "spl_1m5": -8.0,
+   "spl_5m": -18.4
+  },
+  {
+   "driver": "dome 92 dB (2.83V, 8ohm)",
+   "noise_dbu": -85,
+   "pad_db": 10,
+   "spl_1m5": -18.0,
+   "spl_5m": -28.4
+  },
+  {
+   "driver": "dome 92 dB (2.83V, 8ohm)",
+   "noise_dbu": -95,
+   "pad_db": 0,
+   "spl_1m5": -18.0,
+   "spl_5m": -28.4
+  },
+  {
+   "driver": "dome 92 dB (2.83V, 8ohm)",
+   "noise_dbu": -95,
+   "pad_db": 10,
+   "spl_1m5": -28.0,
+   "spl_5m": -38.4
+  }
+ ],
+ "third_oct_4k_rel_db": -13.1,
+ "hf_need": {
+  "100": {
+   "leq_hf": 92,
+   "peak_hf": 107
+  },
+  "103": {
+   "leq_hf": 95,
+   "peak_hf": 110
+  }
+ },
+ "power": [
+  {
+   "club_leq": 100,
+   "driver": "B&C DE250 108.5 dB/1W, 60 W nom",
+   "target_peak_1m": 121.8,
+   "peak_W": 21.2,
+   "avg_W": 0.67,
+   "max_cont_spl_1m": 126.3,
+   "max_peak_spl_at_5m": 118.3,
+   "ok": true
+  },
+  {
+   "club_leq": 100,
+   "driver": "B&C DE980TN 108.5 dB/1W, 110 W nom",
+   "target_peak_1m": 121.8,
+   "peak_W": 21.2,
+   "avg_W": 0.67,
+   "max_cont_spl_1m": 128.9,
+   "max_peak_spl_at_5m": 120.9,
+   "ok": true
+  },
+  {
+   "club_leq": 100,
+   "driver": "B&C DCX464 HF 111.4 dB/1W, 80 W nom",
+   "target_peak_1m": 121.8,
+   "peak_W": 10.9,
+   "avg_W": 0.34,
+   "max_cont_spl_1m": 130.4,
+   "max_peak_spl_at_5m": 122.5,
+   "ok": true
+  },
+  {
+   "club_leq": 100,
+   "driver": "Beyma TPL-150 on 80x30 horn ~104 dB/1W, 80 W AES",
+   "target_peak_1m": 121.8,
+   "peak_W": 59.7,
+   "avg_W": 1.89,
+   "max_cont_spl_1m": 123.0,
+   "max_peak_spl_at_5m": 115.1,
+   "ok": true
+  },
+  {
+   "club_leq": 100,
+   "driver": "Mundorf AMT U160W1.1 ~90 dB/1W, 15 W RMS",
+   "target_peak_1m": 121.8,
+   "peak_W": 1499.1,
+   "avg_W": 47.41,
+   "max_cont_spl_1m": 101.8,
+   "max_peak_spl_at_5m": 93.8,
+   "ok": false
+  },
+  {
+   "club_leq": 100,
+   "driver": "SB Satori TW29BN 95 dB/2.83V(4ohm)=92 dB/1W, 80 W IEC",
+   "target_peak_1m": 121.8,
+   "peak_W": 945.9,
+   "avg_W": 29.91,
+   "max_cont_spl_1m": 111.0,
+   "max_peak_spl_at_5m": 103.1,
+   "ok": false
+  },
+  {
+   "club_leq": 103,
+   "driver": "B&C DE250 108.5 dB/1W, 60 W nom",
+   "target_peak_1m": 124.8,
+   "peak_W": 42.3,
+   "avg_W": 1.34,
+   "max_cont_spl_1m": 126.3,
+   "max_peak_spl_at_5m": 118.3,
+   "ok": true
+  },
+  {
+   "club_leq": 103,
+   "driver": "B&C DE980TN 108.5 dB/1W, 110 W nom",
+   "target_peak_1m": 124.8,
+   "peak_W": 42.3,
+   "avg_W": 1.34,
+   "max_cont_spl_1m": 128.9,
+   "max_peak_spl_at_5m": 120.9,
+   "ok": true
+  },
+  {
+   "club_leq": 103,
+   "driver": "B&C DCX464 HF 111.4 dB/1W, 80 W nom",
+   "target_peak_1m": 124.8,
+   "peak_W": 21.7,
+   "avg_W": 0.69,
+   "max_cont_spl_1m": 130.4,
+   "max_peak_spl_at_5m": 122.5,
+   "ok": true
+  },
+  {
+   "club_leq": 103,
+   "driver": "Beyma TPL-150 on 80x30 horn ~104 dB/1W, 80 W AES",
+   "target_peak_1m": 124.8,
+   "peak_W": 119.1,
+   "avg_W": 3.77,
+   "max_cont_spl_1m": 123.0,
+   "max_peak_spl_at_5m": 115.1,
+   "ok": true
+  },
+  {
+   "club_leq": 103,
+   "driver": "Mundorf AMT U160W1.1 ~90 dB/1W, 15 W RMS",
+   "target_peak_1m": 124.8,
+   "peak_W": 2991.1,
+   "avg_W": 94.59,
+   "max_cont_spl_1m": 101.8,
+   "max_peak_spl_at_5m": 93.8,
+   "ok": false
+  },
+  {
+   "club_leq": 103,
+   "driver": "SB Satori TW29BN 95 dB/2.83V(4ohm)=92 dB/1W, 80 W IEC",
+   "target_peak_1m": 124.8,
+   "peak_W": 1887.2,
+   "avg_W": 59.68,
+   "max_cont_spl_1m": 111.0,
+   "max_peak_spl_at_5m": 103.1,
+   "ok": false
+  }
+ ],
+ "horn_ctrl": [
+  {
+   "horn": "B&C ME20 90x60 145x145",
+   "f_ctrl_H": 1916,
+   "f_ctrl_V": 2874
+  },
+  {
+   "horn": "B&C ME45 90x40 310x140",
+   "f_ctrl_H": 896,
+   "f_ctrl_V": 4464
+  },
+  {
+   "horn": "B&C ME90 80x60 270x270",
+   "f_ctrl_H": 1157,
+   "f_ctrl_V": 1543
+  },
+  {
+   "horn": "B&C ME60 60x40 270x237",
+   "f_ctrl_H": 1543,
+   "f_ctrl_V": 2637
+  },
+  {
+   "horn": "18S XT1086 80x60 260x215",
+   "f_ctrl_H": 1202,
+   "f_ctrl_V": 1938
+  },
+  {
+   "horn": "18S XT1464 60x50 380x304",
+   "f_ctrl_H": 1096,
+   "f_ctrl_V": 1645
+  },
+  {
+   "horn": "B&C ME464 70x55 575x505",
+   "f_ctrl_H": 621,
+   "f_ctrl_V": 900
+  }
+ ],
+ "mouth_needed": [
+  {
+   "f": 500,
+   "W90": 0.556,
+   "W70": 0.714,
+   "W60": 0.833,
+   "H40": 1.25,
+   "H50": 1.0
+  },
+  {
+   "f": 700,
+   "W90": 0.397,
+   "W70": 0.51,
+   "W60": 0.595,
+   "H40": 0.893,
+   "H50": 0.714
+  },
+  {
+   "f": 1000,
+   "W90": 0.278,
+   "W70": 0.357,
+   "W60": 0.417,
+   "H40": 0.625,
+   "H50": 0.5
+  },
+  {
+   "f": 1500,
+   "W90": 0.185,
+   "W70": 0.238,
+   "W60": 0.278,
+   "H40": 0.417,
+   "H50": 0.333
+  },
+  {
+   "f": 2500,
+   "W90": 0.111,
+   "W70": 0.143,
+   "W60": 0.167,
+   "H40": 0.25,
+   "H50": 0.2
+  }
+ ],
+ "coverage": [
+  {
+   "ears": "lying",
+   "layout": "2-point",
+   "H": 90,
+   "V": 40,
+   "tilt": -10,
+   "range_db": 6.0,
+   "std_db": 1.43,
+   "p10_p90": 3.3
+  },
+  {
+   "ears": "lying",
+   "layout": "2-point",
+   "H": 90,
+   "V": 40,
+   "tilt": -20,
+   "range_db": 6.8,
+   "std_db": 1.74,
+   "p10_p90": 4.6
+  },
+  {
+   "ears": "lying",
+   "layout": "2-point",
+   "H": 90,
+   "V": 60,
+   "tilt": -10,
+   "range_db": 5.1,
+   "std_db": 1.39,
+   "p10_p90": 3.6
+  },
+  {
+   "ears": "lying",
+   "layout": "2-point",
+   "H": 70,
+   "V": 55,
+   "tilt": -10,
+   "range_db": 7.0,
+   "std_db": 1.71,
+   "p10_p90": 4.2
+  },
+  {
+   "ears": "lying",
+   "layout": "2-point",
+   "H": 60,
+   "V": 40,
+   "tilt": -10,
+   "range_db": 8.8,
+   "std_db": 2.02,
+   "p10_p90": 4.5
+  },
+  {
+   "ears": "lying",
+   "layout": "2-point",
+   "H": 90,
+   "V": 60,
+   "tilt": 0,
+   "range_db": 5.5,
+   "std_db": 1.25,
+   "p10_p90": 3.1
+  },
+  {
+   "ears": "lying",
+   "layout": "2-point",
+   "H": 60,
+   "V": 40,
+   "tilt": -20,
+   "range_db": 9.3,
+   "std_db": 2.32,
+   "p10_p90": 5.9
+  },
+  {
+   "ears": "lying",
+   "layout": "4-point",
+   "H": 90,
+   "V": 40,
+   "tilt": -10,
+   "range_db": 4.9,
+   "std_db": 1.41,
+   "p10_p90": 3.7
+  },
+  {
+   "ears": "lying",
+   "layout": "4-point",
+   "H": 90,
+   "V": 40,
+   "tilt": -20,
+   "range_db": 6.6,
+   "std_db": 1.81,
+   "p10_p90": 4.6
+  },
+  {
+   "ears": "lying",
+   "layout": "4-point",
+   "H": 90,
+   "V": 60,
+   "tilt": -10,
+   "range_db": 5.9,
+   "std_db": 1.48,
+   "p10_p90": 3.6
+  },
+  {
+   "ears": "lying",
+   "layout": "4-point",
+   "H": 70,
+   "V": 55,
+   "tilt": -10,
+   "range_db": 6.9,
+   "std_db": 1.86,
+   "p10_p90": 4.8
+  },
+  {
+   "ears": "lying",
+   "layout": "4-point",
+   "H": 60,
+   "V": 40,
+   "tilt": -10,
+   "range_db": 6.6,
+   "std_db": 1.94,
+   "p10_p90": 5.1
+  },
+  {
+   "ears": "lying",
+   "layout": "4-point",
+   "H": 90,
+   "V": 60,
+   "tilt": 0,
+   "range_db": 4.8,
+   "std_db": 1.35,
+   "p10_p90": 3.5
+  },
+  {
+   "ears": "lying",
+   "layout": "4-point",
+   "H": 60,
+   "V": 40,
+   "tilt": -20,
+   "range_db": 8.8,
+   "std_db": 2.48,
+   "p10_p90": 6.4
+  },
+  {
+   "ears": "lying",
+   "layout": "4-point area<=4.5m",
+   "H": 90,
+   "V": 40,
+   "tilt": -10,
+   "range_db": 4.5,
+   "std_db": 1.33,
+   "p10_p90": 3.5
+  },
+  {
+   "ears": "lying",
+   "layout": "4-point area<=4.5m",
+   "H": 90,
+   "V": 40,
+   "tilt": -20,
+   "range_db": 5.9,
+   "std_db": 1.62,
+   "p10_p90": 4.1
+  },
+  {
+   "ears": "lying",
+   "layout": "4-point area<=4.5m",
+   "H": 90,
+   "V": 60,
+   "tilt": -10,
+   "range_db": 4.8,
+   "std_db": 1.29,
+   "p10_p90": 3.2
+  },
+  {
+   "ears": "lying",
+   "layout": "4-point area<=4.5m",
+   "H": 70,
+   "V": 55,
+   "tilt": -10,
+   "range_db": 6.1,
+   "std_db": 1.69,
+   "p10_p90": 4.3
+  },
+  {
+   "ears": "lying",
+   "layout": "4-point area<=4.5m",
+   "H": 60,
+   "V": 40,
+   "tilt": -10,
+   "range_db": 6.2,
+   "std_db": 1.84,
+   "p10_p90": 4.8
+  },
+  {
+   "ears": "lying",
+   "layout": "4-point area<=4.5m",
+   "H": 90,
+   "V": 60,
+   "tilt": 0,
+   "range_db": 4.5,
+   "std_db": 1.24,
+   "p10_p90": 3.1
+  },
+  {
+   "ears": "lying",
+   "layout": "4-point area<=4.5m",
+   "H": 60,
+   "V": 40,
+   "tilt": -20,
+   "range_db": 8.0,
+   "std_db": 2.26,
+   "p10_p90": 5.8
+  },
+  {
+   "ears": "seated",
+   "layout": "2-point",
+   "H": 90,
+   "V": 40,
+   "tilt": -10,
+   "range_db": 5.9,
+   "std_db": 1.7,
+   "p10_p90": 4.3
+  },
+  {
+   "ears": "seated",
+   "layout": "2-point",
+   "H": 90,
+   "V": 40,
+   "tilt": -20,
+   "range_db": 8.5,
+   "std_db": 2.28,
+   "p10_p90": 5.9
+  },
+  {
+   "ears": "seated",
+   "layout": "2-point",
+   "H": 90,
+   "V": 60,
+   "tilt": -10,
+   "range_db": 6.7,
+   "std_db": 1.86,
+   "p10_p90": 4.7
+  },
+  {
+   "ears": "seated",
+   "layout": "2-point",
+   "H": 70,
+   "V": 55,
+   "tilt": -10,
+   "range_db": 7.2,
+   "std_db": 2.08,
+   "p10_p90": 5.2
+  },
+  {
+   "ears": "seated",
+   "layout": "2-point",
+   "H": 60,
+   "V": 40,
+   "tilt": -10,
+   "range_db": 6.9,
+   "std_db": 2.23,
+   "p10_p90": 5.9
+  },
+  {
+   "ears": "seated",
+   "layout": "2-point",
+   "H": 90,
+   "V": 60,
+   "tilt": 0,
+   "range_db": 5.3,
+   "std_db": 1.54,
+   "p10_p90": 3.9
+  },
+  {
+   "ears": "seated",
+   "layout": "2-point",
+   "H": 60,
+   "V": 40,
+   "tilt": -20,
+   "range_db": 9.9,
+   "std_db": 2.72,
+   "p10_p90": 6.8
+  },
+  {
+   "ears": "seated",
+   "layout": "4-point",
+   "H": 90,
+   "V": 40,
+   "tilt": -10,
+   "range_db": 6.1,
+   "std_db": 1.5,
+   "p10_p90": 3.3
+  },
+  {
+   "ears": "seated",
+   "layout": "4-point",
+   "H": 90,
+   "V": 40,
+   "tilt": -20,
+   "range_db": 6.3,
+   "std_db": 1.13,
+   "p10_p90": 2.3
+  },
+  {
+   "ears": "seated",
+   "layout": "4-point",
+   "H": 90,
+   "V": 60,
+   "tilt": -10,
+   "range_db": 4.2,
+   "std_db": 0.96,
+   "p10_p90": 2.1
+  },
+  {
+   "ears": "seated",
+   "layout": "4-point",
+   "H": 70,
+   "V": 55,
+   "tilt": -10,
+   "range_db": 5.9,
+   "std_db": 1.48,
+   "p10_p90": 3.5
+  },
+  {
+   "ears": "seated",
+   "layout": "4-point",
+   "H": 60,
+   "V": 40,
+   "tilt": -10,
+   "range_db": 7.8,
+   "std_db": 2.17,
+   "p10_p90": 5.4
+  },
+  {
+   "ears": "seated",
+   "layout": "4-point",
+   "H": 90,
+   "V": 60,
+   "tilt": 0,
+   "range_db": 5.5,
+   "std_db": 1.22,
+   "p10_p90": 2.7
+  },
+  {
+   "ears": "seated",
+   "layout": "4-point",
+   "H": 60,
+   "V": 40,
+   "tilt": -20,
+   "range_db": 7.5,
+   "std_db": 1.84,
+   "p10_p90": 4.3
+  },
+  {
+   "ears": "seated",
+   "layout": "4-point area<=4.5m",
+   "H": 90,
+   "V": 40,
+   "tilt": -10,
+   "range_db": 4.9,
+   "std_db": 1.23,
+   "p10_p90": 2.9
+  },
+  {
+   "ears": "seated",
+   "layout": "4-point area<=4.5m",
+   "H": 90,
+   "V": 40,
+   "tilt": -20,
+   "range_db": 2.7,
+   "std_db": 0.76,
+   "p10_p90": 2.2
+  },
+  {
+   "ears": "seated",
+   "layout": "4-point area<=4.5m",
+   "H": 90,
+   "V": 60,
+   "tilt": -10,
+   "range_db": 2.6,
+   "std_db": 0.79,
+   "p10_p90": 2.0
+  },
+  {
+   "ears": "seated",
+   "layout": "4-point area<=4.5m",
+   "H": 70,
+   "V": 55,
+   "tilt": -10,
+   "range_db": 4.1,
+   "std_db": 1.29,
+   "p10_p90": 3.5
+  },
+  {
+   "ears": "seated",
+   "layout": "4-point area<=4.5m",
+   "H": 60,
+   "V": 40,
+   "tilt": -10,
+   "range_db": 6.8,
+   "std_db": 1.94,
+   "p10_p90": 5.2
+  },
+  {
+   "ears": "seated",
+   "layout": "4-point area<=4.5m",
+   "H": 90,
+   "V": 60,
+   "tilt": 0,
+   "range_db": 3.6,
+   "std_db": 0.99,
+   "p10_p90": 2.6
+  },
+  {
+   "ears": "seated",
+   "layout": "4-point area<=4.5m",
+   "H": 60,
+   "V": 40,
+   "tilt": -20,
+   "range_db": 5.2,
+   "std_db": 1.57,
+   "p10_p90": 4.0
+  },
+  {
+   "ears": "standing",
+   "layout": "2-point",
+   "H": 90,
+   "V": 40,
+   "tilt": -10,
+   "range_db": 11.2,
+   "std_db": 2.82,
+   "p10_p90": 6.8
+  },
+  {
+   "ears": "standing",
+   "layout": "2-point",
+   "H": 90,
+   "V": 40,
+   "tilt": -20,
+   "range_db": 10.9,
+   "std_db": 2.51,
+   "p10_p90": 6.0
+  },
+  {
+   "ears": "standing",
+   "layout": "2-point",
+   "H": 90,
+   "V": 60,
+   "tilt": -10,
+   "range_db": 10.5,
+   "std_db": 2.62,
+   "p10_p90": 6.4
+  },
+  {
+   "ears": "standing",
+   "layout": "2-point",
+   "H": 70,
+   "V": 55,
+   "tilt": -10,
+   "range_db": 11.4,
+   "std_db": 2.84,
+   "p10_p90": 7.0
+  },
+  {
+   "ears": "standing",
+   "layout": "2-point",
+   "H": 60,
+   "V": 40,
+   "tilt": -10,
+   "range_db": 12.4,
+   "std_db": 3.14,
+   "p10_p90": 7.9
+  },
+  {
+   "ears": "standing",
+   "layout": "2-point",
+   "H": 90,
+   "V": 60,
+   "tilt": 0,
+   "range_db": 10.5,
+   "std_db": 2.64,
+   "p10_p90": 6.5
+  },
+  {
+   "ears": "standing",
+   "layout": "2-point",
+   "H": 60,
+   "V": 40,
+   "tilt": -20,
+   "range_db": 11.2,
+   "std_db": 2.7,
+   "p10_p90": 6.8
+  },
+  {
+   "ears": "standing",
+   "layout": "4-point",
+   "H": 90,
+   "V": 40,
+   "tilt": -10,
+   "range_db": 11.7,
+   "std_db": 2.11,
+   "p10_p90": 3.9
+  },
+  {
+   "ears": "standing",
+   "layout": "4-point",
+   "H": 90,
+   "V": 40,
+   "tilt": -20,
+   "range_db": 13.3,
+   "std_db": 2.48,
+   "p10_p90": 4.4
+  },
+  {
+   "ears": "standing",
+   "layout": "4-point",
+   "H": 90,
+   "V": 60,
+   "tilt": -10,
+   "range_db": 11.4,
+   "std_db": 1.99,
+   "p10_p90": 3.7
+  },
+  {
+   "ears": "standing",
+   "layout": "4-point",
+   "H": 70,
+   "V": 55,
+   "tilt": -10,
+   "range_db": 13.2,
+   "std_db": 2.28,
+   "p10_p90": 5.1
+  },
+  {
+   "ears": "standing",
+   "layout": "4-point",
+   "H": 60,
+   "V": 40,
+   "tilt": -10,
+   "range_db": 15.1,
+   "std_db": 2.67,
+   "p10_p90": 6.3
+  },
+  {
+   "ears": "standing",
+   "layout": "4-point",
+   "H": 90,
+   "V": 60,
+   "tilt": 0,
+   "range_db": 10.3,
+   "std_db": 1.8,
+   "p10_p90": 3.6
+  },
+  {
+   "ears": "standing",
+   "layout": "4-point",
+   "H": 60,
+   "V": 40,
+   "tilt": -20,
+   "range_db": 16.6,
+   "std_db": 2.86,
+   "p10_p90": 6.0
+  },
+  {
+   "ears": "standing",
+   "layout": "4-point area<=4.5m",
+   "H": 90,
+   "V": 40,
+   "tilt": -10,
+   "range_db": 6.5,
+   "std_db": 1.34,
+   "p10_p90": 2.7
+  },
+  {
+   "ears": "standing",
+   "layout": "4-point area<=4.5m",
+   "H": 90,
+   "V": 40,
+   "tilt": -20,
+   "range_db": 7.0,
+   "std_db": 1.49,
+   "p10_p90": 2.7
+  },
+  {
+   "ears": "standing",
+   "layout": "4-point area<=4.5m",
+   "H": 90,
+   "V": 60,
+   "tilt": -10,
+   "range_db": 6.2,
+   "std_db": 1.23,
+   "p10_p90": 2.5
+  },
+  {
+   "ears": "standing",
+   "layout": "4-point area<=4.5m",
+   "H": 70,
+   "V": 55,
+   "tilt": -10,
+   "range_db": 7.2,
+   "std_db": 1.53,
+   "p10_p90": 3.1
+  },
+  {
+   "ears": "standing",
+   "layout": "4-point area<=4.5m",
+   "H": 60,
+   "V": 40,
+   "tilt": -10,
+   "range_db": 9.0,
+   "std_db": 1.92,
+   "p10_p90": 4.2
+  },
+  {
+   "ears": "standing",
+   "layout": "4-point area<=4.5m",
+   "H": 90,
+   "V": 60,
+   "tilt": 0,
+   "range_db": 5.7,
+   "std_db": 1.16,
+   "p10_p90": 2.4
+  },
+  {
+   "ears": "standing",
+   "layout": "4-point area<=4.5m",
+   "H": 60,
+   "V": 40,
+   "tilt": -20,
+   "range_db": 8.5,
+   "std_db": 1.82,
+   "p10_p90": 3.8
+  }
+ ],
+ "coverage_pooled": [
+  {
+   "layout": "2-point",
+   "H": 90,
+   "V": 60,
+   "tilt": 0,
+   "mean_std_db": 1.81
+  },
+  {
+   "layout": "2-point",
+   "H": 90,
+   "V": 60,
+   "tilt": -10,
+   "mean_std_db": 1.96
+  },
+  {
+   "layout": "2-point",
+   "H": 90,
+   "V": 40,
+   "tilt": -10,
+   "mean_std_db": 1.98
+  },
+  {
+   "layout": "2-point",
+   "H": 90,
+   "V": 40,
+   "tilt": -20,
+   "mean_std_db": 2.18
+  },
+  {
+   "layout": "2-point",
+   "H": 70,
+   "V": 55,
+   "tilt": -10,
+   "mean_std_db": 2.21
+  },
+  {
+   "layout": "2-point",
+   "H": 60,
+   "V": 40,
+   "tilt": -10,
+   "mean_std_db": 2.46
+  },
+  {
+   "layout": "2-point",
+   "H": 60,
+   "V": 40,
+   "tilt": -20,
+   "mean_std_db": 2.58
+  },
+  {
+   "layout": "4-point",
+   "H": 90,
+   "V": 60,
+   "tilt": 0,
+   "mean_std_db": 1.46
+  },
+  {
+   "layout": "4-point",
+   "H": 90,
+   "V": 60,
+   "tilt": -10,
+   "mean_std_db": 1.48
+  },
+  {
+   "layout": "4-point",
+   "H": 90,
+   "V": 40,
+   "tilt": -10,
+   "mean_std_db": 1.67
+  },
+  {
+   "layout": "4-point",
+   "H": 90,
+   "V": 40,
+   "tilt": -20,
+   "mean_std_db": 1.81
+  },
+  {
+   "layout": "4-point",
+   "H": 70,
+   "V": 55,
+   "tilt": -10,
+   "mean_std_db": 1.87
+  },
+  {
+   "layout": "4-point",
+   "H": 60,
+   "V": 40,
+   "tilt": -10,
+   "mean_std_db": 2.26
+  },
+  {
+   "layout": "4-point",
+   "H": 60,
+   "V": 40,
+   "tilt": -20,
+   "mean_std_db": 2.39
+  },
+  {
+   "layout": "4-point area<=4.5m",
+   "H": 90,
+   "V": 60,
+   "tilt": -10,
+   "mean_std_db": 1.1
+  },
+  {
+   "layout": "4-point area<=4.5m",
+   "H": 90,
+   "V": 60,
+   "tilt": 0,
+   "mean_std_db": 1.13
+  },
+  {
+   "layout": "4-point area<=4.5m",
+   "H": 90,
+   "V": 40,
+   "tilt": -20,
+   "mean_std_db": 1.29
+  },
+  {
+   "layout": "4-point area<=4.5m",
+   "H": 90,
+   "V": 40,
+   "tilt": -10,
+   "mean_std_db": 1.3
+  },
+  {
+   "layout": "4-point area<=4.5m",
+   "H": 70,
+   "V": 55,
+   "tilt": -10,
+   "mean_std_db": 1.5
+  },
+  {
+   "layout": "4-point area<=4.5m",
+   "H": 60,
+   "V": 40,
+   "tilt": -20,
+   "mean_std_db": 1.88
+  },
+  {
+   "layout": "4-point area<=4.5m",
+   "H": 60,
+   "V": 40,
+   "tilt": -10,
+   "mean_std_db": 1.9
+  }
+ ],
+ "vert_angles": [
+  {
+   "ear": 0.3,
+   "r": 1.5,
+   "angle_below_horn_deg": 44.0
+  },
+  {
+   "ear": 0.3,
+   "r": 3.0,
+   "angle_below_horn_deg": 25.8
+  },
+  {
+   "ear": 0.3,
+   "r": 5.0,
+   "angle_below_horn_deg": 16.2
+  },
+  {
+   "ear": 0.3,
+   "r": 6.5,
+   "angle_below_horn_deg": 12.6
+  },
+  {
+   "ear": 0.9,
+   "r": 1.5,
+   "angle_below_horn_deg": 29.5
+  },
+  {
+   "ear": 0.9,
+   "r": 3.0,
+   "angle_below_horn_deg": 15.8
+  },
+  {
+   "ear": 0.9,
+   "r": 5.0,
+   "angle_below_horn_deg": 9.6
+  },
+  {
+   "ear": 0.9,
+   "r": 6.5,
+   "angle_below_horn_deg": 7.5
+  },
+  {
+   "ear": 1.6,
+   "r": 1.5,
+   "angle_below_horn_deg": 5.7
+  },
+  {
+   "ear": 1.6,
+   "r": 3.0,
+   "angle_below_horn_deg": 2.9
+  },
+  {
+   "ear": 1.6,
+   "r": 5.0,
+   "angle_below_horn_deg": 1.7
+  },
+  {
+   "ear": 1.6,
+   "r": 6.5,
+   "angle_below_horn_deg": 1.3
+  }
+ ],
+ "cone_beaming": [
+  {
+   "cone": "6.5in (eff. dia 0.13 m)",
+   "f_ka1": 840,
+   "f_ka2": 1680
+  },
+  {
+   "cone": "8in (0.17 m)",
+   "f_ka1": 642,
+   "f_ka2": 1284
+  },
+  {
+   "cone": "10in (0.21 m)",
+   "f_ka1": 520,
+   "f_ka2": 1040
+  },
+  {
+   "cone": "12in (0.26 m)",
+   "f_ka1": 420,
+   "f_ka2": 840
+  },
+  {
+   "cone": "15in (0.33 m)",
+   "f_ka1": 331,
+   "f_ka2": 662
+  }
+ ],
+ "lobing": [
+  {
+   "fc": 700,
+   "ctc_m": 0.3,
+   "first_null_deg": 54.8
+  },
+  {
+   "fc": 700,
+   "ctc_m": 0.4,
+   "first_null_deg": 37.8
+  },
+  {
+   "fc": 700,
+   "ctc_m": 0.5,
+   "first_null_deg": 29.3
+  },
+  {
+   "fc": 900,
+   "ctc_m": 0.3,
+   "first_null_deg": 39.4
+  },
+  {
+   "fc": 900,
+   "ctc_m": 0.4,
+   "first_null_deg": 28.4
+  },
+  {
+   "fc": 900,
+   "ctc_m": 0.5,
+   "first_null_deg": 22.4
+  },
+  {
+   "fc": 1200,
+   "ctc_m": 0.3,
+   "first_null_deg": 28.4
+  },
+  {
+   "fc": 1200,
+   "ctc_m": 0.4,
+   "first_null_deg": 20.9
+  },
+  {
+   "fc": 1200,
+   "ctc_m": 0.5,
+   "first_null_deg": 16.6
+  },
+  {
+   "fc": 2000,
+   "ctc_m": 0.3,
+   "first_null_deg": 16.6
+  },
+  {
+   "fc": 2000,
+   "ctc_m": 0.4,
+   "first_null_deg": 12.4
+  },
+  {
+   "fc": 2000,
+   "ctc_m": 0.5,
+   "first_null_deg": 9.9
+  },
+  {
+   "fc": 3000,
+   "ctc_m": 0.3,
+   "first_null_deg": 11.0
+  },
+  {
+   "fc": 3000,
+   "ctc_m": 0.4,
+   "first_null_deg": 8.2
+  },
+  {
+   "fc": 3000,
+   "ctc_m": 0.5,
+   "first_null_deg": 6.6
+  }
+ ],
+ "coverage_all_heights": [
+  {
+   "layout": "2-point",
+   "H": 90,
+   "V": 60,
+   "tilt": -10,
+   "std_all": 2.09,
+   "p10_p90_all": 5.2,
+   "range_all": 10.5,
+   "mean_by_height": {
+    "lying": -10.7,
+    "seated": -9.7,
+    "standing": -9.6
+   }
+  },
+  {
+   "layout": "2-point",
+   "H": 90,
+   "V": 40,
+   "tilt": -10,
+   "std_all": 2.28,
+   "p10_p90_all": 5.4,
+   "range_all": 12.4,
+   "mean_by_height": {
+    "lying": -12.3,
+    "seated": -10.4,
+    "standing": -10.2
+   }
+  },
+  {
+   "layout": "2-point",
+   "H": 70,
+   "V": 55,
+   "tilt": -10,
+   "std_all": 2.32,
+   "p10_p90_all": 5.7,
+   "range_all": 12.1,
+   "mean_by_height": {
+    "lying": -11.6,
+    "seated": -10.4,
+    "standing": -10.4
+   }
+  },
+  {
+   "layout": "2-point",
+   "H": 60,
+   "V": 40,
+   "tilt": -10,
+   "std_all": 2.65,
+   "p10_p90_all": 6.5,
+   "range_all": 15.0,
+   "mean_by_height": {
+    "lying": -13.3,
+    "seated": -11.6,
+    "standing": -11.5
+   }
+  },
+  {
+   "layout": "4-point",
+   "H": 90,
+   "V": 60,
+   "tilt": -10,
+   "std_all": 1.9,
+   "p10_p90_all": 3.7,
+   "range_all": 15.3,
+   "mean_by_height": {
+    "lying": -7.8,
+    "seated": -6.2,
+    "standing": -5.0
+   }
+  },
+  {
+   "layout": "4-point",
+   "H": 90,
+   "V": 40,
+   "tilt": -10,
+   "std_all": 2.37,
+   "p10_p90_all": 5.3,
+   "range_all": 15.7,
+   "mean_by_height": {
+    "lying": -9.5,
+    "seated": -7.3,
+    "standing": -5.5
+   }
+  },
+  {
+   "layout": "4-point",
+   "H": 70,
+   "V": 55,
+   "tilt": -10,
+   "std_all": 2.26,
+   "p10_p90_all": 4.7,
+   "range_all": 16.5,
+   "mean_by_height": {
+    "lying": -8.7,
+    "seated": -7.0,
+    "standing": -5.8
+   }
+  },
+  {
+   "layout": "4-point",
+   "H": 60,
+   "V": 40,
+   "tilt": -10,
+   "std_all": 2.76,
+   "p10_p90_all": 6.4,
+   "range_all": 17.3,
+   "mean_by_height": {
+    "lying": -10.6,
+    "seated": -8.5,
+    "standing": -6.8
+   }
+  },
+  {
+   "layout": "4-point area<=4.5m",
+   "H": 90,
+   "V": 60,
+   "tilt": -10,
+   "std_all": 1.44,
+   "p10_p90_all": 2.7,
+   "range_all": 9.1,
+   "mean_by_height": {
+    "lying": -7.5,
+    "seated": -6.0,
+    "standing": -5.3
+   }
+  },
+  {
+   "layout": "4-point area<=4.5m",
+   "H": 90,
+   "V": 40,
+   "tilt": -10,
+   "std_all": 1.94,
+   "p10_p90_all": 4.5,
+   "range_all": 10.1,
+   "mean_by_height": {
+    "lying": -9.3,
+    "seated": -6.9,
+    "standing": -5.8
+   }
+  },
+  {
+   "layout": "4-point area<=4.5m",
+   "H": 70,
+   "V": 55,
+   "tilt": -10,
+   "std_all": 1.8,
+   "p10_p90_all": 4.0,
+   "range_all": 9.7,
+   "mean_by_height": {
+    "lying": -8.4,
+    "seated": -6.7,
+    "standing": -6.0
+   }
+  },
+  {
+   "layout": "4-point area<=4.5m",
+   "H": 60,
+   "V": 40,
+   "tilt": -10,
+   "std_all": 2.33,
+   "p10_p90_all": 5.7,
+   "range_all": 10.9,
+   "mean_by_height": {
+    "lying": -10.2,
+    "seated": -8.0,
+    "standing": -7.0
+   }
+  }
+ ],
+ "throat_d2": [
+  {
+   "H": 90,
+   "V": 60,
+   "Q": 8.7,
+   "eff_pct": 10.2,
+   "throat": "1in",
+   "Pel": 42,
+   "case": "club peak 103 dBA",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 12.95
+  },
+  {
+   "H": 90,
+   "V": 60,
+   "Q": 8.7,
+   "eff_pct": 10.2,
+   "throat": "1in",
+   "Pel": 42,
+   "case": "club peak 103 dBA",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 8.09
+  },
+  {
+   "H": 90,
+   "V": 60,
+   "Q": 8.7,
+   "eff_pct": 10.2,
+   "throat": "1in",
+   "Pel": 1.3,
+   "case": "club avg",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 2.28
+  },
+  {
+   "H": 90,
+   "V": 60,
+   "Q": 8.7,
+   "eff_pct": 10.2,
+   "throat": "1in",
+   "Pel": 1.3,
+   "case": "club avg",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 1.42
+  },
+  {
+   "H": 90,
+   "V": 60,
+   "Q": 8.7,
+   "eff_pct": 10.2,
+   "throat": "1in",
+   "Pel": 0.42,
+   "case": "ambient 85 dBA peak",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 1.29
+  },
+  {
+   "H": 90,
+   "V": 60,
+   "Q": 8.7,
+   "eff_pct": 10.2,
+   "throat": "1in",
+   "Pel": 0.42,
+   "case": "ambient 85 dBA peak",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.81
+  },
+  {
+   "H": 90,
+   "V": 60,
+   "Q": 8.7,
+   "eff_pct": 10.2,
+   "throat": "1in",
+   "Pel": 0.013,
+   "case": "ambient 85 dBA avg",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 0.23
+  },
+  {
+   "H": 90,
+   "V": 60,
+   "Q": 8.7,
+   "eff_pct": 10.2,
+   "throat": "1in",
+   "Pel": 0.013,
+   "case": "ambient 85 dBA avg",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.14
+  },
+  {
+   "H": 90,
+   "V": 60,
+   "Q": 8.7,
+   "eff_pct": 10.2,
+   "throat": "1.4in",
+   "Pel": 42,
+   "case": "club peak 103 dBA",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 9.25
+  },
+  {
+   "H": 90,
+   "V": 60,
+   "Q": 8.7,
+   "eff_pct": 10.2,
+   "throat": "1.4in",
+   "Pel": 42,
+   "case": "club peak 103 dBA",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 5.78
+  },
+  {
+   "H": 90,
+   "V": 60,
+   "Q": 8.7,
+   "eff_pct": 10.2,
+   "throat": "1.4in",
+   "Pel": 1.3,
+   "case": "club avg",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 1.63
+  },
+  {
+   "H": 90,
+   "V": 60,
+   "Q": 8.7,
+   "eff_pct": 10.2,
+   "throat": "1.4in",
+   "Pel": 1.3,
+   "case": "club avg",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 1.02
+  },
+  {
+   "H": 90,
+   "V": 60,
+   "Q": 8.7,
+   "eff_pct": 10.2,
+   "throat": "1.4in",
+   "Pel": 0.42,
+   "case": "ambient 85 dBA peak",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 0.93
+  },
+  {
+   "H": 90,
+   "V": 60,
+   "Q": 8.7,
+   "eff_pct": 10.2,
+   "throat": "1.4in",
+   "Pel": 0.42,
+   "case": "ambient 85 dBA peak",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.58
+  },
+  {
+   "H": 90,
+   "V": 60,
+   "Q": 8.7,
+   "eff_pct": 10.2,
+   "throat": "1.4in",
+   "Pel": 0.013,
+   "case": "ambient 85 dBA avg",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 0.16
+  },
+  {
+   "H": 90,
+   "V": 60,
+   "Q": 8.7,
+   "eff_pct": 10.2,
+   "throat": "1.4in",
+   "Pel": 0.013,
+   "case": "ambient 85 dBA avg",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.1
+  },
+  {
+   "H": 80,
+   "V": 50,
+   "Q": 11.4,
+   "eff_pct": 7.8,
+   "throat": "1in",
+   "Pel": 42,
+   "case": "club peak 103 dBA",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 11.3
+  },
+  {
+   "H": 80,
+   "V": 50,
+   "Q": 11.4,
+   "eff_pct": 7.8,
+   "throat": "1in",
+   "Pel": 42,
+   "case": "club peak 103 dBA",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 7.06
+  },
+  {
+   "H": 80,
+   "V": 50,
+   "Q": 11.4,
+   "eff_pct": 7.8,
+   "throat": "1in",
+   "Pel": 1.3,
+   "case": "club avg",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 1.99
+  },
+  {
+   "H": 80,
+   "V": 50,
+   "Q": 11.4,
+   "eff_pct": 7.8,
+   "throat": "1in",
+   "Pel": 1.3,
+   "case": "club avg",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 1.24
+  },
+  {
+   "H": 80,
+   "V": 50,
+   "Q": 11.4,
+   "eff_pct": 7.8,
+   "throat": "1in",
+   "Pel": 0.42,
+   "case": "ambient 85 dBA peak",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 1.13
+  },
+  {
+   "H": 80,
+   "V": 50,
+   "Q": 11.4,
+   "eff_pct": 7.8,
+   "throat": "1in",
+   "Pel": 0.42,
+   "case": "ambient 85 dBA peak",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.71
+  },
+  {
+   "H": 80,
+   "V": 50,
+   "Q": 11.4,
+   "eff_pct": 7.8,
+   "throat": "1in",
+   "Pel": 0.013,
+   "case": "ambient 85 dBA avg",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 0.2
+  },
+  {
+   "H": 80,
+   "V": 50,
+   "Q": 11.4,
+   "eff_pct": 7.8,
+   "throat": "1in",
+   "Pel": 0.013,
+   "case": "ambient 85 dBA avg",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.12
+  },
+  {
+   "H": 80,
+   "V": 50,
+   "Q": 11.4,
+   "eff_pct": 7.8,
+   "throat": "1.4in",
+   "Pel": 42,
+   "case": "club peak 103 dBA",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 8.07
+  },
+  {
+   "H": 80,
+   "V": 50,
+   "Q": 11.4,
+   "eff_pct": 7.8,
+   "throat": "1.4in",
+   "Pel": 42,
+   "case": "club peak 103 dBA",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 5.04
+  },
+  {
+   "H": 80,
+   "V": 50,
+   "Q": 11.4,
+   "eff_pct": 7.8,
+   "throat": "1.4in",
+   "Pel": 1.3,
+   "case": "club avg",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 1.42
+  },
+  {
+   "H": 80,
+   "V": 50,
+   "Q": 11.4,
+   "eff_pct": 7.8,
+   "throat": "1.4in",
+   "Pel": 1.3,
+   "case": "club avg",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.89
+  },
+  {
+   "H": 80,
+   "V": 50,
+   "Q": 11.4,
+   "eff_pct": 7.8,
+   "throat": "1.4in",
+   "Pel": 0.42,
+   "case": "ambient 85 dBA peak",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 0.81
+  },
+  {
+   "H": 80,
+   "V": 50,
+   "Q": 11.4,
+   "eff_pct": 7.8,
+   "throat": "1.4in",
+   "Pel": 0.42,
+   "case": "ambient 85 dBA peak",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.5
+  },
+  {
+   "H": 80,
+   "V": 50,
+   "Q": 11.4,
+   "eff_pct": 7.8,
+   "throat": "1.4in",
+   "Pel": 0.013,
+   "case": "ambient 85 dBA avg",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 0.14
+  },
+  {
+   "H": 80,
+   "V": 50,
+   "Q": 11.4,
+   "eff_pct": 7.8,
+   "throat": "1.4in",
+   "Pel": 0.013,
+   "case": "ambient 85 dBA avg",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.09
+  },
+  {
+   "H": 70,
+   "V": 55,
+   "Q": 11.7,
+   "eff_pct": 7.6,
+   "throat": "1in",
+   "Pel": 42,
+   "case": "club peak 103 dBA",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 11.15
+  },
+  {
+   "H": 70,
+   "V": 55,
+   "Q": 11.7,
+   "eff_pct": 7.6,
+   "throat": "1in",
+   "Pel": 42,
+   "case": "club peak 103 dBA",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 6.97
+  },
+  {
+   "H": 70,
+   "V": 55,
+   "Q": 11.7,
+   "eff_pct": 7.6,
+   "throat": "1in",
+   "Pel": 1.3,
+   "case": "club avg",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 1.96
+  },
+  {
+   "H": 70,
+   "V": 55,
+   "Q": 11.7,
+   "eff_pct": 7.6,
+   "throat": "1in",
+   "Pel": 1.3,
+   "case": "club avg",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 1.23
+  },
+  {
+   "H": 70,
+   "V": 55,
+   "Q": 11.7,
+   "eff_pct": 7.6,
+   "throat": "1in",
+   "Pel": 0.42,
+   "case": "ambient 85 dBA peak",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 1.12
+  },
+  {
+   "H": 70,
+   "V": 55,
+   "Q": 11.7,
+   "eff_pct": 7.6,
+   "throat": "1in",
+   "Pel": 0.42,
+   "case": "ambient 85 dBA peak",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.7
+  },
+  {
+   "H": 70,
+   "V": 55,
+   "Q": 11.7,
+   "eff_pct": 7.6,
+   "throat": "1in",
+   "Pel": 0.013,
+   "case": "ambient 85 dBA avg",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 0.2
+  },
+  {
+   "H": 70,
+   "V": 55,
+   "Q": 11.7,
+   "eff_pct": 7.6,
+   "throat": "1in",
+   "Pel": 0.013,
+   "case": "ambient 85 dBA avg",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.12
+  },
+  {
+   "H": 70,
+   "V": 55,
+   "Q": 11.7,
+   "eff_pct": 7.6,
+   "throat": "1.4in",
+   "Pel": 42,
+   "case": "club peak 103 dBA",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 7.97
+  },
+  {
+   "H": 70,
+   "V": 55,
+   "Q": 11.7,
+   "eff_pct": 7.6,
+   "throat": "1.4in",
+   "Pel": 42,
+   "case": "club peak 103 dBA",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 4.98
+  },
+  {
+   "H": 70,
+   "V": 55,
+   "Q": 11.7,
+   "eff_pct": 7.6,
+   "throat": "1.4in",
+   "Pel": 1.3,
+   "case": "club avg",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 1.4
+  },
+  {
+   "H": 70,
+   "V": 55,
+   "Q": 11.7,
+   "eff_pct": 7.6,
+   "throat": "1.4in",
+   "Pel": 1.3,
+   "case": "club avg",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.88
+  },
+  {
+   "H": 70,
+   "V": 55,
+   "Q": 11.7,
+   "eff_pct": 7.6,
+   "throat": "1.4in",
+   "Pel": 0.42,
+   "case": "ambient 85 dBA peak",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 0.8
+  },
+  {
+   "H": 70,
+   "V": 55,
+   "Q": 11.7,
+   "eff_pct": 7.6,
+   "throat": "1.4in",
+   "Pel": 0.42,
+   "case": "ambient 85 dBA peak",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.5
+  },
+  {
+   "H": 70,
+   "V": 55,
+   "Q": 11.7,
+   "eff_pct": 7.6,
+   "throat": "1.4in",
+   "Pel": 0.013,
+   "case": "ambient 85 dBA avg",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 0.14
+  },
+  {
+   "H": 70,
+   "V": 55,
+   "Q": 11.7,
+   "eff_pct": 7.6,
+   "throat": "1.4in",
+   "Pel": 0.013,
+   "case": "ambient 85 dBA avg",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.09
+  },
+  {
+   "H": 60,
+   "V": 40,
+   "Q": 18.3,
+   "eff_pct": 4.9,
+   "throat": "1in",
+   "Pel": 42,
+   "case": "club peak 103 dBA",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 8.93
+  },
+  {
+   "H": 60,
+   "V": 40,
+   "Q": 18.3,
+   "eff_pct": 4.9,
+   "throat": "1in",
+   "Pel": 42,
+   "case": "club peak 103 dBA",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 5.58
+  },
+  {
+   "H": 60,
+   "V": 40,
+   "Q": 18.3,
+   "eff_pct": 4.9,
+   "throat": "1in",
+   "Pel": 1.3,
+   "case": "club avg",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 1.57
+  },
+  {
+   "H": 60,
+   "V": 40,
+   "Q": 18.3,
+   "eff_pct": 4.9,
+   "throat": "1in",
+   "Pel": 1.3,
+   "case": "club avg",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.98
+  },
+  {
+   "H": 60,
+   "V": 40,
+   "Q": 18.3,
+   "eff_pct": 4.9,
+   "throat": "1in",
+   "Pel": 0.42,
+   "case": "ambient 85 dBA peak",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 0.89
+  },
+  {
+   "H": 60,
+   "V": 40,
+   "Q": 18.3,
+   "eff_pct": 4.9,
+   "throat": "1in",
+   "Pel": 0.42,
+   "case": "ambient 85 dBA peak",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.56
+  },
+  {
+   "H": 60,
+   "V": 40,
+   "Q": 18.3,
+   "eff_pct": 4.9,
+   "throat": "1in",
+   "Pel": 0.013,
+   "case": "ambient 85 dBA avg",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 0.16
+  },
+  {
+   "H": 60,
+   "V": 40,
+   "Q": 18.3,
+   "eff_pct": 4.9,
+   "throat": "1in",
+   "Pel": 0.013,
+   "case": "ambient 85 dBA avg",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.1
+  },
+  {
+   "H": 60,
+   "V": 40,
+   "Q": 18.3,
+   "eff_pct": 4.9,
+   "throat": "1.4in",
+   "Pel": 42,
+   "case": "club peak 103 dBA",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 6.38
+  },
+  {
+   "H": 60,
+   "V": 40,
+   "Q": 18.3,
+   "eff_pct": 4.9,
+   "throat": "1.4in",
+   "Pel": 42,
+   "case": "club peak 103 dBA",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 3.99
+  },
+  {
+   "H": 60,
+   "V": 40,
+   "Q": 18.3,
+   "eff_pct": 4.9,
+   "throat": "1.4in",
+   "Pel": 1.3,
+   "case": "club avg",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 1.12
+  },
+  {
+   "H": 60,
+   "V": 40,
+   "Q": 18.3,
+   "eff_pct": 4.9,
+   "throat": "1.4in",
+   "Pel": 1.3,
+   "case": "club avg",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.7
+  },
+  {
+   "H": 60,
+   "V": 40,
+   "Q": 18.3,
+   "eff_pct": 4.9,
+   "throat": "1.4in",
+   "Pel": 0.42,
+   "case": "ambient 85 dBA peak",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 0.64
+  },
+  {
+   "H": 60,
+   "V": 40,
+   "Q": 18.3,
+   "eff_pct": 4.9,
+   "throat": "1.4in",
+   "Pel": 0.42,
+   "case": "ambient 85 dBA peak",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.4
+  },
+  {
+   "H": 60,
+   "V": 40,
+   "Q": 18.3,
+   "eff_pct": 4.9,
+   "throat": "1.4in",
+   "Pel": 0.013,
+   "case": "ambient 85 dBA avg",
+   "f": 4000,
+   "fc": 500,
+   "D2_pct": 0.11
+  },
+  {
+   "H": 60,
+   "V": 40,
+   "Q": 18.3,
+   "eff_pct": 4.9,
+   "throat": "1.4in",
+   "Pel": 0.013,
+   "case": "ambient 85 dBA avg",
+   "f": 4000,
+   "fc": 800,
+   "D2_pct": 0.07
+  }
+ ],
+ "prot_cap": [
+  {
+   "f_hp": 400,
+   "C_uF_8ohm": 49.7,
+   "C_uF_16ohm": 24.9
+  },
+  {
+   "f_hp": 500,
+   "C_uF_8ohm": 39.8,
+   "C_uF_16ohm": 19.9
+  },
+  {
+   "f_hp": 700,
+   "C_uF_8ohm": 28.4,
+   "C_uF_16ohm": 14.2
+  },
+  {
+   "f_hp": 1000,
+   "C_uF_8ohm": 19.9,
+   "C_uF_16ohm": 9.9
+  }
+ ],
+ "pad_power": [
+  {
+   "pad": 0,
+   "peak_W_needed": 42,
+   "hiss_1m5_at_m70dBu": 25.0
+  },
+  {
+   "pad": 3,
+   "peak_W_needed": 84,
+   "hiss_1m5_at_m70dBu": 22.0
+  },
+  {
+   "pad": 6,
+   "peak_W_needed": 168,
+   "hiss_1m5_at_m70dBu": 19.0
+  },
+  {
+   "pad": 9,
+   "peak_W_needed": 336,
+   "hiss_1m5_at_m70dBu": 16.0
+  },
+  {
+   "pad": 12,
+   "peak_W_needed": 670,
+   "hiss_1m5_at_m70dBu": 13.0
+  }
+ ]
+}

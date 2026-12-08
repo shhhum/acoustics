@@ -1,0 +1,588 @@
+{
+ "req_ff_1m_peak_club": {
+  "2pt": [
+   124.8,
+   126.6,
+   124.3,
+   124.7,
+   122.7,
+   119.9,
+   117.3
+  ],
+  "4pt": [
+   119.3,
+   121.0,
+   120.0,
+   121.8,
+   119.8,
+   116.9,
+   114.3
+  ],
+  "fill": [
+   122.5,
+   123.7,
+   122.2,
+   123.5,
+   121.4,
+   118.5,
+   116.0
+  ]
+ },
+ "tilt_renorm_dB": 1.42,
+ "cands": {
+  "K1 2-way: 12NDL76 vented 50 L + DE980TN/ME90": {
+   "bands": [
+    {
+     "band": "LF 12NDL76",
+     "lo": 100,
+     "hi": 1000,
+     "Vpk": 113.1,
+     "sens_ff_mean": 94.3,
+     "maxspl_ff_thermal": 120.8,
+     "2pt": {
+      "V_need": 218.2,
+      "margin_thermal": -5.7,
+      "margin_x": -2.0,
+      "margin": -5.7,
+      "amp_V_pk_with_pad": 218.2
+     },
+     "4pt": {
+      "V_need": 119.4,
+      "margin_thermal": -0.5,
+      "margin_x": 3.5,
+      "margin": -0.5,
+      "amp_V_pk_with_pad": 119.4
+     },
+     "fill": {
+      "V_need": 165.8,
+      "margin_thermal": -3.3,
+      "margin_x": 0.3,
+      "margin": -3.3,
+      "amp_V_pk_with_pad": 165.8
+     }
+    },
+    {
+     "band": "HF DE980TN",
+     "lo": 1000,
+     "hi": 18000,
+     "Vpk": 59.3,
+     "sens_ff_mean": 107.8,
+     "maxspl_ff_thermal": 131.9,
+     "2pt": {
+      "V_need": 24.7,
+      "margin_thermal": 7.6,
+      "margin_x": null,
+      "margin": 7.6,
+      "amp_V_pk_with_pad": 69.7
+     },
+     "4pt": {
+      "V_need": 17.6,
+      "margin_thermal": 10.5,
+      "margin_x": null,
+      "margin": 10.5,
+      "amp_V_pk_with_pad": 49.7
+     },
+     "fill": {
+      "V_need": 21.3,
+      "margin_thermal": 8.9,
+      "margin_x": null,
+      "margin": 8.9,
+      "amp_V_pk_with_pad": 60.1
+     }
+    }
+   ],
+   "top_h": 0.78,
+   "first_null_deg": 36.3,
+   "drv_eur": 572,
+   "wood_eur": 150,
+   "diff": 2,
+   "cov": "80x60 (ME90)",
+   "min_margin": {
+    "2pt": -5.7,
+    "4pt": -0.5,
+    "fill": -3.3
+   }
+  },
+  "K2 3-way horn-mid: 2x12NW100 110 L + 8NSM64 horn + DE980TN/ME90": {
+   "bands": [
+    {
+     "band": "LM 2x12NW100",
+     "lo": 100,
+     "hi": 300,
+     "Vpk": 178.9,
+     "sens_ff_mean": 94.0,
+     "maxspl_ff_thermal": 127.3,
+     "2pt": {
+      "V_need": 144.5,
+      "margin_thermal": 1.9,
+      "margin_x": 5.6,
+      "margin": 1.9,
+      "amp_V_pk_with_pad": 144.5
+     },
+     "4pt": {
+      "V_need": 76.5,
+      "margin_thermal": 7.4,
+      "margin_x": 11.1,
+      "margin": 7.4,
+      "amp_V_pk_with_pad": 76.5
+     },
+     "fill": {
+      "V_need": 108.8,
+      "margin_thermal": 4.3,
+      "margin_x": 7.9,
+      "margin": 4.3,
+      "amp_V_pk_with_pad": 108.8
+     }
+    },
+    {
+     "band": "MID 8NSM64 horn",
+     "lo": 300,
+     "hi": 1000,
+     "Vpk": 89.4,
+     "sens_ff_mean": 103.7,
+     "maxspl_ff_thermal": 132.9,
+     "2pt": {
+      "V_need": 41.0,
+      "margin_thermal": 6.8,
+      "margin_x": 7.4,
+      "margin": 6.8,
+      "amp_V_pk_with_pad": 41.0
+     },
+     "4pt": {
+      "V_need": 25.7,
+      "margin_thermal": 10.8,
+      "margin_x": 13.0,
+      "margin": 10.8,
+      "amp_V_pk_with_pad": 25.7
+     },
+     "fill": {
+      "V_need": 32.7,
+      "margin_thermal": 8.7,
+      "margin_x": 10.3,
+      "margin": 8.7,
+      "amp_V_pk_with_pad": 32.7
+     }
+    },
+    {
+     "band": "HF DE980TN",
+     "lo": 1000,
+     "hi": 18000,
+     "Vpk": 59.3,
+     "sens_ff_mean": 107.8,
+     "maxspl_ff_thermal": 131.9,
+     "2pt": {
+      "V_need": 24.7,
+      "margin_thermal": 7.6,
+      "margin_x": null,
+      "margin": 7.6,
+      "amp_V_pk_with_pad": 69.7
+     },
+     "4pt": {
+      "V_need": 17.6,
+      "margin_thermal": 10.5,
+      "margin_x": null,
+      "margin": 10.5,
+      "amp_V_pk_with_pad": 49.7
+     },
+     "fill": {
+      "V_need": 21.3,
+      "margin_thermal": 8.9,
+      "margin_x": null,
+      "margin": 8.9,
+      "amp_V_pk_with_pad": 60.1
+     }
+    }
+   ],
+   "top_h": 1.0,
+   "first_null_deg": 41.3,
+   "drv_eur": 1032,
+   "wood_eur": 220,
+   "diff": 3,
+   "cov": "80x60 above 1.2 kHz",
+   "min_margin": {
+    "2pt": 1.9,
+    "4pt": 7.4,
+    "fill": 4.3
+   }
+  },
+  "K3 coax 3-way: 2x12NW100 110 L + DCX464 on ME464": {
+   "bands": [
+    {
+     "band": "LM 2x12NW100",
+     "lo": 100,
+     "hi": 400,
+     "Vpk": 178.9,
+     "sens_ff_mean": 95.4,
+     "maxspl_ff_thermal": 127.3,
+     "2pt": {
+      "V_need": 152.8,
+      "margin_thermal": 1.4,
+      "margin_x": 5.6,
+      "margin": 1.4,
+      "amp_V_pk_with_pad": 152.8
+     },
+     "4pt": {
+      "V_need": 81.2,
+      "margin_thermal": 6.9,
+      "margin_x": 11.1,
+      "margin": 6.9,
+      "amp_V_pk_with_pad": 81.2
+     },
+     "fill": {
+      "V_need": 114.7,
+      "margin_thermal": 3.9,
+      "margin_x": 7.9,
+      "margin": 3.9,
+      "amp_V_pk_with_pad": 114.7
+     }
+    },
+    {
+     "band": "MF DCX464",
+     "lo": 400,
+     "hi": 4000,
+     "Vpk": 59.3,
+     "sens_ff_mean": 111.1,
+     "maxspl_ff_thermal": 137.5,
+     "2pt": {
+      "V_need": 21.7,
+      "margin_thermal": 8.8,
+      "margin_x": null,
+      "margin": 8.8,
+      "amp_V_pk_with_pad": 61.0
+     },
+     "4pt": {
+      "V_need": 14.9,
+      "margin_thermal": 12.0,
+      "margin_x": null,
+      "margin": 12.0,
+      "amp_V_pk_with_pad": 41.9
+     },
+     "fill": {
+      "V_need": 18.3,
+      "margin_thermal": 10.2,
+      "margin_x": null,
+      "margin": 10.2,
+      "amp_V_pk_with_pad": 51.4
+     }
+    },
+    {
+     "band": "HF DCX464",
+     "lo": 4000,
+     "hi": 18000,
+     "Vpk": 50.6,
+     "sens_ff_mean": 109.6,
+     "maxspl_ff_thermal": 133.4,
+     "2pt": {
+      "V_need": 9.8,
+      "margin_thermal": 14.3,
+      "margin_x": null,
+      "margin": 14.3,
+      "amp_V_pk_with_pad": 27.5
+     },
+     "4pt": {
+      "V_need": 6.9,
+      "margin_thermal": 17.3,
+      "margin_x": null,
+      "margin": 17.3,
+      "amp_V_pk_with_pad": 19.5
+     },
+     "fill": {
+      "V_need": 8.4,
+      "margin_thermal": 15.6,
+      "margin_x": null,
+      "margin": 15.6,
+      "amp_V_pk_with_pad": 23.6
+     }
+    }
+   ],
+   "top_h": 1.0,
+   "first_null_deg": null,
+   "drv_eur": 1639,
+   "wood_eur": 200,
+   "diff": 2,
+   "cov": "70x55 (ME464)",
+   "min_margin": {
+    "2pt": 1.4,
+    "4pt": 6.9,
+    "fill": 3.9
+   }
+  },
+  "K4 MEH3b: 2x10NW64 + 4x6NSM51 + 1.4in CD": {
+   "bands": [
+    {
+     "band": "LM 2x10NW64 (horn)",
+     "lo": 100,
+     "hi": 250,
+     "Vpk": 98.0,
+     "sens_ff_mean": 98.8,
+     "maxspl_ff_thermal": 127.3,
+     "2pt": {
+      "V_need": 76.9,
+      "margin_thermal": 2.1,
+      "margin_x": -0.6,
+      "margin": -0.6,
+      "amp_V_pk_with_pad": 76.9
+     },
+     "4pt": {
+      "V_need": 40.7,
+      "margin_thermal": 7.6,
+      "margin_x": 4.9,
+      "margin": 4.9,
+      "amp_V_pk_with_pad": 40.7
+     },
+     "fill": {
+      "V_need": 58.1,
+      "margin_thermal": 4.5,
+      "margin_x": 1.7,
+      "margin": 1.7,
+      "amp_V_pk_with_pad": 58.1
+     }
+    },
+    {
+     "band": "MID 4x6NSM51 (horn)",
+     "lo": 250,
+     "hi": 1000,
+     "Vpk": 178.9,
+     "sens_ff_mean": 103.6,
+     "maxspl_ff_thermal": 137.6,
+     "2pt": {
+      "V_need": 49.1,
+      "margin_thermal": 11.2,
+      "margin_x": 9.6,
+      "margin": 9.6,
+      "amp_V_pk_with_pad": 49.1
+     },
+     "4pt": {
+      "V_need": 28.9,
+      "margin_thermal": 15.8,
+      "margin_x": 15.2,
+      "margin": 15.2,
+      "amp_V_pk_with_pad": 28.9
+     },
+     "fill": {
+      "V_need": 37.7,
+      "margin_thermal": 13.5,
+      "margin_x": 12.5,
+      "margin": 12.5,
+      "amp_V_pk_with_pad": 37.7
+     }
+    },
+    {
+     "band": "HF DE980TN in MEH",
+     "lo": 1000,
+     "hi": 18000,
+     "Vpk": 59.3,
+     "sens_ff_mean": 106.0,
+     "maxspl_ff_thermal": 130.5,
+     "2pt": {
+      "V_need": 32.3,
+      "margin_thermal": 5.3,
+      "margin_x": null,
+      "margin": 5.3,
+      "amp_V_pk_with_pad": 91.1
+     },
+     "4pt": {
+      "V_need": 23.1,
+      "margin_thermal": 8.2,
+      "margin_x": null,
+      "margin": 8.2,
+      "amp_V_pk_with_pad": 65.1
+     },
+     "fill": {
+      "V_need": 27.9,
+      "margin_thermal": 6.5,
+      "margin_x": null,
+      "margin": 6.5,
+      "amp_V_pk_with_pad": 78.8
+     }
+    }
+   ],
+   "top_h": 0.7,
+   "first_null_deg": null,
+   "drv_eur": 1300,
+   "wood_eur": 250,
+   "diff": 5,
+   "cov": "~60x40 (MEH2/3 geometry)",
+   "min_margin": {
+    "2pt": -0.6,
+    "4pt": 4.9,
+    "fill": 1.7
+   }
+  },
+  "K5 coax 2-way: 15CXN88 vented 90 L": {
+   "bands": [
+    {
+     "band": "LF 15CXN88",
+     "lo": 100,
+     "hi": 1200,
+     "Vpk": 126.5,
+     "sens_ff_mean": 94.8,
+     "maxspl_ff_thermal": 124.5,
+     "2pt": {
+      "V_need": 187.8,
+      "margin_thermal": -3.4,
+      "margin_x": 4.2,
+      "margin": -3.4,
+      "amp_V_pk_with_pad": 187.8
+     },
+     "4pt": {
+      "V_need": 107.9,
+      "margin_thermal": 1.4,
+      "margin_x": 9.7,
+      "margin": 1.4,
+      "amp_V_pk_with_pad": 107.9
+     },
+     "fill": {
+      "V_need": 145.2,
+      "margin_thermal": -1.2,
+      "margin_x": 6.5,
+      "margin": -1.2,
+      "amp_V_pk_with_pad": 145.2
+     }
+    },
+    {
+     "band": "HF 15CXN88",
+     "lo": 1200,
+     "hi": 18000,
+     "Vpk": 50.6,
+     "sens_ff_mean": 105.2,
+     "maxspl_ff_thermal": 128.0,
+     "2pt": {
+      "V_need": 30.5,
+      "margin_thermal": 4.4,
+      "margin_x": null,
+      "margin": 4.4,
+      "amp_V_pk_with_pad": 86.0
+     },
+     "4pt": {
+      "V_need": 21.7,
+      "margin_thermal": 7.3,
+      "margin_x": null,
+      "margin": 7.3,
+      "amp_V_pk_with_pad": 61.3
+     },
+     "fill": {
+      "V_need": 26.3,
+      "margin_thermal": 5.7,
+      "margin_x": null,
+      "margin": 5.7,
+      "amp_V_pk_with_pad": 74.0
+     }
+    }
+   ],
+   "top_h": 0.78,
+   "first_null_deg": null,
+   "drv_eur": 550,
+   "wood_eur": 150,
+   "diff": 1,
+   "cov": "coax, pattern not on datasheet",
+   "min_margin": {
+    "2pt": -3.4,
+    "4pt": 1.4,
+    "fill": -1.2
+   }
+  },
+  "K0 hi-fi DR 3-way (reference): 15NW100 + 8MDN51 + TW29BN dome": {
+   "bands": [
+    {
+     "band": "LM 15NW100",
+     "lo": 100,
+     "hi": 400,
+     "Vpk": 178.9,
+     "sens_ff_mean": 91.2,
+     "maxspl_ff_thermal": 124.5,
+     "2pt": {
+      "V_need": 229.7,
+      "margin_thermal": -2.2,
+      "margin_x": 3.4,
+      "margin": -2.2,
+      "amp_V_pk_with_pad": 229.7
+     },
+     "4pt": {
+      "V_need": 122.1,
+      "margin_thermal": 3.3,
+      "margin_x": 8.9,
+      "margin": 3.3,
+      "amp_V_pk_with_pad": 122.1
+     },
+     "fill": {
+      "V_need": 171.5,
+      "margin_thermal": 0.4,
+      "margin_x": 5.7,
+      "margin": 0.4,
+      "amp_V_pk_with_pad": 171.5
+     }
+    },
+    {
+     "band": "MID 8MDN51 sealed",
+     "lo": 400,
+     "hi": 2600,
+     "Vpk": 80.0,
+     "sens_ff_mean": 93.1,
+     "maxspl_ff_thermal": 118.5,
+     "2pt": {
+      "V_need": 169.4,
+      "margin_thermal": -6.5,
+      "margin_x": null,
+      "margin": -6.5,
+      "amp_V_pk_with_pad": 169.4
+     },
+     "4pt": {
+      "V_need": 118.5,
+      "margin_thermal": -3.4,
+      "margin_x": null,
+      "margin": -3.4,
+      "amp_V_pk_with_pad": 118.5
+     },
+     "fill": {
+      "V_need": 144.3,
+      "margin_thermal": -5.1,
+      "margin_x": null,
+      "margin": -5.1,
+      "amp_V_pk_with_pad": 144.3
+     }
+    },
+    {
+     "band": "HF TW29BN dome",
+     "lo": 2600,
+     "hi": 20000,
+     "Vpk": 35.8,
+     "sens_ff_mean": 95.0,
+     "maxspl_ff_thermal": 117.0,
+     "2pt": {
+      "V_need": 66.5,
+      "margin_thermal": -5.4,
+      "margin_x": null,
+      "margin": -5.4,
+      "amp_V_pk_with_pad": 66.5
+     },
+     "4pt": {
+      "V_need": 47.2,
+      "margin_thermal": -2.4,
+      "margin_x": null,
+      "margin": -2.4,
+      "amp_V_pk_with_pad": 47.2
+     },
+     "fill": {
+      "V_need": 56.9,
+      "margin_thermal": -4.0,
+      "margin_x": null,
+      "margin": -4.0,
+      "amp_V_pk_with_pad": 56.9
+     }
+    }
+   ],
+   "top_h": 0.78,
+   "first_null_deg": 26.1,
+   "drv_eur": 687,
+   "wood_eur": 150,
+   "diff": 2,
+   "cov": "DR, beams above ~1.3 kHz",
+   "min_margin": {
+    "2pt": -6.5,
+    "4pt": -3.4,
+    "fill": -5.1
+   }
+  }
+ }
+}

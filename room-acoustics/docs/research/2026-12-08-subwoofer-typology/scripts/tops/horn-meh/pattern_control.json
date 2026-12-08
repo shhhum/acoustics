@@ -1,0 +1,42 @@
+[
+ {
+  "label": "MEH2 60deg H, 0.635 m",
+  "f_Hz": 664
+ },
+ {
+  "label": "MEH2 40deg V, 0.40 m",
+  "f_Hz": 1581
+ },
+ {
+  "label": "MEH3 60deg H, 0.62 m",
+  "f_Hz": 680
+ },
+ {
+  "label": "MEH3 40deg V, 0.66 m",
+  "f_Hz": 958
+ },
+ {
+  "label": "90deg H in 0.64 m (2-pt full-room)",
+  "f_Hz": 439
+ },
+ {
+  "label": "Danley SH50 50deg, 0.71 m (datasheet size)",
+  "f_Hz": 713
+ },
+ {
+  "label": "kick bin 0.62 m H (90deg)",
+  "f_Hz": 453
+ },
+ {
+  "label": "8in horn mid 0.45 m H (90deg)",
+  "f_Hz": 625
+ },
+ {
+  "label": "1.4in CD horn 0.30 m H (90deg)",
+  "f_Hz": 937
+ },
+ {
+  "label": "1.4in CD horn 0.20 m V (40deg)",
+  "f_Hz": 3162
+ }
+]

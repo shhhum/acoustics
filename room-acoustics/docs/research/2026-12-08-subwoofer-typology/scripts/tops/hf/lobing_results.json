@@ -1,0 +1,26 @@
+[
+ {
+  "case": "2-way: 12in + 1.4in horn, xo 900 Hz, ctc 0.40 m",
+  "null_deg": 28.4
+ },
+ {
+  "case": "2-way: 15in + 1.4in horn, xo 900 Hz, ctc 0.48 m",
+  "null_deg": 23.4
+ },
+ {
+  "case": "3-way: mid 8in + 1in horn, xo 2.2 kHz, ctc 0.22 m",
+  "null_deg": 20.8
+ },
+ {
+  "case": "3-way: low-mid 12in to mid 8in, xo 400 Hz, ctc 0.35 m",
+  "null_deg": null
+ },
+ {
+  "case": "MEH-lite: DCX464 MF/HF xo 4 kHz, ctc 0 (coaxial)",
+  "null_deg": null
+ },
+ {
+  "case": "MEH-lite: 12in to DCX464 MF, xo 400 Hz, ctc 0.45 m",
+  "null_deg": 72.3
+ }
+]

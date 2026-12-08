@@ -215,3 +215,97 @@ first (byte-identical). Full table: `reports/17-venue-model-exact-geometry.md`.
   front corners only. Leak index 25–80 Hz: +1.2 dB (front corners), −0.4 dB (canceller), was +2.2.
 - Unconfirmed: which long wall is the front (taken as the louver wall, from the owner's render); whether the
   "Removable" bar-side panels are ever opened during sessions (not modelled).
+
+## Addendum 4 (2026-12-08) — tops (low-mid, mid, high) and 2-point vs 4-point
+
+Team: five Opus specialists (coverage model, low-mid/mid simulations, HF section, full-range horns, reference
+survey), one architect, two adversarial reviewers; orchestration in `scripts/workflow-tops-design.js`.
+Reports `reports/18`–`25`. Scripts and data: `scripts/tops/<role>/` (the reports cite the session scratchpad
+path `…/scratchpad/tops/…`; the same files are here). 00 Simulator drafts: "Sound room tops - low-mid and mid"
+(`cmxeicoze0001jn06phjry7rb`, rev 21) and "Sound room tops - full-range horns" (`cmxeicvjo0007jn06w1xcl71s`, rev 11).
+
+**Evidence limits.** Nothing is measured. The coverage model is an image-source model (empty room, parametric
+directivity, room 6.2 × 5.8 m with openings at 2.8 m — run before the exact geometry of Addendum 3; only the
+opening-spill figure depends on that). The simulator is lumped/1-D and has no compression-driver model: the
+whole mid/high horn band rests on datasheets. Prices are a mix of quoted web prices and assumptions; amplifiers
+and DSP are not costed; availability in Taiwan was not checked.
+
+### Recommendation (lead's synthesis; where the reviewers disagree is stated)
+
+Per top, a 3-way with a coaxial compression driver, built as two boxes on the **1.0 m sub variant** (stack 2.0 m):
+
+| Band | Range | Driver | Loading | Sens. | Max peak, 1 m free field |
+|---|---|---|---|---|---|
+| Low-mid | 100–400 Hz | 2 × B&C 12NW100 | vented, 110 L net, Fb ≈ 52 Hz | 95.4 dB/2.83 V | 127.3 dB |
+| Mid | 400 Hz–4 kHz | B&C DCX464 (mid section) on B&C ME464 horn, 70° × 55° | horn, 300 Hz cutoff | 111.1 dB/W (datasheet) | 137.5 dB |
+| High | 4–18 kHz | DCX464 (HF section), same horn | horn | 111.4 dB/W (datasheet) | 133.4 dB |
+
+- Lower box ≈ 0.42 m tall (two 12" side by side, mounted high), upper box ≈ 0.58 m (horn 575 × 505 × 460 mm);
+  footprint ≈ 0.70 × 0.72 m; total ≈ 82 kg, hence two boxes and a wall strap. Toed in 45°, horn axis aimed at
+  0.9 m height at the room centre.
+- Crossovers LR4 at 100–120 Hz (sub low-pass moves up from 80–90 Hz), 400 Hz, 4 kHz; DSP per channel.
+- Amplifiers per top: 2 × 2.0 kW @ 8 Ω (one per 12"), ≈ 250 W (mid), ≈ 150 W (high). Mid/high: 9–10 dB
+  autoformer pad and **whole-chain** noise ≤ −76 dBu at the amp output (hiss ≈ 11 dB SPL at 1.5 m per channel;
+  29 dB SPL with a typical DSP + 32 dB-gain amp even with the pad).
+- Drivers + wood ≈ €1.84k per top (DCX464 €459 and ME464 $780 quoted; 12NW100 €230 assumed).
+
+**Layout.** Buy and build **two** tops (front corners) first — prototype one — and cable/amp-provision all four
+corners. Presets: ambient = 2-point stereo; club = 2-point, or with rear tops at −6 dB / ≤ 5 ms once they exist.
+Rear subs stay in canceller mode (no conflict: rear tops are ≥ 21 dB down at 45 Hz).
+Decide on rear tops after measuring the prototype with a standing crowd.
+- *Disagreement kept on record:* the physics reviewer would build four tops from the start (2-point headroom
+  is 0 ± 3 dB at the top of the brief) and says rear tops must carry 100 Hz upward (a 150 Hz high-pass on
+  rear fills cuts the claimed hybrid margin from +3.9 to +2.2 dB). The practical reviewer would start with
+  two and let the crowd test decide. The architect proposed cheaper 15" coaxial rear fills (15CXN88).
+
+### Findings that survived review
+
+1. **Low-mid headroom is set by cone area, not by the number of ways.** One 12" or 15" per top is 2–3 dB short
+   in 2-point; 2 × 12" is the smallest low-mid that passes. (K7, a 2-way with 2 × 12", is within 1.2 dB of
+   the 3-way.) The 3-way is justified by coherence: crossover-sum at a lying ear 1.5 m away is −2 dB
+   (coax, 400 Hz) vs −10 to −17 dB (stacked horn / 2-way at 1 kHz); Doppler sidebands −37 vs −27 dB.
+2. **Mid and high must be horn-loaded.** Direct-radiating 6.5"–10" mids are 6–9 dB short on voltage in 2-point
+   and ≈ 3 dB short in 4-point; dome and AMT tweeters are 7–16 dB short at 5 m.
+3. **2-point vs 4-point** (coverage model, 90° × 60°, ears 1.6 m): 4-point needs ≈ 4 dB less per top
+   (125.8 vs 130.0 dBA peak at 1 m; 5.5 dB less at 125–250 Hz). Evenness depends on where people may stand:
+   over the whole floor it is 1.9 vs 2.1 dB std with a +9.8 dB hot spot at the rear stacks; with a 1.0 m
+   keep-out at every stack 1.26 vs 2.01 dB; with 1.5 m, 0.96 vs 1.62 dB (14.9 m² left). 4-point costs front
+   localisation (front stack wins precedence on 39 % of the floor), 1.3–3.2 m² of floor, and twice the tops
+   and channels. It does not improve stereo (clean zone 1.1–1.8 m² of 18.6 either way).
+4. **Coverage:** 90° horizontal wanted (60° × 40° rejected: +0.3–0.6 dB std, +1.7 dB demand); vertical pattern
+   barely matters (≤ 0.3 dB) and cannot be controlled below ≈ 1 kHz in this box anyway. Compact point source,
+   not a short array. ME464 is 70° × 55°: ≈ +0.2 dB std, +0.9 dB mid/high demand — accepted.
+5. **Requirement sensitivity:** 2-point margin of the recommended top is +1.4 dB at 103 dBA Leq with 15 dB
+   crest and a +6 dB kick tilt; +4.4 dB at 12 dB crest; +7.4 dB at 100 dBA / 12 dB. Realistic: 0 ± 3 dB at the
+   top of the brief. 103 dBA at the far seat implies ≈ 109 dBA near the stacks.
+
+### Negative results
+
+- Every 2-way top with a single woofer fails 2-point club use (−3.4 to −5.7 dB) — true at the top of the
+  brief; at 100 dBA / 12 dB crest the 15" coaxial passes (+2.6 dB).
+- Horn-loaded kick bins do not fit: the 15" fold collides in 660 × 520 × 720 mm; the 12" version is peaky
+  (93.7 dB at 100 Hz, 106.5 dB at 200 Hz). A 100 Hz mouth needs 0.47 m² in half space.
+- Multiple-entry horn (2 × 10NW64 + 4 × 6NSM51 + 1.4" driver): ≈ 105 dB/2.83 V from 100 Hz to 1 kHz and the
+  best coherence, but −0.6 dB in 2-point (low-mid excursion), 60° × 40°, no compression-driver model in the
+  simulator, entry notches at 1.66–1.96 kHz, hardest build. Research option only.
+- B&C 8MDN51 on a mid horn cannot pass ≈ 1.05 kHz (mass corner 700 Hz); 8NSM64 can (to ≈ 1 kHz, +6.8 dB).
+- Raising the sub crossover to use the sub driver's lower height does not even out 80–200 Hz (≤ 1 dB).
+- 4-point with identical mono/stereo copies gives envelopment, not imaging; rear delay > 10 ms at −3 dB
+  creates 7–12 m² of late arrivals.
+
+### Corrections made by the reviewers (kept so the record is traceable)
+
+- Architect's "at 80 Hz the low-mid excursion margin goes negative": wrong for 2 × 12NW100 (+3.0 dB); 120 Hz
+  crossover adds +1.2 dB thermally, not 2–5 dB.
+- Architect's hiss figure (≈ 10 dB SPL) used the amp-only noise; with the assumed DSP chain it is 29 dB SPL.
+- Top weight 82 kg, not 65–75 kg. A "1.6 kW @ 8 Ω" channel leaves +0.4 dB; 2.0 kW is needed for the limiter voltage.
+- A 0.70 × 0.72 m top toed in 45° needs a 1.0 m square in the corner and overhangs a square-on sub by up to
+  0.30 m; its acoustic centre is 0.76 m from each wall (model used 0.55 m). Rotate the sub with it.
+- B&C DE750TN has a 2" throat; the 1.4" candidates are DE980TN / DE900TN.
+
+### To measure on the first top (in the room)
+
+Polars (does 70° cover −32° to +50°?); response at 0.3 / 0.9 / 1.6 m ears (floor and ceiling notches both
+fall near 173 Hz for standing listeners at 3.5 m); low-mid compression on kick material; DCX464 distortion at
+400–600 Hz; hiss at 1.5 m with the real chain; 100 Hz alignment with the subs; **HF loss at 4–5 m with a
+standing crowd** (not modelled anywhere — decides the rear tops).

@@ -1,0 +1,152 @@
+[
+ {
+  "label": "MEH2 mids 4x6NSM51 (2s2p)",
+  "band_Hz": [
+   160,
+   1000
+  ],
+  "sens_dB_2V83_1m_halfspace": 105.5,
+  "ripple_dB": 4.7,
+  "Zmin_ohm": 7.3,
+  "V_for_118dB_at_3m": 35.6,
+  "P_W_nominal": 159,
+  "x_mm_at_band_low": 1.16,
+  "Xmax_mm": 2.8,
+  "gd_ms_at_band_low": 4.1
+ },
+ {
+  "label": "MEH3b low-mids 2x10NW64 (par)",
+  "band_Hz": [
+   100,
+   250
+  ],
+  "sens_dB_2V83_1m_halfspace": 104.6,
+  "ripple_dB": 7.3,
+  "Zmin_ohm": 3.7,
+  "V_for_118dB_at_3m": 39.8,
+  "P_W_nominal": 396,
+  "x_mm_at_band_low": 4.41,
+  "Xmax_mm": 6.0,
+  "gd_ms_at_band_low": 2.1
+ },
+ {
+  "label": "MEH3b mids 4x6NSM51 (2s2p)",
+  "band_Hz": [
+   250,
+   1000
+  ],
+  "sens_dB_2V83_1m_halfspace": 105.1,
+  "ripple_dB": 4.4,
+  "Zmin_ohm": 7.3,
+  "V_for_118dB_at_3m": 37.6,
+  "P_W_nominal": 177,
+  "x_mm_at_band_low": 0.69,
+  "Xmax_mm": 2.8,
+  "gd_ms_at_band_low": 2.0
+ },
+ {
+  "label": "Kick bin 15NW76 FLH",
+  "band_Hz": [
+   100,
+   400
+  ],
+  "sens_dB_2V83_1m_halfspace": 105.3,
+  "ripple_dB": 8.3,
+  "Zmin_ohm": 6.5,
+  "V_for_118dB_at_3m": 36.7,
+  "P_W_nominal": 168,
+  "x_mm_at_band_low": 2.86,
+  "Xmax_mm": 8.0,
+  "gd_ms_at_band_low": 2.9
+ },
+ {
+  "label": "Kick bin 12NDL76 FLH",
+  "band_Hz": [
+   100,
+   400
+  ],
+  "sens_dB_2V83_1m_halfspace": 105.3,
+  "ripple_dB": 10.2,
+  "Zmin_ohm": 7.1,
+  "V_for_118dB_at_3m": 36.5,
+  "P_W_nominal": 167,
+  "x_mm_at_band_low": 3.71,
+  "Xmax_mm": 7.0,
+  "gd_ms_at_band_low": 2.7
+ },
+ {
+  "label": "Horn mid 8MDN51 FLH",
+  "band_Hz": [
+   300,
+   1000
+  ],
+  "sens_dB_2V83_1m_halfspace": 103.4,
+  "ripple_dB": 6.2,
+  "Zmin_ohm": 5.8,
+  "V_for_118dB_at_3m": 45.7,
+  "P_W_nominal": 261,
+  "x_mm_at_band_low": 1.52,
+  "Xmax_mm": 6.0,
+  "gd_ms_at_band_low": 1.9
+ },
+ {
+  "label": "DR 12NDL76 vented 50L (2-way woofer)",
+  "band_Hz": [
+   90,
+   1200
+  ],
+  "sens_dB_2V83_1m_halfspace": 96.6,
+  "ripple_dB": 4.5,
+  "Zmin_ohm": 5.5,
+  "V_for_118dB_at_3m": 99.8,
+  "P_W_nominal": 1245,
+  "x_mm_at_band_low": 9.02,
+  "Xmax_mm": 7.0,
+  "gd_ms_at_band_low": 2.1
+ },
+ {
+  "label": "DR 15NW76 vented 90L (2-way woofer)",
+  "band_Hz": [
+   90,
+   1200
+  ],
+  "sens_dB_2V83_1m_halfspace": 97.4,
+  "ripple_dB": 4.3,
+  "Zmin_ohm": 5.5,
+  "V_for_118dB_at_3m": 90.9,
+  "P_W_nominal": 1033,
+  "x_mm_at_band_low": 6.57,
+  "Xmax_mm": 8.0,
+  "gd_ms_at_band_low": 1.8
+ },
+ {
+  "label": "DR 10NW64 vented 25L (3-way low-mid)",
+  "band_Hz": [
+   90,
+   400
+  ],
+  "sens_dB_2V83_1m_halfspace": 92.0,
+  "ripple_dB": 2.8,
+  "Zmin_ohm": 5.6,
+  "V_for_118dB_at_3m": 169.2,
+  "P_W_nominal": 3578,
+  "x_mm_at_band_low": 16.35,
+  "Xmax_mm": 6.0,
+  "gd_ms_at_band_low": 2.4
+ },
+ {
+  "label": "DR 8MDN51 sealed 6L (3-way mid)",
+  "band_Hz": [
+   400,
+   1500
+  ],
+  "sens_dB_2V83_1m_halfspace": 95.0,
+  "ripple_dB": 1.6,
+  "Zmin_ohm": 5.3,
+  "V_for_118dB_at_3m": 119.5,
+  "P_W_nominal": 1785,
+  "x_mm_at_band_low": 2.65,
+  "Xmax_mm": 6.0,
+  "gd_ms_at_band_low": 0.5
+ }
+]
