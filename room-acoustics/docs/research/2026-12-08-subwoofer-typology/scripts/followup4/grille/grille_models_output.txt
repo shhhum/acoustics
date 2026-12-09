@@ -1,0 +1,169 @@
+=== A. INSERTION LOSS (plane wave, normal incidence) [S] ===
+front | t_eff mm | valid to Hz | IL dB at 50, 100, 400, 1k, 4k, 8k, 16k (values beyond 'valid' are the geometric estimate [E])
+perf_steel   |   1.9 |  51424 |  0.01   0.01   0.02   0.03   0.11   0.28   0.80 | slot half-wave None
+hex_thin     |   5.2 |   6860 |  0.00   0.01   0.02   0.04   0.33   1.16   2.37 | slot half-wave None
+hex_ply18    |  20.2 |   6860 |  0.01   0.01   0.05   0.23   1.30   0.86   2.37 | slot half-wave 8477
+frp_grating  |  38.8 |   9003 |  0.01   0.01   0.07   0.30   0.09   0.19   1.39 | slot half-wave 4423
+slats_50     |  44.4 |   8575 |  0.02   0.04   0.30   1.25   0.31   0.86   2.92 | slot half-wave 3862
+slats_25     |  46.1 |   8575 |  0.08   0.18   1.55   4.90   1.70   4.37   6.08 | slot half-wave 3719
+fabric       |   -   |   -    | 0.31 dB flat (resistive), + thin foam typically 0.5-1.5 dB above 8 kHz [E]
+
+=== B. CAVITY RESONANCE: grille holes (mass) on the air trapped between baffle and grille (spring) [S] ===
+f = c/2pi * sqrt(sigma / (gap * t_eff)); sealed frame around the gap assumed (worst case)
+thin sheet 2 mm, 10 mm holes           open   5%  t_eff   7.7 mm  f(Hz) at gaps [5, 10, 20, 30, 50, 75, 100, 150, 200, 300] mm: [1964, 1389, 982, 802, 621, 507, 439, 359, 311, 254]
+thin sheet 2 mm, 10 mm holes           open  10%  t_eff   6.6 mm  f(Hz) at gaps [5, 10, 20, 30, 50, 75, 100, 150, 200, 300] mm: [2998, 2120, 1499, 1224, 948, 774, 670, 547, 474, 387]
+thin sheet 2 mm, 10 mm holes           open  25%  t_eff   4.6 mm  f(Hz) at gaps [5, 10, 20, 30, 50, 75, 100, 150, 200, 300] mm: [5662, 4004, 2831, 2311, 1790, 1462, 1266, 1034, 895, 731]
+thin sheet 2 mm, 10 mm holes           open  50%  t_eff   2.9 mm  f(Hz) at gaps [5, 10, 20, 30, 50, 75, 100, 150, 200, 300] mm: [10138, 7169, 5069, 4139, 3206, 2618, 2267, 1851, 1603, 1309]
+thin sheet 2 mm, 10 mm holes           open  70%  t_eff   2.2 mm  f(Hz) at gaps [5, 10, 20, 30, 50, 75, 100, 150, 200, 300] mm: [13794, 9754, 6897, 5631, 4362, 3562, 3084, 2518, 2181, 1781]
+deep bars 40 mm, slats at 40 mm pitch  open   5%  t_eff  43.2 mm  f(Hz) at gaps [5, 10, 20, 30, 50, 75, 100, 150, 200, 300] mm: [830, 587, 415, 339, 263, 214, 186, 152, 131, 107]
+deep bars 40 mm, slats at 40 mm pitch  open  10%  t_eff  44.7 mm  f(Hz) at gaps [5, 10, 20, 30, 50, 75, 100, 150, 200, 300] mm: [1154, 816, 577, 471, 365, 298, 258, 211, 183, 149]
+deep bars 40 mm, slats at 40 mm pitch  open  25%  t_eff  46.1 mm  f(Hz) at gaps [5, 10, 20, 30, 50, 75, 100, 150, 200, 300] mm: [1798, 1271, 899, 734, 568, 464, 402, 328, 284, 232]
+deep bars 40 mm, slats at 40 mm pitch  open  50%  t_eff  44.4 mm  f(Hz) at gaps [5, 10, 20, 30, 50, 75, 100, 150, 200, 300] mm: [2590, 1832, 1295, 1058, 819, 669, 579, 473, 410, 334]
+deep bars 40 mm, slats at 40 mm pitch  open  70%  t_eff  42.1 mm  f(Hz) at gaps [5, 10, 20, 30, 50, 75, 100, 150, 200, 300] mm: [3150, 2227, 1575, 1286, 996, 813, 704, 575, 498, 407]
+Lands at or below 400 Hz when sigma/(gap*t_eff) <= 53.7 1/m^2; at or below 120 Hz when <= 4.83
+
+=== C1. LOW-MID BOX (2 x 12NW100, Sd 2x531 cm2 [D], 100-400 Hz): front chamber / recess / grille [S] ===
+LM0 flush baffle, no front (control, must be 0 dB)                     in-band +0.00..+0.00 dB | no resonance below 2 kHz
+LM1 hex 3 mm 58% on 30 mm spacers, full face                           in-band +0.31..+1.94 dB | first resonance  +1.9 dB at 357 Hz
+LM2 perforated steel 51% on 30 mm spacers, full face                   in-band +0.30..+1.82 dB | first resonance  +1.8 dB at 353 Hz
+LM3 hex 18 mm ply 58%, 30 mm gap                                       in-band +0.41..+2.66 dB | first resonance  +2.7 dB at 361 Hz
+LM4 FRP grating 38 mm 69%, 30 mm gap                                   in-band +0.55..+3.47 dB | first resonance  +3.5 dB at 339 Hz
+LM5 slats 50% 40 mm deep, 30 mm gap                                    in-band +0.56..+4.11 dB | first resonance  +4.1 dB at 369 Hz
+LM6 dense slats 25% 40 mm deep, 30 mm gap                              in-band +0.62..+6.61 dB | first resonance  +6.7 dB at 419 Hz
+LM7 dense slats 25% 40 mm deep, 100 mm gap                             in-band -0.39..+10.21 dB | first resonance +10.2 dB at 243 Hz
+LM8 'almost solid' slats 10% 40 mm deep, 100 mm gap                    in-band -6.96..+13.98 dB | first resonance +14.0 dB at 194 Hz
+LM9 recess 60 mm, open mouth (picture-frame)                           in-band +0.42..+2.16 dB | first resonance  +2.2 dB at 299 Hz
+LM10 recess 150 mm, open mouth                                         in-band -0.40..+6.13 dB | first resonance  +6.1 dB at 240 Hz
+LM11 recess 150 mm, mouth narrowed to 50% (slot look)                  in-band -5.73..+10.32 dB | first resonance +10.3 dB at 205 Hz
+LM12 recess 150 mm, mouth narrowed to 25%                              in-band -10.11..+14.46 dB | first resonance +14.5 dB at 177 Hz
+LM13 shallow flare 100 mm deep, cone area -> full face ('waveguide')   in-band +0.62..+3.46 dB | first resonance  +3.5 dB at 302 Hz
+LM14 flare 300 mm deep, cone area -> full face                         in-band -0.16..+10.98 dB | first resonance +11.0 dB at 194 Hz
+LM15 frame only: 30 mm lip, no grille (1-D model artefact check)       in-band +0.18..+0.82 dB | first resonance  +0.8 dB at 299 Hz
+   dB at    100    160    200    250    315    400    500    630    800 Hz
+   LM0 f   +0.0   +0.0   +0.0   +0.0   +0.0   +0.0   +0.0   +0.0   +0.0
+   LM1 h   +0.3   +0.7   +1.1   +1.5   +1.9   +1.9   +1.4   +0.9   +1.4
+   LM2 p   +0.3   +0.7   +1.0   +1.4   +1.8   +1.7   +1.2   +0.7   +1.1
+   LM3 h   +0.4   +1.0   +1.4   +2.0   +2.5   +2.6   +2.0   +1.6   +2.6
+   LM4 F   +0.6   +1.3   +2.0   +2.8   +3.4   +3.2   +2.2   +1.7   +2.6
+   LM5 s   +0.6   +1.4   +2.1   +3.0   +3.9   +4.0   +3.4   +3.2   +3.7
+   LM6 d   +0.6   +1.6   +2.4   +3.7   +5.3   +6.6   +6.2   +4.3   +0.1
+   LM7 d   +1.7   +4.7   +7.8  +10.1   +4.8   -0.5   -3.8   -6.2   -8.4
+   LM8 '   +2.7   +8.9  +13.7   +4.6   -2.2   -7.0  -10.5  -13.4  -15.6
+   LM9 r   +0.4   +1.0   +1.5   +2.0   +2.1   +1.3   -0.1   -0.7   +0.5
+   LM10    +1.3   +3.5   +5.2   +6.1   +3.3   -0.5   -2.4   -2.0   -0.5
+   LM11    +2.2   +6.6  +10.2   +5.7   -1.0   -5.8   -8.4   -8.8   -5.6
+   LM12    +3.2  +11.8   +9.8   +0.6   -5.6  -10.2  -13.1  -14.1  -11.7
+   LM13    +0.6   +1.5   +2.2   +3.1   +3.4   +2.3   +0.9   +0.9   +3.0
+   LM14    +2.9   +8.3  +10.8   +5.8   +1.4   -0.2   +1.2   +2.2   +3.0
+   LM15    +0.2   +0.4   +0.6   +0.8   +0.8   +0.5   -0.1   -0.5   +0.4
+lateral cross-modes of a 0.62 m wide front chamber: 277 Hz (odd, cancelled only if both 12s match) and 553 Hz
+
+=== C2. SUB (21SW152, Sd 1680 cm2 [D], 25-120 Hz) [S] ===
+SB0 flush, no front (control)                                          in-band +0.00..+0.00 dB | no resonance below 2 kHz
+SB1 hex 3 mm 58%, 50 mm gap, full face                                 in-band +0.00..+0.05 dB | no resonance below 2 kHz
+SB2 FRP grating 38 mm 69%, 50 mm gap                                   in-band +0.02..+0.52 dB | first resonance  +1.2 dB at 228 Hz
+SB3 slats 50% 40 mm deep, 50 mm gap                                    in-band +0.02..+0.54 dB | first resonance  +1.6 dB at 275 Hz
+SB4 dense slats 25% 40 mm deep, 50 mm gap                              in-band +0.03..+0.71 dB | first resonance  +4.3 dB at 434 Hz
+SB5 'almost solid' slats 10%, 100 mm gap                               in-band +0.10..+3.01 dB | first resonance  +7.5 dB at 180 Hz
+SB6 recess 150 mm, open mouth                                          in-band +0.11..+2.34 dB | first resonance  +3.9 dB at 185 Hz
+SB7 flare 300 mm deep cone -> full face                                in-band +0.19..+4.53 dB | first resonance  +7.3 dB at 171 Hz
+   dB at     25     40     63     80    100    125    160    200 Hz
+   SB0 f   +0.0   +0.0   +0.0   +0.0   +0.0   +0.0   +0.0   +0.0
+   SB1 h   +0.0   +0.0   +0.0   +0.0   +0.0   +0.1   +0.1   +0.1
+   SB2 F   +0.0   +0.1   +0.1   +0.2   +0.4   +0.6   +0.8   +1.1
+   SB3 s   +0.0   +0.1   +0.1   +0.2   +0.4   +0.6   +0.9   +1.3
+   SB4 d   +0.0   +0.1   +0.2   +0.3   +0.5   +0.8   +1.3   +2.1
+   SB5 '   +0.1   +0.3   +0.7   +1.1   +1.9   +3.4   +6.5   +6.1
+   SB6 r   +0.1   +0.3   +0.7   +1.1   +1.7   +2.5   +3.6   +3.8
+   SB7 f   +0.2   +0.5   +1.2   +2.0   +3.2   +4.9   +7.1   +6.2
+
+=== D1. AIR SPEED THROUGH A GRILLE IN FRONT OF THE 21" CONE [S] ===
+cone peak velocity = 2 pi f x.  Tight grille: hole speed = cone speed / open area. Spaced full-face grille: flow spreads, up to x(Sd/face) lower.
+{'f_hz': 25, 'x_mm': 15, 'cone_ms': 2.36, 'hole_ms_tight': {25: 9.4, 50: 4.7, 58: 4.1, 70: 3.4}, 'hole_ms_spread': {25: 3.4, 50: 1.7, 58: 1.5, 70: 1.2}}
+{'f_hz': 30, 'x_mm': 15, 'cone_ms': 2.83, 'hole_ms_tight': {25: 11.3, 50: 5.7, 58: 4.9, 70: 4.0}, 'hole_ms_spread': {25: 4.1, 50: 2.1, 58: 1.8, 70: 1.5}}
+{'f_hz': 40, 'x_mm': 15, 'cone_ms': 3.77, 'hole_ms_tight': {25: 15.1, 50: 7.5, 58: 6.5, 70: 5.4}, 'hole_ms_spread': {25: 5.5, 50: 2.7, 58: 2.4, 70: 2.0}}
+{'f_hz': 50, 'x_mm': 15, 'cone_ms': 4.71, 'hole_ms_tight': {25: 18.8, 50: 9.4, 58: 8.1, 70: 6.7}, 'hole_ms_spread': {25: 6.9, 50: 3.4, 58: 3.0, 70: 2.4}}
+{'f_hz': 60, 'x_mm': 12, 'cone_ms': 4.52, 'hole_ms_tight': {25: 18.1, 50: 9.0, 58: 7.8, 70: 6.5}, 'hole_ms_spread': {25: 6.6, 50: 3.3, 58: 2.8, 70: 2.4}}
+{'f_hz': 80, 'x_mm': 7, 'cone_ms': 3.52, 'hole_ms_tight': {25: 14.1, 50: 7.0, 58: 6.1, 70: 5.0}, 'hole_ms_spread': {25: 5.1, 50: 2.6, 58: 2.2, 70: 1.8}}
+Strouhal tone of a bar in that flow, f = 0.2 u / d: u=5 m/s d=12 mm -> 83 Hz, u=10 m/s d=12 mm -> 167 Hz, u=10 m/s d=5 mm -> 400 Hz, u=17 m/s d=12 mm -> 283 Hz, u=17 m/s d=25 mm -> 136 Hz, u=30 m/s d=12 mm -> 500 Hz
+zeta (pressure-loss coefficient) vs open area: {10: 249.52, 25: 30.68, 40: 8.76, 50: 4.37, 58: 2.57, 70: 1.15, 80: 0.54, 90: 0.2}
+
+=== D2. SUB BOX CONTROL (must reproduce README: ~17 m/s port peak, 123.6/128.6/128.3/126.6 dB at 30/35/40/50 Hz, 90 Vrms half-space 1 m) ===
+ 25 Hz  SPL  117.0 dB  cone  22.2 mm pk  port  11.5 m/s pk  box   2006 Pa pk
+ 28 Hz  SPL  121.7 dB  cone  17.8 mm pk  port  14.1 m/s pk  box   2744 Pa pk
+ 30 Hz  SPL  124.6 dB  cone  14.2 mm pk  port  15.9 m/s pk  box   3320 Pa pk
+ 32 Hz  SPL  126.9 dB  cone  10.4 mm pk  port  17.1 m/s pk  box   3810 Pa pk
+ 34 Hz  SPL  128.3 dB  cone   8.2 mm pk  port  16.9 m/s pk  box   3986 Pa pk
+ 35 Hz  SPL  128.7 dB  cone   8.3 mm pk  port  16.1 m/s pk  box   3924 Pa pk
+ 40 Hz  SPL  128.5 dB  cone  11.5 mm pk  port  10.6 m/s pk  box   2950 Pa pk
+ 50 Hz  SPL  127.4 dB  cone  11.5 mm pk  port   4.8 m/s pk  box   1663 Pa pk
+ 60 Hz  SPL  127.4 dB  cone   9.9 mm pk  port   2.7 m/s pk  box   1146 Pa pk
+ 80 Hz  SPL  128.1 dB  cone   7.3 mm pk  port   1.3 m/s pk  box    704 Pa pk
+
+=== D3. GRILLE ACROSS THE PORT MOUTH at 90 Vrms: change vs no grille [S] ===
+open% | zeta | hole speed at 30 Hz | dSPL 28/30/34/40 Hz | cone excursion 34 Hz mm (no grille -> with)
+ 90 |   0.20 |  17.4 m/s (port 15.7) | -0.10 -0.14 -0.17 -0.04 | 34 Hz [8.2, 8.4]  30 Hz [14.2, 14.2]
+ 80 |   0.54 |  19.0 m/s (port 15.2) | -0.26 -0.37 -0.45 -0.12 | 34 Hz [8.2, 8.7]  30 Hz [14.2, 14.2]
+ 70 |   1.15 |  20.8 m/s (port 14.6) | -0.54 -0.75 -0.88 -0.26 | 34 Hz [8.2, 9.1]  30 Hz [14.2, 14.2]
+ 58 |   2.57 |  23.1 m/s (port 13.4) | -1.08 -1.46 -1.71 -0.57 | 34 Hz [8.2, 9.9]  30 Hz [14.2, 14.2]
+ 50 |   4.37 |  24.6 m/s (port 12.3) | -1.63 -2.15 -2.49 -0.92 | 34 Hz [8.2, 10.5]  30 Hz [14.2, 14.2]
+ 40 |   8.76 |  26.4 m/s (port 10.5) | -2.60 -3.32 -3.81 -1.68 | 34 Hz [8.2, 11.6]  30 Hz [14.2, 14.5]
+ 25 |  30.68 |  28.7 m/s (port 7.2) | -4.64 -5.75 -6.63 -3.92 | 34 Hz [8.2, 13.4]  30 Hz [14.2, 15.3]
+same at 30 Vrms (-9.5 dB, loud listening) for 58 % open: {28: -0.41, 30: -0.58, 34: -0.69, 40: -0.19}  hole speed 8.6 m/s
+
+=== D4. GRILLE TIGHT IN FRONT OF THE CONE at 90 Vrms: compression [S] ===
+open  70%  dSPL 30/40/50/80 Hz: -0.005 -0.005 -0.009 -0.009
+open  58%  dSPL 30/40/50/80 Hz: -0.011 -0.012 -0.020 -0.020
+open  50%  dSPL 30/40/50/80 Hz: -0.018 -0.020 -0.034 -0.034
+open  25%  dSPL 30/40/50/80 Hz: -0.124 -0.141 -0.230 -0.233
+open  10%  dSPL 30/40/50/80 Hz: -0.886 -0.993 -1.500 -1.522
+
+=== E. GRILLE PANEL RESONANCES (simply supported plate; perforation knock-down E*=E(1-s)^1.5 [E], mass x(1-s)) [S] ===
+steel 1.5 mm 4.95 kg/m2  f11: {'sub front 0.70 x 0.75': 11.1, 'low-mid 0.70 x 0.42': 22.3, 'horn 0.70 x 0.58': 14.5, 'between fixings 0.20 x 0.20': 144.9, 'between fixings 0.15 x 0.15': 257.5}  modes<400 Hz: {'sub front 0.70 x 0.75': 49, 'low-mid 0.70 x 0.42': 25, 'horn 0.70 x 0.58': 36, 'between fixings 0.20 x 0.20': 3, 'between fixings 0.15 x 0.15': 1}
+steel 3 mm 9.89 kg/m2  f11: {'sub front 0.70 x 0.75': 22.1, 'low-mid 0.70 x 0.42': 44.7, 'horn 0.70 x 0.58': 29.1, 'between fixings 0.20 x 0.20': 289.7, 'between fixings 0.15 x 0.15': 515.1}  modes<400 Hz: {'sub front 0.70 x 0.75': 23, 'low-mid 0.70 x 0.42': 11, 'horn 0.70 x 0.58': 17, 'between fixings 0.20 x 0.20': 1, 'between fixings 0.15 x 0.15': 0}
+aluminium 3 mm 3.4 kg/m2  f11: {'sub front 0.70 x 0.75': 22.6, 'low-mid 0.70 x 0.42': 45.5, 'horn 0.70 x 0.58': 29.6, 'between fixings 0.20 x 0.20': 295.3, 'between fixings 0.15 x 0.15': 525.1}  modes<400 Hz: {'sub front 0.70 x 0.75': 23, 'low-mid 0.70 x 0.42': 11, 'horn 0.70 x 0.58': 17, 'between fixings 0.20 x 0.20': 1, 'between fixings 0.15 x 0.15': 0}
+birch ply 12 mm 3.43 kg/m2  f11: {'sub front 0.70 x 0.75': 63.8, 'low-mid 0.70 x 0.42': 128.8, 'horn 0.70 x 0.58': 83.8, 'between fixings 0.20 x 0.20': 835.3, 'between fixings 0.15 x 0.15': 1485.0}  modes<400 Hz: {'sub front 0.70 x 0.75': 6, 'low-mid 0.70 x 0.42': 2, 'horn 0.70 x 0.58': 5, 'between fixings 0.20 x 0.20': 0, 'between fixings 0.15 x 0.15': 0}
+birch ply 18 mm 5.14 kg/m2  f11: {'sub front 0.70 x 0.75': 95.7, 'low-mid 0.70 x 0.42': 193.2, 'horn 0.70 x 0.58': 125.6, 'between fixings 0.20 x 0.20': 1252.9, 'between fixings 0.15 x 0.15': 2227.4}  modes<400 Hz: {'sub front 0.70 x 0.75': 4, 'low-mid 0.70 x 0.42': 2, 'horn 0.70 x 0.58': 3, 'between fixings 0.20 x 0.20': 0, 'between fixings 0.15 x 0.15': 0}
+alternating pressure drop across a tight grille at 40 Hz / 15 mm, 58 % open: 22 Pa pk -> 4 N pk on the panel
+alternating pressure drop across a tight grille at 40 Hz / 15 mm, 25 % open: 262 Pa pk -> 44 N pk on the panel
+sound pressure itself: 125 dB = 36 Pa rms; 140 dB at the baffle = 200 Pa rms (acts on both faces of an open grille, net force small)
+
+=== F. DIRECTIVITY: 0.70 m wide mouth vs the plain two-12" baffle [S] ===
+{'f_hz': 60, 'wavelength_m': 5.72, 'mouth_over_wavelength': 0.12, 'bw_ideal_070_mouth': 360, 'bw_two_12_flush': 360}
+{'f_hz': 100, 'wavelength_m': 3.43, 'mouth_over_wavelength': 0.2, 'bw_ideal_070_mouth': 360, 'bw_two_12_flush': 360}
+{'f_hz': 160, 'wavelength_m': 2.14, 'mouth_over_wavelength': 0.33, 'bw_ideal_070_mouth': 360, 'bw_two_12_flush': 360}
+{'f_hz': 200, 'wavelength_m': 1.72, 'mouth_over_wavelength': 0.41, 'bw_ideal_070_mouth': 360, 'bw_two_12_flush': 360}
+{'f_hz': 250, 'wavelength_m': 1.37, 'mouth_over_wavelength': 0.51, 'bw_ideal_070_mouth': 360, 'bw_two_12_flush': 360}
+{'f_hz': 315, 'wavelength_m': 1.09, 'mouth_over_wavelength': 0.64, 'bw_ideal_070_mouth': 140, 'bw_two_12_flush': 360}
+{'f_hz': 400, 'wavelength_m': 0.86, 'mouth_over_wavelength': 0.82, 'bw_ideal_070_mouth': 95, 'bw_two_12_flush': 112}
+{'f_hz': 500, 'wavelength_m': 0.69, 'mouth_over_wavelength': 1.02, 'bw_ideal_070_mouth': 73, 'bw_two_12_flush': 83}
+{'f_hz': 630, 'wavelength_m': 0.54, 'mouth_over_wavelength': 1.29, 'bw_ideal_070_mouth': 56, 'bw_two_12_flush': 63}
+{'f_hz': 800, 'wavelength_m': 0.43, 'mouth_over_wavelength': 1.63, 'bw_ideal_070_mouth': 43, 'bw_two_12_flush': 49}
+Keele pattern-control limit f = 25400/(angle x mouth width m) for a 0.70 m mouth: {60: 605, 70: 518, 90: 403, 120: 302} Hz [E rule]
+mouth needed to hold 90 deg down to 100 Hz: 2.82 m; to hold 90 deg to 40 Hz: 7.06 m
+volume lost to a recess on the low-mid box (face 0.62 x 0.34 m): 60 mm -> 13 L of 110 L, 100 mm -> 21 L of 110 L, 150 mm -> 32 L of 110 L, 300 mm -> 63 L of 110 L
+volume lost on the sub (face 0.66 x 0.70 m): 50 mm -> 23 L of 300 L, 100 mm -> 46 L of 300 L, 150 mm -> 69 L of 300 L, 300 mm -> 139 L of 300 L
+
+=== G. GRILLE ACROSS THE HORN MOUTH (575 x 505 mm, horn ~0.46 m long) [S] ===
+front | reflection |r| at 1k/2k/4k/8k Hz | ripple pk-pk dB if throat reflects 0.5 [E] | ripple spacing
+perf_steel {'key': 'perf_steel', 'refl': {1000: 0.028, 2000: 0.055, 4000: 0.109, 8000: 0.211}, 'ripple_pkpk_db': {1000: 0.24, 2000: 0.48, 4000: 0.95, 8000: 1.84}, 'grating_lobes_above_hz_on_axis': 51424, 'grating_lobes_above_hz_45deg': 30124}
+hex_thin {'key': 'hex_thin', 'refl': {1000: 0.066, 2000: 0.131, 4000: 0.252, 8000: 0.437}, 'ripple_pkpk_db': {1000: 0.58, 2000: 1.14, 4000: 2.2, 8000: 3.86}, 'grating_lobes_above_hz_on_axis': 6860, 'grating_lobes_above_hz_45deg': 4018}
+hex_ply18 {'key': 'hex_ply18', 'refl': {1000: 0.213, 2000: 0.374, 4000: 0.502, 8000: 0.02}, 'ripple_pkpk_db': {1000: 1.86, 2000: 3.29, 4000: 4.46, 8000: 0.17}, 'grating_lobes_above_hz_on_axis': 6860, 'grating_lobes_above_hz_45deg': 4018}
+frp_grating {'key': 'frp_grating', 'refl': {1000: 0.243, 2000: 0.352, 4000: 0.093, 8000: 0.18}, 'ripple_pkpk_db': {1000: 2.12, 2000: 3.09, 4000: 0.81, 8000: 1.57}, 'grating_lobes_above_hz_on_axis': 9003, 'grating_lobes_above_hz_45deg': 5274}
+slats_50 {'key': 'slats_50', 'refl': {1000: 0.487, 2000: 0.601, 4000: 0.161, 8000: 0.304}, 'ripple_pkpk_db': {1000: 4.31, 2000: 5.38, 4000: 1.4, 8000: 2.67}, 'grating_lobes_above_hz_on_axis': 8575, 'grating_lobes_above_hz_45deg': 5023}
+slats_25 {'key': 'slats_25', 'refl': {1000: 0.812, 2000: 0.88, 4000: 0.435, 8000: 0.693}, 'ripple_pkpk_db': {1000: 7.48, 2000: 8.2, 4000: 3.84, 8000: 6.28}, 'grating_lobes_above_hz_on_axis': 8575, 'grating_lobes_above_hz_45deg': 5023}
+ripple spacing c/2L = 373 Hz
+
+G2. Line of sight through deep cells for sound leaving the horn at an angle (matters when wavelength < opening, i.e. above c/opening) [S geometric]
+{'key': 'perf_steel', 'depth_over_opening': 0.32, 'applies_above_hz': 72211, 'open_fraction_and_db': {0: (1.0, 0.0), 15: (0.92, -0.4), 27.5: (0.84, -0.8), 35: (0.78, -1.1)}}
+{'key': 'hex_thin', 'depth_over_opening': 0.08, 'applies_above_hz': 9048, 'open_fraction_and_db': {0: (1.0, 0.0), 15: (0.98, -0.1), 27.5: (0.96, -0.2), 35: (0.94, -0.2)}}
+{'key': 'hex_ply18', 'depth_over_opening': 0.47, 'applies_above_hz': 9048, 'open_fraction_and_db': {0: (1.0, 0.0), 15: (0.87, -0.6), 27.5: (0.75, -1.2), 35: (0.67, -1.8)}}
+{'key': 'frp_grating', 'depth_over_opening': 1.12, 'applies_above_hz': 10094, 'open_fraction_and_db': {0: (1.0, 0.0), 15: (0.7, -1.5), 27.5: (0.42, -3.8), 35: (0.22, -6.6)}}
+{'key': 'slats_50', 'depth_over_opening': 2.0, 'applies_above_hz': 17150, 'open_fraction_and_db': {0: (1.0, 0.0), 15: (0.46, -3.3), 27.5: (0, -30.0), 35: (0, -30.0)}}
+{'key': 'slats_25', 'depth_over_opening': 4.0, 'applies_above_hz': 34300, 'open_fraction_and_db': {0: (1.0, 0.0), 15: (0, -30.0), 27.5: (0, -30.0), 35: (0, -30.0)}}
+depth/opening that keeps the 35 degree edge loss under 1 dB: 0.29
+
+=== H. CLEARANCE [D]/[E] ===
+{'sub_21SW152': {'xmax_mm': 15, 'xvar_mm': 16, 'surround_above_flange_mm_E': 15, 'overshoot_peak_mm_E': 30, 'min_grille_gap_from_baffle_mm': 50}, 'lowmid_12NW100': {'xmax_mm': 9, 'xvar_mm': 10, 'surround_above_flange_mm_E': 10, 'overshoot_peak_mm_E': 18, 'min_grille_gap_from_baffle_mm': 30}}
+
+wrote results.json, chart_data.json

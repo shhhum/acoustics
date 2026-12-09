@@ -112,7 +112,7 @@ changes it by ≤ 1 dB. Vertical mode moves 59.1 → 60.4 Hz (Q ≈ 11.6, assume
    listening positions sit 9.5–13 dB below the average at 40 Hz (11–15 dB at 45–50 Hz); more drivers do not fix it.
    Adding a **rear-corner pair as an inverted, delayed canceller** (start −2.5 dB, 18 ms; optimum robust to ±30 % wall
    impedance, but ±3 ms destroys it → set on site) cuts that to 3.3–5.3 dB at 40 Hz and 5–10 dB at 45–50 Hz, and
-   25–50 Hz decay from 0.46 s to 0.20 s. It works below ~50 Hz only. A single rear sub is not a useful compromise.
+   25–50 Hz decay from 0.46 s to 0.20 s (**decay comparison retracted in Addendum 5**: un-equalised vs canceller). It works below ~50 Hz only. A single rear sub is not a useful compromise.
    Cost: ~6 dB of seat-average headroom vs all four drivers in the front corners.
 5. **Cabinet (1×21SW152-4, 300 L net, Fb 34 Hz, 18 mm birch, 408 L gross):** 640 × 656 × 1175 mm + 25 mm feet
    (1.2 m sub, leaves ~0.78 m for the top) or 705 × 717 × 975 mm (1.0 m sub). Slot 604 × 177 mm, centre-line length
@@ -168,7 +168,7 @@ reviewer's own driver code reproduced both the control and the corrected results
 | Worst-tenth deficit at 40 Hz | 9.5–13 → 3.3–5.3 dB | **11.3–12.5 → 6.1–7.5 dB** |
 | Worst-tenth deficit at 45 Hz | 11–15 → 5–10 dB | 12.6–13.7 → 8.8–9.6 dB |
 | Worst-tenth deficit at 50 Hz | (as above) | 11.7–11.8 → 11.4–11.7 dB (**no benefit**) |
-| 25–50 Hz decay | 0.46 → 0.20 s | 0.48 → 0.26 s |
+| 25–50 Hz decay (**retracted as a benefit, see Addendum 5**) | 0.46 → 0.20 s | 0.48 → 0.26 s |
 | Flat max, 4 boxes with canceller, Fb 34 | ≈125–126 dB | 124.7 dB (Fb 29: 125.8 dB) |
 | Flat max, 4 drivers in front corners, Fb 34 | ≈132 dB | 131.0 dB |
 | Opening leak index (openings vs positions) | +5.7…+7.1 dB | +2.0…+2.2 dB (solid rear wall) |
@@ -182,7 +182,7 @@ opening cuts leakage through openings by ~4 dB (~1.5 dB total if walls leak as m
 **New negative result (reviewer).** At full output the canceller does **not** raise the worst tenth of positions:
 118.1 / 114.6 / 110.7 dB at 40 / 45 / 50 Hz with the canceller vs 117.5 / 114.8 / 118.1 dB with all four drivers in the
 front corners. Neither layout brings the worst tenth to 119 dB at 45–50 Hz. The canceller's value is evenness and
-decay at normal operating level (28 Hz deficit 10 → 3 dB, 40 Hz ~12 → 6–7.5 dB, decay halved), bought with ~6.3 dB of
+decay at normal operating level (28 Hz deficit 10 → 3 dB, 40 Hz ~12 → 6–7.5 dB, decay halved — **retracted in Addendum 5**), bought with ~6.3 dB of
 average headroom. Worst-tenth figures move ±1.5 dB with the density of the position grid.
 
 **Tuning.** Fb 34 still wins clearly for corners-only (+3.6 dB flat, +4.5 dB at the worst 40 Hz positions). With the
@@ -309,3 +309,85 @@ Polars (does 70° cover −32° to +50°?); response at 0.3 / 0.9 / 1.6 m ears (
 fall near 173 Hz for standing listeners at 3.5 m); low-mid compression on kick material; DCX464 distortion at
 400–600 Hz; hiss at 1.5 m with the real chain; 100 Hz alignment with the subs; **HF loss at 4–5 m with a
 standing crowd** (not modelled anywhere — decides the rear tops).
+
+## Addendum 5 (2026-12-09) — horn aiming, grilles, amplifiers, all-front subs; decay claim of the Addendum retracted
+
+Prompted by the owner's questions on the report. Team: four Fable specialists, each followed by its own
+adversarial reviewer (orchestration `scripts/workflow-followup4.js`). Reports `reports/26`–`29` (studies) and
+`30`–`33` (reviews; **the reviews override the studies where they differ**). Scripts, raw outputs and chart data:
+`scripts/followup4/<aiming|grille|amps|frontsubs>/` (each with a `review/` folder). Nothing is measured.
+Authorship: Claude (Fable 5.2) agents, lead-edited; owner: shhhum.
+
+**RETRACTION (reports 29 → 33).** "The rear canceller pair halves the 25–50 Hz decay (0.48 → 0.26 s)" — stated
+in the Addendum, Addendum 2/3 and the HTML report — is **not a fair comparison and is withdrawn as a reason to
+choose the rear pair**. Mechanism: with left-right symmetric subs only the 29.5 Hz depth mode is excited in that
+band; the canceller's 17.5 ms delay is half a period there and acts as a ~12 dB cut on that mode, while the
+front-only figure carried no EQ. One fitted cut on the all-front layout (29.75 Hz, −6 dB, Q 5.6) gives the same
+0.26 s in the same model; the reviewer's independent model (uniform modal damping) gives 0.49 vs 0.48 s. The
+evenness advantage of the rear pair stands (reproduced by an independent modal sum).
+
+1. **Section-6 comparison clarified.** "Front corners only" = one box per front corner (2 boxes); "front corners +
+   rear pair" = 4 boxes. 2 vs 4 boxes in the front corners changes the worst-tenth deficit by ≤ 0.5 dB. Only the
+   "−6 dB headroom" figure is against 4 drivers at the front (idealised, one point); against two real boxes side
+   by side per corner it is 3–4 dB.
+2. **All-front layouts (nine four-box arrangements along the front wall).** All leave the worst tenth of
+   positions 10–13 dB below the position average at 28–50 Hz (a front-to-back stripe 2.5–4 m from the front wall
+   that moves with frequency), against 3 / 4–5 / 6–7 / 9–10 / 12 dB at 28/35/40/45/50 Hz with the rear pair.
+   All-front is equal at 50 Hz and ~4 dB better at 60 Hz, has ~+9.0 dB headroom vs +5.7 dB, and needs no delay
+   tuning. Best all-front arrangement: two boxes per front corner (corner box at 45° under the top, second box
+   beside it on the front wall; 1.71 m of wall per side, 2.82 m free in the middle, ~2.4 m² [E]).
+   **Negative results:** spreading along the wall, 2-high stacks, plinth of boxes on their sides, centre block,
+   front "cardioid" (one behind the other), symmetric and asymmetric per-box delay/gain/polarity — none recovers
+   the evenness (best DSP case 2–4 dB, at 2.5–14 dB headroom cost and louder doorways). Random-search "bound"
+   for front-only DSP is not a proven bound (local refinement reaches 4.5–7 dB).
+   **Sensitivity:** wall admittance ×2 → rear pair worth ~4 dB at 28–35 Hz, nil above; ×3 → nil. DJ position is
+   2–3 dB louder in the bass with all-front. Per-height (16×16 grid): rear pair helps lying/seated to ~40 Hz,
+   standing to ~45 Hz.
+   **Decision rule:** pre-wire the rear corners; measure one box. Un-equalised 30 Hz decay < ~0.3 s → stay
+   all-front. Otherwise compare layouts from single-box measurements at ≥ 25 fixed positions on the mean of
+   28/35/40 Hz: < 2 dB stay front, > 4 dB rear pair, between → footprint decides.
+   Unreviewed lead (report 29 §6): an asymmetric four-corner setting reaches 2–5 dB deficit to 50 Hz but makes the
+   doorways 5–11 dB louder; not a setting to use.
+3. **Horn aiming (reports 26, 30).** ME464 vertical data digitised from the datasheet map (±3°; B&C PDF says
+   70° × 55°, web page 80° × 60°). Control: reproduces `tops/coverage/model.py` to 0.0000 dB. Fixed tilt of
+   **about 10° down (8–13° equivalent within ~1 dB)**, built as a raked baffle inside a square box; a wedge puts
+   the stack at 2.09–2.12 m (over the 2.00 m limit). Tilt does not change evenness (sd 2.3–2.5 dB for 0–15°);
+   10° gives lying listeners +2.3 dB at 1.5 m / +1.5 dB zone mean and ~+2 dB treble close in; standing cost
+   0.1–0.3 dB; off-axis model uncertainty ~±2 dB. 20–25° ("at the floor") rejected. No vertical control below
+   ~900 Hz. Keep the horn box on top (swapped order equal in an empty room [S], expected worse behind a crowd
+   [E]). Soffit-bounce benefit 2–4.5 dB is indicative only (depends on mouth position under the soffit). Floor
+   comb for lying listeners is unchanged by tilt. This supersedes "aim at 0.9 m at the room centre" (13°) only
+   in wording.
+4. **Grilles / "waveguides" (reports 27, 31).** Flat hex grating ≥ ~55 % open over the sub cone and the 12" pair:
+   < 0.1 dB below 400 Hz, ≤ 0.2 dB change on the low-mid (thin sheet), < 1 dB (18 mm ply). **Nothing dense
+   across the sub port** (58 % grille: −1 to −2.5 dB at 28–34 Hz at full power, 23 m/s in the holes). Horn: fine
+   hex sheet (10–12 mm cells, ≥ 60 %) ≈ 0.1 dB at 4 kHz, 0.4 dB at 16 kHz, or open; 38 mm cells cost 1 dB at
+   8 kHz and 2.4–4.8 dB at 16 kHz. A 0.70 m mouth controls directivity only above ~400 Hz — no waveguide
+   benefit on the 12" pair or the sub; recess/flare > 100 mm adds a 200–250 Hz resonance. Rattle is the real
+   risk (thin steel on point fixings stays resonant at 50–130 Hz). Reviewer corrections recorded in report 31:
+   NNNN's coaxial top does have a fine hex sheet over its horn; the study's low-mid "bump" table used the wrong
+   reference; fixing-resonance figures assumed line supports.
+5. **Amplifiers (reports 28, 32).** Control: hiss 29.4 / 11.3 dB SPL reproduced. Recommended: Powersoft
+   Quattrocanali 8804 DSP+D (subs, +0.7 dB vs 90 V) + Powersoft Unica 8M 8K8 (two tops), 12 dB pad on each horn
+   section (part not yet chosen; resistor pad to start), series capacitor on HF, digital feed. Horn hiss 10.5 dB
+   SPL per channel, ~14 dB per stack at 1.5 m. 12" on the Unica: **no margin** (−1.0 to +0.4 dB vs the 153 V
+   club need; ~1 dB under the 2 kW spec). Web prices ~USD 14.4–16.3k. Horns on an 8804/T904-class channel:
+   20.4 dB SPL even with the pad (rejected). Quiet fallback: horns only on a small processor + Hypex NCx500
+   amps, ~9.6 dB per stack, needs a digital feed. Study's "package B" (second 8804 on the 12") is **not** quieter
+   per stack (12" channels on an 8804 hiss ~12 dB) — rejected. Low-cost set ~USD 6–7k, −2 dB kick headroom,
+   unpublished noise. Limiters: driver limits are not a loudness cap; sub long-term limiter ~49 Vrms keeps the
+   220 V / 20 A circuit within 16 A (4 × 63 Vrms could draw ~26 A). 16 Ω DCX464 hiss benefit unsupported.
+6. **Report clarifications** (HTML): contents bar; plain-language notes on average level / peaks / headroom, on
+   why the room makes up the sub-30 Hz loss of the 34 Hz tuning, and on the optional port plug (group delay
+   ~40 → ~20 ms at 30 Hz, 7–10 dB less output at 30–40 Hz; audibility marginal, optional experiment).
+7. **Fact-check of the HTML (2026-12-09, four independent checkers: subs/terms, aiming/grilles, amplifiers,
+   Chinese text; 55 issues, all applied).** Notable corrections to the lead's first draft: "the room makes up the
+   sub-30 Hz loss" holds for front-corner subs only (with the canceller the two tunings tie; only the 29.5 Hz depth
+   mode is driven by symmetric subs); all-front is 2–3 dB *worse* at 80 Hz (equal at 50, ~4 dB better at 60);
+   corner pairs are not the highest-headroom all-front layout (two-high stack +10.9 dB); the equalised 0.26 s decay
+   needs a cut fitted to within ~1 Hz (else ~0.4 s); 25° tilt posture gap at 1.5 m is 2.1 dB, not 2.4; recess
+   threshold is ~100 mm, not 60; FB464 saves one channel per top, not two; "bigger channel = more hiss" is false
+   (Mezzo 604 is noisier than the 8804); the NCx500 figure needs a digital feed (analog ≈ 26 dB SPL); the 100 W
+   resistor pad is safe only with the horn-mid limiter near 22 Vrms; "17 dB between both stacks" is geometrically
+   impossible and replaced by ~14 dB per stack; all-front does not save floor area (2.4 vs 2.0 m²) — it frees
+   the rear corners.

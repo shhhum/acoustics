@@ -1,0 +1,158 @@
+A. Own pixel read of the -12 dB edge (dark red -> orange) in the vertical map; specialist value in brackets
+      630 Hz: half-width  66.7 deg  [67.8]
+     1000 Hz: half-width  45.5 deg  [46.5]
+     2000 Hz: half-width  51.6 deg  [51.6]
+     4000 Hz: half-width  49.6 deg  [50.6]
+     8000 Hz: half-width  47.5 deg  [48.5]
+    12500 Hz: half-width  36.4 deg  [37.4]
+    16000 Hz: half-width  31.3 deg  [32.4]
+
+B. Geometry
+   lying    angle below horizontal at 1.5/3/6 m: [43.2, 25.2, 13.2]
+   seated   angle below horizontal at 1.5/3/6 m: [28.4, 15.1, 7.7]
+   standing angle below horizontal at 1.5/3/6 m: [4.2, 2.1, 1.1]
+   tilt  7.5: axis meets 0.9 m at 6.15 m, 0.3 m at 10.71 m, floor at 12.99 m
+   tilt 10.0: axis meets 0.9 m at 4.59 m, 0.3 m at 8.00 m, floor at 9.70 m
+   tilt 12.5: axis meets 0.9 m at 3.65 m, 0.3 m at 6.36 m, floor at 7.71 m
+   tilt 13.1: axis meets 0.9 m at 3.48 m, 0.3 m at 6.06 m, floor at 7.35 m
+   tilt 15.0: axis meets 0.9 m at 3.02 m, 0.3 m at 5.26 m, floor at 6.38 m
+   acoustic centre assumed by model (0.55 m from both walls): room centre 3.49 m, opposite rear stack 6.97 m, far corner 7.75 m, soffit lip 0.64 m ahead
+   mouth plane centre if a 0.705 x 0.72 m box is pushed into the corner at 45 deg: room centre 3.19 m, opposite rear stack 6.67 m, far corner 7.45 m, soffit lip 0.34 m ahead
+   box in corner at 45 deg: back face (0.705 wide) touches walls with its centre 0.35 m up the diagonal; front face 1.07 m up the diagonal = 0.76 m from each wall
+   aim "0.9 m at room centre" (README Addendum 4) from 1.71 m needs 13.1 deg down
+   true stack height 0.975 + 0.42 + 0.58 = 1.975 m (report uses 2.00)
+   wedge  5 deg under 0.58 x 0.72 box: top-rear edge rises   61 mm -> 2.061 m (from 2.00) / 2.036 m (from 1.975); soffit 2.13
+   wedge 10 deg under 0.58 x 0.72 box: top-rear edge rises  116 mm -> 2.116 m (from 2.00) / 2.091 m (from 1.975); soffit 2.13
+   wedge 15 deg under 0.58 x 0.72 box: top-rear edge rises  167 mm -> 2.167 m (from 2.00) / 2.142 m (from 1.975); soffit 2.13
+   raked-baffle fit with DATASHEET driver size (DCX464 152 dia x 78 deep), horn 460 deep, box inner half-height (580-36)/2 = 272 mm:
+      10 deg: driver top corner  168 mm above horn centre line (have 272); mouth top/bottom offset 88 mm; mouth vertical extent 497 mm
+      15 deg: driver top corner  213 mm above horn centre line (have 272); mouth top/bottom offset 131 mm; mouth vertical extent 488 mm
+      20 deg: driver top corner  255 mm above horn centre line (have 272); mouth top/bottom offset 173 mm; mouth vertical extent 475 mm
+
+C1. BASELINE as the specialist: gauss lobe inside the digitised -12 dB contour, source point 0.55 m from walls (soffit lip 0.64 m ahead)
+   tilt  std   gap@1.5 gap>3m | mean L/S/St            | L 1.5m L/S/St         | treble mean L/S/St (incl. air) | lying treble@1.5 | soffit re direct lying (reach m) | D/up lying,standing | floor re direct L/St
+    0.0  2.35    8.4    1.6  |  -12.0 /  -10.5 /   -8.9 |  -12.0 /   -7.6 /   -3.6 |  -2.9 /  -1.6 /  -0.7           |   -6.5           |   -5.8 (3.25)                 |   7.8  10.3       |  -2.9 -11.1
+    5.0  2.33    7.4    0.7  |  -11.3 /   -9.9 /   -8.9 |  -10.9 /   -6.7 /   -3.5 |  -2.2 /  -1.2 /  -0.8           |   -5.5           |   -8.2 (3.25)                 |  10.0  11.5       |  -2.7  -9.8
+    7.5  2.33    6.8    0.4  |  -10.9 /   -9.7 /   -9.0 |  -10.3 /   -6.3 /   -3.6 |  -1.9 /  -1.0 /  -0.8           |   -4.9           |   -9.3 (3.25)                 |  11.0  12.0       |  -2.5  -9.2
+   10.0  2.36    6.1    0.6  |  -10.5 /   -9.5 /   -9.1 |   -9.7 /   -5.9 /   -3.7 |  -1.7 /  -0.9 /  -1.0           |   -4.3           |  -10.3 (3.25)                 |  11.9  12.5       |  -2.4  -8.4
+   12.5  2.39    5.3    0.9  |  -10.2 /   -9.3 /   -9.2 |   -9.1 /   -5.5 /   -3.8 |  -1.5 /  -0.9 /  -1.1           |   -3.7           |  -11.3 (3.25)                 |  12.7  12.8       |  -2.2  -7.6
+   15.0  2.44    4.5    1.1  |   -9.9 /   -9.1 /   -9.4 |   -8.5 /   -5.2 /   -4.0 |  -1.3 /  -0.9 /  -1.3           |   -3.2           |  -12.1 (3.25)                 |  13.4  13.1       |  -2.1  -6.8
+   20.0  2.58    2.8    1.8  |   -9.4 /   -8.9 /   -9.8 |   -7.4 /   -4.6 /   -4.6 |  -1.1 /  -1.0 /  -1.9           |   -2.3           |  -13.5 (3.25)                 |  14.4  13.5       |  -1.8  -5.1
+
+   Headline deltas, 10 deg down minus 0 deg (my model):
+     lying   : zone-mean level +1.52 dB, level at 1.5 m +2.31 dB, level at 6 m +0.74 dB, treble zone-mean +1.26 dB, treble at 1.5 m +2.21 dB, D/up +4.04 dB
+     seated  : zone-mean level +1.06 dB, level at 1.5 m +1.72 dB, level at 6 m +0.45 dB, treble zone-mean +0.65 dB, treble at 1.5 m +1.65 dB, D/up +3.37 dB
+     standing: zone-mean level -0.13 dB, level at 1.5 m -0.07 dB, level at 6 m -0.03 dB, treble zone-mean -0.22 dB, treble at 1.5 m -0.06 dB, D/up +2.12 dB
+   "Front-to-back": level(1.5 m) - level(6.0 m) versus max-min inside the zone:
+     tilt  0: lying 1.5->6.0 = 2.0, max-min = 3.3; seated 1.5->6.0 = 6.4, max-min = 6.4; standing 1.5->6.0 = 10.3, max-min = 10.3
+     tilt 10: lying 1.5->6.0 = 3.6, max-min = 4.3; seated 1.5->6.0 = 7.6, max-min = 7.6; standing 1.5->6.0 = 10.2, max-min = 10.2
+     tilt 15: lying 1.5->6.0 = 4.7, max-min = 5.1; seated 1.5->6.0 = 8.3, max-min = 8.3; standing 1.5->6.0 = 10.0, max-min = 10.0
+     tilt 20: lying 1.5->6.0 = 6.0, max-min = 6.2; seated 1.5->6.0 = 9.0, max-min = 9.0; standing 1.5->6.0 = 9.7, max-min = 9.7
+   Treble balance with the air-absorption part removed (directivity only), zone mean, lying/seated/standing:
+     tilt  0: -2.15 / -0.83 / -0.02   (air alone gives -0.72 dB standing)
+     tilt 10: -0.89 / -0.18 / -0.23   (air alone gives -0.72 dB standing)
+     tilt 15: -0.51 / -0.13 / -0.61   (air alone gives -0.72 dB standing)
+     tilt 20: -0.31 / -0.25 / -1.16   (air alone gives -0.72 dB standing)
+   +/-2.5 deg around 10: max change of any headline number:
+     tilt 7.5: max |delta| = 1.02 dB (posture gap +0.72, lying soffit +1.02, lying 1.5 m level -0.62)
+     tilt 12.5: max |delta| = 0.93 dB (posture gap -0.77, lying soffit -0.93, lying 1.5 m level +0.61)
+
+   Share of power above horizontal (axisymmetric lobe from the vertical cut only - cruder than the specialist; check of order of magnitude):
+     500 Hz band: 0 deg: 50 %, 10 deg: 48 %, 15 deg: 46 %, 20 deg: 45 %
+     2000 Hz band: 0 deg: 50 %, 10 deg: 33 %, 15 deg: 26 %, 20 deg: 20 %
+
+C2. Lobe per PUBLISHED nominal vertical 55 deg (-6 dB at +/-27.5), digitised contours outside
+   tilt  std   gap@1.5 gap>3m | mean L/S/St            | L 1.5m L/S/St         | treble mean L/S/St (incl. air) | lying treble@1.5 | soffit re direct lying (reach m) | D/up lying,standing | floor re direct L/St
+    0.0  2.52    9.5    3.0  |  -13.5 /  -11.6 /   -9.1 |  -13.1 /   -9.6 /   -3.7 |  -1.8 /  -1.0 /  -0.7           |   -5.1           |   -5.2 (3.25)                 |   8.0  12.0       |  -3.1 -12.5
+    5.0  2.40    8.9    1.6  |  -12.5 /  -10.7 /   -9.1 |  -12.4 /   -8.2 /   -3.5 |  -1.4 /  -0.9 /  -0.7           |   -3.9           |   -7.5 (3.25)                 |  10.2  13.1       |  -3.0 -11.4
+    7.5  2.37    8.4    0.9  |  -12.0 /  -10.3 /   -9.2 |  -12.0 /   -7.5 /   -3.6 |  -1.3 /  -0.8 /  -0.8           |   -3.2           |   -8.6 (3.25)                 |  11.2  13.4       |  -3.0 -10.7
+   10.0  2.35    7.8    1.1  |  -11.5 /  -10.0 /   -9.4 |  -11.6 /   -6.8 /   -3.8 |  -1.1 /  -0.8 /  -0.8           |   -2.6           |   -9.7 (3.25)                 |  12.0  13.6       |  -2.8  -9.8
+   12.5  2.37    7.0    1.4  |  -11.0 /   -9.7 /   -9.6 |  -11.1 /   -6.2 /   -4.0 |  -1.0 /  -0.8 /  -0.9           |   -2.0           |  -10.7 (3.25)                 |  12.8  13.7       |  -2.7  -8.8
+   15.0  2.41    6.2    1.8  |  -10.6 /   -9.5 /   -9.9 |  -10.6 /   -5.7 /   -4.4 |  -0.9 /  -0.8 /  -0.9           |   -1.5           |  -11.6 (3.25)                 |  13.5  13.7       |  -2.5  -7.7
+   20.0  2.56    4.2    2.8  |   -9.9 /   -9.2 /  -10.7 |   -9.1 /   -4.9 /   -5.4 |  -0.9 /  -0.8 /  -1.1           |   -1.0           |  -13.3 (3.25)                 |  14.6  13.3       |  -2.1  -5.3
+
+C3. Lobe per web-page nominal vertical 60 deg (-6 dB at +/-30)
+   tilt  std   gap@1.5 gap>3m | mean L/S/St            | L 1.5m L/S/St         | treble mean L/S/St (incl. air) | lying treble@1.5 | soffit re direct lying (reach m) | D/up lying,standing | floor re direct L/St
+    0.0  2.46    9.4    2.5  |  -13.1 /  -11.3 /   -9.1 |  -13.0 /   -9.0 /   -3.6 |  -2.1 /  -1.2 /  -0.7           |   -5.3           |   -5.5 (3.25)                 |   8.2  11.6       |  -3.1 -12.2
+    5.0  2.37    8.7    1.2  |  -12.1 /  -10.5 /   -9.0 |  -12.2 /   -7.7 /   -3.5 |  -1.6 /  -1.0 /  -0.7           |   -4.1           |   -7.9 (3.25)                 |  10.4  12.8       |  -3.0 -11.1
+    7.5  2.35    8.2    0.6  |  -11.6 /  -10.1 /   -9.1 |  -11.8 /   -7.0 /   -3.6 |  -1.4 /  -0.9 /  -0.8           |   -3.4           |   -9.0 (3.25)                 |  11.3  13.2       |  -2.9 -10.3
+   10.0  2.35    7.5    0.9  |  -11.2 /   -9.8 /   -9.3 |  -11.2 /   -6.5 /   -3.7 |  -1.3 /  -0.8 /  -0.8           |   -2.8           |  -10.1 (3.25)                 |  12.2  13.5       |  -2.7  -9.5
+   12.5  2.37    6.7    1.2  |  -10.8 /   -9.6 /   -9.5 |  -10.7 /   -6.0 /   -4.0 |  -1.1 /  -0.8 /  -0.9           |   -2.3           |  -11.1 (3.25)                 |  13.0  13.7       |  -2.6  -8.5
+   15.0  2.41    5.7    1.6  |  -10.4 /   -9.4 /   -9.8 |  -10.0 /   -5.5 /   -4.3 |  -1.0 /  -0.8 /  -1.0           |   -1.9           |  -12.0 (3.25)                 |  13.7  13.8       |  -2.4  -7.5
+   20.0  2.56    3.7    2.4  |   -9.7 /   -9.1 /  -10.4 |   -8.5 /   -4.8 /   -5.1 |  -0.9 /  -0.9 /  -1.3           |   -1.4           |  -13.5 (3.25)                 |  14.7  13.6       |  -2.0  -5.4
+
+C4. Digitised contours 3 deg narrower (x0.94)
+   tilt  std   gap@1.5 gap>3m | mean L/S/St            | L 1.5m L/S/St         | treble mean L/S/St (incl. air) | lying treble@1.5 | soffit re direct lying (reach m) | D/up lying,standing | floor re direct L/St
+    0.0  2.37    9.1    1.8  |  -12.5 /  -10.8 /   -9.0 |  -12.8 /   -8.1 /   -3.6 |  -3.2 /  -1.7 /  -0.7           |   -6.9           |   -6.0 (3.25)                 |   8.2  10.9       |  -3.0 -11.7
+    5.0  2.33    8.1    0.8  |  -11.6 /  -10.2 /   -9.0 |  -11.6 /   -7.0 /   -3.5 |  -2.4 /  -1.2 /  -0.8           |   -6.1           |   -8.5 (3.25)                 |  10.5  12.1       |  -2.8 -10.4
+    7.5  2.33    7.4    0.5  |  -11.2 /   -9.9 /   -9.0 |  -11.0 /   -6.5 /   -3.6 |  -2.1 /  -1.1 /  -0.8           |   -5.5           |   -9.6 (3.25)                 |  11.5  12.6       |  -2.7  -9.7
+   10.0  2.34    6.6    0.7  |  -10.8 /   -9.6 /   -9.1 |  -10.3 /   -6.1 /   -3.7 |  -1.8 /  -0.9 /  -1.0           |   -4.8           |  -10.7 (3.25)                 |  12.4  13.1       |  -2.5  -8.9
+   12.5  2.37    5.8    1.0  |  -10.4 /   -9.4 /   -9.3 |   -9.7 /   -5.7 /   -3.9 |  -1.5 /  -0.9 /  -1.2           |   -4.2           |  -11.6 (3.25)                 |  13.2  13.4       |  -2.4  -8.0
+   15.0  2.43    4.9    1.3  |  -10.1 /   -9.2 /   -9.5 |   -9.0 /   -5.3 /   -4.1 |  -1.4 /  -0.9 /  -1.4           |   -3.6           |  -12.5 (3.25)                 |  13.9  13.7       |  -2.2  -7.1
+   20.0  2.57    3.0    2.0  |   -9.5 /   -9.0 /  -10.0 |   -7.8 /   -4.7 /   -4.8 |  -1.1 /  -1.0 /  -2.0           |   -2.6           |  -13.9 (3.25)                 |  14.9  13.9       |  -1.8  -5.2
+
+C5. Digitised contours 3 deg wider (x1.06)
+   tilt  std   gap@1.5 gap>3m | mean L/S/St            | L 1.5m L/S/St         | treble mean L/S/St (incl. air) | lying treble@1.5 | soffit re direct lying (reach m) | D/up lying,standing | floor re direct L/St
+    0.0  2.34    7.8    1.4  |  -11.7 /  -10.3 /   -8.9 |  -11.4 /   -7.1 /   -3.6 |  -2.7 /  -1.5 /  -0.7           |   -6.1           |   -5.6 (3.25)                 |   7.5   9.9       |  -2.7 -10.5
+    5.0  2.34    6.8    0.6  |  -11.0 /   -9.8 /   -8.8 |  -10.3 /   -6.4 /   -3.5 |  -2.1 /  -1.1 /  -0.8           |   -5.0           |   -7.9 (3.25)                 |   9.5  11.0       |  -2.5  -9.3
+    7.5  2.35    6.2    0.3  |  -10.6 /   -9.5 /   -8.9 |   -9.8 /   -6.0 /   -3.5 |  -1.8 /  -1.0 /  -0.8           |   -4.4           |   -9.0 (3.25)                 |  10.5  11.5       |  -2.4  -8.7
+   10.0  2.38    5.6    0.5  |  -10.3 /   -9.3 /   -9.0 |   -9.2 /   -5.6 /   -3.6 |  -1.6 /  -0.9 /  -0.9           |   -3.9           |   -9.9 (3.25)                 |  11.3  11.9       |  -2.3  -8.0
+   12.5  2.41    4.9    0.8  |  -10.0 /   -9.2 /   -9.1 |   -8.6 /   -5.3 /   -3.8 |  -1.4 /  -0.9 /  -1.1           |   -3.4           |  -10.9 (3.25)                 |  12.1  12.3       |  -2.1  -7.3
+   15.0  2.46    4.1    1.0  |   -9.7 /   -9.0 /   -9.2 |   -8.1 /   -5.0 /   -4.0 |  -1.2 /  -0.9 /  -1.3           |   -2.9           |  -11.7 (3.25)                 |  12.8  12.6       |  -2.0  -6.5
+   20.0  2.59    2.6    1.7  |   -9.3 /   -8.8 /   -9.6 |   -7.1 /   -4.6 /   -4.5 |  -1.1 /  -1.0 /  -1.8           |   -2.1           |  -13.1 (3.25)                 |  13.9  13.1       |  -1.7  -4.9
+
+C6. Geometry: mouth plane as the origin -> soffit lip only 0.34 m ahead
+   tilt  std   gap@1.5 gap>3m | mean L/S/St            | L 1.5m L/S/St         | treble mean L/S/St (incl. air) | lying treble@1.5 | soffit re direct lying (reach m) | D/up lying,standing | floor re direct L/St
+    0.0  2.29    8.3    2.0  |  -12.3 /  -10.8 /   -8.9 |  -11.9 /   -8.0 /   -3.6 |  -2.9 /  -1.6 /  -0.7           |   -6.5           |   -6.5 (1.75)                 |  10.3  10.3       |  -2.9 -11.1
+    5.0  2.28    7.3    1.0  |  -11.4 /  -10.1 /   -8.9 |  -10.9 /   -7.0 /   -3.5 |  -2.2 /  -1.2 /  -0.8           |   -5.5           |   -8.8 (1.75)                 |  12.4  11.5       |  -2.7  -9.8
+    7.5  2.29    6.7    0.5  |  -11.0 /   -9.8 /   -9.0 |  -10.3 /   -6.5 /   -3.6 |  -1.9 /  -1.0 /  -0.8           |   -4.9           |   -9.9 (1.75)                 |  13.3  12.0       |  -2.5  -9.2
+   10.0  2.32    6.0    0.6  |  -10.6 /   -9.6 /   -9.1 |   -9.7 /   -6.0 /   -3.7 |  -1.7 /  -0.9 /  -1.0           |   -4.3           |  -10.9 (1.75)                 |  14.1  12.5       |  -2.4  -8.4
+   12.5  2.36    5.2    0.9  |  -10.3 /   -9.4 /   -9.2 |   -9.1 /   -5.6 /   -3.8 |  -1.5 /  -0.9 /  -1.1           |   -3.7           |  -11.8 (1.75)                 |  14.9  12.8       |  -2.2  -7.6
+   15.0  2.41    4.4    1.1  |  -10.0 /   -9.2 /   -9.4 |   -8.5 /   -5.3 /   -4.0 |  -1.3 /  -0.9 /  -1.3           |   -3.2           |  -12.6 (1.75)                 |  15.5  13.1       |  -2.1  -6.8
+   20.0  2.55    2.8    1.7  |   -9.4 /   -9.0 /   -9.8 |   -7.4 /   -4.7 /   -4.6 |  -1.1 /  -1.0 /  -1.9           |   -2.3           |  -14.1 (1.75)                 |  16.5  13.5       |  -1.8  -5.1
+
+C7. Lying ear 0.12 m (head on a thin mat) instead of 0.3 m
+   tilt  std   gap@1.5 gap>3m | mean L/S/St            | L 1.5m L/S/St         | treble mean L/S/St (incl. air) | lying treble@1.5 | soffit re direct lying (reach m) | D/up lying,standing | floor re direct L/St
+    0.0  2.37    9.2    1.4  |  -12.3 /  -10.5 /   -8.9 |  -12.7 /   -7.6 /   -3.6 |  -3.4 /  -1.6 /  -0.7           |   -7.0           |   -5.4 (3.50)                 |   7.3  10.3       |  -1.4 -11.1
+    5.0  2.33    8.1    0.7  |  -11.5 /   -9.9 /   -8.9 |  -11.6 /   -6.7 /   -3.5 |  -2.6 /  -1.2 /  -0.8           |   -6.3           |   -7.9 (3.50)                 |   9.6  11.5       |  -1.3  -9.8
+    7.5  2.33    7.4    0.4  |  -11.1 /   -9.7 /   -9.0 |  -11.0 /   -6.3 /   -3.6 |  -2.3 /  -1.0 /  -0.8           |   -5.8           |   -9.0 (3.50)                 |  10.6  12.0       |  -1.3  -9.2
+   10.0  2.34    6.7    0.6  |  -10.7 /   -9.5 /   -9.1 |  -10.4 /   -5.9 /   -3.7 |  -2.0 /  -0.9 /  -1.0           |   -5.2           |  -10.0 (3.50)                 |  11.5  12.5       |  -1.2  -8.4
+   12.5  2.37    5.9    0.9  |  -10.3 /   -9.3 /   -9.2 |   -9.7 /   -5.5 /   -3.8 |  -1.7 /  -0.9 /  -1.1           |   -4.6           |  -11.0 (3.50)                 |  12.3  12.8       |  -1.2  -7.6
+   15.0  2.42    5.1    1.2  |  -10.0 /   -9.1 /   -9.4 |   -9.1 /   -5.2 /   -4.0 |  -1.5 /  -0.9 /  -1.3           |   -4.0           |  -11.8 (3.50)                 |  13.1  13.1       |  -1.1  -6.8
+   20.0  2.55    3.3    1.9  |   -9.5 /   -8.9 /   -9.8 |   -7.9 /   -4.6 /   -4.6 |  -1.2 /  -1.0 /  -1.9           |   -2.9           |  -13.3 (3.50)                 |  14.2  13.5       |  -1.0  -5.1
+
+C8. Soffit underside absorbent (R = 0.2)
+   tilt  std   gap@1.5 gap>3m | mean L/S/St            | L 1.5m L/S/St         | treble mean L/S/St (incl. air) | lying treble@1.5 | soffit re direct lying (reach m) | D/up lying,standing | floor re direct L/St
+    0.0  2.31    8.9    1.7  |  -12.3 /  -10.7 /   -8.9 |  -12.5 /   -8.0 /   -3.6 |  -2.9 /  -1.6 /  -0.7           |   -6.5           |  -11.8 (3.25)                 |   9.9  10.3       |  -2.9 -11.1
+    5.0  2.29    7.7    0.8  |  -11.4 /  -10.1 /   -8.9 |  -11.3 /   -6.9 /   -3.5 |  -2.2 /  -1.2 /  -0.8           |   -5.5           |  -14.2 (3.25)                 |  12.1  11.5       |  -2.7  -9.8
+    7.5  2.30    7.0    0.4  |  -11.0 /   -9.8 /   -9.0 |  -10.6 /   -6.5 /   -3.6 |  -1.9 /  -1.0 /  -0.8           |   -4.9           |  -15.3 (3.25)                 |  13.0  12.0       |  -2.5  -9.2
+   10.0  2.32    6.3    0.6  |  -10.6 /   -9.5 /   -9.1 |   -9.9 /   -6.0 /   -3.7 |  -1.7 /  -0.9 /  -1.0           |   -4.3           |  -16.4 (3.25)                 |  13.9  12.5       |  -2.4  -8.4
+   12.5  2.36    5.5    0.9  |  -10.3 /   -9.3 /   -9.2 |   -9.3 /   -5.6 /   -3.8 |  -1.5 /  -0.9 /  -1.1           |   -3.7           |  -17.3 (3.25)                 |  14.7  12.8       |  -2.2  -7.6
+   15.0  2.41    4.6    1.1  |  -10.0 /   -9.2 /   -9.4 |   -8.7 /   -5.3 /   -4.0 |  -1.3 /  -0.9 /  -1.3           |   -3.2           |  -18.1 (3.25)                 |  15.4  13.1       |  -2.1  -6.8
+   20.0  2.55    2.9    1.7  |   -9.5 /   -9.0 /   -9.8 |   -7.5 /   -4.7 /   -4.6 |  -1.1 /  -1.0 /  -1.9           |   -2.3           |  -19.5 (3.25)                 |  16.4  13.5       |  -1.8  -5.1
+
+D. Floor comb at 3 m (first null = c / (2 * path difference)); reflection point distance in front of the ear
+   ear 0.1 m: path difference   9.9 cm (0.29 ms), first null  1732 Hz, repeats  3464 Hz; floor is hit 0.17 m in front of the ear
+   ear 0.2 m: path difference  19.8 cm (0.58 ms), first null   867 Hz, repeats  1734 Hz; floor is hit 0.31 m in front of the ear
+   ear 0.3 m: path difference  29.6 cm (0.86 ms), first null   579 Hz, repeats  1158 Hz; floor is hit 0.45 m in front of the ear
+   ear 0.9 m: path difference  86.9 cm (2.53 ms), first null   197 Hz, repeats   395 Hz; floor is hit 1.03 m in front of the ear
+   ear 1.6 m: path difference 146.5 cm (4.27 ms), first null   117 Hz, repeats   234 Hz; floor is hit 1.45 m in front of the ear
+   Maekawa 10log10(3+20N), N = 2*detour/wavelength, one head 0.6 m ahead (1.75 m top) of a 1.6 m ear at 4 m:
+     horn at 1.71: sight line passes 13 cm below the head top; detour 17.2 mm; 2000 Hz 8.5 dB, 8000 Hz 12.8 dB
+     horn at 1.29: sight line passes 20 cm below the head top; detour 37.4 mm; 2000 Hz 10.7 dB, 8000 Hz 15.8 dB
+   Exposure near the stack, standing ear, 10 deg down, dB re 1 m on axis at 0.75/1.0/1.5/2.0 m: [ 2.5  0.  -3.7 -6.1] ; zone mean standing -9.1
+   -> relative to the standing zone mean, a person at 1.0 m gets +9.1 dB, at 1.5 m +5.4 dB (horn band only, model)
+   same at 0 deg tilt: [ 0.  -3.6] (tilt does not change near-field exposure)
+
+E. chart_data.json consistency
+   bytes 61351 | NaN/Infinity tokens: 0 0
+   tilts [0, -5, -10, -15, -20, -25] | grid shape 2k: (29, 25) = heights x distances (29, 25)
+   section-3 table rows that differ between report text and chart JSON: 0
+   level-vs-distance lying    report [-11.3, -9.7, -9.1, -9.4, -10.8, -12.1, -13.3] chart [-11.3, -9.7, -9.1, -9.4, -10.8, -12.1, -13.3] -> OK
+   level-vs-distance seated   report [-5.7, -5.9, -6.8, -9.2, -10.9, -12.3, -13.5] chart [-5.7, -5.9, -6.8, -9.2, -10.9, -12.3, -13.5] -> OK
+   level-vs-distance standing report [0.0, -3.7, -6.1, -9.4, -11.3, -12.7, -13.9] chart [0.0, -3.7, -6.1, -9.4, -11.3, -12.7, -13.9] -> OK
+   my model     lying    [-11.3  -9.7  -9.1  -9.4 -10.8 -12.1 -13.3]
+   my model     seated   [ -5.7  -5.9  -6.8  -9.2 -10.9 -12.3 -13.5]
+   my model     standing [  0.   -3.7  -6.1  -9.4 -11.3 -12.7 -13.9]
+   chart geometry: far stack at 6.7 m (I get 6.97 m); cross beam 3.99 - 4.38 m (along the true aim line, az 42.5 deg: 4.17 - 4.59 m)
+   chart front_to_back_dB lying at 0/-10: 3.3 4.3 (this is max-min in the zone, see C1)

@@ -1,0 +1,145 @@
+CONTROL {'chain_out_dBu': -57.9, 'DCX_MF_pad9': 29.4, 'DCX_MF_chain76_pad9': 11.3, 'recorded': '29.4 and 11.3 dB SPL (reports 24/25, README Addendum 4)', 'ok': True}
+
+DRIVERS
+  DCX464-8 MF {'sens_1W': 111.1, 'sens_2V83': 111.1, 'need_Vpk_club': 22.0, 'nominal_Vrms': 29.7}
+  DCX464-8 HF {'sens_1W': 111.4, 'sens_2V83': 111.4, 'need_Vpk_club': 10.0, 'nominal_Vrms': 25.3}
+  DCX464-16 MF {'sens_1W': 112.7, 'sens_2V83': 109.7, 'need_Vpk_club': 25.9, 'nominal_Vrms': 42.0}
+  DCX464-16 HF {'sens_1W': 113.3, 'sens_2V83': 110.3, 'need_Vpk_club': 11.4, 'nominal_Vrms': 35.8}
+
+AMP NOISE / VPK
+  Powersoft Quattrocanali 8804 DSP+D                         noise -63.9 dBu  Vpk 175
+  Powersoft T904                                             noise -63.9 dBu  Vpk 175
+  Powersoft Unica 8K8                                        noise -73.8 dBu  Vpk 160
+  Powersoft Unica 4K8                                        noise -73.8 dBu  Vpk 160
+  Powersoft Mezzo 604 AD                                     noise -61.8 dBu  Vpk 142
+  Linea Research 44M10 (Dante)                               noise -71.0 dBu  Vpk 154.9
+  Linea Research 48M10 (Dante)                               noise -71.8 dBu  Vpk 141.4
+  Dynacord L3600FD                                           noise None dBu  Vpk 120.0
+  Crown XTi 6002                                             noise -61.0 dBu  Vpk 138.6
+  Hypex NCx500 stereo (Buckeye build, medium gain 19.2 dB)   noise -91.8 dBu  Vpk 25.8
+  Hypex FusionAmp FA252 (plate amp, per top)                 noise None dBu  Vpk 49.0
+
+HORN HISS (dB SPL @1.5 m), level margin (dB) at club need
+  Powersoft Unica 8K8
+    z 8 pad 0  MF  22.5 HF  22.8 stack  25.7 | margin MF  17.2 HF  24.1 | hiss<=11:False level:True
+    z 8 pad 6  MF  16.5 HF  16.8 stack  19.7 | margin MF  11.2 HF  18.1 | hiss<=11:False level:True
+    z 8 pad 9  MF  13.5 HF  13.8 stack  16.7 | margin MF   8.2 HF  15.1 | hiss<=11:False level:True
+    z 8 pad12  MF  10.5 HF  10.8 stack  13.7 | margin MF   5.2 HF  12.1 | hiss<=11:True level:True
+    z 8 pad15  MF   7.5 HF   7.8 stack  10.7 | margin MF   2.2 HF   9.1 | hiss<=11:True level:True
+    z 8 pad18  MF   4.5 HF   4.8 stack   7.7 | margin MF  -0.8 HF   6.1 | hiss<=11:True level:False
+    z16 pad 0  MF  21.1 HF  21.7 stack  24.4 | margin MF  15.8 HF  23.0 | hiss<=11:False level:True
+    z16 pad 6  MF  15.1 HF  15.7 stack  18.4 | margin MF   9.8 HF  17.0 | hiss<=11:False level:True
+    z16 pad 9  MF  12.1 HF  12.7 stack  15.4 | margin MF   6.8 HF  14.0 | hiss<=11:False level:True
+    z16 pad12  MF   9.1 HF   9.7 stack  12.4 | margin MF   3.8 HF  11.0 | hiss<=11:True level:True
+    z16 pad15  MF   6.1 HF   6.7 stack   9.4 | margin MF   0.8 HF   8.0 | hiss<=11:True level:True
+    z16 pad18  MF   3.1 HF   3.7 stack   6.4 | margin MF  -2.2 HF   5.0 | hiss<=11:True level:False
+  Powersoft T904
+    z 8 pad 0  MF  32.4 HF  32.7 stack  35.6 | margin MF  18.0 HF  24.9 | hiss<=11:False level:True
+    z 8 pad 6  MF  26.4 HF  26.7 stack  29.6 | margin MF  12.0 HF  18.9 | hiss<=11:False level:True
+    z 8 pad 9  MF  23.4 HF  23.7 stack  26.6 | margin MF   9.0 HF  15.9 | hiss<=11:False level:True
+    z 8 pad12  MF  20.4 HF  20.7 stack  23.6 | margin MF   6.0 HF  12.9 | hiss<=11:False level:True
+    z 8 pad15  MF  17.4 HF  17.7 stack  20.6 | margin MF   3.0 HF   9.9 | hiss<=11:False level:True
+    z 8 pad18  MF  14.4 HF  14.7 stack  17.6 | margin MF   0.0 HF   6.9 | hiss<=11:False level:True
+    z16 pad 0  MF  31.0 HF  31.6 stack  34.3 | margin MF  16.6 HF  23.8 | hiss<=11:False level:True
+    z16 pad 6  MF  25.0 HF  25.6 stack  28.3 | margin MF  10.6 HF  17.8 | hiss<=11:False level:True
+    z16 pad 9  MF  22.0 HF  22.6 stack  25.3 | margin MF   7.6 HF  14.8 | hiss<=11:False level:True
+    z16 pad12  MF  19.0 HF  19.6 stack  22.3 | margin MF   4.6 HF  11.8 | hiss<=11:False level:True
+    z16 pad15  MF  16.0 HF  16.6 stack  19.3 | margin MF   1.6 HF   8.8 | hiss<=11:False level:True
+    z16 pad18  MF  13.0 HF  13.6 stack  16.3 | margin MF  -1.4 HF   5.8 | hiss<=11:False level:False
+  Powersoft Mezzo 604 AD
+    z 8 pad 0  MF  34.5 HF  34.8 stack  37.7 | margin MF  16.2 HF  23.0 | hiss<=11:False level:True
+    z 8 pad 6  MF  28.5 HF  28.8 stack  31.7 | margin MF  10.2 HF  17.0 | hiss<=11:False level:True
+    z 8 pad 9  MF  25.5 HF  25.8 stack  28.7 | margin MF   7.2 HF  14.0 | hiss<=11:False level:True
+    z 8 pad12  MF  22.5 HF  22.8 stack  25.7 | margin MF   4.2 HF  11.0 | hiss<=11:False level:True
+    z 8 pad15  MF  19.5 HF  19.8 stack  22.7 | margin MF   1.2 HF   8.0 | hiss<=11:False level:True
+    z 8 pad18  MF  16.5 HF  16.8 stack  19.7 | margin MF  -1.8 HF   5.0 | hiss<=11:False level:False
+    z16 pad 0  MF  33.1 HF  33.7 stack  36.4 | margin MF  14.8 HF  21.9 | hiss<=11:False level:True
+    z16 pad 6  MF  27.1 HF  27.7 stack  30.4 | margin MF   8.8 HF  15.9 | hiss<=11:False level:True
+    z16 pad 9  MF  24.1 HF  24.7 stack  27.4 | margin MF   5.8 HF  12.9 | hiss<=11:False level:True
+    z16 pad12  MF  21.1 HF  21.7 stack  24.4 | margin MF   2.8 HF   9.9 | hiss<=11:False level:True
+    z16 pad15  MF  18.1 HF  18.7 stack  21.4 | margin MF  -0.2 HF   6.9 | hiss<=11:False level:False
+    z16 pad18  MF  15.1 HF  15.7 stack  18.4 | margin MF  -3.2 HF   3.9 | hiss<=11:False level:False
+  Linea Research 48M10 (Dante)
+    z 8 pad 0  MF  24.5 HF  24.8 stack  27.7 | margin MF  16.2 HF  23.0 | hiss<=11:False level:True
+    z 8 pad 6  MF  18.5 HF  18.8 stack  21.7 | margin MF  10.2 HF  17.0 | hiss<=11:False level:True
+    z 8 pad 9  MF  15.5 HF  15.8 stack  18.7 | margin MF   7.2 HF  14.0 | hiss<=11:False level:True
+    z 8 pad12  MF  12.5 HF  12.8 stack  15.7 | margin MF   4.2 HF  11.0 | hiss<=11:False level:True
+    z 8 pad15  MF   9.5 HF   9.8 stack  12.7 | margin MF   1.2 HF   8.0 | hiss<=11:True level:True
+    z 8 pad18  MF   6.5 HF   6.8 stack   9.7 | margin MF  -1.8 HF   5.0 | hiss<=11:True level:False
+    z16 pad 0  MF  23.1 HF  23.7 stack  26.4 | margin MF  14.8 HF  21.9 | hiss<=11:False level:True
+    z16 pad 6  MF  17.1 HF  17.7 stack  20.4 | margin MF   8.8 HF  15.9 | hiss<=11:False level:True
+    z16 pad 9  MF  14.1 HF  14.7 stack  17.4 | margin MF   5.8 HF  12.9 | hiss<=11:False level:True
+    z16 pad12  MF  11.1 HF  11.7 stack  14.4 | margin MF   2.8 HF   9.9 | hiss<=11:False level:True
+    z16 pad15  MF   8.1 HF   8.7 stack  11.4 | margin MF  -0.2 HF   6.9 | hiss<=11:True level:False
+    z16 pad18  MF   5.1 HF   5.7 stack   8.4 | margin MF  -3.2 HF   3.9 | hiss<=11:True level:False
+  Crown XTi 6002
+    z 8 pad 0  MF  35.3 HF  35.6 stack  38.5 | margin MF  16.0 HF  22.8 | hiss<=11:False level:True
+    z 8 pad 6  MF  29.3 HF  29.6 stack  32.5 | margin MF  10.0 HF  16.8 | hiss<=11:False level:True
+    z 8 pad 9  MF  26.3 HF  26.6 stack  29.5 | margin MF   7.0 HF  13.8 | hiss<=11:False level:True
+    z 8 pad12  MF  23.3 HF  23.6 stack  26.5 | margin MF   4.0 HF  10.8 | hiss<=11:False level:True
+    z 8 pad15  MF  20.3 HF  20.6 stack  23.5 | margin MF   1.0 HF   7.8 | hiss<=11:False level:True
+    z 8 pad18  MF  17.3 HF  17.6 stack  20.5 | margin MF  -2.0 HF   4.8 | hiss<=11:False level:False
+    z16 pad 0  MF  33.9 HF  34.5 stack  37.2 | margin MF  14.6 HF  21.7 | hiss<=11:False level:True
+    z16 pad 6  MF  27.9 HF  28.5 stack  31.2 | margin MF   8.6 HF  15.7 | hiss<=11:False level:True
+    z16 pad 9  MF  24.9 HF  25.5 stack  28.2 | margin MF   5.6 HF  12.7 | hiss<=11:False level:True
+    z16 pad12  MF  21.9 HF  22.5 stack  25.2 | margin MF   2.6 HF   9.7 | hiss<=11:False level:True
+    z16 pad15  MF  18.9 HF  19.5 stack  22.2 | margin MF  -0.4 HF   6.7 | hiss<=11:False level:False
+    z16 pad18  MF  15.9 HF  16.5 stack  19.2 | margin MF  -3.4 HF   3.7 | hiss<=11:False level:False
+  Flex Eight + NCx500 @ 14.2 dB
+    z 8 pad 0  MF   4.9 HF   5.2 stack   8.1 | margin MF  -3.6 HF   3.2 | hiss<=11:True level:False | chain -91.4 dBu, max 14.5 Vpk
+    z 8 pad 6  MF  -1.1 HF  -0.8 stack   2.1 | margin MF  -9.6 HF  -2.8 | hiss<=11:True level:False | chain -91.4 dBu, max 14.5 Vpk
+    z16 pad 0  MF   3.5 HF   4.1 stack   6.8 | margin MF  -5.0 HF   2.1 | hiss<=11:True level:False | chain -91.4 dBu, max 14.5 Vpk
+    z16 pad 6  MF  -2.5 HF  -1.9 stack   0.8 | margin MF -11.0 HF  -3.9 | hiss<=11:True level:False | chain -91.4 dBu, max 14.5 Vpk
+  Flex Eight + NCx500 @ 19.2 dB
+    z 8 pad 0  MF   5.6 HF   5.9 stack   8.7 | margin MF   1.4 HF   8.2 | hiss<=11:True level:True | chain -90.8 dBu, max 25.8 Vpk
+    z 8 pad 6  MF  -0.4 HF  -0.1 stack   2.7 | margin MF  -4.6 HF   2.2 | hiss<=11:True level:False | chain -90.8 dBu, max 25.8 Vpk
+    z16 pad 0  MF   4.2 HF   4.8 stack   7.5 | margin MF  -0.0 HF   7.1 | hiss<=11:True level:False | chain -90.8 dBu, max 25.8 Vpk
+    z16 pad 6  MF  -1.8 HF  -1.2 stack   1.5 | margin MF  -6.0 HF   1.1 | hiss<=11:True level:False | chain -90.8 dBu, max 25.8 Vpk
+  Flex Eight + NCx500 @ 24.2 dB
+    z 8 pad 0  MF   7.2 HF   7.5 stack  10.4 | margin MF   6.4 HF  13.2 | hiss<=11:True level:True | chain -89.1 dBu, max 45.9 Vpk
+    z 8 pad 6  MF   1.2 HF   1.5 stack   4.4 | margin MF   0.4 HF   7.2 | hiss<=11:True level:True | chain -89.1 dBu, max 45.9 Vpk
+    z16 pad 0  MF   5.8 HF   6.4 stack   9.1 | margin MF   5.0 HF  12.1 | hiss<=11:True level:True | chain -89.1 dBu, max 45.9 Vpk
+    z16 pad 6  MF  -0.2 HF   0.4 stack   3.1 | margin MF  -1.0 HF   6.1 | hiss<=11:True level:False | chain -89.1 dBu, max 45.9 Vpk
+  Flex Eight + NCx500 @ 26.8 dB
+    z 8 pad 0  MF   8.6 HF   8.9 stack  11.7 | margin MF   9.0 HF  15.8 | hiss<=11:True level:True | chain -87.8 dBu, max 61.9 Vpk
+    z 8 pad 6  MF   2.6 HF   2.9 stack   5.7 | margin MF   3.0 HF   9.8 | hiss<=11:True level:True | chain -87.8 dBu, max 61.9 Vpk
+    z16 pad 0  MF   7.2 HF   7.8 stack  10.5 | margin MF   7.6 HF  14.7 | hiss<=11:True level:True | chain -87.8 dBu, max 61.9 Vpk
+    z16 pad 6  MF   1.2 HF   1.8 stack   4.5 | margin MF   1.6 HF   8.7 | hiss<=11:True level:True | chain -87.8 dBu, max 61.9 Vpk
+  4 Vrms balanced DSP + NCx500 unbuffered 11.5 dB [E: no specific DSP verified]
+    z 8 pad 0  MF  -0.6 HF  -0.3 stack   2.5 | margin MF  -0.3 HF   6.6 | hiss<=11:True level:False | chain -97.0 dBu, max 21.3 Vpk
+    z16 pad 0  MF  -2.1 HF  -1.5 stack   1.3 | margin MF  -1.7 HF   5.4 | hiss<=11:True level:False | chain -97.0 dBu, max 21.3 Vpk
+
+LOW-MID / SUB VOLTAGE
+  Powersoft Quattrocanali 8804 DSP+D {"one_12_per_ch_8ohm": {"Vpk_burst": 175, "Vpk_sine_rated": 160.0, "margin_vs_need_dB": 1.2, "margin_vs_limiter_dB": -0.2}, "pair_parallel_4ohm": {"Vpk_sine_rated": 138.6, "margin_rated_vs_need_dB": -0.9, "peak_current_at_need_A": 47.8, "amp_Apk": 55}, "sub_4ohm_Vrms": 98.0, "sub_margin_vs_90V_dB": 0.7}
+  Powersoft T904 {"one_12_per_ch_8ohm": {"Vpk_burst": 175, "Vpk_sine_rated": 160.0, "margin_vs_need_dB": 1.2, "margin_vs_limiter_dB": -0.2}, "pair_parallel_4ohm": {"Vpk_sine_rated": 126.5, "margin_rated_vs_need_dB": -1.7, "peak_current_at_need_A": 47.8, "amp_Apk": 55}, "sub_4ohm_Vrms": 89.4, "sub_margin_vs_90V_dB": -0.1}
+  Powersoft Unica 8K8 {"one_12_per_ch_8ohm": {"Vpk_burst": 160, "Vpk_sine_rated": 126.5, "margin_vs_need_dB": 0.4, "margin_vs_limiter_dB": -1.0}, "pair_parallel_4ohm": {"Vpk_sine_rated": 89.4, "margin_rated_vs_need_dB": -4.7, "peak_current_at_need_A": 47.8, "amp_Apk": 48}, "sub_4ohm_Vrms": 63.2, "sub_margin_vs_90V_dB": -3.1}
+  Linea Research 44M10 (Dante) {"one_12_per_ch_8ohm": {"Vpk_burst": 154.9, "Vpk_sine_rated": 154.9, "margin_vs_need_dB": 0.1, "margin_vs_limiter_dB": -1.3}, "pair_parallel_4ohm": {"Vpk_sine_rated": 141.4, "margin_rated_vs_need_dB": -0.7, "peak_current_at_need_A": 47.8, "amp_Apk": null}, "sub_4ohm_Vrms": 100.0, "sub_margin_vs_90V_dB": 0.9}
+  Linea Research 48M10 (Dante) {"one_12_per_ch_8ohm": {"Vpk_burst": 141.4, "Vpk_sine_rated": 141.4, "margin_vs_need_dB": -0.7, "margin_vs_limiter_dB": -2.0}, "pair_parallel_4ohm": {"Vpk_sine_rated": 100.0, "margin_rated_vs_need_dB": -3.7, "peak_current_at_need_A": 47.8, "amp_Apk": null}, "sub_4ohm_Vrms": 70.7, "sub_margin_vs_90V_dB": -2.1}
+  Dynacord L3600FD {"one_12_per_ch_8ohm": {"Vpk_burst": 120.0, "Vpk_sine_rated": 123.3, "margin_vs_need_dB": -1.9, "margin_vs_limiter_dB": -3.2}, "pair_parallel_4ohm": {"Vpk_sine_rated": 120.0, "margin_rated_vs_need_dB": -2.1, "peak_current_at_need_A": 47.8, "amp_Apk": null}, "sub_4ohm_Vrms": 84.9, "sub_margin_vs_90V_dB": -0.5}
+  Crown XTi 6002 {"one_12_per_ch_8ohm": {"Vpk_burst": 138.6, "Vpk_sine_rated": 138.6, "margin_vs_need_dB": -0.9, "margin_vs_limiter_dB": -2.2}, "pair_parallel_4ohm": {"Vpk_sine_rated": 129.6, "margin_rated_vs_need_dB": -1.4, "peak_current_at_need_A": 47.8, "amp_Apk": null}, "sub_4ohm_Vrms": 91.7, "sub_margin_vs_90V_dB": 0.2}
+
+LOW-MID HISS {'Powersoft Quattrocanali 8804 DSP+D': {'one_driver_per_ch': 2.5, 'two_ch_per_top': 5.5}, 'Powersoft Unica 8K8': {'one_driver_per_ch': -7.4, 'two_ch_per_top': -4.4}}
+
+MAINS EXPECTED TOPS {'lowmid_Vrms_per_driver': 27.2, 'lowmid_W_per_driver': 92, 'two_tops_output_W': 381, 'note': '[S] 15 dB crest, peaks at 153 Vpk, 70 % efficiency [E]'}
+  A {"package": "A", "items": [{"name": "8804 DSP+D (4 subs)", "W_eighth": 1690, "W_expected": 1690}, {"name": "Unica 8K8 (2 tops)", "W_eighth": 1370, "W_expected": 610}], "eighth_power": {"W": 3060, "A110": 29.3, "A220": 14.6}, "expected_club": {"W": 2300, "A110": 22.0, "A220": 11.0}, "sub_circuit_220V": {"A_eighth": 8.1, "A_quarter_limiters_working": 16.2, "breaker_A": 20, "continuous_limit_A": 16}, "tops_circuit": {"A110_eighth": 13.1, "A220_eighth": 6.6, "A110_expected": 5.8}}
+  B {"package": "B", "items": [{"name": "8804 DSP+D (4 subs)", "W_eighth": 1690, "W_expected": 1690}, {"name": "8804 DSP+D (4 x 12in)", "W_eighth": 1690, "W_expected": 562}, {"name": "2 x NCx500 stereo + Flex Eight", "W_eighth": 60, "W_expected": 60}], "eighth_power": {"W": 3440, "A110": 32.9, "A220": 16.5}, "expected_club": {"W": 2312, "A110": 22.1, "A220": 11.1}, "sub_circuit_220V": {"A_eighth": 8.1, "A_quarter_limiters_working": 16.2, "breaker_A": 20, "continuous_limit_A": 16}, "tops_circuit": {"A110_eighth": 16.7, "A220_eighth": 8.4, "A110_expected": 6.0}}
+  C {"package": "C", "items": [{"name": "2 x L3600FD (4 subs)", "W_eighth": 1446, "W_expected": 1446}, {"name": "1 x L3600FD (4 x 12in, pairs in parallel)", "W_eighth": 723, "W_expected": 625}, {"name": "2 x FA252", "W_eighth": 40, "W_expected": 40}], "eighth_power": {"W": 2209, "A110": 21.1, "A220": 10.6}, "expected_club": {"W": 2110, "A110": 20.2, "A220": 10.1}, "sub_circuit_220V": {"A_eighth": 6.9, "A_quarter_limiters_working": 13.8, "breaker_A": 20, "continuous_limit_A": 16}, "tops_circuit": {"A110_eighth": 7.3, "A220_eighth": 3.7, "A110_expected": 6.4}}
+
+LIMITERS
+  {'driver': 'DCX464-8 MF', 'pad_dB': 0, 'need_Vpk_at_driver': 22.0, 'club_peak_limiter_Vpk_at_amp': 31.0, 'club_rms_limiter_Vrms_at_amp': 14.8, 'ambient_peak_limiter_Vpk_at_amp': 9.8, 'nominal_Vrms_at_driver': 29.7}
+  {'driver': 'DCX464-8 MF', 'pad_dB': 12, 'need_Vpk_at_driver': 22.0, 'club_peak_limiter_Vpk_at_amp': 123.5, 'club_rms_limiter_Vrms_at_amp': 59.0, 'ambient_peak_limiter_Vpk_at_amp': 39.1, 'nominal_Vrms_at_driver': 29.7}
+  {'driver': 'DCX464-8 HF', 'pad_dB': 0, 'need_Vpk_at_driver': 10.0, 'club_peak_limiter_Vpk_at_amp': 14.1, 'club_rms_limiter_Vrms_at_amp': 12.6, 'ambient_peak_limiter_Vpk_at_amp': 4.5, 'nominal_Vrms_at_driver': 25.3}
+  {'driver': 'DCX464-8 HF', 'pad_dB': 12, 'need_Vpk_at_driver': 10.0, 'club_peak_limiter_Vpk_at_amp': 56.1, 'club_rms_limiter_Vrms_at_amp': 50.4, 'ambient_peak_limiter_Vpk_at_amp': 17.8, 'nominal_Vrms_at_driver': 25.3}
+  {'driver': 'DCX464-16 MF', 'pad_dB': 0, 'need_Vpk_at_driver': 25.9, 'club_peak_limiter_Vpk_at_amp': 36.5, 'club_rms_limiter_Vrms_at_amp': 21.0, 'ambient_peak_limiter_Vpk_at_amp': 11.5, 'nominal_Vrms_at_driver': 42.0}
+  {'driver': 'DCX464-16 MF', 'pad_dB': 12, 'need_Vpk_at_driver': 25.9, 'club_peak_limiter_Vpk_at_amp': 145.3, 'club_rms_limiter_Vrms_at_amp': 83.5, 'ambient_peak_limiter_Vpk_at_amp': 46.0, 'nominal_Vrms_at_driver': 42.0}
+  {'driver': 'DCX464-16 HF', 'pad_dB': 0, 'need_Vpk_at_driver': 11.4, 'club_peak_limiter_Vpk_at_amp': 16.0, 'club_rms_limiter_Vrms_at_amp': 17.9, 'ambient_peak_limiter_Vpk_at_amp': 5.1, 'nominal_Vrms_at_driver': 35.8}
+  {'driver': 'DCX464-16 HF', 'pad_dB': 12, 'need_Vpk_at_driver': 11.4, 'club_peak_limiter_Vpk_at_amp': 63.8, 'club_rms_limiter_Vrms_at_amp': 71.2, 'ambient_peak_limiter_Vpk_at_amp': 20.2, 'nominal_Vrms_at_driver': 35.8}
+  {'club_peak_Vpk': 175, 'club_rms_Vrms': 63.2, 'ambient': '10 dB lower', 'note': '[E] 12NW100 1000 W nominal assumed; peak = amp ceiling (driver limiter 179 Vpk, report 23)'}
+  {'club_peak_Vpk': 127, 'club_rms_Vrms': 63, 'ambient_rms_Vrms': 32, 'hpf': 'BW4 ~27-29 Hz', 'note': '[E] after report 06: 90 Vrms sine ceiling, RMS -3 dB, 2-5 s'}
+
+PACKAGES
+  {"name": "A - one brand, DSP on board (Powersoft)", "models": ["1 x Quattrocanali 8804 DSP+D", "1 x Unica 8K8", "4 x 12 dB autoformer (4:1) at the horn drivers"], "channels": 12, "total_rated_W": 17600, "hiss_MF_dBSPL_1p5m": 10.5, "hiss_HF_dBSPL_1p5m": 10.8, "hiss_per_stack": 13.7, "hiss_MF_16ohm_driver": 9.1, "horn_level_margin_dB": 5.2, "lowmid_margin_vs_need_dB": 0.4, "sub_margin_vs_90V_dB": 0.7, "price_usd": [11628, 16342], "rack_units": 2, "external_dsp": "none", "upgrade_to_4_tops": "add 1 x Unica 8K8 (+4 autoformers): +1U, +USD 5.2-9.4k", "fan": "both units fan-cooled: rack must be outside the room"}
+  {"name": "B - quietest for lying/seated sessions", "models": ["2 x Quattrocanali 8804 DSP+D (subs; 4 x 12in)", "1 x miniDSP Flex Eight (horn DSP)", "2 x Hypex NCx500 stereo amp, 19.2 dB gain (horns, no pad)"], "channels": 12, "total_rated_W": 20720, "hiss_MF_dBSPL_1p5m": 5.6, "hiss_HF_dBSPL_1p5m": 5.9, "hiss_per_stack": 8.7, "hiss_MF_16ohm_driver": 4.2, "horn_level_margin_dB": 1.4, "lowmid_margin_vs_need_dB": 1.2, "sub_margin_vs_90V_dB": 0.7, "price_usd": [15500, 16444], "rack_units": 7, "external_dsp": "miniDSP Flex Eight for the 4 horn channels (4 outputs spare for rear tops)", "upgrade_to_4_tops": "add 1 x 8804 DSP+D + 2 x NCx500 stereo: +5U, +USD 8.4-8.9k (Flex Eight already has the outputs)", "fan": "8804s fan-cooled (outside the room); horn amps and DSP fanless"}
+  {"name": "C - lowest cost that still works", "models": ["3 x Dynacord L3600FD (2 for subs, 1 for the 12in pairs in parallel)", "2 x Hypex FusionAmp FA252 (one in each horn box)"], "channels": 10, "total_rated_W": 11400, "hiss_MF_dBSPL_1p5m": null, "hiss_HF_dBSPL_1p5m": null, "hiss_per_stack": null, "hiss_MF_16ohm_driver": null, "hiss_note": "FA252 output noise is not published: NOT computed. If it matched the NCx500 buffered figure (20 uV) it would be about 4.6 dB SPL [E]", "horn_level_margin_dB": 7.0, "lowmid_margin_vs_need_dB": -2.1, "sub_margin_vs_90V_dB": -0.5, "price_usd": [6117, 7267], "rack_units": 6, "external_dsp": "none (FIR-Drive in the L3600FD, HFD in the FA252); no network, three separate preset recalls", "upgrade_to_4_tops": "add 1 x L3600FD + 2 x FA252: +2U, +USD 2.7-3.2k", "fan": "L3600FD fan-cooled (outside the room); FA252 fanless but needs mains at each top"}
+
+FB464 {'spec': '[D] 2-way 3.6 kHz, 18 dB/oct low-pass + 12 dB/oct high-pass, 8 or 16 ohm, for DCX464 on ME464; FB464 has lamp protection, FB464V2 has none; retailer lists 250 W RMS', 'channels_two_tops': {'active': 8, 'with_fb464': 6}, 'channels_four_tops': {'active': 16, 'with_fb464': 12}, 'hiss_change_dB': -3.0, 'hiss_note': '[S] one amp channel instead of two per horn: per-stack hiss falls by 10log(2) = 3 dB', 'src': ['https://bcspeakers.com/en/products/crossovers/0/8/FB464V2', 'https://www.bcspeakers.com/en/print/crossovers/0/8/FB464', 'https://www.parts-express.com/B-C-FB464-8-2-Way-3-500-Hz-Passive-Crossover-For-DCX464-8-Coaxial-Compression-Driver-294-6061']}
