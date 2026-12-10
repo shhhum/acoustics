@@ -1,0 +1,90 @@
+
+=== rear-hemisphere assumption: sym (no shadow behind the box: front/back mirror) ===
+
+  [project walls]  evenness sd over the floor (3 ear heights, 1 m keep-out), dB | mean level | quietest tenth | direct/wall-bounce dB | wall-bounce share of total energy
+  option                                                                                             100-160                                 200-315                                 400-630
+  (scale) one point source, no directivity at all                     sd 1.91 mean  -2.42 p10  -5.30 D/W  +2.1 ws 24.8%  sd 2.03 mean  -2.97 p10  -6.09 D/W  +4.9 ws 14.7%  sd 2.03 mean  -2.97 p10  -6.09 D/W  +4.9 ws 14.7%
+  as built: two 12-inch pistons, flat baffle                          sd 1.90 mean  -2.68 p10  -5.56 D/W  +2.4 ws 23.5%  sd 1.99 mean  -3.84 p10  -6.91 D/W  +6.0 ws 11.6%  sd 2.16 mean  -5.85 p10  -9.15 D/W  +8.6 ws  6.5%
+  (bound) two point sources, same centres                             sd 1.90 mean  -2.63 p10  -5.51 D/W  +2.4 ws 23.7%  sd 2.01 mean  -3.66 p10  -6.75 D/W  +5.9 ws 11.8%  sd 2.18 mean  -5.22 p10  -8.54 D/W  +8.1 ws  6.7%
+  waveguide per driver 0.33x0.40, depth 0.20                          sd 1.89 mean  -2.77 p10  -5.63 D/W  +2.5 ws 23.4%  sd 1.95 mean  -4.17 p10  -7.16 D/W  +6.2 ws 11.4%  sd 2.14 mean  -6.91 p10 -10.09 D/W  +9.3 ws  6.4%
+  waveguide per driver 0.33x0.40, flat wavefront (most directive)     sd 1.89 mean  -2.77 p10  -5.63 D/W  +2.5 ws 23.4%  sd 1.95 mean  -4.17 p10  -7.16 D/W  +6.2 ws 11.4%  sd 2.14 mean  -6.91 p10 -10.09 D/W  +9.3 ws  6.4%
+  one shared mouth 0.68x0.40, depth 0.20                              sd 1.89 mean  -2.76 p10  -5.62 D/W  +2.5 ws 23.5%  sd 1.95 mean  -4.14 p10  -7.13 D/W  +6.2 ws 11.5%  sd 2.11 mean  -6.83 p10  -9.96 D/W  +9.2 ws  6.5%
+  one shared mouth 0.68x0.40, flat wavefront (most directive)         sd 1.89 mean  -2.76 p10  -5.62 D/W  +2.5 ws 23.5%  sd 1.95 mean  -4.14 p10  -7.13 D/W  +6.2 ws 11.5%  sd 2.12 mean  -6.85 p10  -9.99 D/W  +9.2 ws  6.5%
+  change vs as built:  sd | mean | quietest tenth | D/W | posture means lying/seated/standing
+  (scale) one point source, no directivity at all                     +0.01 +0.26 +0.26 -0.27 +0.26/+0.27/+0.27  +0.05 +0.88 +0.82 -1.06 +0.85/+0.89/+0.89  -0.13 +2.88 +3.06 -3.64 +2.84/+2.90/+2.90
+  (bound) two point sources, same centres                             +0.01 +0.05 +0.04 -0.04 +0.06/+0.05/+0.05  +0.02 +0.19 +0.16 -0.15 +0.20/+0.18/+0.18  +0.02 +0.63 +0.61 -0.50 +0.67/+0.61/+0.61
+  waveguide per driver 0.33x0.40, depth 0.20                          -0.01 -0.09 -0.07 +0.06 -0.09/-0.09/-0.09  -0.04 -0.32 -0.25 +0.23 -0.35/-0.31/-0.31  -0.02 -1.06 -0.94 +0.71 -1.17/-1.00/-1.00
+  waveguide per driver 0.33x0.40, flat wavefront (most directive)     -0.01 -0.09 -0.07 +0.06 -0.09/-0.09/-0.09  -0.04 -0.32 -0.25 +0.23 -0.35/-0.31/-0.31  -0.02 -1.06 -0.95 +0.72 -1.18/-1.01/-1.00
+  one shared mouth 0.68x0.40, depth 0.20                              -0.01 -0.08 -0.06 +0.05 -0.09/-0.08/-0.08  -0.04 -0.30 -0.22 +0.19 -0.32/-0.28/-0.28  -0.05 -0.99 -0.81 +0.61 -1.11/-0.93/-0.93
+  one shared mouth 0.68x0.40, flat wavefront (most directive)         -0.01 -0.08 -0.06 +0.05 -0.09/-0.08/-0.08  -0.04 -0.30 -0.22 +0.19 -0.33/-0.28/-0.28  -0.04 -1.00 -0.84 +0.64 -1.12/-0.95/-0.94
+
+  [livelier walls 0.50]  evenness sd over the floor (3 ear heights, 1 m keep-out), dB | mean level | quietest tenth | direct/wall-bounce dB | wall-bounce share of total energy
+  option                                                                                             100-160                                 200-315                                 400-630
+  (scale) one point source, no directivity at all                     sd 1.68 mean  -1.14 p10  -3.59 D/W  -1.6 ws 44.0%  sd 1.68 mean  -1.14 p10  -3.59 D/W  -1.6 ws 44.0%  sd 1.68 mean  -1.14 p10  -3.59 D/W  -1.6 ws 44.0%
+  as built: two 12-inch pistons, flat baffle                          sd 1.67 mean  -1.46 p10  -3.92 D/W  -1.4 ws 42.3%  sd 1.64 mean  -2.35 p10  -4.74 D/W  -0.6 ws 37.4%  sd 1.68 mean  -4.95 p10  -7.34 D/W  +2.0 ws 24.0%
+  (bound) two point sources, same centres                             sd 1.68 mean  -1.40 p10  -3.87 D/W  -1.4 ws 42.4%  sd 1.67 mean  -2.13 p10  -4.56 D/W  -0.7 ws 37.9%  sd 1.73 mean  -4.28 p10  -6.78 D/W  +1.5 ws 24.7%
+  waveguide per driver 0.33x0.40, depth 0.20                          sd 1.66 mean  -1.56 p10  -3.99 D/W  -1.3 ws 42.1%  sd 1.60 mean  -2.69 p10  -5.02 D/W  -0.3 ws 37.0%  sd 1.63 mean  -6.02 p10  -8.22 D/W  +2.7 ws 23.6%
+  waveguide per driver 0.33x0.40, flat wavefront (most directive)     sd 1.66 mean  -1.56 p10  -3.99 D/W  -1.3 ws 42.1%  sd 1.60 mean  -2.69 p10  -5.02 D/W  -0.3 ws 37.0%  sd 1.63 mean  -6.03 p10  -8.23 D/W  +2.7 ws 23.6%
+  one shared mouth 0.68x0.40, depth 0.20                              sd 1.66 mean  -1.55 p10  -3.98 D/W  -1.3 ws 42.2%  sd 1.60 mean  -2.65 p10  -4.99 D/W  -0.4 ws 37.2%  sd 1.60 mean  -5.93 p10  -8.08 D/W  +2.6 ws 24.1%
+  one shared mouth 0.68x0.40, flat wavefront (most directive)         sd 1.66 mean  -1.55 p10  -3.98 D/W  -1.3 ws 42.2%  sd 1.60 mean  -2.65 p10  -4.99 D/W  -0.4 ws 37.2%  sd 1.61 mean  -5.95 p10  -8.11 D/W  +2.7 ws 23.9%
+  change vs as built:  sd | mean | quietest tenth | D/W | posture means lying/seated/standing
+  (scale) one point source, no directivity at all                     +0.01 +0.32 +0.33 -0.27 +0.32/+0.32/+0.32  +0.04 +1.21 +1.15 -1.06 +1.19/+1.22/+1.21  +0.00 +3.81 +3.75 -3.64 +3.80/+3.82/+3.80
+  (bound) two point sources, same centres                             +0.01 +0.06 +0.05 -0.04 +0.06/+0.06/+0.06  +0.02 +0.21 +0.18 -0.15 +0.22/+0.21/+0.21  +0.05 +0.66 +0.57 -0.50 +0.69/+0.65/+0.65
+  waveguide per driver 0.33x0.40, depth 0.20                          -0.01 -0.09 -0.07 +0.06 -0.10/-0.09/-0.09  -0.04 -0.34 -0.28 +0.23 -0.36/-0.33/-0.33  -0.05 -1.07 -0.88 +0.71 -1.17/-1.03/-1.03
+  waveguide per driver 0.33x0.40, flat wavefront (most directive)     -0.01 -0.09 -0.07 +0.06 -0.10/-0.09/-0.09  -0.04 -0.34 -0.28 +0.23 -0.36/-0.33/-0.33  -0.06 -1.08 -0.89 +0.72 -1.17/-1.04/-1.04
+  one shared mouth 0.68x0.40, depth 0.20                              -0.01 -0.08 -0.06 +0.05 -0.09/-0.08/-0.08  -0.04 -0.30 -0.25 +0.19 -0.32/-0.29/-0.29  -0.08 -0.98 -0.74 +0.61 -1.07/-0.94/-0.94
+  one shared mouth 0.68x0.40, flat wavefront (most directive)         -0.01 -0.08 -0.06 +0.05 -0.09/-0.08/-0.08  -0.04 -0.31 -0.25 +0.19 -0.33/-0.29/-0.30  -0.07 -1.00 -0.77 +0.64 -1.09/-0.96/-0.96
+
+  WALL-SPLASH: share of one top's radiated power whose first surface is a wall (all four walls + openings) | the two corner walls only | floor | ceiling+soffit   (per band 100-160, 200-315, 400-630)
+  (scale) one point source, no directivity at all                    walls 56.3/56.3/56.3 %  corner walls 49.6/49.6/49.6 %  floor 20.0/20.0/20.0 %  ceiling 23.8/23.8/23.8 %
+  as built: two 12-inch pistons, flat baffle                         walls 55.1/51.8/44.6 %  corner walls 48.3/44.7/36.7 %  floor 20.6/22.1/25.7 %  ceiling 24.4/26.1/29.7 %
+  (bound) two point sources, same centres                            walls 55.0/51.4/41.7 %  corner walls 48.3/44.6/34.9 %  floor 20.6/22.3/27.0 %  ceiling 24.4/26.3/31.2 %
+  waveguide per driver 0.33x0.40, depth 0.20                         walls 55.4/53.2/51.4 %  corner walls 48.5/45.6/40.9 %  floor 20.4/21.5/22.5 %  ceiling 24.2/25.3/26.1 %
+  waveguide per driver 0.33x0.40, flat wavefront (most directive)    walls 55.4/53.2/51.4 %  corner walls 48.5/45.6/41.0 %  floor 20.4/21.5/22.5 %  ceiling 24.2/25.3/26.1 %
+  one shared mouth 0.68x0.40, depth 0.20                             walls 55.4/53.3/51.7 %  corner walls 48.5/45.7/41.3 %  floor 20.4/21.4/22.4 %  ceiling 24.2/25.2/25.9 %
+  one shared mouth 0.68x0.40, flat wavefront (most directive)        walls 55.4/53.3/51.6 %  corner walls 48.5/45.7/41.2 %  floor 20.4/21.4/22.4 %  ceiling 24.2/25.2/26.0 %
+
+=== rear-hemisphere assumption: obl (cardioid-like shadow behind the box) ===
+
+  [project walls]  evenness sd over the floor (3 ear heights, 1 m keep-out), dB | mean level | quietest tenth | direct/wall-bounce dB | wall-bounce share of total energy
+  option                                                                                             100-160                                 200-315                                 400-630
+  (scale) one point source, no directivity at all                     sd 1.71 mean  -4.35 p10  -6.88 D/W  +5.8 ws 13.5%  sd 1.84 mean  -4.64 p10  -7.42 D/W  +8.6 ws  7.6%  sd 1.84 mean  -4.64 p10  -7.42 D/W  +8.6 ws  7.6%
+  as built: two 12-inch pistons, flat baffle                          sd 1.71 mean  -4.54 p10  -7.06 D/W  +6.0 ws 13.0%  sd 1.87 mean  -5.33 p10  -8.12 D/W  +9.3 ws  6.4%  sd 2.34 mean  -6.99 p10 -10.63 D/W +10.7 ws  4.6%
+  (bound) two point sources, same centres                             sd 1.71 mean  -4.50 p10  -7.03 D/W  +6.0 ws 13.0%  sd 1.87 mean  -5.18 p10  -7.98 D/W  +9.2 ws  6.5%  sd 2.29 mean  -6.47 p10  -9.97 D/W +10.4 ws  4.6%
+  waveguide per driver 0.33x0.40, depth 0.20                          sd 1.70 mean  -4.61 p10  -7.12 D/W  +6.0 ws 12.9%  sd 1.86 mean  -5.60 p10  -8.36 D/W  +9.5 ws  6.4%  sd 2.44 mean  -7.85 p10 -11.52 D/W +11.1 ws  4.7%
+  waveguide per driver 0.33x0.40, flat wavefront (most directive)     sd 1.70 mean  -4.61 p10  -7.12 D/W  +6.0 ws 12.9%  sd 1.86 mean  -5.60 p10  -8.36 D/W  +9.5 ws  6.4%  sd 2.44 mean  -7.85 p10 -11.52 D/W +11.1 ws  4.7%
+  one shared mouth 0.68x0.40, depth 0.20                              sd 1.70 mean  -4.61 p10  -7.12 D/W  +6.0 ws 13.0%  sd 1.85 mean  -5.58 p10  -8.33 D/W  +9.4 ws  6.4%  sd 2.39 mean  -7.79 p10 -11.43 D/W +11.1 ws  4.8%
+  one shared mouth 0.68x0.40, flat wavefront (most directive)         sd 1.70 mean  -4.61 p10  -7.12 D/W  +6.0 ws 13.0%  sd 1.85 mean  -5.58 p10  -8.33 D/W  +9.4 ws  6.4%  sd 2.40 mean  -7.80 p10 -11.45 D/W +11.1 ws  4.7%
+  change vs as built:  sd | mean | quietest tenth | D/W | posture means lying/seated/standing
+  (scale) one point source, no directivity at all                     +0.00 +0.20 +0.19 -0.18 +0.19/+0.20/+0.20  -0.03 +0.70 +0.70 -0.68 +0.67/+0.71/+0.71  -0.50 +2.36 +3.21 -2.10 +2.32/+2.37/+2.38
+  (bound) two point sources, same centres                             +0.00 +0.04 +0.03 -0.03 +0.05/+0.04/+0.04  +0.00 +0.15 +0.14 -0.10 +0.17/+0.15/+0.15  -0.05 +0.52 +0.66 -0.28 +0.58/+0.49/+0.49
+  waveguide per driver 0.33x0.40, depth 0.20                          -0.01 -0.07 -0.06 +0.04 -0.08/-0.07/-0.07  -0.01 -0.26 -0.24 +0.15 -0.30/-0.25/-0.24  +0.10 -0.86 -0.90 +0.39 -1.01/-0.80/-0.78
+  waveguide per driver 0.33x0.40, flat wavefront (most directive)     -0.01 -0.07 -0.06 +0.04 -0.08/-0.07/-0.07  -0.01 -0.26 -0.24 +0.15 -0.30/-0.25/-0.24  +0.10 -0.86 -0.90 +0.39 -1.01/-0.81/-0.78
+  one shared mouth 0.68x0.40, depth 0.20                              -0.01 -0.07 -0.05 +0.04 -0.07/-0.06/-0.06  -0.02 -0.24 -0.21 +0.12 -0.28/-0.23/-0.22  +0.05 -0.80 -0.80 +0.34 -0.95/-0.74/-0.72
+  one shared mouth 0.68x0.40, flat wavefront (most directive)         -0.01 -0.07 -0.05 +0.04 -0.07/-0.06/-0.06  -0.02 -0.24 -0.21 +0.12 -0.28/-0.23/-0.22  +0.06 -0.81 -0.83 +0.36 -0.96/-0.75/-0.73
+
+  [livelier walls 0.50]  evenness sd over the floor (3 ear heights, 1 m keep-out), dB | mean level | quietest tenth | direct/wall-bounce dB | wall-bounce share of total energy
+  option                                                                                             100-160                                 200-315                                 400-630
+  (scale) one point source, no directivity at all                     sd 1.43 mean  -3.60 p10  -5.62 D/W  +2.1 ws 27.1%  sd 1.43 mean  -3.60 p10  -5.62 D/W  +2.1 ws 27.1%  sd 1.43 mean  -3.60 p10  -5.62 D/W  +2.1 ws 27.1%
+  as built: two 12-inch pistons, flat baffle                          sd 1.43 mean  -3.83 p10  -5.82 D/W  +2.2 ws 26.2%  sd 1.44 mean  -4.44 p10  -6.43 D/W  +2.7 ws 23.8%  sd 1.89 mean  -6.33 p10  -9.03 D/W  +4.2 ws 18.0%
+  (bound) two point sources, same centres                             sd 1.43 mean  -3.78 p10  -5.78 D/W  +2.2 ws 26.3%  sd 1.45 mean  -4.28 p10  -6.28 D/W  +2.6 ws 24.0%  sd 1.83 mean  -5.81 p10  -8.43 D/W  +3.9 ws 18.1%
+  waveguide per driver 0.33x0.40, depth 0.20                          sd 1.42 mean  -3.90 p10  -5.88 D/W  +2.3 ws 26.1%  sd 1.42 mean  -4.71 p10  -6.66 D/W  +2.9 ws 23.7%  sd 1.99 mean  -7.18 p10  -9.84 D/W  +4.5 ws 18.3%
+  waveguide per driver 0.33x0.40, flat wavefront (most directive)     sd 1.42 mean  -3.90 p10  -5.88 D/W  +2.3 ws 26.1%  sd 1.42 mean  -4.71 p10  -6.66 D/W  +2.9 ws 23.7%  sd 2.00 mean  -7.19 p10  -9.85 D/W  +4.5 ws 18.3%
+  one shared mouth 0.68x0.40, depth 0.20                              sd 1.42 mean  -3.89 p10  -5.87 D/W  +2.3 ws 26.2%  sd 1.42 mean  -4.69 p10  -6.64 D/W  +2.9 ws 23.8%  sd 1.95 mean  -7.11 p10  -9.71 D/W  +4.5 ws 18.5%
+  one shared mouth 0.68x0.40, flat wavefront (most directive)         sd 1.42 mean  -3.89 p10  -5.87 D/W  +2.3 ws 26.2%  sd 1.42 mean  -4.69 p10  -6.64 D/W  +2.9 ws 23.8%  sd 1.96 mean  -7.13 p10  -9.74 D/W  +4.5 ws 18.4%
+  change vs as built:  sd | mean | quietest tenth | D/W | posture means lying/seated/standing
+  (scale) one point source, no directivity at all                     +0.01 +0.22 +0.20 -0.18 +0.22/+0.23/+0.23  -0.01 +0.84 +0.81 -0.68 +0.82/+0.85/+0.85  -0.46 +2.73 +3.41 -2.10 +2.71/+2.74/+2.74
+  (bound) two point sources, same centres                             +0.00 +0.05 +0.04 -0.03 +0.05/+0.04/+0.04  +0.01 +0.16 +0.15 -0.10 +0.18/+0.16/+0.16  -0.06 +0.52 +0.60 -0.28 +0.57/+0.50/+0.50
+  waveguide per driver 0.33x0.40, depth 0.20                          -0.01 -0.07 -0.06 +0.04 -0.08/-0.07/-0.07  -0.02 -0.27 -0.23 +0.15 -0.30/-0.26/-0.25  +0.11 -0.85 -0.82 +0.39 -0.97/-0.80/-0.78
+  waveguide per driver 0.33x0.40, flat wavefront (most directive)     -0.01 -0.07 -0.06 +0.04 -0.08/-0.07/-0.07  -0.02 -0.27 -0.23 +0.15 -0.30/-0.26/-0.25  +0.11 -0.85 -0.82 +0.39 -0.98/-0.80/-0.79
+  one shared mouth 0.68x0.40, depth 0.20                              -0.01 -0.07 -0.06 +0.04 -0.07/-0.06/-0.06  -0.02 -0.24 -0.21 +0.12 -0.27/-0.23/-0.23  +0.06 -0.78 -0.68 +0.34 -0.90/-0.73/-0.71
+  one shared mouth 0.68x0.40, flat wavefront (most directive)         -0.01 -0.07 -0.06 +0.04 -0.07/-0.06/-0.06  -0.02 -0.24 -0.21 +0.12 -0.27/-0.23/-0.23  +0.07 -0.79 -0.72 +0.36 -0.92/-0.74/-0.73
+
+  WALL-SPLASH: share of one top's radiated power whose first surface is a wall (all four walls + openings) | the two corner walls only | floor | ceiling+soffit   (per band 100-160, 200-315, 400-630)
+  (scale) one point source, no directivity at all                    walls 37.1/37.1/37.1 %  corner walls 20.5/20.5/20.5 %  floor 30.3/30.3/30.3 %  ceiling 32.6/32.6/32.6 %
+  as built: two 12-inch pistons, flat baffle                         walls 35.8/32.2/24.5 %  corner walls 18.8/14.4/ 4.7 %  floor 31.0/32.9/37.0 %  ceiling 33.2/35.0/38.5 %
+  (bound) two point sources, same centres                            walls 35.8/32.0/22.7 %  corner walls 19.0/14.8/ 5.2 %  floor 31.0/32.9/37.9 %  ceiling 33.2/35.1/39.4 %
+  waveguide per driver 0.33x0.40, depth 0.20                         walls 36.0/33.0/29.2 %  corner walls 18.8/14.2/ 4.3 %  floor 30.9/32.4/34.6 %  ceiling 33.1/34.5/36.2 %
+  waveguide per driver 0.33x0.40, flat wavefront (most directive)    walls 36.0/33.0/29.2 %  corner walls 18.8/14.2/ 4.3 %  floor 30.9/32.4/34.6 %  ceiling 33.1/34.5/36.2 %
+  one shared mouth 0.68x0.40, depth 0.20                             walls 36.0/33.2/29.5 %  corner walls 18.8/14.4/ 4.6 %  floor 30.9/32.3/34.4 %  ceiling 33.1/34.4/36.0 %
+  one shared mouth 0.68x0.40, flat wavefront (most directive)        walls 36.0/33.2/29.4 %  corner walls 18.8/14.4/ 4.5 %  floor 30.9/32.3/34.5 %  ceiling 33.1/34.4/36.1 %

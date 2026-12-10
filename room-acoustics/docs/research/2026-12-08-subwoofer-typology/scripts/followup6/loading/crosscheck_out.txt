@@ -1,0 +1,77 @@
+   my model run at 2.258 V
+
+CTRL pair direct 110L Fb52  (simulator curve used: splPhysical)
+   SPL mine - simulator, 80-800 Hz: mean +0.11 dB, max |d| 0.38 dB; excursion: mean +0.10 dB, max |d| 0.38 dB
+   f Hz : SPL mine / sim | x_pk mm mine / sim
+     78.3:  96.40 /  96.41 | 0.2147 / 0.2154
+     99.5:  96.46 /  96.46 | 0.1730 / 0.1732
+    126.5:  97.37 /  97.36 | 0.1356 / 0.1356
+    160.8:  98.59 /  98.57 | 0.1040 / 0.1039
+    204.4:  99.74 /  99.71 | 0.0768 / 0.0766
+    247.6: 100.38 / 100.33 | 0.0575 / 0.0572
+    314.7: 100.53 / 100.44 | 0.0369 / 0.0365
+    400.1:  99.87 /  99.72 | 0.0214 / 0.0210
+    508.5:  98.57 /  98.35 | 0.0115 / 0.0112
+    616.1:  97.25 /  96.97 | 0.0067 / 0.0065
+    783.0:  95.44 /  95.06 | 0.0034 / 0.0032
+    995.3:  93.53 /  93.06 | 0.0017 / 0.0016
+   my model run at 2.830 V; compared quantity = my POWER-AVERAGE level (on-axis minus DI)
+
+HORN pair conical 0.15m mouth 0.264  (simulator curve used: spl)
+   SPL mine - simulator, 80-800 Hz: mean +0.09 dB, max |d| 0.16 dB; excursion: mean +0.10 dB, max |d| 0.16 dB
+   f Hz : SPL mine / sim | x_pk mm mine / sim
+     78.3:  98.60 /  98.66 | 0.2686 / 0.2685
+     99.5:  98.95 /  98.97 | 0.2151 / 0.2142
+    126.5: 100.31 / 100.29 | 0.1668 / 0.1656
+    160.8: 102.16 / 102.10 | 0.1254 / 0.1240
+    204.4: 104.10 / 103.99 | 0.0897 / 0.0883
+    247.6: 105.19 / 105.05 | 0.0661 / 0.0650
+    314.7: 104.78 / 104.62 | 0.0445 / 0.0437
+    400.1: 101.83 / 101.68 | 0.0275 / 0.0270
+    508.5:  98.09 /  97.97 | 0.0148 / 0.0146
+    616.1:  95.80 /  95.70 | 0.0087 / 0.0086
+    783.0:  92.30 /  92.20 | 0.0044 / 0.0044
+    995.3:  88.07 /  88.00 | 0.0022 / 0.0021
+   my model run at 2.830 V; compared quantity = my POWER-AVERAGE level (on-axis minus DI)
+
+HORN pair conical 0.30m mouth 0.84 (does not fit)  (simulator curve used: spl)
+   SPL mine - simulator, 80-800 Hz: mean +0.06 dB, max |d| 0.19 dB; excursion: mean +0.10 dB, max |d| 0.17 dB
+   f Hz : SPL mine / sim | x_pk mm mine / sim
+     78.3:  98.85 /  99.02 | 0.2682 / 0.2682
+     99.5:  99.55 /  99.65 | 0.2147 / 0.2139
+    126.5: 101.17 / 101.22 | 0.1665 / 0.1653
+    160.8: 102.66 / 102.66 | 0.1262 / 0.1248
+    204.4: 102.84 / 102.78 | 0.0937 / 0.0923
+    247.6: 102.01 / 101.91 | 0.0712 / 0.0699
+    314.7: 100.89 / 100.75 | 0.0459 / 0.0450
+    400.1: 100.64 / 100.46 | 0.0265 / 0.0261
+    508.5:  98.32 /  98.14 | 0.0146 / 0.0144
+    616.1:  95.91 /  95.76 | 0.0087 / 0.0086
+    783.0:  91.90 /  91.83 | 0.0043 / 0.0043
+    995.3:  88.38 /  88.36 | 0.0021 / 0.0021
+
+HORN GAIN over the direct radiator at equal voltage, mine vs simulator
+  HORN pair conical 0.15m mouth 0.264
+     78.3: power gain mine +0.34 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +0.38 | on-axis gain mine +0.36 dB
+     99.5: power gain mine +0.68 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +0.71 | on-axis gain mine +0.73 dB
+    126.5: power gain mine +1.23 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +1.22 | on-axis gain mine +1.30 dB
+    160.8: power gain mine +2.02 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +1.98 | on-axis gain mine +2.14 dB
+    204.4: power gain mine +3.05 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +2.98 | on-axis gain mine +3.25 dB
+    247.6: power gain mine +3.81 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +3.73 | on-axis gain mine +4.10 dB
+    314.7: power gain mine +3.86 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +3.79 | on-axis gain mine +4.30 dB
+    400.1: power gain mine +2.53 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +2.52 | on-axis gain mine +3.23 dB
+    508.5: power gain mine +1.60 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +1.69 | on-axis gain mine +2.66 dB
+    616.1: power gain mine +2.26 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +2.44 | on-axis gain mine +3.69 dB
+    783.0: power gain mine +2.40 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +2.69 | on-axis gain mine +4.55 dB
+  HORN pair conical 0.30m mouth 0.84 (does not fit)
+     78.3: power gain mine +0.59 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +0.74 | on-axis gain mine +0.89 dB
+     99.5: power gain mine +1.28 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +1.39 | on-axis gain mine +1.77 dB
+    126.5: power gain mine +2.09 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +2.15 | on-axis gain mine +2.88 dB
+    160.8: power gain mine +2.52 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +2.53 | on-axis gain mine +3.79 dB
+    204.4: power gain mine +1.79 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +1.76 | on-axis gain mine +3.83 dB
+    247.6: power gain mine +0.64 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +0.59 | on-axis gain mine +3.58 dB
+    314.7: power gain mine -0.04 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI -0.09 | on-axis gain mine +4.48 dB
+    400.1: power gain mine +1.34 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +1.31 | on-axis gain mine +7.55 dB
+    508.5: power gain mine +1.83 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +1.86 | on-axis gain mine +8.56 dB
+    616.1: power gain mine +2.37 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +2.51 | on-axis gain mine +8.84 dB
+    783.0: power gain mine +2.01 | sim horn - sim direct, minus the 1.96 dB voltage offset and plus the direct pair DI +2.31 | on-axis gain mine +9.02 dB

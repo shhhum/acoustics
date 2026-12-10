@@ -1,0 +1,38 @@
+{
+ "study": {
+  "V_need_3pt": 150.4,
+  "thermal_3pt": 1.51,
+  "sens_ff_mean": 95.6,
+  "maxspl_ff": 127.33,
+  "V_need_fine": 149.1,
+  "thermal_fine": 1.58,
+  "x_max_mm": 4.66,
+  "x_max_f": 113.84,
+  "x_margin": 5.71,
+  "x_mm_100": 4.46,
+  "x_mm_125": 4.56,
+  "x_mm_160": 3.49,
+  "x_mm_200": 2.64,
+  "x_mm_250": 1.46,
+  "x_mm_315": 0.69,
+  "x_mm_400": 0.2
+ },
+ "true": {
+  "V_need_3pt": 120.02,
+  "thermal_3pt": 3.47,
+  "sens_ff_mean": 97.56,
+  "maxspl_ff": 129.29,
+  "V_need_fine": 118.98,
+  "thermal_fine": 3.54,
+  "x_max_mm": 4.66,
+  "x_max_f": 113.84,
+  "x_margin": 5.71,
+  "x_mm_100": 4.46,
+  "x_mm_125": 4.56,
+  "x_mm_160": 3.49,
+  "x_mm_200": 2.64,
+  "x_mm_250": 1.46,
+  "x_mm_315": 0.69,
+  "x_mm_400": 0.2
+ }
+}

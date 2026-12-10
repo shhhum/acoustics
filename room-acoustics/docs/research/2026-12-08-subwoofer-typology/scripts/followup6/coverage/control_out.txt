@@ -1,0 +1,21 @@
+1. coverage baseline (hmodel.py copied unchanged from followup5/coverage), toe 45, tilts 0..-25
+   70x55: best tilt -15, sd 2.140 dB (at -10: 2.157); recorded 2.14 dB
+   80x60: best tilt -15, sd 1.977 dB (at -10: 1.983); recorded 1.98 dB
+   90x60: best tilt -15, sd 1.873 dB (at -10: 1.877); recorded 1.87 dB
+   -> BASELINE REPRODUCES
+2. report 26 control (aim_model.py copy, keele mode, vs tops/coverage/model.py direct sound)
+   max |aim_model - model.py| = 0.0000 dB; recorded 0.0000 dB -> OK
+3. report 36 pair beamwidth with lmsrc.py (pistons, spacing 0.335 m)
+   H at 400/450/500/630/800 Hz: 109.1 / 92.8 / 81.3 / 62.3 / 48.1   recorded 109 / 93 / 82 / 62 / 48
+   V at 1 kHz: 136.5   recorded 137;  V at 400-800 Hz: [180.0, 180.0, 180.0, 180.0] recorded 180
+   -> OK (within 1 deg)
+   (report 27 used "112 / 83 / 49 deg at 400 / 500 / 800"; with 0.35 m spacing I get 103 / 78 / 46)
+4. report 36 crossover lobe, d 0.41 m, lying at 1.5 m
+   -1.92 / -2.49 / -3.15 dB   recorded -1.9 / -2.5 / -3.2
+   -> OK
+5. internal checks of the aperture integral
+   numeric (R = 1e6 m) vs analytic sinc, 0.68 m at 800 Hz: max diff 3.10e-05
+   uniform 0.68 m line at 800 Hz: -6 dB width 44.7 deg, textbook 44.7 deg
+   half-space DI of a point source in a baffle (must be 3.01 dB): 3.01
+
+ALL CONTROLS PASS

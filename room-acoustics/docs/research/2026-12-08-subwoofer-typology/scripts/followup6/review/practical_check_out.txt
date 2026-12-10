@@ -1,0 +1,84 @@
+== 0. CONTROLS (recorded -> reproduced) ==
+  [OK] LM box gross L (174): 173.6
+  [OK] stack m (1.975): 1.975
+  [OK] report 41 cell width mm (323): 323
+  [OK] report 41 legs m (1.422): 1.422
+  [OK] report 41 ratio 2.34: 2.336
+  [OK] Keele 0.70 m 90 deg Hz (403): 403.2
+
+== 1. FACE: what actually fits ==
+  inside face 664 x 384 mm; two frames 638 mm -> 26 mm spare width, 65 mm spare height
+  cell with 18 mm centre wall 323 x 384 = 0.1240 m2 (reports 38/39/40 used 0.33 x 0.40 = 0.132 m2: +6 % area, +0.27 dB on the area-ratio bound)
+  0.40 m mouth height vs 384 mm inside: does NOT fit with 18 mm ply (needs <= 10 mm top+bottom walls)
+  centre wall 18 mm sits on the frames: frames need 638 mm + 18 = 656 <= 664 only if the wall is notched/ends at the flange; gap between frames if centred: 8.7 mm (three equal gaps) -> an 18 mm wall cannot pass between front-mounted frames
+  fixed horn, front-removable driver: throat >= 319 mm wide, cell 323: horizontal flare 2 mm per side (none); vertical 32.5 mm per side -> area ratio vs the frame circle 1.55
+  bolt-on insert covering the flange: throat = cut-out 281; flare 21 mm per side horiz, 51.5 vertical
+
+== 2. PORTS on the present FLAT baffle (pre-existing problem) ==
+  drivers hard against the top (mounted high): bottom strip 65 mm; largest round port in a bottom corner (touching frame + 2 walls, no flange) 100 mm dia
+  drivers centred: bottom strip 32 mm; largest round port in a bottom corner (touching frame + 2 walls, no flange) 78 mm dia
+  -> 2 x 100 mm round ports (report 19) fit only with ZERO margin when the drivers are hard against the top; 2 x 140 mm (report 39) never fit on the front.
+     A slot 664 x 45 mm + 18 mm shelf = 63 mm uses the 65 mm strip exactly (report 41's 'today' layout).
+  report 39 '0.33 x 0.28 m mouth leaves a 0.10 m strip': inside height 384 - 280 = 104 mm in total; mouth concentric with a driver whose frame must stay inside the box -> largest single strip 84.5 mm. Not enough for 140 mm ports; 280 < 281 cut-out = no vertical flare; driver (319) cannot pass a 280 mm opening.
+
+== 3. STACK HEIGHT and the cone-to-horn spacing ==
+  stack 1.975 m: 25 mm under 2.00 m. Feet/pads/strap brackets between three boxes must fit in that 25 mm.
+  highest possible 12-inch centre 1.2175 m (frame against the top panel); box centre 1.185 m
+  horn centre used by the models 1.71 m; lowest possible 1.6655 m (upright) / 1.6617 m (raked 10 deg)
+    horn at model 1.71: spacing cones-high 0.492 m, mouth/cone centred 0.525 m (difference 32.5 mm)
+    horn at lowest, raked: spacing cones-high 0.444 m, mouth/cone centred 0.477 m (difference 32.5 mm)
+  -> the recorded 'as built 0.41 m' needs the cone centre at 1.30 m = 95 mm below the box top; the frame radius + panel is 177.5 mm. 0.41 m is NOT buildable.
+  LR4 crossover dip at the crossover frequency, lying listener (ear 0.3 m) at 1.5 m, aligned at 3 m / 0.9 m  [control: 0.41 m -> -1.9 / -3.2 dB]
+    spacing 0.4100 m: -1.92 dB at 400 Hz, -3.15 dB at 500 Hz
+    spacing 0.4470 m: -2.32 dB at 400 Hz, -3.84 dB at 500 Hz
+    spacing 0.4925 m: -2.86 dB at 400 Hz, -4.83 dB at 500 Hz
+    spacing 0.5250 m: -3.30 dB at 400 Hz, -5.65 dB at 500 Hz
+  -> honest cost of centring the mouth: -0.44 dB at 400 Hz (0.4925 -> 0.525 m), not the -1.4 dB of report 40 (0.41 -> 0.525).
+
+== 4. VOLUME ==
+  gross 173.6 L; needed for 110 L net 125.4 L (bracing 6, port 4 guessed) -> slack 48.2 L (report 41: 48; report 39: 42; report 24: ~50; report 31: 64)
+  horn 100 mm: air in both horns 18.3 L; whole slab (bolt-on insert) 25.5 L -> slack left +22.7 L (insert) / +26.6 L (fixed, 12 mm walls)
+  horn 150 mm: air in both horns 27.4 L; whole slab (bolt-on insert) 38.2 L -> slack left +10.0 L (insert) / +15.8 L (fixed, 12 mm walls)
+  horn 200 mm: air in both horns 36.5 L; whole slab (bolt-on insert) 51.0 L -> slack left -2.8 L (insert) / +5.0 L (fixed, 12 mm walls)
+  horn 300 mm: air in both horns 54.8 L; whole slab (bolt-on insert) 76.5 L -> slack left -28.3 L (insert) / -16.7 L (fixed, 12 mm walls)
+  deepest bolt-on insert inside the slack: 189 mm (report 41: about 170 mm). With slack 38 L: 149 mm.
+
+== 5. ME464 in the 0.58 m box ==
+  raked 10 deg: mouth projects 497 mm; throat end shifts 80 mm, driver 152 dia stays inside the mouth envelope: True
+  box inside height 544 mm -> 47 mm spare (report 41: 'can give about 30 mm' after 15 mm for the flange: consistent)
+  horn depth 460 + driver 78 = 538 mm in a 681 mm deep box: 143 mm for connectors
+
+== 6. ALTEC 828 from the drawing ==
+  mouth 724 x 518 mm = 0.375 m2; horn floor 14-5/8 in at 14 deg -> depth 360 mm; throat (13-1/4 in hole cut to 8 in wide) 640 cm2
+  mouth / cone (855 cm2 typical 15-inch) 4.38; mouth / throat 5.86; cabinet 30 x 42 x 24 in = 762 x 1067 x 610 mm
+  report 38: 0.724 x 0.518, 0.375 m2, 0.36 m, 640 cm2, 4.4 / 5.9 -> CONFIRMED. Report 41: 0.36 m2 / 4.2 [memory] -> use report 38. Report 39: '0.4-0.6 m deep, 0.4 m2' -> depth is 0.36 m.
+  ours: 0.248 m2 for two cones -> ratio 2.34; bound +3.7 dB
+
+== 7. The 2.26 V vs 2.83 V finding (report 39 s.5), from the datasheet efficiency alone ==
+  eta0 1.7 % -> 94.4 dB for 1 W; 1 W into Re 5.1 ohm = 2.258 V; at 2.83 V: 96.4 dB (B&C states 96 dB). Recorded single-driver peak 94.6 dB = the 1 W / 2.26 V figure.
+  -> CONFIRMED independently: curves labelled 'per 2.83 V' are 1.96 dB low. Voltage-limited margin +1.4 -> about +3.4 dB (if the demand side is unchanged).
+  datasheet Bl 28.0 T.m, Qms 3.6; report 38 used Bl 29.1 (derived) and Qms 7 (assumed): Qes 0.204 (DS 0.21) vs 0.189
+
+== 8. COST AND WEIGHT arithmetic ==
+  horn 100 mm: 214-512 EUR (report 41: 220-520); 12 mm birch 2.6 kg (wedges kept)
+  horn 300 mm: 366-826 EUR (report 41: 380-860); 12 mm birch 8.4 kg (wedges kept)
+  share of EUR 1.84k: 12-47 %
+  not in report 41's cost: mouth guard (0.25 m2 hex sheet + frame, per top), gasket, T-nuts, paint, second ply sheet minimum order, a measurement microphone.
+  horn box: 2.36 m2 x 18 mm = 29 kg + horn 4.75 + driver 3.64 = 37 kg (report 41: 35 kg)
+  low-mid box: 2.19 m2 -> 26.9 kg + drivers 16.4 + braces 4 = 47 kg (report 41: 46 kg)
+
+== 9. TRIANGULAR BASE ==
+  footprint 1.011 m2 -> legs 1.422, face 2.011, depth on diagonal 1.005 m (owner: 1.42 / 2.0 / 1.0) CONFIRMED
+  LM box 0.70 wide toed 45 deg: rear at 0.350 m, front at 1.067 -> overhang 62 mm
+  stand-off 0 mm from both walls: face at 1.005 m on the diagonal, reaches 1.422+ m along each wall
+  stand-off 50 mm from both walls: face at 1.076 m on the diagonal, reaches 1.472+ m along each wall
+  stand-off 100 mm from both walls: face at 1.147 m on the diagonal, reaches 1.522+ m along each wall
+  undivided first mode c/(2a) = 128 Hz (a = 1.335 m); half: 185 Hz
+  sheet check: leg panel 1422 x 975 mm and half-face 1005 x 975 mm both cut from 2440 x 1220 sheets
+  sideways horn (s.7): mouth 2.01 x 0.384 = 0.77 m2, ratio 7.3; mouth aspect 5.2:1; side-to-side cross mode of a 2.0 m mouth 85 Hz (in band), report 41 quoted only the 447 Hz floor-roof mode
+
+== 10. CHEAPER ROUTES to the same headroom ==
+  third 12-inch in one row: 3 x 319 = 957 mm > 664 mm: does not fit. Second row: box >= 0.694 m tall -> stack 2.249 m (> 2.00)
+  one 15-inch (frame 387-393 mm) in a 384 mm inside height: does not fit either; and report 19: one woofer is 2-3 dB short
+  sub crossover 100 -> 120 Hz: +1.2 dB (report 25), no woodwork. 2.83 V correction: +2.0 dB already in hand. 4-point: about 4 dB less demand per top.
+  box 30 mm taller (0.42 -> 0.445 m, stack 2.000): nothing gained acoustically; no margin for pads.

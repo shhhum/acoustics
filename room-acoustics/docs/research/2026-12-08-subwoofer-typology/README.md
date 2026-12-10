@@ -444,3 +444,61 @@ independent direct-sound model gives 90x60 − 70x55 = −0.25 dB sd, +1.3 dB qu
    first); ME464 unobtainable; rear tops built; measurement gear bought; livelier walls (favours the ME464).
    Not surveyed: Beyma, Limmer large horns, P.Audio, PRV, made-to-order printed horns; no Taiwan price found.
 8. **HTML:** new Summary before Part 1; new section 16 "Why this horn"; later sections renumbered (+1).
+
+## Addendum 7 (2026-12-10) — a short Altec-style horn on the 12-inch pair: not worth designing in; triangular sub base recorded; a 2 dB drive-voltage error found in earlier low-mid figures (provisional)
+
+Owner's question (2026-12-10): "how about adding a small waveguide to each of the low-mid drivers, like the
+Altec Voice of the Theatre? Do some analysis on the limits of the design." Six agents (four analysts, two
+adversarial reviewers); reports 38–43, scripts `scripts/followup6/`, workflow `scripts/workflow-followup6.js`.
+Authorship: lead synthesis by Claude from the agents' reports. **Nothing measured.** Gains below come from 1-D
+horn models and are upper bounds (realistically 50–100 % of the stated figure, ±1 dB).
+
+1. **Verdict: do not design a horn into the low-mid box.** The reviewers agree; report 38's stronger wording
+   ("adds no power, buys no headroom") was corrected by report 42 — it buys a little.
+2. **Why the Altec comparison does not transfer.** The Altec 828 gives ONE 15-inch a 0.724 × 0.518 m mouth,
+   0.36 m deep (drawing 3D438-03, confirmed) and is a horn only from ~200 Hz up (crossed at 500–800 Hz); below
+   that it is a vented box. Our face holds TWO 12-inch in 0.70 × 0.42 m: each cell is 323 × 384 mm (not the
+   0.33 × 0.40 m the analysts assumed), mouth-to-cone area ratio 2.3 against the Altec's 4.4. No
+   Altec-proportioned version fits under the 2.00 m stack limit (25 mm spare in total).
+3. **What a horn that fits would do (model, 1:1 throat, straight sides).**
+
+   | Depth | Gain at 100 / 125 / 200 / 315 Hz | Headroom gained (voltage rule) | Box volume taken |
+   |---|---|---|---|
+   | 0.05 m | +0.2 / +0.4 / +0.9 / +1.7 dB | +0.7 dB | 10 L |
+   | 0.10 m | +0.5 / +0.8 / +1.9 / +3.1 dB | +1.4 dB (realistically +0.7 to +1.4) | 21 L |
+   | 0.15 m | +0.7 / +1.3 / +3.1 / +4.3 dB | +2.1 dB | 31 L |
+   | 0.30 m | +2.0 / +3.5 / +7.6 / +3.0 dB | +4.2 dB | 63 L (does not fit: 42–48 L spare) |
+
+   The pair's limit is the voltage/heat rule in the 100–177 Hz part of its band (cone travel has +5.7 dB spare),
+   and that is exactly where a small horn adds least. Costs: response ripple 4.1 → 6.7–7.8 dB with a resonance
+   at ~280–310 Hz (the Altec "honk" mechanism); pattern at 400 Hz narrows only ~8° (106–110° → 100–102°), no
+   control below ~315 Hz; a fixed horn leaves no room to remove the drivers from the front (319 mm frame in a
+   323 mm cell) so only a bolt-on insert is buildable; the ports must become one full-width slot; cones need a
+   guard either way.
+4. **If the owner still wants to try it:** a loose bolt-on 0.10 m insert (0.15 m at most, never 0.30 m) A/B'd on
+   the first top, adopted only if it measures ≥ 1.5 dB at 100–180 Hz. Needs a measurement microphone the owner
+   does not yet have.
+5. **Cheaper routes to the same headroom** (report 43): sub crossover at 120 Hz (+1.2 dB, free); rear tops
+   later (~4 dB less demand); and item 6 below. A third 12-inch or a 15-inch does not fit the box.
+6. **Pipeline finding — PROVISIONAL, confirmed by three independent re-derivations but not yet re-run in the
+   simulator app.** The recorded "per 2.83 V" direct-radiator curves for the 12NW100 pair were computed at
+   2.26 V (the simulator drives V = √(P·R_dc)). At a true 2.83 V the pair is ~2.0 dB more sensitive, so the
+   club-level margin quoted as **+1.4 dB in Addenda 4–6 and the HTML report is probably about +3.4 dB**, and
+   earlier horn-vs-cone comparisons were biased against the cones by the same amount. Reports 19/23/28/32 and
+   the HTML have NOT been changed yet; treat every "+1.4 dB" low-mid margin as understated until the lead
+   re-runs the control.
+7. **Second correction to earlier work:** the low-mid cones cannot sit 0.41 m below the horn centre as
+   recorded; buildable is 0.44–0.49 m. The crossover dip for a listener lying 1.5 m away at 400 Hz is therefore
+   −2.3 to −2.9 dB, not −1.9 dB (touches Addenda 4 and 6). Cone spacing is 0.335 m (0.35 m does not fit).
+8. **Triangular-prism sub base (owner's idea, 2026-12-10; first recorded here, report 41 §, confirmed by both
+   reviewers).** Right-isosceles footprint filling the corner with the outer volume of the two 705 × 717 × 975
+   boxes: legs 1.422 m, front face 2.01 m, 1.005 m deep on the diagonal, vs the rectangular pair turned 45°
+   which projects ~1.42 m. Lowest internal standing wave 128 Hz undivided, 185 Hz if split into two
+   mirror-image halves — **keep it split**. The 0.717 m deep low-mid box overhangs the triangle by 62 mm at each
+   rear corner (chamfer or shorten). The orientation angle is being studied separately (reports 44–48) before
+   any decision on box shape.
+9. **Negative results kept:** flare law changes nothing (±0.2 dB); 2:1 throat compression costs 0.3 dB; a
+   bigger mouth at the same depth removes the gain; two horns vs one shared mouth identical within 0.2 dB; one
+   12-inch in a full-width horn is worse than the present pair (−4 dB at 100 Hz).
+10. **Unsupported / unsourced:** Altec "about 5 dB" mid-band gain (one hobby measurement, forum summaries); all
+    cost figures in report 41; 1970s time-alignment history (from memory).

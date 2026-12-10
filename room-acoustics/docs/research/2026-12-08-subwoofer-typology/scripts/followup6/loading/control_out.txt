@@ -1,0 +1,80 @@
+LM8 2x12NW100 vented 110L Fb52 | 2.83 V, lossless box, baffled-piston front load
+   SPL  mine-recorded, 80-800 Hz: mean +2.10 dB, max |d| 2.34 dB;  30-80 Hz max |d| 7.20 dB
+   excursion mine/recorded, 80-800 Hz: mean +2.09 dB, max |d| 2.34 dB
+   |Z| per driver mine/recorded, 80-800 Hz: max |d| 0.48 dB
+   mean SPL 100-500 Hz: mine 101.17  recorded 99.12
+LM8 2x12NW100 vented 110L Fb52 | 2.258 V (=1 W into Re 5.1), lossless box, baffled-piston front load
+   SPL  mine-recorded, 80-800 Hz: mean +0.14 dB, max |d| 0.38 dB;  30-80 Hz max |d| 5.24 dB
+   excursion mine/recorded, 80-800 Hz: mean +0.13 dB, max |d| 0.38 dB
+   |Z| per driver mine/recorded, 80-800 Hz: max |d| 0.48 dB
+   mean SPL 100-500 Hz: mine 99.21  recorded 99.12
+LM8 2x12NW100 vented 110L Fb52 | 2.258 V, lossless box, front mass only
+   SPL  mine-recorded, 80-800 Hz: mean +0.13 dB, max |d| 0.27 dB;  30-80 Hz max |d| 5.24 dB
+   excursion mine/recorded, 80-800 Hz: mean +0.12 dB, max |d| 0.19 dB
+   |Z| per driver mine/recorded, 80-800 Hz: max |d| 0.51 dB
+   mean SPL 100-500 Hz: mine 99.26  recorded 99.12
+LM8 2x12NW100 vented 110L Fb52 | 2.258 V, QL=7 leak, baffled-piston front load
+   SPL  mine-recorded, 80-800 Hz: mean +0.11 dB, max |d| 0.38 dB;  30-80 Hz max |d| 0.55 dB
+   excursion mine/recorded, 80-800 Hz: mean +0.10 dB, max |d| 0.38 dB
+   |Z| per driver mine/recorded, 80-800 Hz: max |d| 0.30 dB
+   mean SPL 100-500 Hz: mine 99.19  recorded 99.12
+LM8 2x12NW100 vented 110L Fb52 | 2.258 V, QL=7 leak + Qp=30 port loss
+   SPL  mine-recorded, 80-800 Hz: mean +0.10 dB, max |d| 0.38 dB;  30-80 Hz max |d| 1.53 dB
+   excursion mine/recorded, 80-800 Hz: mean +0.10 dB, max |d| 0.38 dB
+   |Z| per driver mine/recorded, 80-800 Hz: max |d| 0.30 dB
+   mean SPL 100-500 Hz: mine 99.19  recorded 99.12
+   point table for: 2.258 V, lossless box
+   f Hz : SPL mine / recorded | x_pk mm mine / recorded | |Z| mine / recorded
+     50.8: 104.44 /  99.21 | 0.1043 / 0.1629 |   5.31 /   9.06
+     58.7: 101.21 /  99.09 | 0.2541 / 0.2222 |  13.30 /  15.46
+     78.3:  96.71 /  96.41 | 0.2206 / 0.2154 |  48.55 /  42.82
+     99.5:  96.58 /  96.46 | 0.1748 / 0.1732 |  18.08 /  17.98
+    126.5:  97.42 /  97.36 | 0.1363 / 0.1356 |  11.31 /  11.22
+    160.8:  98.61 /  98.57 | 0.1042 / 0.1039 |   8.19 /   8.06
+    204.4:  99.75 /  99.71 | 0.0769 / 0.0766 |   6.48 /   6.31
+    247.6: 100.39 / 100.33 | 0.0576 / 0.0572 |   5.74 /   5.55
+    314.7: 100.54 / 100.44 | 0.0369 / 0.0365 |   5.43 /   5.25
+    400.1:  99.87 /  99.72 | 0.0214 / 0.0210 |   5.75 /   5.59
+    508.5:  98.57 /  98.35 | 0.0115 / 0.0112 |   6.63 /   6.51
+    616.1:  97.26 /  96.97 | 0.0067 / 0.0065 |   7.71 /   7.63
+    783.0:  95.44 /  95.06 | 0.0034 / 0.0032 |   9.54 /   9.50
+LM2 1x12NW100 vented 60L Fb55 | 2.83 V, lossless box, baffled-piston front load
+   SPL  mine-recorded, 80-800 Hz: mean +2.01 dB, max |d| 2.29 dB;  30-80 Hz max |d| 7.63 dB
+   excursion mine/recorded, 80-800 Hz: mean +1.99 dB, max |d| 2.29 dB
+   |Z| per driver mine/recorded, 80-800 Hz: max |d| 0.56 dB
+   mean SPL 100-500 Hz: mine 95.23  recorded 93.30
+LM2 1x12NW100 vented 60L Fb55 | 2.258 V (=1 W into Re 5.1), lossless box, baffled-piston front load
+   SPL  mine-recorded, 80-800 Hz: mean +0.05 dB, max |d| 0.33 dB;  30-80 Hz max |d| 5.67 dB
+   excursion mine/recorded, 80-800 Hz: mean +0.03 dB, max |d| 0.33 dB
+   |Z| per driver mine/recorded, 80-800 Hz: max |d| 0.56 dB
+   mean SPL 100-500 Hz: mine 93.27  recorded 93.30
+LM2 1x12NW100 vented 60L Fb55 | 2.258 V, lossless box, front mass only
+   SPL  mine-recorded, 80-800 Hz: mean +0.04 dB, max |d| 0.29 dB;  30-80 Hz max |d| 5.67 dB
+   excursion mine/recorded, 80-800 Hz: mean +0.03 dB, max |d| 0.20 dB
+   |Z| per driver mine/recorded, 80-800 Hz: max |d| 0.58 dB
+   mean SPL 100-500 Hz: mine 93.33  recorded 93.30
+LM2 1x12NW100 vented 60L Fb55 | 2.258 V, QL=7 leak, baffled-piston front load
+   SPL  mine-recorded, 80-800 Hz: mean +0.01 dB, max |d| 0.33 dB;  30-80 Hz max |d| 0.69 dB
+   excursion mine/recorded, 80-800 Hz: mean +0.01 dB, max |d| 0.33 dB
+   |Z| per driver mine/recorded, 80-800 Hz: max |d| 0.30 dB
+   mean SPL 100-500 Hz: mine 93.25  recorded 93.30
+LM2 1x12NW100 vented 60L Fb55 | 2.258 V, QL=7 leak + Qp=30 port loss
+   SPL  mine-recorded, 80-800 Hz: mean +0.01 dB, max |d| 0.33 dB;  30-80 Hz max |d| 1.71 dB
+   excursion mine/recorded, 80-800 Hz: mean +0.01 dB, max |d| 0.33 dB
+   |Z| per driver mine/recorded, 80-800 Hz: max |d| 0.30 dB
+   mean SPL 100-500 Hz: mine 93.25  recorded 93.30
+   point table for: 2.258 V, lossless box
+   f Hz : SPL mine / recorded | x_pk mm mine / recorded | |Z| mine / recorded
+     50.8:  95.41 /  92.10 | 0.2736 / 0.2346 |   7.71 /  10.66
+     58.7:  98.63 /  94.89 | 0.2147 / 0.1897 |   8.88 /  12.51
+     78.3:  91.55 /  91.20 | 0.2206 / 0.2149 |  49.27 /  42.27
+     99.5:  90.95 /  90.85 | 0.1747 / 0.1735 |  17.84 /  17.73
+    126.5:  91.60 /  91.59 | 0.1362 / 0.1362 |  11.22 /  11.13
+    160.8:  92.70 /  92.74 | 0.1041 / 0.1047 |   8.16 /   8.02
+    204.4:  93.79 /  93.87 | 0.0768 / 0.0775 |   6.47 /   6.30
+    247.6:  94.40 /  94.49 | 0.0575 / 0.0581 |   5.73 /   5.55
+    314.7:  94.53 /  94.60 | 0.0368 / 0.0371 |   5.43 /   5.25
+    400.1:  93.86 /  93.85 | 0.0214 / 0.0213 |   5.75 /   5.59
+    508.5:  92.56 /  92.44 | 0.0115 / 0.0113 |   6.63 /   6.51
+    616.1:  91.24 /  91.03 | 0.0067 / 0.0066 |   7.71 /   7.63
+    783.0:  89.42 /  89.09 | 0.0034 / 0.0033 |   9.54 /   9.50

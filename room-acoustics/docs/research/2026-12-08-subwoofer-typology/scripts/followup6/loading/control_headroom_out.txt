@@ -1,0 +1,14 @@
+convention = study
+   free-field sensitivity (mean of the three band points): 95.6 dB   [recorded 95.4]
+   max peak SPL at 1 m free field: 127.3 dB   [recorded 127.3]
+   voltage needed (3-point rule): 150.4 V of 178.9 V -> thermal margin +1.51 dB   [recorded 153 V, +1.4 dB]
+   octave shares 125 / 250 / 500 Hz: 121 V / 86 V / 23 V   [recorded: 125 Hz octave = 121 V]
+   voltage needed (1/12-octave version): 149.1 V -> +1.58 dB; by octave 117 V / 90 V / 22 V
+   excursion: max 4.66 mm at 114 Hz -> margin +5.71 dB   [recorded +5.7]
+convention = true
+   free-field sensitivity (mean of the three band points): 97.6 dB   [recorded 95.4]
+   max peak SPL at 1 m free field: 129.3 dB   [recorded 127.3]
+   voltage needed (3-point rule): 120.0 V of 178.9 V -> thermal margin +3.47 dB   [recorded 153 V, +1.4 dB]
+   octave shares 125 / 250 / 500 Hz: 97 V / 69 V / 18 V   [recorded: 125 Hz octave = 121 V]
+   voltage needed (1/12-octave version): 119.0 V -> +3.54 dB; by octave 93 V / 72 V / 18 V
+   excursion: max 4.66 mm at 114 Hz -> margin +5.71 dB   [recorded +5.7]

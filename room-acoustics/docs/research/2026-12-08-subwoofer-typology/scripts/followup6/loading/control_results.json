@@ -1,0 +1,14 @@
+{
+ "LM8 2x12NW100 vented 110L Fb52": {
+  "mean_100_500_mine": 99.21,
+  "mean_100_500_recorded": 99.12,
+  "max_abs_spl_diff_80_800": 0.38,
+  "max_abs_x_diff_dB_80_800": 0.38
+ },
+ "LM2 1x12NW100 vented 60L Fb55": {
+  "mean_100_500_mine": 93.27,
+  "mean_100_500_recorded": 93.3,
+  "max_abs_spl_diff_80_800": 0.33,
+  "max_abs_x_diff_dB_80_800": 0.33
+ }
+}
