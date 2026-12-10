@@ -274,7 +274,7 @@ Decide on rear tops after measuring the prototype with a standing crowd.
    and channels. It does not improve stereo (clean zone 1.1–1.8 m² of 18.6 either way).
 4. **Coverage:** 90° horizontal wanted (60° × 40° rejected: +0.3–0.6 dB std, +1.7 dB demand); vertical pattern
    barely matters (≤ 0.3 dB) and cannot be controlled below ≈ 1 kHz in this box anyway. Compact point source,
-   not a short array. ME464 is 70° × 55°: ≈ +0.2 dB std, +0.9 dB mid/high demand — accepted.
+   not a short array. ME464 is 70° × 55°: ≈ +0.2 dB std, +0.9 dB mid/high demand — accepted. (**Amended in Addendum 6**: the demand figure is withdrawn; B&C's current sheet says 80° × 60°.)
 5. **Requirement sensitivity:** 2-point margin of the recommended top is +1.4 dB at 103 dBA Leq with 15 dB
    crest and a +6 dB kick tilt; +4.4 dB at 12 dB crest; +7.4 dB at 100 dBA / 12 dB. Realistic: 0 ± 3 dB at the
    top of the brief. 103 dBA at the far seat implies ≈ 109 dBA near the stacks.
@@ -391,3 +391,56 @@ evenness advantage of the rear pair stands (reproduced by an independent modal s
    resistor pad is safe only with the horn-mid limiter near 22 Vrms; "17 dB between both stacks" is geometrically
    impossible and replaced by ~14 dB per stack; all-front does not save floor area (2.4 vs 2.0 m²) — it frees
    the rear corners.
+
+## Addendum 6 (2026-12-10) — how the ME464 horn shape was arrived at; three amendments to Addendum 4
+
+Prompted by the owner: "ME464 was recommended but not sure we did a full analysis of how we arrived at that
+shape." **We had not**: report 20 chose it because it is B&C's horn for the DCX464, plus one Keele-rule screen.
+Team: three Fable specialists (market survey, coverage-angle sweep, loading/crossover physics) and one adversarial
+reviewer; orchestration `scripts/workflow-followup5.js`. Reports `reports/34`–`36`, review `reports/37`
+(**the review overrides the studies**). Scripts and data: `scripts/followup5/<candidates|coverage|loading|review>/`.
+Nothing is measured. Authorship: Claude (Fable 5.2) agents, lead-edited; owner: shhhum.
+
+**Verdict: keep the ME464.** Controls reproduced (aiming control 0.0000 dB; coverage baseline; reviewer's
+independent direct-sound model gives 90x60 − 70x55 = −0.25 dB sd, +1.3 dB quiet tenth vs −0.27 / +1.3 dB).
+
+1. **Coverage angle is a tie, not the reason.** 6,996-case sweep (H 50–120°, V 40–80°, mouth 0.27–0.70 m, toe-in
+   30–55°, tilt). sd of level over the floor at toe 45°: 2.69 / 2.40 / 2.14 / 1.98 / 1.87 / 1.73 dB for
+   50x40 / 60x40 / 70x55 / 80x60 / 90x60 / 120x60. With ±2 dB off-axis model uncertainty, 70–100° H × 50–60° V
+   are ties; only ≤ 60° is clearly worse (quiet tenth −1.6 dB at 60x40, −2.5 dB at 50x40). Vertical 40–80°
+   changes evenness ≤ 0.06 dB. Toe-in 40–50° flat; stereo overlap peaks at 45°. Tilt 10–20° flat (10° stands).
+2. **Size is the reason.** The ME464 is the only horn on sale that fits the 0.70 m box, takes the DCX464 with
+   maker's data and hands over at 400–450 Hz. Each step up costs the 12-inch pair (the weakest part): club margin
+   +1.4 / +0.9 / +0.5 / −0.2 dB at 400 / 450 / 500 / 630 Hz; pair beamwidth 109 / 93 / 82 / 62°; lying-listener
+   lobe at 1.5 m −1.9 / −2.5 / −3.2 / −5.5 dB. Large mouth also cuts tonal-balance spread over the floor from
+   3.6 dB (0.27 m horn) to 1.4 dB. Mouth larger than the ME464: ≤ 0.3 dB on any measure.
+3. **Alternatives.** > 30 horns surveyed. XT1464 (60x50, 380 mm; 500–650 Hz; cone margin +0.5 to −0.3 dB;
+   ~EUR 420 less per top) is the fallback if the ME464 is unobtainable, and a candidate for rear tops (untested).
+   RCF HF950 (90x50) ~600–700 Hz [E], no data. Horns that load to 300–400 Hz are ≥ 0.8 m or discontinued. Changing
+   to a 2-inch coax (Axi2050, BMS 4594HE) does not help. Custom horn (90x50, up to 660x540x600 mm): gain below
+   model uncertainty, similar cost, HF unverifiable without measurement gear — not now.
+4. **Negative results / errors caught by the review (do not cite the withdrawn numbers).**
+   - Report 36's "400 Hz is on the edge (+1.6 dB excursion margin); raise the crossover to 450–500 Hz" is
+     **withdrawn**: it equalised the horn flat far below the crossover (98 % of computed travel came from below
+     it). With the equaliser frozen below the crossover the margin is ≈ +13.7 dB at 400 Hz (±2 dB).
+     Likewise "lowest crossover 500/630/710/400 Hz" → 350/450/560/300 Hz, and "a smaller horn means a 5–19 dB
+     hole" was asserted, not computed (XT1464 at 630 Hz: −2.8 dB).
+   - Report 34's evenness figures (1.87 / 1.97 dB) come from an older model generation; quote report 35 only.
+   - The coverage model alone cannot choose between horns (it ignores the crossover) — the reason an angle-only
+     analysis would have picked a small 90° horn.
+   - ME464 turned on its side: worse (sd 2.75 vs 2.26 dB; stack 2.07 m).
+5. **Maker's data.** B&C revised the ME464's stated coverage from 70 x 55 to 80 x 60 on 2020-10-20 (true −6 dB
+   width unknown, 66–80°; result insensitive). B&C's own mid-section curve is −3 dB at ~390 Hz and falls
+   ~27 dB/oct below: "300 Hz" is a flare label; the working limit is ~400 Hz (a press test says 300 Hz on the
+   prototype horn — unresolved). One forum report of 5.5 dB unit-to-unit HF difference: buy a matched pair,
+   measure on arrival.
+6. **Amendments to Addendum 4 (not retractions of the design).** (a) "+0.9 dB mid/high demand" for the ME464 vs a
+   90x60 horn is withdrawn — per unit of sound on the floor the ME464 needs ~0.5 dB *less* drive. (b) Mid
+   sensitivity at 400 Hz is 108.0 dB, not 111.1; B&C's combination sheet lists 109.4 / 105.8 dB (mid / high) vs
+   the 111.1 / 111.4 used — the 105.8 conflicts with B&C's own curve (110–114 dB at 4–16 kHz): **ask B&C and
+   re-check the 12 dB high-section pad** of reports 28/32. (c) The low-mid/mid crossover is "400 Hz design value,
+   adjustable 400–500 Hz in DSP, no boost below the crossover"; try 400/450/500 Hz on the prototype.
+7. **What would change the answer:** bad measured distortion at 400–500 Hz; measured width < 65° (try toe-in 40°
+   first); ME464 unobtainable; rear tops built; measurement gear bought; livelier walls (favours the ME464).
+   Not surveyed: Beyma, Limmer large horns, P.Audio, PRV, made-to-order printed horns; no Taiwan price found.
+8. **HTML:** new Summary before Part 1; new section 16 "Why this horn"; later sections renumbered (+1).

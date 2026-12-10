@@ -1,0 +1,11 @@
+[1] followup4/aiming/control.py -> control: max |mine - model.py| over 3 tilts x 3 ear heights x 5 distances x 5 bands = 0.0000 dB | CONTROL OK (direct-sound geometry, tilt sign and directivity convention match tops/coverage/model.py)
+[2] keele_bw vs model.py beamwidths (capped at 180 deg): max difference 0.0000 deg
+[3a] uniform tube, matched end: max |Zin/Z0 - 1| = 1.11e-15
+[3b] exponential horn fc 300 Hz,   330 Hz: model r = 0.417, theory 0.417
+[3b] exponential horn fc 300 Hz,   400 Hz: model r = 0.661, theory 0.661
+[3b] exponential horn fc 300 Hz,   500 Hz: model r = 0.800, theory 0.800
+[3b] exponential horn fc 300 Hz,   630 Hz: model r = 0.879, theory 0.879
+[3b] exponential horn fc 300 Hz,   800 Hz: model r = 0.927, theory 0.927
+[3b] exponential horn fc 300 Hz,  1200 Hz: model r = 0.968, theory 0.968
+[3c] piston radiation resistance at ka 0.1, 0.2, 5, 20: [0.005  0.0199 0.9913 0.9937]  theory (ka)^2/2 = [0.005 0.02 ] , ~1 at high ka
+ALL CONTROLS OK

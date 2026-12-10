@@ -1,0 +1,40 @@
+1. HORIZONTAL BEAM OF THE SIDE-BY-SIDE 12-INCH PAIR (-6 dB full width, deg) and first null (deg off axis)
+   f Hz | point sources 0.33 m (report 34: 120/88/71/-/59/51/41) | pistons 0.335 m in a wall (report 36: 109/82/-/62/-/48/38) | ONE piston only | null 0.33 m
+     400 |   120 |   109 |   180 | none
+     500 |    88 |    82 |   180 | none
+     600 |    71 |    66 |   180 | 60
+     630 |    67 |    62 |   180 | 56
+     700 |    59 |    56 |   180 | 48
+     800 |    51 |    48 |   180 | 41
+    1000 |    41 |    38 |   137 | 31
+   -> both reports reproduce; they differ by 6-11 deg only because one uses point sources and the other pistons.
+   -> at 500 Hz the pair is 82-88 deg wide = the same as the horn's nominal 80 deg.  The pair is NOT narrower than the horn until above ~500 Hz.
+
+2. VERTICAL CROSSOVER LOBE, LR24, aligned for a seated listener at 3 m (level at the crossover frequency re perfect sum, dB)
+   crossover | lying 1.5 m, d 0.41 (report 36: -1.9/-2.5/-3.2/-5.5/-10.9/-30) | d 0.45 (spacing used in reports 20 and 34) | d 0.31 small horn
+     400 |   -1.9 |   -2.3 |   -1.1
+     450 |   -2.5 |   -3.1 |   -1.4
+     500 |   -3.2 |   -3.9 |   -1.7
+     630 |   -5.5 |   -7.0 |   -2.8
+     800 |  -10.9 |  -15.7 |   -5.0
+    1000 |  -29.9 |  -14.6 |   -9.1
+   far-field first null at 400 Hz: d 0.41 m -> None (none: lambda/2d > 1);  d 0.45 m -> 72.3 deg (report 20: 72.3)
+   -> report 34's "cancellation at 71 deg with the ME464" and report 36's "no cancellation angle" are the same physics with 0.45 vs 0.41 m spacing.
+
+3. "PATTERN CONTROL DOWN TO" FOR THE ME464: one rule, three answers in three reports
+   report 34: 80 deg, flange 0.575 m, K 25000: horizontal 543 Hz
+   report 35 / 20: 70 deg, flange 0.575 m, K 25000: horizontal 621 Hz
+   report 36: 80 deg, aperture 0.538 m, K 25300: horizontal 588 Hz
+   report 34: 60 deg, 0.505 m: vertical 825 Hz
+   report 35: 55 deg, 0.505 m: vertical 900 Hz
+   report 36: 60 deg, 0.470 m: vertical 897 Hz
+   -> say "about 550-620 Hz horizontally and 800-900 Hz vertically"; the spread is the uncertainty of the rule's inputs.
+   custom horn 90 deg: 0.66 m mouth -> 421 Hz (report 34: 421);  0.70 m -> 402 Hz (report 36: ~400)
+
+4. ME464 DIRECTIVITY INDEX AT THE CROSSOVER: report 36 uses two different values in its own two calculations
+   400 Hz: loading.py (excursion margins) assumes beam 118 x 135 deg -> DI 5.4 dB;  handover table (digitised map) gives DI 3.0 dB
+   450 Hz: loading.py (excursion margins) assumes beam 105 x 120 deg -> DI 6.2 dB;  handover table (digitised map) gives DI ~3.5 dB
+   500 Hz: loading.py (excursion margins) assumes beam 94 x 108 deg -> DI 7.0 dB;  handover table (digitised map) gives DI 5.3 dB
+   630 Hz: loading.py (excursion margins) assumes beam 80 x 85 deg -> DI 8.4 dB;  handover table (digitised map) gives DI 7.5 dB
+   -> the excursion margins at 400-450 Hz assume the horn is about 2 dB more directional than the same report's hand-over table says.
+      Consequence is quantified in loading_check.py (b): against the B&C response curve the 400 Hz margin is about 3.5 dB lower than printed.

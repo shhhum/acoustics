@@ -1,0 +1,825 @@
+{
+ "meta": {
+  "report": "reports/34-horn-candidates.md",
+  "generated_by": "scripts/followup5/candidates/candidates.py",
+  "note": "Nothing measured. Datasheet inputs are in candidates.json with source URLs; everything here is computed from them."
+ },
+ "mouth_size": {
+  "note": "Mouth width and height of each horn against the clear opening of the 0.70 x 0.58 m horn box (0.664 x 0.544 m). Points outside the rectangle do not fit.",
+  "x_unit": "mm (mouth width)",
+  "y_unit": "mm (mouth height)",
+  "box_opening_mm": [
+   664,
+   544
+  ],
+  "series": [
+   {
+    "label": "B&C ME464",
+    "x": 575,
+    "y": 505,
+    "group": "baseline",
+    "fits": true
+   },
+   {
+    "label": "RCF HF950",
+    "x": 300,
+    "y": 300,
+    "group": "shortlist",
+    "fits": true
+   },
+   {
+    "label": "18 Sound XT1464",
+    "x": 380,
+    "y": 304,
+    "group": "shortlist",
+    "fits": true
+   },
+   {
+    "label": "BMS 2236 (2\" throat)",
+    "x": 498,
+    "y": 348,
+    "group": "shortlist",
+    "fits": true
+   },
+   {
+    "label": "JBL 2380A (2\" throat)",
+    "x": 445,
+    "y": 279,
+    "group": "shortlist",
+    "fits": true
+   },
+   {
+    "label": "FaitalPRO LTH142",
+    "x": 350,
+    "y": 240,
+    "group": "shortlist",
+    "fits": true
+   },
+   {
+    "label": "18 Sound XR1496C",
+    "x": 270,
+    "y": 270,
+    "group": "shortlist",
+    "fits": true
+   },
+   {
+    "label": "B&C ME90",
+    "x": 270,
+    "y": 270,
+    "group": "too small",
+    "fits": true
+   },
+   {
+    "label": "B&C ME60 (2\" throat)",
+    "x": 270,
+    "y": 237,
+    "group": "too small",
+    "fits": true
+   },
+   {
+    "label": "18 Sound XR1464C",
+    "x": 270,
+    "y": 270,
+    "group": "too small",
+    "fits": true
+   },
+   {
+    "label": "RCF HF94",
+    "x": 250,
+    "y": 250,
+    "group": "too small",
+    "fits": true
+   },
+   {
+    "label": "RCF HF64",
+    "x": 250,
+    "y": 250,
+    "group": "too small",
+    "fits": true
+   },
+   {
+    "label": "B&C ME148 (line-array waveguide)",
+    "x": 240,
+    "y": 80,
+    "group": "wrong type",
+    "fits": true
+   },
+   {
+    "label": "Limmer 250 (1.4\" or 2\")",
+    "x": 390,
+    "y": 280,
+    "group": "too small",
+    "fits": true
+   },
+   {
+    "label": "JBL 2386 (2\" throat)",
+    "x": 445,
+    "y": 279,
+    "group": "wrong coverage",
+    "fits": true
+   },
+   {
+    "label": "JBL 2360A (2\" throat)",
+    "x": 795,
+    "y": 795,
+    "group": "does not fit",
+    "fits": false
+   },
+   {
+    "label": "Klipsch K-402 (2\" throat)",
+    "x": 900,
+    "y": 530,
+    "group": "does not fit",
+    "fits": false
+   },
+   {
+    "label": "Electro-Voice HP940 (2\" throat)",
+    "x": 533,
+    "y": 330,
+    "group": "discontinued",
+    "fits": true
+   },
+   {
+    "label": "SEOS-30 (2\" throat, DIY group buy)",
+    "x": 762,
+    "y": 400,
+    "group": "does not fit",
+    "fits": false
+   },
+   {
+    "label": "Joseph Crowe ES-290 biradial (wood, No. 1670)",
+    "x": 780,
+    "y": 300,
+    "group": "does not fit",
+    "fits": false
+   },
+   {
+    "label": "Azura AH-340 (round, Le Cleac'h)",
+    "x": 505,
+    "y": 505,
+    "group": "wrong type",
+    "fits": true
+   },
+   {
+    "label": "at-horns A520G2 (round, 3D-print files)",
+    "x": 520,
+    "y": 520,
+    "group": "wrong type",
+    "fits": true
+   },
+   {
+    "label": "B&C \"Tromba\" prototype (pre-ME464)",
+    "x": 597,
+    "y": 445,
+    "group": "not purchasable",
+    "fits": true
+   },
+   {
+    "label": "Custom 90x50 horn filling the box (hypothetical)",
+    "x": 660,
+    "y": 540,
+    "group": "custom",
+    "fits": true
+   }
+  ]
+ },
+ "lowest_crossover": {
+  "note": "Lowest crossover to plan for with the DCX464 on each horn (maker figure, forum evidence or estimate; basis in candidates.json). Target is 400 Hz.",
+  "unit": "Hz",
+  "target_hz": 400.0,
+  "series": [
+   {
+    "label": "B&C ME464",
+    "value": 400,
+    "maker_cutoff_hz": 300,
+    "maker_rec_xo_hz": null,
+    "group": "baseline"
+   },
+   {
+    "label": "RCF HF950",
+    "value": 700,
+    "maker_cutoff_hz": 400,
+    "maker_rec_xo_hz": null,
+    "group": "shortlist"
+   },
+   {
+    "label": "18 Sound XT1464",
+    "value": 600,
+    "maker_cutoff_hz": 500,
+    "maker_rec_xo_hz": 800,
+    "group": "shortlist"
+   },
+   {
+    "label": "BMS 2236 (2\" throat)",
+    "value": 550,
+    "maker_cutoff_hz": 400,
+    "maker_rec_xo_hz": null,
+    "group": "shortlist"
+   },
+   {
+    "label": "JBL 2380A (2\" throat)",
+    "value": 600,
+    "maker_cutoff_hz": 400,
+    "maker_rec_xo_hz": 500,
+    "group": "shortlist"
+   },
+   {
+    "label": "FaitalPRO LTH142",
+    "value": 800,
+    "maker_cutoff_hz": 500,
+    "maker_rec_xo_hz": 800,
+    "group": "shortlist"
+   },
+   {
+    "label": "18 Sound XR1496C",
+    "value": 900,
+    "maker_cutoff_hz": null,
+    "maker_rec_xo_hz": 800,
+    "group": "shortlist"
+   },
+   {
+    "label": "B&C ME90",
+    "value": 1000,
+    "maker_cutoff_hz": 900,
+    "maker_rec_xo_hz": null,
+    "group": "too small"
+   },
+   {
+    "label": "B&C ME60 (2\" throat)",
+    "value": 900,
+    "maker_cutoff_hz": 800,
+    "maker_rec_xo_hz": null,
+    "group": "too small"
+   },
+   {
+    "label": "18 Sound XR1464C",
+    "value": 900,
+    "maker_cutoff_hz": 800,
+    "maker_rec_xo_hz": 800,
+    "group": "too small"
+   },
+   {
+    "label": "RCF HF94",
+    "value": 900,
+    "maker_cutoff_hz": 500,
+    "maker_rec_xo_hz": null,
+    "group": "too small"
+   },
+   {
+    "label": "RCF HF64",
+    "value": 900,
+    "maker_cutoff_hz": 500,
+    "maker_rec_xo_hz": null,
+    "group": "too small"
+   },
+   {
+    "label": "B&C ME148 (line-array waveguide)",
+    "value": 500,
+    "maker_cutoff_hz": 500,
+    "maker_rec_xo_hz": null,
+    "group": "wrong type"
+   },
+   {
+    "label": "Limmer 250 (1.4\" or 2\")",
+    "value": 900,
+    "maker_cutoff_hz": 800,
+    "maker_rec_xo_hz": null,
+    "group": "too small"
+   },
+   {
+    "label": "JBL 2386 (2\" throat)",
+    "value": 450,
+    "maker_cutoff_hz": 350,
+    "maker_rec_xo_hz": 400,
+    "group": "wrong coverage"
+   },
+   {
+    "label": "JBL 2360A (2\" throat)",
+    "value": 400,
+    "maker_cutoff_hz": 350,
+    "maker_rec_xo_hz": null,
+    "group": "does not fit"
+   },
+   {
+    "label": "Klipsch K-402 (2\" throat)",
+    "value": 350,
+    "maker_cutoff_hz": null,
+    "maker_rec_xo_hz": null,
+    "group": "does not fit"
+   },
+   {
+    "label": "Electro-Voice HP940 (2\" throat)",
+    "value": 600,
+    "maker_cutoff_hz": 500,
+    "maker_rec_xo_hz": null,
+    "group": "discontinued"
+   },
+   {
+    "label": "SEOS-30 (2\" throat, DIY group buy)",
+    "value": 600,
+    "maker_cutoff_hz": null,
+    "maker_rec_xo_hz": null,
+    "group": "does not fit"
+   },
+   {
+    "label": "Joseph Crowe ES-290 biradial (wood, No. 1670)",
+    "value": 400,
+    "maker_cutoff_hz": 290,
+    "maker_rec_xo_hz": null,
+    "group": "does not fit"
+   },
+   {
+    "label": "Azura AH-340 (round, Le Cleac'h)",
+    "value": 600,
+    "maker_cutoff_hz": 340,
+    "maker_rec_xo_hz": null,
+    "group": "wrong type"
+   },
+   {
+    "label": "at-horns A520G2 (round, 3D-print files)",
+    "value": 700,
+    "maker_cutoff_hz": null,
+    "maker_rec_xo_hz": null,
+    "group": "wrong type"
+   },
+   {
+    "label": "Celestion \"Big Red Horn\" (2\" throat, show piece)",
+    "value": 500,
+    "maker_cutoff_hz": 400,
+    "maker_rec_xo_hz": null,
+    "group": "not purchasable"
+   },
+   {
+    "label": "B&C \"Tromba\" prototype (pre-ME464)",
+    "value": 400,
+    "maker_cutoff_hz": 300,
+    "maker_rec_xo_hz": null,
+    "group": "not purchasable"
+   },
+   {
+    "label": "Custom 90x50 horn filling the box (hypothetical)",
+    "value": 400,
+    "maker_cutoff_hz": 300,
+    "maker_rec_xo_hz": null,
+    "group": "custom"
+   }
+  ]
+ },
+ "pattern_control": {
+  "note": "Frequency below which the horn can no longer hold its nominal angle (Keele rule, 25000/(angle x mouth)). Lower is better.",
+  "unit": "Hz",
+  "series": [
+   {
+    "label": "B&C ME464",
+    "horizontal": 543,
+    "vertical": 825,
+    "group": "baseline"
+   },
+   {
+    "label": "RCF HF950",
+    "horizontal": 926,
+    "vertical": 1667,
+    "group": "shortlist"
+   },
+   {
+    "label": "18 Sound XT1464",
+    "horizontal": 1096,
+    "vertical": 1645,
+    "group": "shortlist"
+   },
+   {
+    "label": "BMS 2236 (2\" throat)",
+    "horizontal": 837,
+    "vertical": 1796,
+    "group": "shortlist"
+   },
+   {
+    "label": "JBL 2380A (2\" throat)",
+    "horizontal": 624,
+    "vertical": 2240,
+    "group": "shortlist"
+   },
+   {
+    "label": "FaitalPRO LTH142",
+    "horizontal": 1190,
+    "vertical": 2083,
+    "group": "shortlist"
+   },
+   {
+    "label": "18 Sound XR1496C",
+    "horizontal": 1029,
+    "vertical": 1543,
+    "group": "shortlist"
+   },
+   {
+    "label": "B&C ME90",
+    "horizontal": 1157,
+    "vertical": 1543,
+    "group": "too small"
+   },
+   {
+    "label": "B&C ME60 (2\" throat)",
+    "horizontal": 1543,
+    "vertical": 2637,
+    "group": "too small"
+   },
+   {
+    "label": "18 Sound XR1464C",
+    "horizontal": 1543,
+    "vertical": 2315,
+    "group": "too small"
+   },
+   {
+    "label": "RCF HF94",
+    "horizontal": 1111,
+    "vertical": 2500,
+    "group": "too small"
+   },
+   {
+    "label": "RCF HF64",
+    "horizontal": 1667,
+    "vertical": 2500,
+    "group": "too small"
+   },
+   {
+    "label": "B&C ME148 (line-array waveguide)",
+    "horizontal": 868,
+    "vertical": 31250,
+    "group": "wrong type"
+   },
+   {
+    "label": "Limmer 250 (1.4\" or 2\")",
+    "horizontal": 1068,
+    "vertical": 2232,
+    "group": "too small"
+   },
+   {
+    "label": "JBL 2386 (2\" throat)",
+    "horizontal": 1404,
+    "vertical": 4480,
+    "group": "wrong coverage"
+   },
+   {
+    "label": "JBL 2360A (2\" throat)",
+    "horizontal": 349,
+    "vertical": 786,
+    "group": "does not fit"
+   },
+   {
+    "label": "Klipsch K-402 (2\" throat)",
+    "horizontal": 309,
+    "vertical": 786,
+    "group": "does not fit"
+   },
+   {
+    "label": "Electro-Voice HP940 (2\" throat)",
+    "horizontal": 521,
+    "vertical": 1894,
+    "group": "discontinued"
+   },
+   {
+    "label": "SEOS-30 (2\" throat, DIY group buy)",
+    "horizontal": 365,
+    "vertical": 1562,
+    "group": "does not fit"
+   },
+   {
+    "label": "Joseph Crowe ES-290 biradial (wood, No. 1670)",
+    "horizontal": 356,
+    "vertical": 2083,
+    "group": "does not fit"
+   },
+   {
+    "label": "Azura AH-340 (round, Le Cleac'h)",
+    "horizontal": 825,
+    "vertical": 825,
+    "group": "wrong type"
+   },
+   {
+    "label": "at-horns A520G2 (round, 3D-print files)",
+    "horizontal": 601,
+    "vertical": 601,
+    "group": "wrong type"
+   },
+   {
+    "label": "B&C \"Tromba\" prototype (pre-ME464)",
+    "horizontal": 523,
+    "vertical": 936,
+    "group": "not purchasable"
+   },
+   {
+    "label": "Custom 90x50 horn filling the box (hypothetical)",
+    "horizontal": 421,
+    "vertical": 926,
+    "group": "custom"
+   }
+  ]
+ },
+ "woofer_pair_beamwidth": {
+  "note": "Horizontal -6 dB beamwidth of the two side-by-side 12-inch drivers (0.33 m apart) versus crossover frequency. Above ~520 Hz a null appears inside the audience.",
+  "x_unit": "Hz",
+  "y_unit": "degrees",
+  "series": [
+   {
+    "label": "12-inch pair beamwidth",
+    "x": [
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     1000
+    ],
+    "y": [
+     180.0,
+     120.0,
+     87.7,
+     70.5,
+     59.3,
+     51.3,
+     40.5
+    ]
+   },
+   {
+    "label": "first null angle off axis",
+    "x": [
+     300,
+     400,
+     500,
+     600,
+     700,
+     800,
+     1000
+    ],
+    "y": [
+     null,
+     null,
+     null,
+     60.0,
+     47.9,
+     40.5,
+     31.3
+    ]
+   }
+  ]
+ },
+ "cost": {
+  "note": "Horn plus one DCX464 (EUR 459) per top, ex VAT, plus EUR 40 for a throat adapter where the horn has a 2-inch throat. Prices marked [M] in candidates.json are unverified.",
+  "unit": "EUR per top",
+  "series": [
+   {
+    "label": "B&C ME464",
+    "value": 965,
+    "horn_only": 506,
+    "group": "baseline"
+   },
+   {
+    "label": "RCF HF950",
+    "value": 529,
+    "horn_only": 70,
+    "group": "shortlist"
+   },
+   {
+    "label": "18 Sound XT1464",
+    "value": 541,
+    "horn_only": 82,
+    "group": "shortlist"
+   },
+   {
+    "label": "BMS 2236 (2\" throat)",
+    "value": 649,
+    "horn_only": 150,
+    "group": "shortlist"
+   },
+   {
+    "label": "JBL 2380A (2\" throat)",
+    "value": 669,
+    "horn_only": 170,
+    "group": "shortlist"
+   },
+   {
+    "label": "FaitalPRO LTH142",
+    "value": 559,
+    "horn_only": 100,
+    "group": "shortlist"
+   },
+   {
+    "label": "18 Sound XR1496C",
+    "value": 559,
+    "horn_only": 100,
+    "group": "shortlist"
+   },
+   {
+    "label": "B&C ME90",
+    "value": 549,
+    "horn_only": 90,
+    "group": "too small"
+   },
+   {
+    "label": "Limmer 250 (1.4\" or 2\")",
+    "value": 683,
+    "horn_only": 224,
+    "group": "too small"
+   }
+  ]
+ },
+ "coverage_evenness": {
+  "note": "Coverage model (tops/coverage/model.py, old 6.2 x 5.8 m room, 2-point, source 1.7 m, tilt 10 deg down) run with each horn's nominal angles and mouth size: spread of level over the listening area, all three ear heights. It ignores the crossover, so it only shows the effect of angle and mouth size.",
+  "unit": "dB (standard deviation)",
+  "series": [
+   {
+    "label": "B&C ME464",
+    "broadband_A": 1.867,
+    "band_2k": 1.956,
+    "band_4k": 1.976,
+    "extra_drive_needed_db": 0.0,
+    "group": "baseline"
+   },
+   {
+    "label": "RCF HF950",
+    "broadband_A": 1.675,
+    "band_2k": 1.919,
+    "band_4k": 1.938,
+    "extra_drive_needed_db": -0.886,
+    "group": "shortlist"
+   },
+   {
+    "label": "18 Sound XT1464",
+    "broadband_A": 1.889,
+    "band_2k": 2.39,
+    "band_4k": 2.409,
+    "extra_drive_needed_db": 0.22,
+    "group": "shortlist"
+   },
+   {
+    "label": "BMS 2236 (2\" throat)",
+    "broadband_A": 1.974,
+    "band_2k": 2.464,
+    "band_4k": 2.482,
+    "extra_drive_needed_db": 0.967,
+    "group": "shortlist"
+   },
+   {
+    "label": "JBL 2380A (2\" throat)",
+    "broadband_A": 1.729,
+    "band_2k": 1.969,
+    "band_4k": 2.06,
+    "extra_drive_needed_db": -0.491,
+    "group": "shortlist"
+   },
+   {
+    "label": "FaitalPRO LTH142",
+    "broadband_A": 1.85,
+    "band_2k": 2.376,
+    "band_4k": 2.409,
+    "extra_drive_needed_db": -0.067,
+    "group": "shortlist"
+   },
+   {
+    "label": "18 Sound XR1496C",
+    "broadband_A": 1.652,
+    "band_2k": 1.838,
+    "band_4k": 1.858,
+    "extra_drive_needed_db": -1.253,
+    "group": "shortlist"
+   },
+   {
+    "label": "B&C ME90",
+    "broadband_A": 1.69,
+    "band_2k": 1.956,
+    "band_4k": 1.976,
+    "extra_drive_needed_db": -1.036,
+    "group": "too small"
+   },
+   {
+    "label": "B&C ME60 (2\" throat)",
+    "broadband_A": 1.726,
+    "band_2k": 2.373,
+    "band_4k": 2.482,
+    "extra_drive_needed_db": -0.369,
+    "group": "too small"
+   },
+   {
+    "label": "18 Sound XR1464C",
+    "broadband_A": 1.725,
+    "band_2k": 2.409,
+    "band_4k": 2.482,
+    "extra_drive_needed_db": -0.237,
+    "group": "too small"
+   },
+   {
+    "label": "RCF HF94",
+    "broadband_A": 1.634,
+    "band_2k": 1.913,
+    "band_4k": 2.06,
+    "extra_drive_needed_db": -1.044,
+    "group": "too small"
+   },
+   {
+    "label": "RCF HF64",
+    "broadband_A": 1.698,
+    "band_2k": 2.387,
+    "band_4k": 2.482,
+    "extra_drive_needed_db": -0.435,
+    "group": "too small"
+   },
+   {
+    "label": "B&C ME148 (line-array waveguide)",
+    "broadband_A": 1.569,
+    "band_2k": 1.578,
+    "band_4k": 1.569,
+    "extra_drive_needed_db": -2.802,
+    "group": "wrong type"
+   },
+   {
+    "label": "Limmer 250 (1.4\" or 2\")",
+    "broadband_A": 1.879,
+    "band_2k": 2.42,
+    "band_4k": 2.482,
+    "extra_drive_needed_db": 0.403,
+    "group": "too small"
+   },
+   {
+    "label": "JBL 2386 (2\" throat)",
+    "broadband_A": 1.908,
+    "band_2k": 3.066,
+    "band_4k": 3.277,
+    "extra_drive_needed_db": 1.511,
+    "group": "wrong coverage"
+   },
+   {
+    "label": "JBL 2360A (2\" throat)",
+    "broadband_A": 1.937,
+    "band_2k": 2.041,
+    "band_4k": 2.06,
+    "extra_drive_needed_db": 0.898,
+    "group": "does not fit"
+   },
+   {
+    "label": "Klipsch K-402 (2\" throat)",
+    "broadband_A": 1.809,
+    "band_2k": 1.838,
+    "band_4k": 1.858,
+    "extra_drive_needed_db": -0.264,
+    "group": "does not fit"
+   },
+   {
+    "label": "Electro-Voice HP940 (2\" throat)",
+    "broadband_A": 1.777,
+    "band_2k": 2.041,
+    "band_4k": 2.06,
+    "extra_drive_needed_db": -0.142,
+    "group": "discontinued"
+   },
+   {
+    "label": "SEOS-30 (2\" throat, DIY group buy)",
+    "broadband_A": 1.827,
+    "band_2k": 2.041,
+    "band_4k": 2.06,
+    "extra_drive_needed_db": 0.14,
+    "group": "does not fit"
+   },
+   {
+    "label": "Joseph Crowe ES-290 biradial (wood, No. 1670)",
+    "broadband_A": 1.797,
+    "band_2k": 2.009,
+    "band_4k": 2.06,
+    "extra_drive_needed_db": -0.114,
+    "group": "does not fit"
+   },
+   {
+    "label": "Azura AH-340 (round, Le Cleac'h)",
+    "broadband_A": 2.04,
+    "band_2k": 2.347,
+    "band_4k": 2.367,
+    "extra_drive_needed_db": 0.824,
+    "group": "wrong type"
+   },
+   {
+    "label": "at-horns A520G2 (round, 3D-print files)",
+    "broadband_A": 1.826,
+    "band_2k": 1.884,
+    "band_4k": 1.905,
+    "extra_drive_needed_db": -0.604,
+    "group": "wrong type"
+   },
+   {
+    "label": "B&C \"Tromba\" prototype (pre-ME464)",
+    "broadband_A": 1.87,
+    "band_2k": 1.956,
+    "band_4k": 1.976,
+    "extra_drive_needed_db": -0.017,
+    "group": "not purchasable"
+   },
+   {
+    "label": "Custom 90x50 horn filling the box (hypothetical)",
+    "broadband_A": 1.828,
+    "band_2k": 1.919,
+    "band_4k": 1.938,
+    "extra_drive_needed_db": 0.029,
+    "group": "custom"
+   }
+  ]
+ }
+}

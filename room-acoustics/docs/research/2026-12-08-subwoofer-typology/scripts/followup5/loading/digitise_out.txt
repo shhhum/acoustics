@@ -1,0 +1,24 @@
+   200 Hz  MF SPL   83.5 dB   |Z|  16.98 ohm
+   250 Hz  MF SPL   89.9 dB   |Z|  43.38 ohm
+   300 Hz  MF SPL   96.8 dB   |Z|  12.39 ohm
+   400 Hz  MF SPL  108.3 dB   |Z|   8.08 ohm
+   500 Hz  MF SPL  109.3 dB   |Z|   9.08 ohm
+   630 Hz  MF SPL  110.8 dB   |Z|   9.86 ohm
+   800 Hz  MF SPL  111.8 dB   |Z|   9.12 ohm
+  1000 Hz  MF SPL  113.6 dB   |Z|   9.82 ohm
+  1600 Hz  MF SPL  114.9 dB   |Z|   9.61 ohm
+  2000 Hz  MF SPL  114.1 dB   |Z|  11.57 ohm
+  3150 Hz  MF SPL  110.4 dB   |Z|   7.50 ohm
+  4000 Hz  MF SPL  106.0 dB   |Z|   6.48 ohm
+impedance peak 47.1 ohm at 243 Hz;  |Z| at 30 Hz 5.13 ohm
+  |Z| local min 7.02 ohm at 370 Hz
+  |Z| local max 10.92 ohm at 447 Hz
+  |Z| local min 8.37 ohm at 538 Hz
+  |Z| local max 10.56 ohm at 666 Hz
+  |Z| local min 9.11 ohm at 801 Hz
+  |Z| local max 10.09 ohm at 954 Hz
+  |Z| local min 8.96 ohm at 1118 Hz
+  |Z| local max 9.01 ohm at 1170 Hz
+  |Z| local max 9.37 ohm at 1301 Hz
+  |Z| local max 9.42 ohm at 1346 Hz
+  |Z| local min 9.37 ohm at 1392 Hz

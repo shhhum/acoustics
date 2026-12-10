@@ -1,0 +1,48 @@
+profile "drawing: slot 70 cm2 at 0.17 m, straight bell": cost  27.16 | |Z| rms 3.78 dB | SPL rms 3.58 dB | throat flare cutoff 310 Hz | Bl=21.7 Mms=0.001 Cms=0.0003 Rms=15.9 CR=16.2 Vf=3.06e-06 Lint=0.102
+profile "drawing, slot 55 cm2": cost  29.27 | |Z| rms 3.86 dB | SPL rms 3.79 dB | throat flare cutoff 271 Hz | Bl=20.4 Mms=0.001 Cms=0.0003 Rms=12.4 CR=16.1 Vf=4.38e-06 Lint=0.0783
+profile "drawing, slot 90 cm2": cost  25.62 | |Z| rms 3.69 dB | SPL rms 3.46 dB | throat flare cutoff 350 Hz | Bl=22.2 Mms=0.000999 Cms=0.000151 Rms=20 CR=16.2 Vf=2.95e-06 Lint=0.12
+profile "plain exponential": cost  15.60 | |Z| rms 3.19 dB | SPL rms 2.33 dB | throat flare cutoff 327 Hz | Bl=20.1 Mms=0.001 Cms=0.000301 Rms=13.4 CR=16.1 Vf=5.76e-06 Lint=0.0643
+profile "hypex T=0.6": cost  16.48 | |Z| rms 3.26 dB | SPL rms 2.42 dB | throat flare cutoff 253 Hz | Bl=21.1 Mms=0.001 Cms=0.0003 Rms=17.2 CR=16.2 Vf=5.2e-06 Lint=0.0673
+profile "hypex T=1.5": cost  15.39 | |Z| rms 3.37 dB | SPL rms 2.00 dB | throat flare cutoff 401 Hz | Bl=18.1 Mms=0.00225 Cms=0.000302 Rms=0.5 CR=16 Vf=9.24e-06 Lint=0.0444
+profile "hypex T=2 (towards conical)": cost   4.71 | |Z| rms 1.32 dB | SPL rms 1.72 dB | throat flare cutoff 461 Hz | Bl=18.4 Mms=0.0024 Cms=1.38e-05 Rms=5.84 CR=16.1 Vf=6.26e-06 Lint=0.117
+profile "hypex T=3": cost   6.31 | |Z| rms 1.63 dB | SPL rms 1.91 dB | throat flare cutoff 552 Hz | Bl=18.2 Mms=0.00206 Cms=1.41e-05 Rms=5.44 CR=16.1 Vf=5.96e-06 Lint=0.124
+profile "conical": cost  28.59 | |Z| rms 3.07 dB | SPL rms 4.38 dB | throat flare cutoff 941 Hz | Bl=14.2 Mms=0.00109 Cms=2.15e-05 Rms=2.32 CR=9.4 Vf=1e-06 Lint=0.126
+
+BEST PROFILE: "hypex T=2 (towards conical)".  Spread of the fitted values over the restarts within 10 % of the best cost (the fit is not unique):
+   Bl    18.4 .. 18.4
+   Mms   0.0024 .. 0.0024
+   Cms   1.38e-05 .. 1.38e-05
+   Rms   5.84 .. 5.84
+   CR    16.1 .. 16.1
+   Vf    6.26e-06 .. 6.26e-06
+   Lint  0.117 .. 0.117
+
+FITTED DCX464 mid section [C, fitted to DS curves]:
+  Bl    = 18.45
+  Mms   = 0.002397
+  Cms   = 1.375e-05
+  Rms   = 5.845
+  CR    = 16.12
+  Vf    = 6.257e-06
+  Lint  = 0.1169
+  fixed: Re 5.05 ohm, Le 0.21000000000000002 mH, Sd 90 cm2 [E], throat 36 mm
+
+VALIDATION (best profile):  |Z| rms error 1.32 dB (16 %), max 3.13 dB, 150-2500 Hz;  SPL rms error 1.72 dB, max 4.49 dB, 300-2000 Hz
+
+  f Hz | SPL model | SPL datasheet | |Z| model | |Z| datasheet | throat r | excursion mm pk @2.83 V
+    200 |   85.6 |   83.5 |  16.69 |  17.05 |  0.01 | 0.1492
+    250 |   92.4 |   90.0 |  49.80 |  42.57 |  0.02 | 0.1253
+    300 |   98.2 |   96.8 |  12.52 |  12.39 |  0.06 | 0.0939
+    350 |  101.8 |  102.7 |   7.75 |   7.50 |  0.14 | 0.0575
+    400 |  103.5 |  108.0 |   6.97 |   8.08 |  0.29 | 0.0307
+    450 |  107.1 |  108.9 |   7.70 |  10.67 |  0.52 | 0.0268
+    500 |  109.8 |  109.6 |   8.11 |   9.07 |  0.53 | 0.0268
+    630 |  110.9 |  110.8 |   7.51 |   9.86 |  0.41 | 0.0191
+    800 |  112.8 |  111.9 |   9.83 |   9.18 |  0.74 | 0.0206
+   1000 |  112.7 |  113.6 |  13.20 |   9.84 |  0.75 | 0.0209
+   1250 |  112.3 |  114.1 |  12.27 |   9.21 |  0.73 | 0.0164
+   1600 |  113.0 |  115.0 |   9.66 |   9.62 |  0.85 | 0.0105
+   2000 |  112.9 |  114.1 |  10.65 |  11.61 |  0.86 | 0.0083
+
+  impedance ripple maxima 300-1500 Hz: model [487, 740, 1016, 1250]  datasheet [447, 666, 954]
+python3 fit_validate.py  92.35s user 0.33s system 99% cpu 1:32.89 total

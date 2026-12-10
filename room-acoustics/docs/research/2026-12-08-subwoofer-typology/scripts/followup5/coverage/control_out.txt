@@ -1,0 +1,16 @@
+1. golden baseline: model.py re-run vs tops/coverage/sweep.json
+   90x60    hs 1.6 tilt  -10: re-run sd 1.7812 dB, recorded 1.7812 dB
+   60x40    hs 1.6 tilt  -10: re-run sd 2.0533 dB, recorded 2.0533 dB
+   90x40    hs 1.8 tilt   -5: re-run sd 1.9877 dB, recorded 1.9877 dB
+   100x100  hs 1.4 tilt    0: re-run sd 1.7061 dB, recorded 1.7061 dB
+   max difference 0.00e+00 dB -> GOLDEN BASELINE REPRODUCES
+2. hmodel.py legacy mode vs model.py (all 25 paths, both front tops, 3 ear heights, bands 500-8k)
+   max |hmodel - model.py| = 0.000000 dB
+   CONTROL 2 OK
+3. mirror symmetry used by hmodel.Field (FR = FL mirrored) vs explicit computation
+   max difference 3.98e-13 dB
+   CONTROL 3 OK
+4. followup4/aiming/control.py
+   control: max |mine - model.py| over 3 tilts x 3 ear heights x 5 distances x 5 bands = 0.0000 dB
+   CONTROL OK (direct-sound geometry, tilt sign and directivity convention match tops/coverage/model.py)
+5. power budget sums to 1: 1.0

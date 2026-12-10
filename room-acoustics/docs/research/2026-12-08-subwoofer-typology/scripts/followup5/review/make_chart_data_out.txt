@@ -1,0 +1,93 @@
+1. B&C PUBLISHED RESPONSE, DCX464 mid section (digitised by report 36, +-0.3 dB) [DS]
+   250 Hz 90.0 dB; 300 Hz 96.8 dB; 350 Hz 102.7 dB; 400 Hz 108.0 dB; 450 Hz 108.9 dB; 500 Hz 109.6 dB; 630 Hz 110.8 dB; 800 Hz 111.9 dB; 1000 Hz 113.6 dB; 1600 Hz 115.0 dB
+   500-800 Hz plateau 110.7 dB; response is -3 dB re that plateau at 391 Hz and -6 dB at 366 Hz; slope between 300 and 400 Hz 27 dB per octave
+   300 Hz is -11.2 dB re 400 Hz and -13.9 dB re the plateau.  So "cutoff 300 Hz" is a flare label; the acoustic knee on B&C's own curve is about 391 Hz.
+   (audioXpress reports -3 dB at "exactly 300 Hz" on the Tromba PROTOTYPE horn; the two sources disagree by about 80 Hz - unresolved.)
+CONTROL: reproduce report 36 (ME464, free mouth): reference 0.576 mm peak; margins +1.6 / +5.3 / +8.6 / +15.5 dB at 400/450/500/630 Hz
+   mine: reference 0.576 mm peak; margins +1.6 / +5.3 / +8.6 / +15.5
+   CONTROL OK
+
+MODEL vs DATASHEET sensitivity (dB, 2.83 V): 300 Hz 101.8 vs 96.8; 350 Hz 106.2 vs 102.7; 400 Hz 108.9 vs 108.0; 450 Hz 110.5 vs 108.9; 500 Hz 111.4 vs 109.6; 630 Hz 111.8 vs 110.8
+(b) margins with the B&C curve as the sensitivity (model excursion per volt kept): -2.0 / +1.7 / +5.0 / +12.2 dB at 400/450/500/630 Hz
+
+(c) reference excursion (peak, 6 dB crest) under different readings of the rating test, and the 400 / 500 Hz margins that follow:
+   300 Hz-3 kHz, V from Zmin 6.4 (report 36)    : ref 0.576 mm | model-sens margins +1.6 / +8.6 | datasheet-sens margins -2.0 / +5.0
+   300 Hz-5.5 kHz (driver band), Zmin           : ref 0.524 mm | model-sens margins +0.8 / +7.8 | datasheet-sens margins -2.8 / +4.2
+   300 Hz-20 kHz, Zmin                          : ref 0.505 mm | model-sens margins +0.5 / +7.4 | datasheet-sens margins -3.1 / +3.9
+   300 Hz-3 kHz, V from nominal 8 ohm           : ref 0.644 mm | model-sens margins +2.6 / +9.5 | datasheet-sens margins -1.0 / +6.0
+   => 400 Hz margin spans -3.1 .. +2.6 dB; 500 Hz spans +3.9 .. +9.5 dB (15 dB crest); add +3 dB for 12 dB crest; Bl uncertainty moves it about +-1 dB more (report 36).
+   => the STEP 400 -> 500 Hz is +7.0 dB (model sens) or +7.0 dB (datasheet sens): the step is robust, the absolute margin is not.
+
+(d) independent hand check: diaphragm excursion needed for the 500 Hz-octave club peak (124.3 dB at 1 m), all of it placed at one frequency
+   400 Hz: throat r 0.29, DI 3.0 dB -> 16.9 W acoustic at the peak, diaphragm 0.75 mm peak (Sd 90 cm2 [E])  vs reference 0.58 mm
+   500 Hz: throat r 0.53, DI 5.3 dB -> 10.0 W acoustic at the peak, diaphragm 0.34 mm peak (Sd 90 cm2 [E])  vs reference 0.58 mm
+   630 Hz: throat r 0.41, DI 7.5 dB -> 6.0 W acoustic at the peak, diaphragm 0.24 mm peak (Sd 90 cm2 [E])  vs reference 0.58 mm
+   (same order as the model: at 400-500 Hz club peaks need a few tenths of a millimetre; the concern in report 36 is physical, its size is uncertain)
+
+(e) lowest crossover with >= 6 dB margin, mouth area x depth; three variants
+   hypex T=2, Keele DI (report 36):   depths [0.26, 0.36, 0.46, 0.6]
+      mouth 0.073 m2: [630, 560, 500, 400]
+      mouth 0.114 m2: [630, 560, 500, 400]
+      mouth 0.253 m2: [630, 560, 500, 400]
+      mouth 0.392 m2: [630, 560, 500, 400]
+   exponential, Keele DI:   depths [0.26, 0.36, 0.46, 0.6]
+      mouth 0.073 m2: [630, 560, 500, 400]
+      mouth 0.114 m2: [630, 560, 500, 400]
+      mouth 0.253 m2: [630, 560, 500, 400]
+      mouth 0.392 m2: [630, 560, 500, 400]
+   hypex T=2, DI fixed 6 dB:   depths [0.26, 0.36, 0.46, 0.6]
+      mouth 0.073 m2: [500, 450, 400, 350]
+      mouth 0.114 m2: [500, 450, 400, 350]
+      mouth 0.253 m2: [560, 500, 450, 350]
+      mouth 0.392 m2: [560, 500, 450, 400]
+1. HORIZONTAL BEAM OF THE SIDE-BY-SIDE 12-INCH PAIR (-6 dB full width, deg) and first null (deg off axis)
+   f Hz | point sources 0.33 m (report 34: 120/88/71/-/59/51/41) | pistons 0.335 m in a wall (report 36: 109/82/-/62/-/48/38) | ONE piston only | null 0.33 m
+     400 |   120 |   109 |   180 | none
+     500 |    88 |    82 |   180 | none
+     600 |    71 |    66 |   180 | 60
+     630 |    67 |    62 |   180 | 56
+     700 |    59 |    56 |   180 | 48
+     800 |    51 |    48 |   180 | 41
+    1000 |    41 |    38 |   137 | 31
+   -> both reports reproduce; they differ by 6-11 deg only because one uses point sources and the other pistons.
+   -> at 500 Hz the pair is 82-88 deg wide = the same as the horn's nominal 80 deg.  The pair is NOT narrower than the horn until above ~500 Hz.
+
+2. VERTICAL CROSSOVER LOBE, LR24, aligned for a seated listener at 3 m (level at the crossover frequency re perfect sum, dB)
+   crossover | lying 1.5 m, d 0.41 (report 36: -1.9/-2.5/-3.2/-5.5/-10.9/-30) | d 0.45 (spacing used in reports 20 and 34) | d 0.31 small horn
+     400 |   -1.9 |   -2.3 |   -1.1
+     450 |   -2.5 |   -3.1 |   -1.4
+     500 |   -3.2 |   -3.9 |   -1.7
+     630 |   -5.5 |   -7.0 |   -2.8
+     800 |  -10.9 |  -15.7 |   -5.0
+    1000 |  -29.9 |  -14.6 |   -9.1
+   far-field first null at 400 Hz: d 0.41 m -> None (none: lambda/2d > 1);  d 0.45 m -> 72.3 deg (report 20: 72.3)
+   -> report 34's "cancellation at 71 deg with the ME464" and report 36's "no cancellation angle" are the same physics with 0.45 vs 0.41 m spacing.
+
+3. "PATTERN CONTROL DOWN TO" FOR THE ME464: one rule, three answers in three reports
+   report 34: 80 deg, flange 0.575 m, K 25000: horizontal 543 Hz
+   report 35 / 20: 70 deg, flange 0.575 m, K 25000: horizontal 621 Hz
+   report 36: 80 deg, aperture 0.538 m, K 25300: horizontal 588 Hz
+   report 34: 60 deg, 0.505 m: vertical 825 Hz
+   report 35: 55 deg, 0.505 m: vertical 900 Hz
+   report 36: 60 deg, 0.470 m: vertical 897 Hz
+   -> say "about 550-620 Hz horizontally and 800-900 Hz vertically"; the spread is the uncertainty of the rule's inputs.
+   custom horn 90 deg: 0.66 m mouth -> 421 Hz (report 34: 421);  0.70 m -> 402 Hz (report 36: ~400)
+
+4. ME464 DIRECTIVITY INDEX AT THE CROSSOVER: report 36 uses two different values in its own two calculations
+   400 Hz: loading.py (excursion margins) assumes beam 118 x 135 deg -> DI 5.4 dB;  handover table (digitised map) gives DI 3.0 dB
+   450 Hz: loading.py (excursion margins) assumes beam 105 x 120 deg -> DI 6.2 dB;  handover table (digitised map) gives DI ~3.5 dB
+   500 Hz: loading.py (excursion margins) assumes beam 94 x 108 deg -> DI 7.0 dB;  handover table (digitised map) gives DI 5.3 dB
+   630 Hz: loading.py (excursion margins) assumes beam 80 x 85 deg -> DI 8.4 dB;  handover table (digitised map) gives DI 7.5 dB
+   -> the excursion margins at 400-450 Hz assume the horn is about 2 dB more directional than the same report's hand-over table says.
+      Consequence is quantified in loading_check.py (b): against the B&C response curve the 400 Hz margin is about 3.5 dB lower than printed.
+
+2. CROSSOVER TRADE-OFF FOR THE ME464 (all [C]; excursion margin = club-peak diaphragm travel vs travel in B&C's 110 W rating test, 15 dB crest)
+   fc Hz | margin, report 36 as printed | margin vs B&C response curve | margin range over rating-test readings | lying listener 1.5 m lobe dB | 12-inch pair width deg | cone-pair margin left dB
+     400 |  +1.6 |  -2.0 |  -3.1 ..  +2.6 |   -1.9 |  109 | +1.4
+     450 |  +5.3 |  +1.7 |  +0.5 ..  +6.2 |   -2.5 |   93 | +0.9
+     500 |  +8.6 |  +5.0 |  +3.9 ..  +9.5 |   -3.2 |   82 | +0.5
+     560 | +12.0 |  +8.6 |  +7.5 .. +13.0 |   -4.1 |   71 | +0.1
+     630 | +15.5 | +12.2 | +11.1 .. +16.4 |   -5.5 |   62 | -0.2
+     800 | +21.3 | +19.0 | +17.8 .. +22.3 |  -10.9 |   48 | -0.8
+
+chart_data.json written: ['crossover_tradeoff_me464', 'bc_mid_response', 'me464_label_vs_room_result', 'horizontal_angle_independent', 'like_for_like', 'pair_beamwidth', 'depth_vs_mouth']
