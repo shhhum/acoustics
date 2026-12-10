@@ -1,0 +1,30 @@
+modes below 300 Hz: 374; listeners 192; band 28-100 Hz, 1 Hz steps
+
+A. yaw sweep, rectangular stack pushed into the corner. Levels are dB re yaw 0 (only differences mean anything).
+yaw | 21-inch positions left stack (x,y) | T60 0.5 s: level 28-100 / 28-50 / 50-100 | seat-to-seat sd | worst-tenth deficit | weakest frequency | T60 0.3: level | T60 0.9: level | boundary-loading estimate (no room) 28-100 / 50-100
+  0 | (0.37,0.78) (1.08,0.78) | +0.0 / +0.0 / +0.0 | 6.6 | 12.9 | +0.0 | +0.0 | +0.0 | +0.0 / +0.0
+ 15 | (0.56,1.02) (1.24,0.84) | -1.5 / -0.7 / -1.8 | 6.8 | 13.4 | -0.8 | -1.4 | -1.5 | -1.2 / -1.6
+ 30 | (0.70,1.20) (1.31,0.85) | -2.5 / -1.2 / -3.1 | 6.8 | 13.3 | -1.4 | -2.4 | -2.6 | -2.0 / -2.6
+ 45 | (0.80,1.30) (1.30,0.80) | -2.8 / -1.4 / -3.5 | 6.9 | 13.3 | -1.6 | -2.6 | -2.9 | -2.3 / -2.9
+ 60 | (0.85,1.31) (1.20,0.70) | -2.5 / -1.2 / -3.1 | 6.8 | 13.5 | -1.4 | -2.4 | -2.6 | -2.0 / -2.6
+ 75 | (0.84,1.24) (1.02,0.56) | -1.5 / -0.7 / -1.8 | 6.8 | 13.3 | -0.8 | -1.4 | -1.5 | -1.2 / -1.6
+ 90 | (0.78,1.08) (0.78,0.37) | -0.0 / -0.0 / +0.0 | 6.6 | 13.0 | -0.0 | -0.0 | -0.0 | -0.0 / +0.0
+
+B. isolation: pair spun about the FIXED 45-degree baffle centre (no translation), T60 0.5 s
+   level range 0.17 dB, sd range 0.10 dB, deficit range 0.19 dB
+
+C. five-sided box at 45 deg: baffle 0.418 m nearer the corner (plane 1.032 m instead of 1.450 m), T60 0.5 s
+   level re yaw 0: -0.1 dB (rectangle at 45: -2.8); 50-100 Hz -0.2 (rect -3.5); sd 6.7; deficit 12.9
+
+D. per-third-octave level, rectangle 45 deg minus 0 deg, T60 0.5 s (where in the band is the loss?)
+   28-35 Hz: -0.9 dB (min -1.2, max -0.7)
+   36-44 Hz: -1.5 dB (min -1.7, max -1.2)
+   45-56 Hz: -2.2 dB (min -2.8, max -1.7)
+   57-70 Hz: -1.6 dB (min -2.4, max -1.0)
+   71-89 Hz: -3.6 dB (min -5.2, max -1.7)
+   90-100 Hz: -6.0 dB (min -7.7, max -5.2)
+
+E. listener-grid sensitivity of the 45-vs-0 level difference (T60 0.5 s)
+   6x6x3 points: level -2.86 dB, sd +0.24 dB, deficit +0.77 dB
+   8x8x3 points: level -2.81 dB, sd +0.26 dB, deficit +0.43 dB
+   12x12x3 points: level -2.82 dB, sd +0.26 dB, deficit +0.45 dB

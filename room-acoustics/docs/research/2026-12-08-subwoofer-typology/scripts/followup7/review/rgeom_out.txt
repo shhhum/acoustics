@@ -1,0 +1,13 @@
+Reviewer geometry, left stack. Lengths m, areas m2.
+yaw | corners (x,y) back-L, back-R, front-R, front-L | mouth x (from side wall), y (from front wall) | baffle plane from corner | reach along front wall / side wall | farthest pt from corner | sealed behind | taken | wasted
+  0 | (0.020,0.020) (1.430,0.020) (1.430,0.737) (0.020,0.737) | 0.725, 0.737 | 0.737 | 1.430 / 0.737 | 1.609 | 0.000 | 1.055 | 0.043
+ 15 | (0.020,0.385) (1.382,0.020) (1.568,0.713) (0.206,1.078) | 0.887, 0.895 | 1.094 | 1.568 / 1.078 | 1.722 | 0.249 | 1.441 | 0.430
+ 30 | (0.020,0.725) (1.241,0.020) (1.600,0.641) (0.378,1.346) | 0.989, 0.993 | 1.355 | 1.600 / 1.346 | 1.723 | 0.430 | 1.723 | 0.712
+ 45 | (0.020,1.017) (1.017,0.020) (1.524,0.527) (0.527,1.524) | 1.026, 1.026 | 1.450 | 1.524 / 1.524 | 1.613 | 0.497 | 1.826 | 0.815
+ 60 | (0.020,1.241) (0.725,0.020) (1.346,0.379) (0.641,1.600) | 0.993, 0.989 | 1.355 | 1.346 / 1.600 | 1.723 | 0.430 | 1.723 | 0.712
+ 75 | (0.020,1.382) (0.385,0.020) (1.078,0.206) (0.713,1.568) | 0.895, 0.887 | 1.094 | 1.078 / 1.568 | 1.722 | 0.249 | 1.441 | 0.430
+ 90 | (0.020,1.430) (0.020,0.020) (0.737,0.020) (0.737,1.430) | 0.737, 0.725 | 0.737 | 0.737 / 1.430 | 1.609 | 0.000 | 1.055 | 0.043
+
+hand check 45 deg: back-edge legs 0.997 m; triangle inside the gap lines 0.497 m2; to the walls incl. the two 20 mm slits 0.537 m2; mouth from each wall = (BW/2 + BD)/sqrt2 + gap = 1.026 m
+five-sided box at 45 deg (area 1.011 m2, touching the walls): wall legs 1.228 m, end faces 0.231 m, baffle centre 0.729 m from each wall, baffle plane 1.032 m from the corner, farthest point 1.250 m
+   -> horn mouth flush with that baffle is 0.729 m from each wall (report 35 assumed 0.76 m; rectangle gives 1.026 m)

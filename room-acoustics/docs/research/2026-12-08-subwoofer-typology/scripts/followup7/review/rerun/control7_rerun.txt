@@ -1,0 +1,42 @@
+1. hmodel.py identical to followup5 original: True
+2. golden baseline, toe 45, best tilt, hmodel.Field + hmodel.metrics (study position 0.76 m, study floor)
+   70x55: reproduced sd 2.1404 dB (best tilt -15), recorded 2.14 dB
+   80x60: reproduced sd 1.9774 dB (best tilt -15), recorded 1.98 dB
+   90x60: reproduced sd 1.8728 dB (best tilt -15), recorded 1.87 dB
+   -> GOLDEN BASELINE REPRODUCES (2.14 / 1.98 / 1.87)
+3. report 35 toe-in row, 70x55, best tilt
+   toe 20: reproduced 2.462, recorded 2.46
+   toe 30: reproduced 2.241, recorded 2.24
+   toe 35: reproduced 2.194, recorded 2.19
+   toe 40: reproduced 2.161, recorded 2.16
+   toe 45: reproduced 2.140, recorded 2.14
+   toe 50: reproduced 2.167, recorded 2.17
+   toe 55: reproduced 2.260, recorded 2.26
+   toe 60: reproduced 2.437, recorded 2.44
+   max difference 0.0039 dB (rounding) -> OK
+4. own evaluation with explicit position vs hmodel at the study position (70x55, toe 45, tilt -10)
+   sd                     hmodel 2.156522   mine 2.156522
+   mean                   hmodel -9.922951   mine -9.922951
+   p10                    hmodel -13.000399   mine -13.000399
+   stereo_overlap         hmodel 0.652346   mine 0.652346
+   D_over_wallceil_abs    hmodel 8.416985   mine 8.416985
+   D_over_wall_abs        hmodel 10.201887   mine 10.201887
+   opening level          hmodel -15.333966   mine -15.333966
+   power share side_near       hmodel 0.0230   mine 0.0230
+   power share side_far        hmodel 0.1239   mine 0.1239
+   power share front           hmodel 0.0337   mine 0.0337
+   power share rear            hmodel 0.2340   mine 0.2340
+   power share soffit_ceiling  hmodel 0.2059   mine 0.2059
+   power share openings        hmodel 0.0380   mine 0.0380
+   power share floor           hmodel 0.3416   mine 0.3415
+   CONTROL 4 OK
+5. stack geometry self-checks
+   yaw  0: mouth (0.725, 0.737) m; min x 0.020, min y 0.020 (both must be 0.020); void 0.000 m2
+   yaw 30: mouth (0.989, 0.993) m; min x 0.020, min y 0.020 (both must be 0.020); void 0.430 m2
+   yaw 45: mouth (1.026, 1.026) m; min x 0.020, min y 0.020 (both must be 0.020); void 0.497 m2
+   yaw 60: mouth (0.993, 0.989) m; min x 0.020, min y 0.020 (both must be 0.020); void 0.430 m2
+   yaw 90: mouth (0.737, 0.725) m; min x 0.020, min y 0.020 (both must be 0.020); void 0.000 m2
+6. followup4/aiming/control.py (report 26 tooling)
+   control: max |mine - model.py| over 3 tilts x 3 ear heights x 5 distances x 5 bands = 0.0000 dB
+   CONTROL OK (direct-sound geometry, tilt sign and directivity convention match tops/coverage/model.py)
+ALL CONTROLS PASS

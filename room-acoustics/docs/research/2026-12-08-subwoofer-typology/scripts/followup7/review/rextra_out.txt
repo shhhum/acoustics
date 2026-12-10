@@ -1,0 +1,34 @@
+1. side-opening level (direct only, both tops, energy mean over the LEFT aperture x=0, y 2.91-3.88, z 0-2.16), dB re floor energy mean
+yaw | opening re floor mean | opening abs | left top share | right top share | floor mean
+  0 | +1.3 | -10.7 | -10.8 | -28.2 | -12.0
+ 10 | -1.6 | -12.5 | -12.7 | -25.5 | -11.0
+ 20 | -4.4 | -14.8 | -15.5 | -23.0 | -10.4
+ 30 | -6.1 | -16.2 | -18.2 | -20.4 | -10.1
+ 40 | -6.3 | -16.3 | -20.9 | -18.1 | -10.0
+ 45 | -6.1 | -16.0 | -22.2 | -17.2 | -10.0
+ 50 | -5.8 | -15.7 | -23.5 | -16.5 | -10.0
+ 60 | -5.2 | -15.3 | -25.8 | -15.8 | -10.2
+ 70 | -5.1 | -15.6 | -27.8 | -15.8 | -10.5
+ 80 | -5.5 | -16.6 | -29.7 | -16.8 | -11.1
+ 90 | -6.3 | -18.5 | -31.3 | -18.7 | -12.1
+
+2. first-surface power share of the left top (ray cast over the sphere, reviewer lobe 73x55 skirt, four bands)
+   yaw  0: near side wall 32.2 %  front wall  0.9 %  sum 33.1 %
+   yaw 20: near side wall 10.6 %  front wall  1.1 %  sum 11.8 %
+   yaw 40: near side wall  3.5 %  front wall  2.2 %  sum  5.7 %
+   yaw 45: near side wall  2.7 %  front wall  2.8 %  sum  5.5 %
+   yaw 50: near side wall  2.2 %  front wall  3.5 %  sum  5.7 %
+   yaw 60: near side wall  1.5 %  front wall  6.1 %  sum  7.5 %
+   yaw 70: near side wall  1.1 %  front wall 10.8 %  sum 11.9 %
+   yaw 90: near side wall  0.9 %  front wall 32.2 %  sum 33.1 %
+
+3. 100-200 Hz: two 12-inch pairs (centres +-0.1675 m on the baffle, 1.185 m high), rigid-room modal sum, T60 0.4 s, 2 Hz steps
+case | cone-pair centre from side / front wall | level 100-200 re yaw 0 | 100-141 | 141-200 | seat-to-seat sd | worst-tenth deficit
+rect 0         | 0.72 / 0.78 | +0.0 | +0.0 | +0.0 | 6.2 | 11.7
+rect 15        | 0.90 / 0.93 | +0.6 | -0.3 | +1.3 | 6.3 | 11.8
+rect 30        | 1.01 / 1.03 | +1.3 | +0.5 | +1.8 | 6.2 | 11.3
+rect 45        | 1.05 / 1.05 | +1.4 | +0.8 | +1.9 | 6.1 | 11.3
+rect 60        | 1.03 / 1.01 | +1.2 | +0.5 | +1.6 | 6.2 | 11.5
+rect 75        | 0.93 / 0.90 | +0.5 | -0.2 | +0.9 | 6.3 | 11.9
+rect 90        | 0.78 / 0.72 | -0.2 | -0.1 | -0.3 | 6.4 | 12.2
+five-sided 45  | 0.76 / 0.76 | -0.1 | -0.2 | -0.1 | 6.3 | 11.9

@@ -502,3 +502,57 @@ horn models and are upper bounds (realistically 50–100 % of the stated figure,
    12-inch in a full-width horn is worse than the present pair (−4 dB at 100 Hz).
 10. **Unsupported / unsourced:** Altec "about 5 dB" mid-band gain (one hobby measurement, forum summaries); all
     cost figures in report 41; 1970s time-alignment history (from memory).
+
+## Addendum 8 (2026-12-10) — best orientation of the whole front-corner stack: 45° (40–50° ties); the rectangular stack on the diagonal is the thing to drop, not the angle
+
+Owner's question (2026-12-10): "find the optimum angle that this whole setup should be oriented before we
+decide on triangular / non-rectangular speakers." Five agents (three analysts incl. an independent second
+coverage model, two adversarial reviewers); reports 44–48, scripts `scripts/followup7/`, workflow
+`scripts/workflow-followup7.js`. Authorship: lead synthesis by Claude. **Nothing measured.** Angle convention:
+0° = facing straight down the room, 90° = facing across it along the front wall.
+
+1. **Verdict: aim the horn at 45°.** Three independent coverage models (reports 44, 46, 47) put best evenness
+   at 45–50° and the largest shared (both-tops) zone at 40°. **40–50° is a tie**; 35° and 55° are the edges
+   (report 44's "40–55°" was narrowed by report 47: the shared zone at 55° is ~4 m² below best). ±5° build
+   error and one stack 5° off are negligible.
+2. **How flat.** Evenness varies ~0.3 dB over 20–60° (below model accuracy); what bounds the range is the
+   shared zone (collapses below 30°: 6.7 m² at 20° vs 17–18 m² at 40–45°) and wall grazing (0° and 90°:
+   evenness 3.3 / 4.1 dB vs 2.3 dB, 25–34 % of horn power onto the nearest wall first; quietest tenth 4.6 /
+   6.7 dB down).
+3. **Robustness.** Horn width 66–80°, wall absorption (reflectance 0.05–0.8), listener posture and room
+   liveliness each move the optimum ≤ 5°. The one thing that could move it is the horn's real off-axis
+   roll-off: a fast roll-off with a 66° horn prefers 50–55° (45° then 0.8 dB off). **Settling measurement on
+   the first top:** level 60° off axis at 1–4 kHz — ≤ 13 dB down keep 45°; ≥ 16 dB down turn to 50–55°.
+4. **Bass does not care about the angle, only about distance from the corner.** Seat-to-seat evenness is the
+   same at every angle (0.2–0.3 dB). But the rectangular 1.41 × 0.717 m base turned 45° puts the 21-inch
+   baffle 1.45 m from the corner instead of 0.74 m and loses **2.3–2.8 dB of 28–100 Hz level** (two
+   independent modal sums; mostly above 70 Hz: −0.9 dB at 28–35 Hz, −6 dB at 90–100 Hz; size uncertain,
+   direction reliable). Spinning the drivers about a fixed point changes 0.2 dB.
+5. **Floor.** The rectangle at 45° takes ~1.7–1.8 m² per corner (0.50 m² sealed behind it) against ~1.05–1.08
+   m² flat on a wall; this is flat across 35–55°, so floor chooses the shape, not the angle. Recess (≥ 0.55 m
+   margin), side openings (≥ 1.31 m) and soffit (0.155 m) are clear at every angle.
+6. **Position matters more than angle inside the tie band.** Moving the horn mouth from 1.03 m (rectangular
+   stack at 45°) to ~0.75 m from each wall gains 0.3–0.8 dB of evenness in all 36 cases tested; 45° → 50°
+   gains a median 0.06 dB. Reports 30/35 had assumed the 0.76 m position, which the rectangular stack at 45°
+   does not reach.
+7. **So the present Blender arrangement (rigid rectangular stack turned 45°) is the worst of the options on
+   bass level and floor.** Two ways to keep the 45° aim without it (both restore the bass level and the ~0.75 m
+   mouth position, ~1.08 m² floor):
+   - **(a) Five-sided corner base at exactly 45°**: 1.23 m on each wall, 1.41 m baffle, two 0.23 m end faces,
+     built as two mirror-image halves (0.73 × 1.23 × 0.975 m — pass a 0.97 m door; one piece does not). The
+     top stands 35 mm proud of the base at its back corners or is chamfered. Mirror halves exist only at
+     exactly 45°. The pure triangle of Addendum 7 item 8 (2.01 m baffle) is the same idea with sharp tips; the
+     five-sided version is the practical one.
+   - **(b) All-rectangular: sub base flat on the front wall, top alone turned 45° on it** (report 48; first
+     proposed there). Costs a 0.285 m overhang of the top at 0.975–1.975 m height. Not coverage-modelled as a
+     separate case beyond mouth position; the 100 Hz hand-over path difference is ≤ 0.75 m worst case.
+8. **Negative / null results.** Low-mid pair (200, 400 Hz) does not constrain the angle (flat 0–55°); nor does
+   100–200 Hz; level at the side openings changes < 2 dB from 20° to 90° (report 46's −2.8 dB at 90° corrected
+   to ≈ −6 dB, still not decisive); "near side wall energy" alone is a misleading objective (it just moves to
+   the front wall).
+9. **Reviewer corrections kept:** report 44 misquoted report 35's tie rule (0.5 dB, not 0.3); report 46's
+   "0.8 dB more even at 0.55 m" is not buildable (reachable 0.4–0.5 dB) and its A→B step changed two variables;
+   report 46's control with reflections off is 2.83 dB (the recorded baseline included reflections; with them
+   2.20 vs 2.14–2.16); sealed triangle 0.50 m² not 0.52. Unmodelled: the open pocket behind a rectangular stack
+   at 45° is a quarter-wave well near 35–40 Hz; soffits, recess and cabinet shadow are not in the reflection
+   models.

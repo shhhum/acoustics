@@ -1,0 +1,69 @@
+=== A. rectangular base 1.41 x 0.717 m, 20 mm gap: my arithmetic against report 45 section 2 ===
+ yaw | front wall | side wall | farthest | baffle plane | sealed, to gap lines | sealed, to wall surfaces | taken (shadow) | wasted | clear mid | recess margin | opening clr | mouth centre x,y | person-unusable | of which not box
+   0 | 1.430 | 0.737 | 1.609 | 0.737 | 0.000 | 0.000 | 1.058 | 0.047 | 3.380 | 0.720 | 2.173 | 0.725,0.737 | 1.077 | 0.066
+   5 | 1.487 | 0.857 | 1.659 | 0.861 | 0.086 | 0.120 | 1.190 | 0.179 | 3.266 | 0.663 | 2.053 | 0.785,0.796 | 1.186 | 0.175
+  10 | 1.533 | 0.971 | 1.696 | 0.981 | 0.170 | 0.204 | 1.316 | 0.305 | 3.174 | 0.617 | 1.939 | 0.839,0.849 | 1.296 | 0.285
+  15 | 1.568 | 1.078 | 1.722 | 1.094 | 0.249 | 0.284 | 1.442 | 0.431 | 3.105 | 0.582 | 1.832 | 0.887,0.895 | 1.399 | 0.389
+  20 | 1.590 | 1.176 | 1.735 | 1.196 | 0.319 | 0.357 | 1.551 | 0.540 | 3.060 | 0.560 | 1.734 | 0.928,0.935 | 1.501 | 0.490
+  25 | 1.601 | 1.266 | 1.735 | 1.284 | 0.381 | 0.419 | 1.643 | 0.632 | 3.038 | 0.549 | 1.644 | 0.962,0.968 | 1.585 | 0.574
+  30 | 1.600 | 1.346 | 1.723 | 1.355 | 0.430 | 0.470 | 1.720 | 0.709 | 3.041 | 0.550 | 1.564 | 0.989,0.993 | 1.646 | 0.635
+  35 | 1.586 | 1.416 | 1.699 | 1.407 | 0.467 | 0.507 | 1.773 | 0.762 | 3.067 | 0.564 | 1.494 | 1.009,1.012 | 1.679 | 0.669
+  40 | 1.561 | 1.476 | 1.662 | 1.439 | 0.489 | 0.530 | 1.810 | 0.799 | 3.118 | 0.589 | 1.434 | 1.021,1.022 | 1.697 | 0.686
+  45 | 1.524 | 1.524 | 1.613 | 1.450 | 0.497 | 0.538 | 1.825 | 0.814 | 3.192 | 0.626 | 1.386 | 1.026,1.026 | 1.708 | 0.698
+  50 | 1.476 | 1.561 | 1.662 | 1.439 | 0.489 | 0.530 | 1.810 | 0.799 | 3.289 | 0.674 | 1.349 | 1.022,1.021 | 1.697 | 0.686
+  55 | 1.416 | 1.586 | 1.699 | 1.407 | 0.467 | 0.507 | 1.773 | 0.762 | 3.408 | 0.734 | 1.324 | 1.012,1.009 | 1.679 | 0.669
+  60 | 1.346 | 1.600 | 1.723 | 1.355 | 0.430 | 0.470 | 1.720 | 0.709 | 3.548 | 0.804 | 1.310 | 0.993,0.989 | 1.646 | 0.635
+  65 | 1.266 | 1.601 | 1.735 | 1.284 | 0.381 | 0.419 | 1.643 | 0.632 | 3.709 | 0.884 | 1.309 | 0.968,0.962 | 1.585 | 0.574
+  70 | 1.176 | 1.590 | 1.735 | 1.196 | 0.319 | 0.357 | 1.551 | 0.540 | 3.888 | 0.974 | 1.320 | 0.935,0.928 | 1.501 | 0.490
+  75 | 1.078 | 1.568 | 1.722 | 1.094 | 0.249 | 0.284 | 1.442 | 0.431 | 4.085 | 1.072 | 1.342 | 0.895,0.887 | 1.399 | 0.389
+  80 | 0.971 | 1.533 | 1.696 | 0.981 | 0.170 | 0.204 | 1.316 | 0.305 | 4.298 | 1.179 | 1.377 | 0.849,0.839 | 1.296 | 0.285
+  85 | 0.857 | 1.487 | 1.659 | 0.861 | 0.086 | 0.120 | 1.190 | 0.179 | 4.526 | 1.293 | 1.423 | 0.796,0.785 | 1.186 | 0.175
+  90 | 0.737 | 1.430 | 1.609 | 0.737 | 0.000 | 0.000 | 1.058 | 0.047 | 4.766 | 1.413 | 1.480 | 0.737,0.725 | 1.077 | 0.066
+ box area 1.0110 m2; recess starts 2.150 m from the side wall; min recess margin 0.549 m; min opening clearance 1.309 m
+
+=== B. the five-sided box at 45 deg (same floor area, 1.41 m baffle) ===
+  wall face L = sqrt(A + (1.41/sqrt2)^2/2) = 1.228 m, end face e = 0.231 m, baffle plane from corner 1.032 m, farthest point 1.250 m (report 45: 1.23, 0.23, 1.03, 1.25)
+  area check 1.0110 m2; perimeter 4.328 m (rectangle 4.254 m)
+  half box: area 0.5055 m2 (one rectangular sub 0.5055); sides 1.228 (wall), 0.231 (end), 0.705 (baffle), 1.032 (party wall); corner angles 45 / 90 / 135 / 90 deg
+  side-panel run per sub: 3.196 m against 2.844 m rectangular (+12 %); extra 18 mm ply volume about 6.2 L per box of 493 L gross
+  depth behind the baffle at driver centre                         : 0.679 m (rectangular box: 0.717 m)
+  depth behind the baffle at cut-out edge, outer (end-face side)   : 0.419 m (rectangular box: 0.717 m)
+  depth behind the baffle at cut-out edge, inner                   : 0.939 m (rectangular box: 0.717 m)
+  door check (opening 0.97 x 2.16 m, report 17):
+  rectangular sub 0.705 x 0.717 x 0.975                      min width 0.705 m x 0.717 m long x 0.975 m high | upright through 0.97 m: YES (spare +0.265 m) | on its side: NO
+  five-sided base in ONE piece (both 21s)                    min width 1.032 m x 1.737 m long x 0.975 m high | upright through 0.97 m: NO  (spare -0.062 m) | on its side: NO
+  five-sided base, one half (one 21)                         min width 0.729 m x 1.228 m long x 0.975 m high | upright through 0.97 m: YES (spare +0.241 m) | on its side: NO
+  pure triangle, legs 1.422, one piece                       min width 1.006 m x 2.011 m long x 0.975 m high | upright through 0.97 m: NO  (spare -0.036 m) | on its side: NO
+  pure triangle, one half                                    min width 0.711 m x 1.422 m long x 0.975 m high | upright through 0.97 m: YES (spare +0.259 m) | on its side: NO
+  low-mid box 0.70 x 0.717 x 0.42                            min width 0.700 m x 0.717 m long x 0.420 m high | upright through 0.97 m: YES (spare +0.270 m) | on its side: YES
+  off 45 deg the five-sided box is lopsided (report 45 table: end faces 0.34 / 0.13 m at 40 deg): the two halves are then different boxes,
+  and the left and right corners need mirror images of each: 4 different sub boxes instead of 2 mirror-image shapes at exactly 45 deg (or 1 shape for rectangles).
+
+=== C. alternatives side by side (per corner; floor in m2) ===
+  rigid rectangular stack at 0 deg               box 1.01 | taken(shadow) 1.06 | person-unusable 1.08 | front wall 1.43 side wall 0.74 farthest 1.61 | clear front wall 3.38 | recess margin 0.72 | opening clr 2.17 | mouth 0.72,0.74 | 21s: to nearest wall 0.55, to corner 1.07  
+  rigid rectangular stack at 40 deg              box 1.01 | taken(shadow) 1.81 | person-unusable 1.70 | front wall 1.56 side wall 1.48 farthest 1.66 | clear front wall 3.12 | recess margin 0.59 | opening clr 1.43 | mouth 1.02,1.02 | 21s: to nearest wall 0.77, to corner 1.49  
+  rigid rectangular stack at 45 deg              box 1.01 | taken(shadow) 1.82 | person-unusable 1.71 | front wall 1.52 side wall 1.52 farthest 1.61 | clear front wall 3.19 | recess margin 0.63 | opening clr 1.39 | mouth 1.03,1.03 | 21s: to nearest wall 0.78, to corner 1.49  
+  rigid rectangular stack at 50 deg              box 1.01 | taken(shadow) 1.81 | person-unusable 1.70 | front wall 1.48 side wall 1.56 farthest 1.66 | clear front wall 3.29 | recess margin 0.67 | opening clr 1.35 | mouth 1.02,1.02 | 21s: to nearest wall 0.77, to corner 1.49  
+  rigid rectangular stack at 55 deg              box 1.01 | taken(shadow) 1.77 | person-unusable 1.68 | front wall 1.42 side wall 1.59 farthest 1.70 | clear front wall 3.41 | recess margin 0.73 | opening clr 1.32 | mouth 1.01,1.01 | 21s: to nearest wall 0.76, to corner 1.47  
+  rigid rectangular stack at 90 deg              box 1.01 | taken(shadow) 1.06 | person-unusable 1.08 | front wall 0.74 side wall 1.43 farthest 1.61 | clear front wall 4.77 | recess margin 1.41 | opening clr 1.48 | mouth 0.74,0.72 | 21s: to nearest wall 0.55, to corner 1.07  
+  five-sided base at 45 deg, top flush with baffle box 1.01 | taken(shadow) 1.06 | person-unusable 1.09 | front wall 1.25 side wall 1.25 farthest 1.27 | clear front wall 3.74 | recess margin 0.90 | opening clr 1.66 | mouth 0.75,0.75 | 21s: to nearest wall 0.50, to corner 1.12  
+  base flat on FRONT wall + whole top at 45 deg  box 1.01 | taken(shadow) 1.06 | person-unusable 1.08 | front wall 1.43 side wall 0.74 farthest 1.61 | clear front wall 3.38 | recess margin 0.72 | opening clr 2.17 | mouth 0.77,0.77 | 21s: to nearest wall 0.55, to corner 1.07  top overhangs, see D
+  base flat on SIDE wall + whole top at 45 deg   box 1.01 | taken(shadow) 1.06 | person-unusable 1.08 | front wall 0.74 side wall 1.43 farthest 1.61 | clear front wall 4.77 | recess margin 1.41 | opening clr 1.48 | mouth 0.77,0.77 | 21s: to nearest wall 0.55, to corner 1.07  top overhangs, see D
+  all flat on front wall, only a 0.62x0.50 horn box at 45 box 1.01 | taken(shadow) 1.06 | person-unusable 1.08 | front wall 1.43 side wall 0.74 farthest 1.61 | clear front wall 3.38 | recess margin 0.72 | opening clr 2.17 | mouth 0.59,0.59 | 21s: to nearest wall 0.55, to corner 1.07  horn in the corner end; low-mid pair faces 0 deg - NOT modelled
+  Addendum 5: corner sub at 45 + second sub flat beside box 1.01 | taken(shadow) 1.47 | person-unusable 1.42 | front wall 1.73 side wall 1.03 farthest 1.88 | clear front wall 2.78 | recess margin 0.42 | opening clr 1.88 | mouth 0.78,0.78 | 21s: to nearest wall 0.76, to corner 1.33  the layout before the 1.41 m base
+
+=== D. a top turned 45 deg on a base that stays flat on the wall: overhang ===
+  whole top 0.70 x 0.717 (low-mid + horn boxes) : footprint 0.502 m2, reaches 1.022 m from the front wall; base front at 0.737 m -> prow overhang 0.285 m, 0.078 m2 (16 % of the box), at 0.975-1.975 m; mouth centre 0.774 m from each wall
+  horn box only 0.62 x 0.50                     : footprint 0.310 m2, reaches 0.812 m from the front wall; base front at 0.737 m -> prow overhang 0.075 m, 0.005 m2 (2 % of the box), at 1.395-1.975 m; mouth centre 0.593 m from each wall
+  centre of the turned top lies over the base in both cases (no tipping moment from the overhang itself).
+
+=== E. sight line to the front-wall recess (1.94 m wide, 0.78-2.05 m high): share of the recess width hidden, averaged over the floor ===
+  case | TOP only (above 0.975 m; blocks every eye height): mean hidden, share of floor with any / >25 % hidden | whole BASE footprint (upper bound; lying and seated eyes): same three
+  rigid rectangle 0 deg                      |  0.0 %     0 %     0 % |  0.2 %     1 %     0 %
+  rigid rectangle 40 deg                     |  0.0 %     0 %     0 % |  0.0 %     0 %     0 %
+  rigid rectangle 45 deg                     |  0.0 %     0 %     0 % |  0.0 %     0 %     0 %
+  rigid rectangle 50 deg                     |  0.1 %     0 %     0 % |  0.0 %     0 %     0 %
+  rigid rectangle 55 deg                     |  0.1 %     0 %     0 % |  0.0 %     0 %     0 %
+  rigid rectangle 90 deg                     |  0.0 %     0 %     0 % |  0.0 %     0 %     0 %
+  five-sided base 45 deg                     |  0.0 %     0 %     0 % |  0.0 %     0 %     0 %
+  base flat on front wall + top at 45 deg    |  0.0 %     0 %     0 % |  0.1 %     1 %     0 %
