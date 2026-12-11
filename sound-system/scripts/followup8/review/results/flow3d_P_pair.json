@@ -1,0 +1,22 @@
+{
+ "case": "P_pair",
+ "h": 0.016,
+ "A_grid": 0.114688,
+ "L_port": 0.496,
+ "Leff_inR": 0.7902246366338812,
+ "tail": 0.057041131604135285,
+ "Leff": 0.8472657682380165,
+ "cav": 0.1152351029559262,
+ "chan": 0.49889849343450704,
+ "out": 0.1760910402434479,
+ "V_cav": 0.34320384000000004,
+ "log": [
+  "P_pair: grid (166, 166, 166), h 16 mm, air cells 4523794, cavity volume per half 343.2 L, port area (grid) 0.1147 m2, port length 496 mm",
+  "    it 0 rel.res 1.03e+01  E 0.045486  0s",
+  "    it 200 rel.res 1.94e+00  E 13.688283  22s",
+  "    it 400 rel.res 1.19e-01  E 13.780303  44s",
+  "    it 600 rel.res 2.83e-04  E 13.780424  66s",
+  "    it 800 rel.res 1.25e-06  E 13.780424  87s",
+  "P_pair: iterations 894; L_eff total inside R = 790.2 mm  (cavity 115.2 + channel 498.9 + outside 176.1); tail beyond R 57.0 mm -> TOTAL 847.3 mm"
+ ]
+}

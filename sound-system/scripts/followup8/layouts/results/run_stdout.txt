@@ -1,0 +1,47 @@
+ # layout                                                                         mouth     w x h mm       A m2 length m       used net L    m/s  clear   drv fits     build
+ 1 5a end-face mouth, full-height channel along the wall-side panel               end       1x 116x921   0.1068 0.67             82   294   16.8    282    67 yes      1
+ 2 5b TWO ports: 5a split by a mid-height shelf                                   end       2x 118x451   0.1066 0.67             84   293   16.8    279    65 yes      2
+ 3 11a front-face mouth at the outer end, 45 deg bend, along the wall-side panel  front     1x 116x921   0.1068 0.71             95   282   16.3    284    30 yes      3
+ 4 8a full-height slot at the dividing wall                                       front     1x 106x921   0.0976 0.54             62   315   19.2    239    26 yes      2
+ 5 2 two ports, below + above the driver, at the dividing wall (driver at outer e front     2x 170x265   0.0901 0.56             59   318   20.9    184    25 yes      3
+ 6 1 narrow tall floor port at the dividing wall (largest that fits)              front     1x 225x390   0.0878 0.44             43   334   22.2    231    30 yes      2
+ 7 2 two ports, below + above the driver, at the dividing wall (driver centred)   front     2x 245x170   0.0833 0.49             48   329   23.2    182    28 yes      3
+ 8 3 two floor ports side by side, different lengths                              front     2x 150x291   0.0873 0.63/0.46        56   320   24.3    150    79 yes      3
+ 9 4 floor slot 300 wide, inner end cut on the slant, 150 mm gap                  front     1x 300x345   0.1035 0.78/0.48        71   305   21.1    150    25 marginal 3
+10 10d 2 x 237 mm tubes (DN250), corners at the dividing wall                     front     2x 237x237   0.0882 0.53             52   325   21.7    149    50 marginal 1
+11 4 floor slot 450 wide, inner end cut on the slant, 150 mm gap                  front     1x 450x214   0.0963 0.78/0.33        59   318   26.5    150   156 marginal 3
+12 10b 4 x 152 mm tubes (DN150), two in each corner at the dividing wall          front     4x 152x152   0.0726 0.44             35   341   27.3    274    42 yes      1
+13 4 floor slot 450 wide, inner end cut on the slant, 200 mm gap                  front     1x 450x198   0.0891 0.70/0.26        48   329   30.4    200   172 yes      3
+14 10a 2 x 152 mm tubes (DN150), baffle corners at the dividing wall              front     2x 152x152   0.0363 0.14              6   371   57.7    484   117 yes      1
+15 10c 6 x 152 mm tubes (DN150), three in each corner                             front     6x 152x152   0.1089 0.97            117   259   15.1   -227    42 no       1
+16 1b wide floor port, old area, driver raised                                    front     1x 310x345   0.1069 0.66             78   299   16.9     16    25 no       2
+17 2b two ports below + above, old total area                                     front     2x 300x175   0.1050 0.77             94   282   16.6    -58    27 no       3
+18 11b TWO ports: front slot at the dividing wall + end-face channel              both      2x 58x921    0.1068 0.93            130   247   14.9      2     4 no       3
+19 6 folded (L) port: floor duct + riser up the wall-side panel                   front     1x 310x345   0.1068 0.93            107   269   15.8      -    25 no       4
+20 7 duct along the dividing wall, hairpin in the sharp corner                    front     1x 106x921   0.0976 1.11            125   252   16.5      -    25 no       4
+21 10e 3 x 190 mm tubes (DN200)                                                   front     3x 190x190   0.0851 0.54             50   326   22.6    179    -8 no       1
+22 8b full-height slot at the outer end of the baffle, straight                   front     1x 68x921    0.0629 0.25             20   357   32.4    100    46 no       2
+
+TRADE: end-face channel (layout 5a family), full height, width varied: area vs length vs net air vs speed
+  w  90 mm  A 0.0829 m2: L 0.40 m, net 337 L, 23.7 m/s, inner clearance 492 mm
+  w  95 mm  A 0.0875 m2: L 0.44 m, net 331 L, 22.2 m/s, inner clearance 459 mm
+  w 100 mm  A 0.0921 m2: L 0.48 m, net 324 L, 20.8 m/s, inner clearance 425 mm
+  w 105 mm  A 0.0967 m2: L 0.53 m, net 316 L, 19.5 m/s, inner clearance 386 mm
+  w 110 mm  A 0.1013 m2: L 0.59 m, net 307 L, 18.2 m/s, inner clearance 343 mm
+  w 115 mm  A 0.1059 m2: L 0.65 m, net 297 L, 17.0 m/s, inner clearance 294 mm
+  w 120 mm  A 0.1105 m2: L 0.73 m, net 284 L, 15.8 m/s, inner clearance 235 mm
+  w 125 mm  A 0.1151 m2: L 0.83 m, net 267 L, 14.6 m/s, inner clearance 159 mm
+  w 130 mm  A 0.1197 m2: L 1.00 m, net 240 L, 13.1 m/s, inner clearance  38 mm  (clearance fails)
+  w 135 mm  A 0.1243 m2: no length tunes 34 Hz (port eats the box)
+  w 140 mm  A 0.1289 m2: no length tunes 34 Hz (port eats the box)
+  w 145 mm  A 0.1335 m2: no length tunes 34 Hz (port eats the box)
+  w 150 mm  A 0.1381 m2: no length tunes 34 Hz (port eats the box)
+  w 155 mm  A 0.1428 m2: no length tunes 34 Hz (port eats the box)
+  w 160 mm  A 0.1474 m2: no length tunes 34 Hz (port eats the box)
+
+layout 9 (moving the driver): centre may move t 297..421 mm (centred 352), z 297..660 mm (centred 478)
+  driver centred vertically: floor band free under it 163 mm (port height after an 18 mm shelf)
+  driver at the top: floor band 345 mm
+  driver at the outer end: strip free at the dividing wall 106 mm (after an 18 mm partition)
+  driver at the dividing-wall end: strip free at the outer end of the baffle 122 mm
+  end-face inner width 180 mm; channel distance outer end face -> sharp corner 1185 mm

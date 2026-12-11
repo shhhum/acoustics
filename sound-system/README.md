@@ -585,3 +585,56 @@ coverage model, two adversarial reviewers); reports 44–48, scripts `scripts/fo
   (higher air speed). Tuning (34 Hz), port air speed and net volume need re-checking before any cut list.
 - Also still open from Addenda 7–8: the provisional 2 dB low-mid drive-voltage finding (control not yet re-run);
   HTML report, Mandarin PNGs and the Blender model do not yet show this decision.
+
+## Addendum 10 (2026-12-11) — port for the five-sided sub half: two stacked slots on the short end face; the same drive-voltage error found in the sub runs
+
+Owner's question (2026-12-11): the rectangular box's port does not fit the five-sided half — "can it be two
+ports instead of one?" Five agents (acoustic envelope, layout enumeration, designer, two adversarial
+reviewers); reports 49–53, scripts `scripts/followup8/`, workflow `scripts/workflow-followup8.js`. Lead
+synthesis by Claude. **Nothing measured.**
+
+1. **Answer: yes — and what fixes the fit is moving the port, not splitting it.** Two identical ports of the
+   same total area behave as one (same air speed and loss; each needs to be a little longer). Two ports of
+   different length do NOT work: flow divides by length, the short one runs fast (e.g. 27.6 vs 7.8 m/s) and a
+   −10 dB hole appears near 88 Hz — keep effective lengths within ±10 %.
+2. **Recommended design ("P-128S", report 51 as corrected by reports 52/53).** A channel 128 mm wide running
+   back along the wall-side panel, opening on the short 0.23 m end face, divided at mid-height by a structural
+   shelf into **two stacked openings of 128 × 451.5 mm** (0.1156 m² total — slightly more than the rectangular
+   box's 0.107 m²). The front face stays uncut apart from the driver hole.
+   - **Length: 555–615 mm for 34 Hz** (up to ~675 mm if the room's rockwool wall beside the mouth is
+     acoustically transparent). Report 51's 490 mm would tune to 35–36 Hz — corrected by the physics review.
+     Build the fixed partition at 500 mm with a sliding extension board reaching 750 mm; first trial 650–700 mm.
+   - Net air 296–304 L; peak port air speed 15.6–15.8 m/s against 17.0 m/s for the rectangular box on the same
+     basis (true 90 V); response within −0.1 / +0.4 dB of the rectangular design, 25–120 Hz.
+   - **Trim on the first box** by impedance sweep (multimeter + resistor method in report 51): target the dip
+     at 33.7 Hz with both halves in place in the corner and driven. The wall beside the mouth shifts tuning by
+     about −2.2 Hz; it is the main uncertainty (±1.5 Hz overall).
+   - **Before cutting:** measure the real driver's motor diameter (not published; 250 mm assumed gives 55 mm
+     clearance to the partition, 300 mm gives 37 mm, less the 18 mm strap).
+3. **Fallback ("F8-106S"):** two stacked 106 × 451.5 mm slots on the front face at the dividing wall, 470–500 mm
+   long, 280–283 L, 18.2–18.4 m/s (7–8 % faster than the rectangular box); cuts the baffle loose from the
+   dividing wall and leaves a 44 L closed void. Use only if the end face is unusable.
+4. **Builder's corrections (report 53):** top glued from the start, trim through the driver hole (reach works
+   to ~600 mm of port); one sliding extension board, not strips; a 45° glue wedge holds the baffle's outer
+   edge and is structural; seal and fillet the acute 45° corner before closing (unreachable after); a
+   mid-height window brace behind the motor plus a post (bare panels resonate at 68–96 Hz, hand formula); about
+   92 kg per half; passes a 0.97 m door upright only (729.5 mm); recessed handles, none over the port; one NL4
+   low on the baffle. **Unaddressed clash:** the top box standing 35 mm proud means 25 mm beyond the wall
+   plane — chamfer the top box or stand the base 25 mm off both walls (which moves the port mouth to 43 mm from
+   the wall and must then be included in the tuning trim).
+5. **Negative results:** front-face ports beside the driver all run faster (19–21 m/s); slant-cut floor slot
+   21–30 m/s at its short side; folded/hairpin ports tune 29–31 Hz and use 107–125 L; round tubes fail
+   (4 × 150 mm: 27 m/s); above ~0.12 m² no length tunes this box to 34 Hz; sealed loses 5–10 dB at 28–40 Hz;
+   passive radiators need 3–4 drones with no face for them.
+6. **Pipeline finding in the SUB runs — PROVISIONAL, same mechanism as Addendum 7 item 6.** The recorded
+   rectangular-box control (34 Hz, 651.2 mm, 16.02 m/s, 12.73 mm) reproduces only at 81.75 V, not the 90 V
+   stated: the simulator converts "2025 W" using the 3.3 Ω coil resistance, and its recorded run is internally
+   inconsistent (electrical outputs at 90 V, mechanical at 81.75 V). Three independent models agree. At a true
+   90 V the recorded port runs 17.7 m/s and the cone reaches 14.0 mm (not 12.7 mm). **Sub excursion and port
+   speed figures in earlier addenda and the HTML are therefore ~10 % low; not yet corrected there.** Also:
+   the recorded 651 mm port would in practice tune near 31–32.5 Hz because real end corrections are longer
+   than the convention used; driver datasheet values are 547 mm diameter and 18.5 kg (study used 553 mm, 16 kg).
+7. **Unsupported / open:** port air-speed criterion (Small 1973, ~5 % of sound speed) confirmed at second hand
+   only; 20–30 m/s "chuffing" thresholds unsupported; whether the rockwool wall acts as a mirror; air blast
+   along the room wall (hard cheek panel suggested, untested); plywood thickness assumed 18 mm with 36 mm
+   baffle and top.

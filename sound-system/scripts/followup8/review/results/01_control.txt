@@ -1,0 +1,56 @@
+CONTROL - rectangular box, reviewer's own model
+  length for 34 Hz with 0.85 r + 0.6 r end corrections: 651.2 mm (recorded 651.2);  c/2L 263.4 Hz (recorded 263.4)
+  datasheet consistency: Fs from Mms and the Vas compliance 32.85 Hz (datasheet 32); Qes from Mms, Bl, Re at 32 Hz 0.289 (datasheet 0.31)
+  recorded curve fields: cab, map, rms, spl, phase, maxSpl, fbCheck, outlets, driverPe, omegaMms, excursion, frequency, impedance, driverXmax, groupDelay, currentDraw, splPhysical, coneVelocity, portVelocity, powerAtLimit, thermalLimit, apparentPower, maxSplThermal, boxPressureMag, thermalAtLimit, oneOverOmegaCms, boxPressurePhase, excursionAtLimit, maxSplMechanical, portVolumeVelocity, upperResponseGainDb, cabVolumeVelocityMag, coneVolumeVelocityMag, portVolumeVelocityMag, electricalImpedanceMag, totalVolumeVelocityMag, boxAcousticImpedanceMag, electricalImpedancePhase
+  driver set MBL, box-loss Q  7.00, 81.75 V = sqrt(2025 W x 3.3 ohm)  , high-pass 27 Hz: port peak 14.95 m/s at 33.4 Hz; cone max 12.58 mm; tuning (impedance dip) 33.67 Hz
+  driver set MBL, box-loss Q  7.00, 81.75 V = sqrt(2025 W x 3.3 ohm)  , high-pass 24 Hz: port peak 15.75 m/s at 33.0 Hz; cone max 15.53 mm; tuning (impedance dip) 33.67 Hz
+  driver set MBL, box-loss Q  7.00, true 90 V                         , high-pass 27 Hz: port peak 16.46 m/s at 33.4 Hz; cone max 13.85 mm; tuning (impedance dip) 33.67 Hz
+  driver set MBL, box-loss Q  7.00, true 90 V                         , high-pass 24 Hz: port peak 17.34 m/s at 33.0 Hz; cone max 17.10 mm; tuning (impedance dip) 33.67 Hz
+  driver set MBL, box-loss Q  8.35, 81.75 V = sqrt(2025 W x 3.3 ohm)  , high-pass 27 Hz: port peak 16.05 m/s at 33.4 Hz; cone max 12.74 mm; tuning (impedance dip) 33.67 Hz
+  driver set MBL, box-loss Q  8.35, 81.75 V = sqrt(2025 W x 3.3 ohm)  , high-pass 24 Hz: port peak 16.89 m/s at 33.1 Hz; cone max 15.68 mm; tuning (impedance dip) 33.67 Hz
+  driver set MBL, box-loss Q  8.35, true 90 V                         , high-pass 27 Hz: port peak 17.68 m/s at 33.4 Hz; cone max 14.02 mm; tuning (impedance dip) 33.67 Hz
+  driver set MBL, box-loss Q  8.35, true 90 V                         , high-pass 24 Hz: port peak 18.60 m/s at 33.1 Hz; cone max 17.27 mm; tuning (impedance dip) 33.67 Hz
+  driver set MBL, box-loss Q 15.00, 81.75 V = sqrt(2025 W x 3.3 ohm)  , high-pass 27 Hz: port peak 19.33 m/s at 33.5 Hz; cone max 13.19 mm; tuning (impedance dip) 33.69 Hz
+  driver set MBL, box-loss Q 15.00, 81.75 V = sqrt(2025 W x 3.3 ohm)  , high-pass 24 Hz: port peak 20.31 m/s at 33.3 Hz; cone max 16.09 mm; tuning (impedance dip) 33.69 Hz
+  driver set MBL, box-loss Q 15.00, true 90 V                         , high-pass 27 Hz: port peak 21.29 m/s at 33.5 Hz; cone max 14.52 mm; tuning (impedance dip) 33.69 Hz
+  driver set MBL, box-loss Q 15.00, true 90 V                         , high-pass 24 Hz: port peak 22.37 m/s at 33.3 Hz; cone max 17.72 mm; tuning (impedance dip) 33.69 Hz
+  driver set FQ, box-loss Q  7.00, 81.75 V = sqrt(2025 W x 3.3 ohm)  , high-pass 27 Hz: port peak 14.91 m/s at 33.4 Hz; cone max 12.62 mm; tuning (impedance dip) 33.59 Hz
+  driver set FQ, box-loss Q  7.00, 81.75 V = sqrt(2025 W x 3.3 ohm)  , high-pass 24 Hz: port peak 15.69 m/s at 33.0 Hz; cone max 15.60 mm; tuning (impedance dip) 33.59 Hz
+  driver set FQ, box-loss Q  7.00, true 90 V                         , high-pass 27 Hz: port peak 16.41 m/s at 33.4 Hz; cone max 13.89 mm; tuning (impedance dip) 33.59 Hz
+  driver set FQ, box-loss Q  7.00, true 90 V                         , high-pass 24 Hz: port peak 17.28 m/s at 33.0 Hz; cone max 17.18 mm; tuning (impedance dip) 33.59 Hz
+  driver set FQ, box-loss Q  8.35, 81.75 V = sqrt(2025 W x 3.3 ohm)  , high-pass 27 Hz: port peak 15.99 m/s at 33.4 Hz; cone max 12.77 mm; tuning (impedance dip) 33.61 Hz
+  driver set FQ, box-loss Q  8.35, 81.75 V = sqrt(2025 W x 3.3 ohm)  , high-pass 24 Hz: port peak 16.83 m/s at 33.1 Hz; cone max 15.76 mm; tuning (impedance dip) 33.61 Hz
+  driver set FQ, box-loss Q  8.35, true 90 V                         , high-pass 27 Hz: port peak 17.61 m/s at 33.4 Hz; cone max 14.06 mm; tuning (impedance dip) 33.61 Hz
+  driver set FQ, box-loss Q  8.35, true 90 V                         , high-pass 24 Hz: port peak 18.52 m/s at 33.1 Hz; cone max 17.35 mm; tuning (impedance dip) 33.61 Hz
+  driver set FQ, box-loss Q 15.00, 81.75 V = sqrt(2025 W x 3.3 ohm)  , high-pass 27 Hz: port peak 19.22 m/s at 33.5 Hz; cone max 13.22 mm; tuning (impedance dip) 33.65 Hz
+  driver set FQ, box-loss Q 15.00, 81.75 V = sqrt(2025 W x 3.3 ohm)  , high-pass 24 Hz: port peak 20.18 m/s at 33.3 Hz; cone max 16.17 mm; tuning (impedance dip) 33.65 Hz
+  driver set FQ, box-loss Q 15.00, true 90 V                         , high-pass 27 Hz: port peak 21.16 m/s at 33.5 Hz; cone max 14.56 mm; tuning (impedance dip) 33.65 Hz
+  driver set FQ, box-loss Q 15.00, true 90 V                         , high-pass 24 Hz: port peak 22.22 m/s at 33.3 Hz; cone max 17.80 mm; tuning (impedance dip) 33.65 Hz
+  recorded: 16.02 m/s (27 Hz high-pass), 16.6-17.3 m/s (24 Hz), cone 12.73 mm
+  CURVE MATCH against the recorded run, 20-120 Hz (lumped port, no port radiation resistance):
+    81.75 V, loss Q 7.0: port speed within 6.8 %, cone travel within 11.0 %, impedance within 7.0 %; peak 14.94 m/s (recorded 16.02)
+    81.75 V, loss Q 8.35: port speed within 0.4 %, cone travel within 0.2 %, impedance within 3.0 %; peak 16.03 m/s (recorded 16.02)
+    90.00 V, loss Q 7.0: port speed within 10.3 %, cone travel within 22.2 %, impedance within 7.0 %; peak 16.44 m/s (recorded 16.02)
+    90.00 V, loss Q 8.35: port speed within 10.6 %, cone travel within 10.4 %, impedance within 3.0 %; peak 17.65 m/s (recorded 16.02)
+  DRIVE VOLTAGE in the recorded run: apparentPower / currentDraw = 82.30 V at 33.1 Hz, 89.92 V at 60 Hz, 90.00 V at 100 Hz, 90.00 V at 200 Hz
+    = 90 V x the 27 Hz high-pass (82.30 V at 33.1 Hz).  So the simulator's ELECTRICAL outputs are at 90 V, while its cone travel,
+    port speed and level match only at 81.75 V = sqrt(2025 x 3.3): the run is internally inconsistent by sqrt(3.3/4).
+
+SPEED vs NET VOLUME (area 0.1069 m2, tuning held at 34 Hz by the length, true 90 V, 27 Hz high-pass, loss Q 8.35)
+  260 L: 16.16 m/s
+  280 L: 16.94 m/s
+  300 L: 17.68 m/s
+  320 L: 18.38 m/s
+  340 L: 19.04 m/s
+  exponent +0.61;  +/-20 L -> +4.0 / -4.2 %
+
+TWO-PORT RULE (own derivation: both ports see the same box pressure p; each is a mass M_i = rho L_i / A_i;
+  U_i = p / (jw M_i)  ->  air speed v_i = U_i / A_i = p / (jw rho L_i): independent of area, inversely as effective length;
+  total 1/M = sum A_i / (rho L_i)  ->  Fb = c/2pi sqrt( sum(A_i/L_i) / V ).)  Numerical check with the full model:
+  areas 0.0535/0.0535, effective lengths 0.900/0.900: formula 34.35 Hz, impedance dip 34.00 Hz; peak speeds 17.96/17.96 m/s, ratio 1.000 (L2/L1 = 1.000)
+  areas 0.0535/0.0535, effective lengths 0.750/1.125: formula 34.35 Hz, impedance dip 34.00 Hz; peak speeds 21.55/14.37 m/s, ratio 1.500 (L2/L1 = 1.500)
+  areas 0.0713/0.0356, effective lengths 0.900/0.900: formula 34.35 Hz, impedance dip 34.00 Hz; peak speeds 17.96/17.96 m/s, ratio 1.000 (L2/L1 = 1.000)
+  areas 0.0356/0.0713, effective lengths 0.600/1.200: formula 34.35 Hz, impedance dip 34.00 Hz; peak speeds 26.94/13.47 m/s, ratio 2.000 (L2/L1 = 2.000)
+
+SMALL'S VENT RULE (JAES 21(6) 1973, Part II, as quoted by a secondary source): S_v >= 0.8 fB VD (SI)
+  VD = Sd Xmax = 2.52 L, fB 34 Hz -> S_v >= 0.0685 m2;  primary 0.1156 m2 = 1.69 x, fallback 0.0957 m2 = 1.40 x, rectangular 0.1069 m2 = 1.56 x

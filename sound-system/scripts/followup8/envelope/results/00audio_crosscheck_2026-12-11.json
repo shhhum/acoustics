@@ -1,0 +1,12 @@
+{
+ "note": "Hand-transcribed headline numbers from two live 00 Simulator runs (engine 1.9.0) made on 2026-12-11 with TEMPORARY overrides on workspace cmxeffuuz000ljp06aifd1m8b rev 20 (nothing saved). Runs expire after 24 h.",
+ "run_1": {"runId": "cmxim9dem0001jv06kaof5vhf", "sampled_Hz": [33.2, 33.456, 33.714],
+  "control_604x177_2025W": {"portLength_m": 0.65119, "firstPortResonance_Hz": 263.37, "portVelocity_mps": [16.033, 16.041, 16.010], "currentDraw_A": [15.261, 15.390, 15.472], "impedance_ohm": [5.4030, 5.3836, 5.3795], "boxPressure_Pa": [3690.1, 3720.4, 3741.8], "coneVelocity_mps": [1.2842, 1.2467, 1.2235]},
+  "one_port_0p07m2_2025W": {"portLength_m": 0.38507, "firstPortResonance_Hz": 445.37, "portVelocity_mps": [24.487, 24.499, 24.451]},
+  "two_ports_2x0p053454m2_2025W": {"portLength_each_m": 0.72953, "firstPortResonance_Hz": 235.08, "portVelocity_mps": [16.033, 16.041, 16.010]},
+  "control_604x177_2454p5W": {"portVelocity_mps": [17.652, 17.660, 17.626], "currentDraw_A": [16.802, 16.944, 17.034]}},
+ "run_2": {"runId": "cmxima1io0003jv06yk0zpqtd", "what": "control port, length held at 0.65119 m, portModel distributed", "sampled_Hz": [32.4, 32.65, 32.90, 33.15, 33.41, 33.67],
+  "boxAcousticImpedanceMag": [14844.4, 14680.8, 14359.1, 13909.0, 13367.0, 12768.9], "excursion_mm": [6.562, 6.597, 6.691, 6.837, 7.027, 7.251],
+  "distributedPortFirstResonance_Hz": 186.68, "mouth_over_input_volume_velocity_at_32p4Hz": 1.169,
+  "reading": "box-impedance maximum and excursion minimum are at or below 32.4 Hz: the simulator's distributed model puts the real tuning >= 1.6 Hz under the nominal 34 Hz"}
+}

@@ -1,0 +1,14 @@
+{
+ "case": "val16",
+ "h": 0.016,
+ "Leff": 0.43081096781190026,
+ "d_out": 0.13062663078704256,
+ "piston": 0.13116745540279842,
+ "log": [
+  "    it 0 rel.res 1.02e+00  E 0.130725  0s",
+  "    it 200 rel.res 3.99e-02  E 3.626558  10s",
+  "    it 400 rel.res 8.59e-06  E 3.626843  19s",
+  "val16: h 16 mm, iterations 517; L_eff 430.8 mm; duct part 312.0; end correction inside R 118.8 mm + tail 11.8 = 130.6 mm; energy outside the duct 117.7 mm",
+  "   closed-form uniform-piston end correction for 128 x 928: 131.2 mm (a real duct end is a few per cent below the piston value)"
+ ]
+}

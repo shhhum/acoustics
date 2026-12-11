@@ -1,0 +1,21 @@
+(a) n identical ports, total area held at 0.106908 m2, study end corrections (0.85 r + 0.6 r of ONE port), lumped length
+ n | area each | L each mm | change vs one port | total port air L | wall perimeter m (square ports) | v peak m/s | pipe c/2L Hz | L each, distributed mm | viscous Q (square)
+ 1 | 0.1069 |   651 |    +0 mm |  69.6 | 1.31 | 17.7 | 263 | 600 | 614
+ 2 | 0.0535 |   730 |   +78 mm |  78.0 | 1.85 | 17.7 | 235 | 670 | 387
+ 3 | 0.0356 |   764 |  +113 mm |  81.7 | 2.27 | 17.7 | 224 | 701 | 302
+ 4 | 0.0267 |   785 |  +134 mm |  83.9 | 2.62 | 17.7 | 218 | 719 | 255
+
+(b) two DIFFERENT ports on the same box.  Rule: 1/M_total = sum(A_i / (rho * Leff_i));  same pressure across both, so
+    air speed in each port is proportional to 1/Leff_i (NOT to its area):  v_i = v_single * Leff_single / Leff_i.
+ case | A1 | L1 mm | A2 | L2 mm | Fb lumped | Fb distributed | v1 / v2 peak m/s (90 V) | v1 with exit loss K=1 | compression dB 30-40 Hz K=1 | worst SPL change 28-120 Hz vs ONE port, both distributed | pipe res. Hz (1 / 2)
+ equal areas, equal length | 0.0535 | 730 | 0.0535 | 730 | 34.00 | 32.8 | 17.7 / 17.7 | 15.9 | 0.9 | +0.4 dB at 30 Hz | 235 / 235
+ equal areas, short 650 | 0.0535 | 650 | 0.0535 | 826 | 34.00 | 32.8 | 19.4 / 16.0 | 17.3 | 1.0 | +0.4 dB at 29 Hz | 264 / 208
+ equal areas, short 550 | 0.0535 | 550 | 0.0535 | 1024 | 34.00 | 32.7 | 22.0 / 13.4 | 19.4 | 1.1 | +0.5 dB at 29 Hz | 312 / 167
+ equal areas, short 450 | 0.0535 | 450 | 0.0535 | 1444 | 34.00 | 32.3 | 25.4 / 9.9 | 21.7 | 1.4 | -7.2 dB at 111 Hz | 381 / 119
+ equal areas, short 400 | 0.0535 | 400 | 0.0535 | 1896 | 34.00 | 31.9 | 27.6 / 7.8 | 22.9 | 1.6 | -9.9 dB at 88 Hz | 429 / 90
+ areas 2:1, SAME effective length | 0.0713 | 700 | 0.0356 | 764 | 34.00 | 32.8 | 17.7 / 17.7 | 15.9 | 0.9 | +0.3 dB at 30 Hz | 245 / 224
+ areas 2:1, big one short 500 | 0.0713 | 500 | 0.0356 | 1922 | 34.00 | 32.2 | 22.6 / 7.8 | 19.6 | 1.3 | -9.2 dB at 86 Hz | 343 / 89
+ areas 2:1, small one short 400 | 0.0356 | 400 | 0.0713 | 1150 | 34.00 | 32.4 | 29.3 / 11.9 | 24.7 | 1.5 | +1.9 dB at 120 Hz | 429 / 149
+single port A 0.0700 L 385: distributed - lumped, worst 28-120 Hz +0.47 dB at 28 Hz; worst 20-300 Hz +0.6 dB at 272 Hz
+single port A 0.1069 L 651: distributed - lumped, worst 28-120 Hz +1.47 dB at 28 Hz; worst 20-300 Hz +2.0 dB at 185 Hz
+single port A 0.1300 L 822: distributed - lumped, worst 28-120 Hz +2.34 dB at 28 Hz; worst 20-300 Hz +3.2 dB at 156 Hz

@@ -1,0 +1,4 @@
+peak box pressure at true 90 V (primary design): 3883 Pa at 34.2 Hz  (the partition sees this on the box side and about half of it, on average, on the port side)
+no shelf: span 921 mm: first bending resonance 35 Hz (edges free to rotate) to 79 Hz (edges rigidly glued); static bow under half the box pressure 4.16 to 0.83 mm peak
+one shelf at mid height: span 451.5 mm: first bending resonance 146 Hz (edges free to rotate) to 330 Hz (edges rigidly glued); static bow under half the box pressure 0.24 to 0.05 mm peak
+-> without the shelf the partition's first resonance can fall inside the 28-100 Hz working band and it bows by millimetres; with the shelf it is above ~150 Hz and bows by a few tenths of a mm at most.

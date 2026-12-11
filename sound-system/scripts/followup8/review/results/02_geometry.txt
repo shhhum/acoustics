@@ -1,0 +1,34 @@
+OUTER half: sides 1228.0 / 231.0 / 705.0 / 1031.7 mm, plan 0.5055 m2, outer volume 492.9 L
+INNER outline (x,y): (43.5, 18.0), (1210.0, 18.0), (1210.0, 198.1), (716.8, 691.3)
+  inner sides: wall panel 1166.5, end face 180.1, baffle 697.5, dividing wall 952.2 (report 50: 1167 / 180 / 698 / 952)
+  inner plan 0.4371 m2, height 921, gross internal 402.6 L (report: 402.6); with a single 18 mm baffle 414.0 L
+  minus driver 16 L and 2.5 % bracing: 376.5 L for air + port (report: 376.5)
+
+PRIMARY P-128S
+  end face: 18 + 128 + 18 + 67 = 231 -> closed strip 67 (report 67)
+  pocket between partition and baffle at the end-face panel: 34.1 mm (report 34)
+  port air + partition inside the box: 63.5 L (report 63.5); net air 313.1 L (report 313)
+  not counted by the report: strap + glue block + cleats = 5.1 L -> 308.0 L unless they are taken from the bracing allowance
+  openings 2 x 128 x 451.5, total 0.1156 m2 (report 0.1156); port air volume 56.6 L
+  partition inner end (738, 164): to the dividing wall 388 mm (report ~390), to the baffle inner face 358 mm (report 358)
+  straight ahead of the port (along the wall-side panel) the dividing wall is 567-695 mm from the inner end
+  motor 250 mm dia (GUESS), 245 mm deep: nearest point y = 218.6 at x = 894 -> 54.6 mm from the partition (report 55); partition spans x 738-1228 so it IS beside the motor
+  motor 300 mm dia (GUESS), 245 mm deep: nearest point y = 200.9 at x = 912 -> 36.9 mm from the partition (report 30); partition spans x 738-1228 so it IS beside the motor
+  driver cut-out edge on the inner baffle face: (1133, 275) -> 111 mm above the partition
+  driver frame 547 on the 705 face, centred: 79.0 mm each side
+  shelf 18 at 469.5-487.5 above the outer bottom: openings 18-469.5 and 487.5-939 = 451.5 and 451.5 high
+  inner end of the port to the driver axis in plan: port end x 738; motor centre at (806, 307)
+  longest inside dimension along the wall-side panel 1167 mm -> first lengthwise mode about 147 Hz (report 147)
+
+FALLBACK F8-106S (baffle frame: t along the face from the dividing plane, d behind the outer face)
+  inner lines: t >= 18, d >= 36, t + d <= 1006.2, t - d <= 679.5; corners (18,36) (715.5,36) (842.9,163.3) (18,988.2)  (report 50: (716,36) (843,163) (18,988))
+  driver centre 421.5: flange 10.0 from the outer edge of the baffle (report 10); cut-out edge 25.5 from the partition (124-142) (report 25.5); flange edge 6.0 from the slot's partition edge
+  baffle ligament between the 508 cut-out and the full-height slot: 43.5 mm of 36 mm ply, 921 mm tall, carrying bolts on the 527 circle (16.0 mm from the partition)
+  cut-out edge to the end-face panel inner line: 28.3 mm (report 28)
+  partition inner end (142, 420): to the wall-side panel 314 mm (report 314); to the corner panel at d = 698: 278 (report 278)
+  corner panel at d = 698: span from t = 18 to t = 308.2 -> 290.2 long (report 290)
+  closed corner: air 38.8 L + panel 5.0 L = 43.7 L (report 45)
+  port air + partition inside: 43.9 L; net air 288.9 L (report 288); openings 2 x 106 x 451.5 = 0.0957 m2 (report 0.0957)
+  width available beside the 547 frame on the 705 face with 10 mm at the outer edge and 18 mm dividing panel: 148 mm for slot + partition (report: slot 106 + 18)
+
+REPORT 50's 11a mouth: drawn at t 600-716 on a face 705 long; the end-face panel's inner line meets the face plane at t = 679.5 -> 79.5 mm clear from t = 600 (report 51: 80)

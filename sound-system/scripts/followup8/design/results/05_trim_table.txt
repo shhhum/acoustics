@@ -1,0 +1,15 @@
+PRIMARY P-128S: length mm, tuning central / smallest outside end correction / largest (Hz), net air L
+  400: 35.4 / 39.4 / 35.1   325 L
+  440: 34.8 / 38.5 / 34.4   320 L
+  490: 34.0 / 37.4 / 33.7   313 L
+  540: 33.3 / 36.4 / 33.0   306 L
+  590: 32.6 / 35.5 / 32.3   300 L
+  640: 32.0 / 34.7 / 31.7   293 L
+  690: 31.4 / 33.9 / 31.1   286 L
+  700: 31.2 / 33.7 / 31.0   285 L
+FALLBACK F8-106S + corner panel: length mm, tuning pair in corner / one half alone / one half in open floor (Hz), net air L
+  300: 36.6 / 39.9 / 40.9   301 L
+  360: 35.3 / 38.2 / 39.1   295 L
+  420: 34.1 / 36.7 / 37.5   288 L
+  480: 33.0 / 35.3 / 36.0   281 L
+  540: 31.9 / 34.0 / 34.6   274 L

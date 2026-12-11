@@ -1,0 +1,7 @@
+    it 0 rel.res 1.01e+00  E 0.066259  1s
+    it 200 rel.res 2.32e-01  E 3.543231  109s
+    it 400 rel.res 5.52e-03  E 3.614870  158s
+    it 600 rel.res 2.80e-05  E 3.614891  206s
+    it 800 rel.res 1.95e-07  E 3.614891  246s
+val8: h 8 mm, iterations 817; L_eff 429.4 mm; duct part 316.0; end correction inside R 113.4 mm + tail 15.8 = 129.1 mm; energy outside the duct 112.0 mm
+   closed-form uniform-piston end correction for 128 x 928: 131.2 mm (a real duct end is a few per cent below the piston value)

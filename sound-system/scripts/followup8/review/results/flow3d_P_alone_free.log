@@ -1,0 +1,6 @@
+P_alone_free: grid (283, 283, 106), h 16 mm, air cells 8463036, cavity volume per half 343.2 L, port area (grid) 0.1147 m2, port length 496 mm
+    it 0 rel.res 1.03e+01  E 0.022743  0s
+    it 200 rel.res 1.08e+00  E 6.248086  40s
+    it 400 rel.res 1.29e-02  E 6.254820  80s
+    it 600 rel.res 3.39e-05  E 6.254820  111s
+P_alone_free: iterations 794; L_eff total inside R = 717.4 mm  (cavity 115.2 + channel 497.7 + outside 104.4); tail beyond R 11.4 mm -> TOTAL 728.8 mm
