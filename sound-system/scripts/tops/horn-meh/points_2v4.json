@@ -1,0 +1,50 @@
+{
+ "worst": {
+  "2-point omni": {
+   "min_rel": -12.7,
+   "max_rel": -3.7,
+   "spread_dB": 9.0,
+   "per_top_1m_dB_for_118_worst_seat": 130.7
+  },
+  "4-point omni": {
+   "min_rel": -6.9,
+   "max_rel": 0.8,
+   "spread_dB": 7.8,
+   "per_top_1m_dB_for_118_worst_seat": 124.9
+  },
+  "2-point 60x40 horn": {
+   "min_rel": -20.0,
+   "max_rel": -7.1,
+   "spread_dB": 12.9,
+   "per_top_1m_dB_for_118_worst_seat": 138.0
+  },
+  "4-point 60x40 horn": {
+   "min_rel": -16.4,
+   "max_rel": -1.8,
+   "spread_dB": 14.6,
+   "per_top_1m_dB_for_118_worst_seat": 134.4
+  }
+ },
+ "percentiles": {
+  "2-point omni": {
+   "need_1m_P50": 127.9,
+   "need_1m_P10": 130.1,
+   "P90_minus_P10_dB": 4.9
+  },
+  "4-point omni": {
+   "need_1m_P50": 124.0,
+   "need_1m_P10": 124.6,
+   "P90_minus_P10_dB": 2.3
+  },
+  "2-point 60x40 horn": {
+   "need_1m_P50": 130.9,
+   "need_1m_P10": 134.3,
+   "P90_minus_P10_dB": 6.9
+  },
+  "4-point 60x40 horn": {
+   "need_1m_P50": 126.6,
+   "need_1m_P10": 130.5,
+   "P90_minus_P10_dB": 5.5
+  }
+ }
+}

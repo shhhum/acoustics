@@ -1,0 +1,116 @@
+REFERENCE [C from DS rating]: B&C 110 W AES noise (300 Hz-3 kHz, 12 dB/oct, 26.5 V rms) on the ME464 moves the mid diaphragm 0.288 mm rms, 0.576 mm peak at 6 dB crest.  This peak is used as the allowed excursion.
+   (same test with a sine at 300 Hz at full voltage would be 0.88 mm peak - not a rated condition)
+
+CANDIDATES (DCX464 mid section; free-standing mouth; 2.83 V; club 2-point peak requirement of report 23)
+
+ ME464 (B&C, 538x470 aperture, 0.46 m): mouth 0.253 m2, length 0.46 m, throat flare cutoff 461 Hz, Keele H/V 588/897 Hz
+    throat resistance r (1 = ideal) at 400/500/630/800 Hz: 0.29 / 0.53 / 0.41 / 0.74
+    sensitivity dB @2.83 V 1 m at 400/500/630/800/1k Hz:   108.9 / 111.4 / 111.8 / 113.6 / 113.7
+    crossover fc:               400     450     500     630     800    1000    1250
+    club peak excursion mm:   0.478   0.314   0.215   0.097   0.050   0.031   0.021
+    excursion margin dB:       +1.6    +5.3    +8.6   +15.5   +21.3   +25.4   +28.9   (vs B&C rated-power test; baffled mouth: +3.0 +6.6 +9.8 +16.4 +21.8 +25.6 +29.0)
+    peak volts / avg watts:    21/1.0      17/0.8      15/0.6      12/0.4      10/0.3       9/0.2       7/0.2     thermal margin dB: +20 +22 +22 +24 +26 +27 +28
+    LOWEST CROSSOVER: excursion margin >= 0 dB at 400 Hz; >= 6 dB (recommended, covers model error) at 500 Hz (baffled mouth: 450 Hz)
+
+ XT1464-size (0.38x0.30, 0.26 m): mouth 0.114 m2, length 0.26 m, throat flare cutoff 697 Hz, Keele H/V 1110/1687 Hz
+    throat resistance r (1 = ideal) at 400/500/630/800 Hz: 0.04 / 0.12 / 0.30 / 0.66
+    sensitivity dB @2.83 V 1 m at 400/500/630/800/1k Hz:   100.8 / 105.4 / 108.4 / 111.5 / 112.1
+    crossover fc:               400     450     500     630     800    1000    1250
+    club peak excursion mm:   1.118   0.742   0.508   0.217   0.093   0.045   0.024
+    excursion margin dB:       -5.8    -2.2    +1.1    +8.5   +15.9   +22.1   +27.5   (vs B&C rated-power test; baffled mouth: -3.8 -0.2 +3.0 +10.2 +17.3 +23.0 +28.0)
+    peak volts / avg watts:    42/3.0      31/1.9      24/1.3      15/0.6      11/0.3       8/0.2       6/0.1     thermal margin dB: +16 +18 +19 +22 +25 +28 +30
+    LOWEST CROSSOVER: excursion margin >= 0 dB at 500 Hz; >= 6 dB (recommended, covers model error) at 630 Hz (baffled mouth: 560 Hz)
+
+ ME90-size (0.27x0.27, 0.14 m): mouth 0.073 m2, length 0.14 m, throat flare cutoff 1167 Hz, Keele H/V 1171/1562 Hz
+    throat resistance r (1 = ideal) at 400/500/630/800 Hz: 0.01 / 0.02 / 0.05 / 0.09
+    sensitivity dB @2.83 V 1 m at 400/500/630/800/1k Hz:   92.5 / 98.1 / 101.9 / 104.3 / 107.5
+    crossover fc:               400     450     500     630     800    1000    1250
+    club peak excursion mm:   1.772   1.212   0.849   0.378   0.165   0.081   0.041
+    excursion margin dB:       -9.8    -6.5    -3.4    +3.7   +10.9   +17.1   +22.9   (vs B&C rated-power test; baffled mouth: -7.7 -4.4 -1.4 +5.5 +12.3 +18.1 +23.5)
+    peak volts / avg watts:    76/11.3     57/7.7      45/5.4      28/2.4      18/0.9      12/0.4       9/0.2     thermal margin dB: +10 +12 +13 +17 +21 +24 +27
+    LOWEST CROSSOVER: excursion margin >= 0 dB at 560 Hz; >= 6 dB (recommended, covers model error) at 710 Hz (baffled mouth: 710 Hz)
+
+ Max box 0.70x0.56, 0.46 m deep: mouth 0.392 m2, length 0.46 m, throat flare cutoff 497 Hz, Keele H/V 402/904 Hz
+    throat resistance r (1 = ideal) at 400/500/630/800 Hz: 0.15 / 0.55 / 0.35 / 0.78
+    sensitivity dB @2.83 V 1 m at 400/500/630/800/1k Hz:   108.9 / 112.3 / 111.8 / 113.8 / 113.7
+    crossover fc:               400     450     500     630     800    1000    1250
+    club peak excursion mm:   0.456   0.302   0.208   0.095   0.049   0.030   0.020
+    excursion margin dB:       +2.0    +5.6    +8.8   +15.7   +21.5   +25.6   +29.1   (vs B&C rated-power test; baffled mouth: +2.9 +6.4 +9.6 +16.3 +21.8 +25.7 +29.1)
+    peak volts / avg watts:    21/1.0      17/0.7      15/0.6      12/0.4      10/0.3       8/0.2       7/0.1     thermal margin dB: +21 +22 +23 +24 +26 +27 +29
+    LOWEST CROSSOVER: excursion margin >= 0 dB at 400 Hz; >= 6 dB (recommended, covers model error) at 500 Hz (baffled mouth: 450 Hz)
+
+ Max box 0.70x0.56, 0.60 m deep: mouth 0.392 m2, length 0.60 m, throat flare cutoff 381 Hz, Keele H/V 402/904 Hz
+    throat resistance r (1 = ideal) at 400/500/630/800 Hz: 0.48 / 0.39 / 0.69 / 0.79
+    sensitivity dB @2.83 V 1 m at 400/500/630/800/1k Hz:   111.4 / 111.5 / 113.2 / 113.7 / 114.1
+    crossover fc:               400     450     500     630     800    1000    1250
+    club peak excursion mm:   0.250   0.168   0.119   0.063   0.039   0.027   0.019
+    excursion margin dB:       +7.3   +10.7   +13.7   +19.3   +23.4   +26.5   +29.6   (vs B&C rated-power test; baffled mouth: +8.0 +11.4 +14.3 +19.6 +23.5 +26.6 +29.6)
+    peak volts / avg watts:    16/0.7      14/0.6      13/0.5      11/0.4      10/0.3       8/0.2       7/0.1     thermal margin dB: +22 +23 +23 +25 +26 +27 +29
+    LOWEST CROSSOVER: excursion margin >= 0 dB at 350 Hz; >= 6 dB (recommended, covers model error) at 400 Hz (baffled mouth: 400 Hz)
+
+ Max box 0.70x0.56, 0.60 m, exponential: mouth 0.392 m2, length 0.60 m, throat flare cutoff 271 Hz, Keele H/V 402/904 Hz
+    throat resistance r (1 = ideal) at 400/500/630/800 Hz: 0.93 / 0.57 / 0.92 / 1.01
+    sensitivity dB @2.83 V 1 m at 400/500/630/800/1k Hz:   111.4 / 111.8 / 113.3 / 113.9 / 114.4
+    crossover fc:               400     450     500     630     800    1000    1250
+    club peak excursion mm:   0.252   0.169   0.120   0.063   0.038   0.026   0.019
+    excursion margin dB:       +7.2   +10.7   +13.6   +19.2   +23.5   +26.7   +29.8   (vs B&C rated-power test; baffled mouth: +8.2 +11.5 +14.4 +19.7 +23.7 +26.8 +29.8)
+    peak volts / avg watts:    16/0.7      14/0.6      13/0.5      11/0.4      10/0.3       8/0.2       7/0.1     thermal margin dB: +22 +23 +23 +25 +26 +27 +29
+    LOWEST CROSSOVER: excursion margin >= 0 dB at 350 Hz; >= 6 dB (recommended, covers model error) at 400 Hz (baffled mouth: 400 Hz)
+
+ Max box 0.70x0.56, 0.60 m, hypex T=0.6: mouth 0.392 m2, length 0.60 m, throat flare cutoff 210 Hz, Keele H/V 402/904 Hz
+    throat resistance r (1 = ideal) at 400/500/630/800 Hz: 1.32 / 0.69 / 1.02 / 1.13
+    sensitivity dB @2.83 V 1 m at 400/500/630/800/1k Hz:   110.9 / 112.0 / 113.2 / 113.9 / 114.4
+    crossover fc:               400     450     500     630     800    1000    1250
+    club peak excursion mm:   0.250   0.168   0.120   0.063   0.038   0.026   0.019
+    excursion margin dB:       +7.2   +10.7   +13.6   +19.2   +23.6   +26.8   +29.8   (vs B&C rated-power test; baffled mouth: +8.2 +11.6 +14.4 +19.6 +23.7 +26.9 +29.8)
+    peak volts / avg watts:    16/0.7      14/0.6      13/0.5      11/0.4      10/0.3       8/0.2       7/0.1     thermal margin dB: +22 +23 +23 +25 +26 +27 +29
+    LOWEST CROSSOVER: excursion margin >= 0 dB at 350 Hz; >= 6 dB (recommended, covers model error) at 400 Hz (baffled mouth: 400 Hz)
+
+ Max box 0.70x0.56, 0.60 m, conical: mouth 0.392 m2, length 0.60 m, throat flare cutoff 825 Hz, Keele H/V 402/904 Hz
+    throat resistance r (1 = ideal) at 400/500/630/800 Hz: 0.06 / 0.08 / 0.12 / 0.18
+    sensitivity dB @2.83 V 1 m at 400/500/630/800/1k Hz:   105.4 / 107.7 / 109.6 / 111.0 / 111.8
+    crossover fc:               400     450     500     630     800    1000    1250
+    club peak excursion mm:   0.393   0.274   0.197   0.099   0.057   0.038   0.025
+    excursion margin dB:       +3.3    +6.5    +9.3   +15.3   +20.1   +23.6   +27.1   (vs B&C rated-power test; baffled mouth: +3.0 +6.2 +9.1 +15.1 +20.0 +23.6 +27.1)
+    peak volts / avg watts:    23/1.4      20/1.1      18/0.9      14/0.6      12/0.4      10/0.2       8/0.2     thermal margin dB: +19 +20 +21 +23 +25 +26 +28
+    LOWEST CROSSOVER: excursion margin >= 0 dB at 400 Hz; >= 6 dB (recommended, covers model error) at 450 Hz (baffled mouth: 450 Hz)
+
+ Max box 0.70x0.56, 0.60 m, oblate spheroid: mouth 0.392 m2, length 0.60 m, throat flare cutoff 694 Hz, Keele H/V 402/904 Hz
+    throat resistance r (1 = ideal) at 400/500/630/800 Hz: 0.06 / 0.09 / 0.16 / 0.29
+    sensitivity dB @2.83 V 1 m at 400/500/630/800/1k Hz:   106.0 / 108.1 / 110.0 / 111.4 / 112.7
+    crossover fc:               400     450     500     630     800    1000    1250
+    club peak excursion mm:   0.361   0.251   0.180   0.092   0.053   0.035   0.023
+    excursion margin dB:       +4.1    +7.2   +10.1   +15.9   +20.7   +24.4   +28.1   (vs B&C rated-power test; baffled mouth: +3.7 +6.9 +9.8 +15.7 +20.6 +24.3 +28.1)
+    peak volts / avg watts:    22/1.3      19/1.0      17/0.8      13/0.5      11/0.3       9/0.2       7/0.1     thermal margin dB: +19 +20 +21 +23 +25 +27 +28
+    LOWEST CROSSOVER: excursion margin >= 0 dB at 350 Hz; >= 6 dB (recommended, covers model error) at 450 Hz (baffled mouth: 450 Hz)
+
+ Round tractrix, 0.60 m deep (mouth shrinks to fit): mouth 0.205 m2, length 0.60 m, throat flare cutoff 214 Hz, Keele H/V 1650/1650 Hz
+    throat resistance r (1 = ideal) at 400/500/630/800 Hz: 0.50 / 1.06 / 0.69 / 1.57
+    sensitivity dB @2.83 V 1 m at 400/500/630/800/1k Hz:   109.9 / 111.2 / 113.4 / 114.9 / 116.7
+    crossover fc:               400     450     500     630     800    1000    1250
+    club peak excursion mm:   0.255   0.170   0.120   0.059   0.032   0.019   0.012
+    excursion margin dB:       +7.1   +10.6   +13.7   +19.8   +25.2   +29.7   +33.9   (vs B&C rated-power test; baffled mouth: +8.8 +12.1 +15.0 +20.7 +25.7 +29.9 +34.0)
+    peak volts / avg watts:    14/0.5      12/0.4      10/0.3       8/0.2       6/0.1       5/0.1       4/0.0     thermal margin dB: +23 +24 +26 +28 +30 +32 +34
+    LOWEST CROSSOVER: excursion margin >= 0 dB at 350 Hz; >= 6 dB (recommended, covers model error) at 400 Hz (baffled mouth: 400 Hz)
+
+ Round tractrix, 0.46 m deep (mouth shrinks to fit): mouth 0.142 m2, length 0.46 m, throat flare cutoff 258 Hz, Keele H/V 1984/1984 Hz
+    throat resistance r (1 = ideal) at 400/500/630/800 Hz: 1.25 / 0.53 / 0.94 / 0.75
+    sensitivity dB @2.83 V 1 m at 400/500/630/800/1k Hz:   108.3 / 110.2 / 111.3 / 113.8 / 115.3
+    crossover fc:               400     450     500     630     800    1000    1250
+    club peak excursion mm:   0.483   0.316   0.216   0.096   0.045   0.025   0.014
+    excursion margin dB:       +1.5    +5.2    +8.5   +15.6   +22.0   +27.3   +32.1   (vs B&C rated-power test; baffled mouth: +3.6 +7.2 +10.4 +17.1 +23.0 +27.8 +32.4)
+    peak volts / avg watts:    20/0.9      16/0.6      13/0.5      10/0.3       7/0.1       5/0.1       4/0.1     thermal margin dB: +21 +22 +24 +26 +29 +31 +34
+    LOWEST CROSSOVER: excursion margin >= 0 dB at 400 Hz; >= 6 dB (recommended, covers model error) at 500 Hz (baffled mouth: 450 Hz)
+
+SWEEP (hypex T=2 family = the profile that fits the ME464 data; r at 500 Hz / sensitivity at 500 Hz / lowest crossover with 6 dB excursion margin)
+   mouth m2 \ length m:           0.14             0.26             0.36             0.46             0.60
+   0.073              0.02/ 98.6/ 710   0.26/106.3/ 630   0.35/107.2/ 560   0.48/107.0/ 500   0.70/107.7/ 400
+   0.114              0.02/ 98.4/ 710   0.12/105.4/ 630   0.40/108.3/ 560   0.51/108.4/ 500   0.70/108.9/ 400
+   0.180              0.01/ 98.1/ 710   0.05/104.2/ 630   0.33/109.2/ 560   0.52/110.2/ 500   0.59/110.2/ 400
+   0.253              0.01/ 97.5/ 710   0.03/103.2/ 630   0.22/109.4/ 560   0.53/111.5/ 500   0.49/111.2/ 400
+   0.392              0.00/ 96.3/ 710   0.01/101.7/ 630   0.11/108.9/ 560   0.55/112.8/ 500   0.39/112.1/ 400
+
+SENSITIVITY to the fitted Bl (range found between fits 12-18.5 T m): lowest crossover with 6 dB margin, ME464 / XT1464-size / ME90-size
+   Bl 12.00: reference peak 0.688 mm; lowest crossover [450, 560, 710]
+   Bl 15.00: reference peak 0.635 mm; lowest crossover [450, 630, 710]
+   Bl 18.45: reference peak 0.576 mm; lowest crossover [500, 630, 710]

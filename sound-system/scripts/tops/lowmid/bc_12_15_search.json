@@ -1,0 +1,1931 @@
+{
+  "drivers": [
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "b1be4e35-1856-4393-81d2-13d7f86452b4"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12BG100",
+      "sizeIn": 12,
+      "FsHz": 39,
+      "Qts": 0.33,
+      "VasL": 41,
+      "SdCm2": 522,
+      "XmaxMm": 10.5,
+      "PeW": 1000,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 93,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/b1be4e35-1856-4393-81d2-13d7f86452b4?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "fe9ec375-15ed-4c3d-a3eb-4ce75846cede"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12BG76",
+      "sizeIn": 12,
+      "FsHz": 44,
+      "Qts": 0.41,
+      "VasL": 32,
+      "SdCm2": 522,
+      "XmaxMm": 9.5,
+      "PeW": 500,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 92,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/fe9ec375-15ed-4c3d-a3eb-4ce75846cede?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "db9f9814-c9f4-41cf-8fb0-a6f88a775d7c"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12CL64",
+      "sizeIn": 12,
+      "FsHz": 52,
+      "Qts": 0.3,
+      "VasL": 64,
+      "SdCm2": 522,
+      "XmaxMm": 4.5,
+      "PeW": 250,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 98,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/db9f9814-c9f4-41cf-8fb0-a6f88a775d7c?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "1840f6ce-9ad0-44bb-b0e8-891db8d423c3"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12CL76",
+      "sizeIn": 12,
+      "FsHz": 48,
+      "Qts": 0.21,
+      "VasL": 59,
+      "SdCm2": 522,
+      "XmaxMm": 6,
+      "PeW": 350,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 98.5,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/1840f6ce-9ad0-44bb-b0e8-891db8d423c3?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "bd6a80e5-eaa6-4bf0-b196-6b1ad9ccac50"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12CLA76",
+      "sizeIn": 12,
+      "FsHz": 52,
+      "Qts": 0.25,
+      "VasL": 56,
+      "SdCm2": 522,
+      "XmaxMm": 5.3,
+      "PeW": 350,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 98.5,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/bd6a80e5-eaa6-4bf0-b196-6b1ad9ccac50?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "659fa3a2-632d-473f-ad69-f1fd9c9988f2"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12CLX64",
+      "sizeIn": 12,
+      "FsHz": 54,
+      "Qts": 0.57,
+      "VasL": 74,
+      "SdCm2": 522,
+      "XmaxMm": 5.5,
+      "PeW": 250,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 96,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/659fa3a2-632d-473f-ad69-f1fd9c9988f2?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "5959eaaa-ab79-4d7d-82a8-01bda9b18fb8"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12CXN76",
+      "sizeIn": 12,
+      "FsHz": 42,
+      "Qts": 0.19,
+      "VasL": 120,
+      "SdCm2": 522,
+      "XmaxMm": 6,
+      "PeW": 350,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 99,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/5959eaaa-ab79-4d7d-82a8-01bda9b18fb8?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "4f9f8f1d-b1e7-4899-ab1e-017d207692ae"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12CXN88",
+      "sizeIn": 12,
+      "FsHz": 50,
+      "Qts": 0.22,
+      "VasL": 59,
+      "SdCm2": 522,
+      "XmaxMm": 10.5,
+      "PeW": 500,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 100,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/4f9f8f1d-b1e7-4899-ab1e-017d207692ae?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "d4df3250-462f-4086-86a2-1eac0acab8f8"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12FCX76",
+      "sizeIn": 12,
+      "FsHz": 47,
+      "Qts": 0.34,
+      "VasL": 82,
+      "SdCm2": 522,
+      "XmaxMm": 5,
+      "PeW": 350,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 98,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/d4df3250-462f-4086-86a2-1eac0acab8f8?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "5ba4f02b-6f23-4143-a99d-3c7056d91aa0"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12FG100",
+      "sizeIn": 12,
+      "FsHz": 34,
+      "Qts": 0.36,
+      "VasL": 49,
+      "SdCm2": 522,
+      "XmaxMm": 10.3,
+      "PeW": 1000,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 91,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/5ba4f02b-6f23-4143-a99d-3c7056d91aa0?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "3bbdb2c3-d6ee-4d02-8686-6739dcbe9e3a"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12FG100",
+      "sizeIn": 12,
+      "FsHz": 34,
+      "Qts": 0.32,
+      "VasL": 53,
+      "SdCm2": 522,
+      "XmaxMm": 10.3,
+      "PeW": 1000,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 91,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/3bbdb2c3-d6ee-4d02-8686-6739dcbe9e3a?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "afab9976-bf31-410e-880b-107c23552394"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12FHX76",
+      "sizeIn": 12,
+      "FsHz": 48,
+      "Qts": 0.33,
+      "VasL": 88,
+      "SdCm2": 522,
+      "XmaxMm": 4,
+      "PeW": 350,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 98,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/afab9976-bf31-410e-880b-107c23552394?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "a8bde486-5fa8-496b-92fa-06ba283ecf0a"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12FL64",
+      "sizeIn": 12,
+      "FsHz": 51,
+      "Qts": 0.32,
+      "VasL": 50,
+      "SdCm2": 522,
+      "XmaxMm": 5,
+      "PeW": 250,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 96.5,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/a8bde486-5fa8-496b-92fa-06ba283ecf0a?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "439ae136-03e2-4d06-ab33-6707163b6313"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12FL76",
+      "sizeIn": 12,
+      "FsHz": 50,
+      "Qts": 0.3,
+      "VasL": 57,
+      "SdCm2": 522,
+      "XmaxMm": 6,
+      "PeW": 400,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 97.5,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/439ae136-03e2-4d06-ab33-6707163b6313?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "5c9cb275-2a7d-4cae-b0fd-a010eeb73c85"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12FW64",
+      "sizeIn": 12,
+      "FsHz": 55,
+      "Qts": 0.29,
+      "VasL": 64,
+      "SdCm2": 522,
+      "XmaxMm": 5,
+      "PeW": 250,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 98,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/5c9cb275-2a7d-4cae-b0fd-a010eeb73c85?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "b82f7725-d23b-4364-809a-392287a82fb6"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12FW76",
+      "sizeIn": 12,
+      "FsHz": 54,
+      "Qts": 0.18,
+      "VasL": 45,
+      "SdCm2": 522,
+      "XmaxMm": 7,
+      "PeW": 500,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 100,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/b82f7725-d23b-4364-809a-392287a82fb6?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "bd3d6b8e-8a2b-4e30-a34e-0025dbd031e8"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12FW76",
+      "sizeIn": 12,
+      "FsHz": 54,
+      "Qts": 0.18,
+      "VasL": 48.5,
+      "SdCm2": 522,
+      "XmaxMm": 7,
+      "PeW": 500,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 99,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/bd3d6b8e-8a2b-4e30-a34e-0025dbd031e8?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "d3d72512-5264-4feb-964d-08f08225c665"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12FW88",
+      "sizeIn": 12,
+      "FsHz": 53,
+      "Qts": 0.33,
+      "VasL": 45.7,
+      "SdCm2": 531,
+      "XmaxMm": 8,
+      "PeW": 700,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 97,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/d3d72512-5264-4feb-964d-08f08225c665?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "d76f97e5-c948-45a0-b4f9-3c5a63840fd6"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12HCX76",
+      "sizeIn": 12,
+      "FsHz": 42,
+      "Qts": 0.19,
+      "VasL": 120,
+      "SdCm2": 522,
+      "XmaxMm": 6,
+      "PeW": 350,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 99,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/d76f97e5-c948-45a0-b4f9-3c5a63840fd6?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "a3550dec-902a-45cc-9c9d-ace54ca43473"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12HPL64",
+      "sizeIn": 12,
+      "FsHz": 52,
+      "Qts": 0.32,
+      "VasL": 85,
+      "SdCm2": 522,
+      "XmaxMm": 4,
+      "PeW": 200,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 100,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/a3550dec-902a-45cc-9c9d-ace54ca43473?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "ec125108-3ffc-435d-ae23-8941af44cd6e"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12HPL76",
+      "sizeIn": 12,
+      "FsHz": 49,
+      "Qts": 0.25,
+      "VasL": 91,
+      "SdCm2": 522,
+      "XmaxMm": 4,
+      "PeW": 350,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 99,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/ec125108-3ffc-435d-ae23-8941af44cd6e?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "7f1dc8e4-b284-475e-a1a8-7b74ef16b132"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12MH32",
+      "sizeIn": 12,
+      "FsHz": 53,
+      "Qts": 0.19,
+      "VasL": 63,
+      "SdCm2": 522,
+      "XmaxMm": 5,
+      "PeW": 400,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 101,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/7f1dc8e4-b284-475e-a1a8-7b74ef16b132?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "66777a6e-81cc-4a46-a75c-da237e954144"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12NBX100",
+      "sizeIn": 12,
+      "FsHz": 41,
+      "Qts": 0.22,
+      "VasL": 51,
+      "SdCm2": 531,
+      "XmaxMm": 10,
+      "PeW": 1000,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 96,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/66777a6e-81cc-4a46-a75c-da237e954144?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "9fc6bef3-6c62-44cc-8280-3055f50f07c6"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12NBX100",
+      "sizeIn": 12,
+      "FsHz": 40,
+      "Qts": 0.22,
+      "VasL": 46.5,
+      "SdCm2": 531,
+      "XmaxMm": 10,
+      "PeW": 1000,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 94,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/9fc6bef3-6c62-44cc-8280-3055f50f07c6?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "cfa4fd8e-9005-4392-bf09-7e4678f523af"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12NDL76",
+      "sizeIn": 12,
+      "FsHz": 50,
+      "Qts": 0.19,
+      "VasL": 70,
+      "SdCm2": 522,
+      "XmaxMm": 6,
+      "PeW": 400,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 100,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/cfa4fd8e-9005-4392-bf09-7e4678f523af?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "613f2596-faf5-4716-8b71-acc9f4cf49e1"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12NDL76",
+      "sizeIn": 12,
+      "FsHz": 50,
+      "Qts": 0.2,
+      "VasL": 73,
+      "SdCm2": 522,
+      "XmaxMm": 7,
+      "PeW": 400,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 100,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/613f2596-faf5-4716-8b71-acc9f4cf49e1?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "8db178bf-0604-4cc0-85f1-edd47fee3d19"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12NDL76",
+      "sizeIn": 12,
+      "FsHz": 50,
+      "Qts": 0.27,
+      "VasL": 69,
+      "SdCm2": 522,
+      "XmaxMm": 7,
+      "PeW": 400,
+      "nominalImpedanceOhms": 16,
+      "sensitivityDb": 100,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/8db178bf-0604-4cc0-85f1-edd47fee3d19?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "3a8e4e01-700d-4965-b6c3-5595a8def008"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12NDL88",
+      "sizeIn": 12,
+      "FsHz": 51,
+      "Qts": 0.27,
+      "VasL": 52,
+      "SdCm2": 522,
+      "XmaxMm": 8,
+      "PeW": 700,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 98,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/3a8e4e01-700d-4965-b6c3-5595a8def008?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "f4de856e-698b-4c7e-96be-7b80f4fd1ff8"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12NDL88",
+      "sizeIn": 12,
+      "FsHz": 48,
+      "Qts": 0.24,
+      "VasL": 57,
+      "SdCm2": 522,
+      "XmaxMm": 8,
+      "PeW": 700,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 97,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/f4de856e-698b-4c7e-96be-7b80f4fd1ff8?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "1dbefe7c-6b2d-45d9-a8b8-542df360ebf1"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12NDL88",
+      "sizeIn": 12,
+      "FsHz": 50,
+      "Qts": 0.37,
+      "VasL": 55,
+      "SdCm2": 522,
+      "XmaxMm": 8,
+      "PeW": 700,
+      "nominalImpedanceOhms": 16,
+      "sensitivityDb": 97,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/1dbefe7c-6b2d-45d9-a8b8-542df360ebf1?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "a71cc978-7175-4166-beb8-29c3329c4233"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12NW100",
+      "sizeIn": 12,
+      "FsHz": 44,
+      "Qts": 0.2,
+      "VasL": 43.3,
+      "SdCm2": 531,
+      "XmaxMm": 9,
+      "PeW": 1000,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 92,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/a71cc978-7175-4166-beb8-29c3329c4233?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "df9ce094-12de-4daf-87f8-59f39a1a7916"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12NW100",
+      "sizeIn": 12,
+      "FsHz": 42,
+      "Qts": 0.2,
+      "VasL": 44,
+      "SdCm2": 531,
+      "XmaxMm": 9,
+      "PeW": 1000,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 96,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/df9ce094-12de-4daf-87f8-59f39a1a7916?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "59f4674a-86b7-4054-bb55-559aeda99b25"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12NW76",
+      "sizeIn": 12,
+      "FsHz": 43,
+      "Qts": 0.15,
+      "VasL": 64.5,
+      "SdCm2": 522,
+      "XmaxMm": 8,
+      "PeW": 500,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 98,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/59f4674a-86b7-4054-bb55-559aeda99b25?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "e15448c8-4048-40d7-a328-cc2d646943e9"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12NW76",
+      "sizeIn": 12,
+      "FsHz": 40,
+      "Qts": 0.16,
+      "VasL": 76,
+      "SdCm2": 522,
+      "XmaxMm": 8,
+      "PeW": 500,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 98.5,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/e15448c8-4048-40d7-a328-cc2d646943e9?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "3c6a562f-9bfe-4855-b3e5-498e92c82a53"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12PE32",
+      "sizeIn": 12,
+      "FsHz": 51,
+      "Qts": 0.18,
+      "VasL": 101,
+      "SdCm2": 522,
+      "XmaxMm": 2.8,
+      "PeW": 250,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 101,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/3c6a562f-9bfe-4855-b3e5-498e92c82a53?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "ab493442-c4ee-4caa-8e52-7c3b42aa13f1"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12PLB100",
+      "sizeIn": 12,
+      "FsHz": 50,
+      "Qts": 0.37,
+      "VasL": 47,
+      "SdCm2": 531,
+      "XmaxMm": 9,
+      "PeW": 600,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 97,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/ab493442-c4ee-4caa-8e52-7c3b42aa13f1?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "613f87c8-520a-468c-9759-94a3e50eb1b8"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12PLB76",
+      "sizeIn": 12,
+      "FsHz": 50,
+      "Qts": 0.23,
+      "VasL": 75,
+      "SdCm2": 522,
+      "XmaxMm": 5,
+      "PeW": 350,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 99,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/613f87c8-520a-468c-9759-94a3e50eb1b8?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "bba23362-3d9d-4c41-a8b2-184540973d06"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12PS100",
+      "sizeIn": 12,
+      "FsHz": 44,
+      "Qts": 0.27,
+      "VasL": 47,
+      "SdCm2": 531,
+      "XmaxMm": 8,
+      "PeW": 700,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 93,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/bba23362-3d9d-4c41-a8b2-184540973d06?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "a8425c2a-b6f7-43b8-814f-dde5614c0fbc"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12SW115",
+      "sizeIn": 12,
+      "FsHz": 38,
+      "Qts": 0.25,
+      "VasL": 34,
+      "SdCm2": 522,
+      "XmaxMm": 13.5,
+      "PeW": 1700,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 92.5,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/a8425c2a-b6f7-43b8-814f-dde5614c0fbc?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "c761bb85-bfae-41bd-94b1-565f9f1bc93b"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12SW115",
+      "sizeIn": 12,
+      "FsHz": 39,
+      "Qts": 0.25,
+      "VasL": 33,
+      "SdCm2": 522,
+      "XmaxMm": 13.8,
+      "PeW": 1700,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 92,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/c761bb85-bfae-41bd-94b1-565f9f1bc93b?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "04e66758-2a52-4c8c-be75-66a9103b8170"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12TBX100",
+      "sizeIn": 12,
+      "FsHz": 44,
+      "Qts": 0.23,
+      "VasL": 41.1,
+      "SdCm2": 531,
+      "XmaxMm": 9,
+      "PeW": 1000,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 93,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/04e66758-2a52-4c8c-be75-66a9103b8170?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "15e5e026-2a00-4b01-bef7-f3ebc00a6578"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "12TBX100",
+      "sizeIn": 12,
+      "FsHz": 42,
+      "Qts": 0.26,
+      "VasL": 37.5,
+      "SdCm2": 531,
+      "XmaxMm": 9,
+      "PeW": 1000,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 95,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/15e5e026-2a00-4b01-bef7-f3ebc00a6578?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "3c51af55-8ebf-4eae-a3ab-19c243c20230"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "14CXN76",
+      "sizeIn": 13.5,
+      "FsHz": 45,
+      "Qts": 0.28,
+      "VasL": 131,
+      "SdCm2": 707,
+      "XmaxMm": 8,
+      "PeW": 400,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 100,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/3c51af55-8ebf-4eae-a3ab-19c243c20230?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "e74040f7-c1d2-4904-9d38-92525cf7d9dc"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "14CXN88",
+      "sizeIn": 13.5,
+      "FsHz": 44,
+      "Qts": 0.25,
+      "VasL": 116,
+      "SdCm2": 707,
+      "XmaxMm": 9,
+      "PeW": 500,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 99,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/e74040f7-c1d2-4904-9d38-92525cf7d9dc?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "6b7a7474-1e18-4a3a-9ec5-8e596d2f629e"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "14CXN88",
+      "sizeIn": 13.5,
+      "FsHz": 46,
+      "Qts": 0.26,
+      "VasL": 100,
+      "SdCm2": 707,
+      "XmaxMm": 9,
+      "PeW": 500,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 99,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/6b7a7474-1e18-4a3a-9ec5-8e596d2f629e?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "155fe844-db20-40cf-92f8-c9118319bfc9"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "14DS88",
+      "sizeIn": 13.5,
+      "FsHz": 44,
+      "Qts": 0.18,
+      "VasL": 55,
+      "SdCm2": 707,
+      "XmaxMm": 11,
+      "PeW": 700,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 97.3,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/155fe844-db20-40cf-92f8-c9118319bfc9?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "c94156ae-ec21-40aa-8dfe-4358528f6e07"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "14NA100",
+      "sizeIn": 13.5,
+      "FsHz": 43,
+      "Qts": 0.23,
+      "VasL": 99.5,
+      "SdCm2": 707,
+      "XmaxMm": 8.8,
+      "PeW": 800,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 99,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/c94156ae-ec21-40aa-8dfe-4358528f6e07?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "b983afbb-8341-4ceb-870a-1c0ea6d5626c"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "14NDL76",
+      "sizeIn": 13.5,
+      "FsHz": 41,
+      "Qts": 0.3,
+      "VasL": 123,
+      "SdCm2": 707,
+      "XmaxMm": 8,
+      "PeW": 500,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 99,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/b983afbb-8341-4ceb-870a-1c0ea6d5626c?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "899c035d-f0fd-4ecd-a7f0-534a2296d8de"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "14NDL88",
+      "sizeIn": 13.5,
+      "FsHz": 44,
+      "Qts": 0.37,
+      "VasL": 115,
+      "SdCm2": 707,
+      "XmaxMm": 7.5,
+      "PeW": 700,
+      "nominalImpedanceOhms": 16,
+      "sensitivityDb": 98,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/899c035d-f0fd-4ecd-a7f0-534a2296d8de?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "b89b575e-2180-4af2-a73f-bb2f1dd11d0a"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "14NDL88",
+      "sizeIn": 13.5,
+      "FsHz": 40,
+      "Qts": 0.23,
+      "VasL": 128,
+      "SdCm2": 707,
+      "XmaxMm": 8,
+      "PeW": 700,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 98,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/b89b575e-2180-4af2-a73f-bb2f1dd11d0a?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "b9872995-ae0b-4d13-bf48-2eb16f70da05"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "14NDL88",
+      "sizeIn": 13.5,
+      "FsHz": 45,
+      "Qts": 0.3,
+      "VasL": 102,
+      "SdCm2": 707,
+      "XmaxMm": 8,
+      "PeW": 700,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 99,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/b9872995-ae0b-4d13-bf48-2eb16f70da05?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "8fe08731-7a0f-41ac-a253-95df2cc5d9b1"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15BG100",
+      "sizeIn": 15,
+      "FsHz": 36,
+      "Qts": 0.44,
+      "VasL": 83,
+      "SdCm2": 855,
+      "XmaxMm": 10.5,
+      "PeW": 1000,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 94.5,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/8fe08731-7a0f-41ac-a253-95df2cc5d9b1?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "8ff25bf5-9950-49fb-84b3-b8e683a821dc"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15BG76",
+      "sizeIn": 15,
+      "FsHz": 44,
+      "Qts": 0.56,
+      "VasL": 68.4,
+      "SdCm2": 855,
+      "XmaxMm": 9.6,
+      "PeW": 500,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 93.4,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/8ff25bf5-9950-49fb-84b3-b8e683a821dc?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "c0bbe919-e20e-4bed-855c-ebd9026742c1"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15CL76",
+      "sizeIn": 15,
+      "FsHz": 42,
+      "Qts": 0.33,
+      "VasL": 135,
+      "SdCm2": 855,
+      "XmaxMm": 7,
+      "PeW": 400,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 98.5,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/c0bbe919-e20e-4bed-855c-ebd9026742c1?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "521ea98c-583e-4d79-8aea-b2e23873389a"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15CL76",
+      "sizeIn": 15,
+      "FsHz": 42,
+      "Qts": 0.25,
+      "VasL": 140,
+      "SdCm2": 855,
+      "XmaxMm": 7,
+      "PeW": 400,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 98,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/521ea98c-583e-4d79-8aea-b2e23873389a?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "0424a27d-c5ca-4b2d-8567-4abf454e0608"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15CLA76",
+      "sizeIn": 15,
+      "FsHz": 40,
+      "Qts": 0.3,
+      "VasL": 176,
+      "SdCm2": 855,
+      "XmaxMm": 5.5,
+      "PeW": 350,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 99,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/0424a27d-c5ca-4b2d-8567-4abf454e0608?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "8dc737de-d36f-4ff1-a09f-719e5763e76e"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15CLX64",
+      "sizeIn": 15,
+      "FsHz": 37,
+      "Qts": 0.75,
+      "VasL": 227,
+      "SdCm2": 855,
+      "XmaxMm": 5.3,
+      "PeW": 250,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 95.2,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/8dc737de-d36f-4ff1-a09f-719e5763e76e?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "d9fccb2a-fd19-4d2d-9b97-54589f41f7b2"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15CXN76",
+      "sizeIn": 15,
+      "FsHz": 38,
+      "Qts": 0.28,
+      "VasL": 246,
+      "SdCm2": 855,
+      "XmaxMm": 6,
+      "PeW": 400,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 99,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/d9fccb2a-fd19-4d2d-9b97-54589f41f7b2?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "152155fb-8ca0-4422-898e-473c06f31f42"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15CXN88",
+      "sizeIn": 15,
+      "FsHz": 47,
+      "Qts": 0.3,
+      "VasL": 124,
+      "SdCm2": 855,
+      "XmaxMm": 9.5,
+      "PeW": 500,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 100,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/152155fb-8ca0-4422-898e-473c06f31f42?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "360805c2-f600-4ed9-97fa-9262bfd61c59"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15DS100",
+      "sizeIn": 15,
+      "FsHz": 39,
+      "Qts": 0.26,
+      "VasL": 76,
+      "SdCm2": 855,
+      "XmaxMm": 14.5,
+      "PeW": 1500,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 96.8,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/360805c2-f600-4ed9-97fa-9262bfd61c59?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "37fb3cd2-0c5e-496b-9af5-2120ad28c95c"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15DS100",
+      "sizeIn": 15,
+      "FsHz": 39,
+      "Qts": 0.23,
+      "VasL": 73,
+      "SdCm2": 855,
+      "XmaxMm": 13,
+      "PeW": 1500,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 96.8,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/37fb3cd2-0c5e-496b-9af5-2120ad28c95c?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "8ba412b7-3fa9-42d5-ae5c-20d4ebff2dad"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15DS115",
+      "sizeIn": 15,
+      "FsHz": 33,
+      "Qts": 0.17,
+      "VasL": 94,
+      "SdCm2": 855,
+      "XmaxMm": 16.5,
+      "PeW": 1600,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 97,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/8ba412b7-3fa9-42d5-ae5c-20d4ebff2dad?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "528de4b6-8864-48d5-aca7-8f5c966956fe"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15DS115",
+      "sizeIn": 15,
+      "FsHz": 34,
+      "Qts": 0.16,
+      "VasL": 83,
+      "SdCm2": 855,
+      "XmaxMm": 16.5,
+      "PeW": 1600,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 96,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/528de4b6-8864-48d5-aca7-8f5c966956fe?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "1819888b-198d-4ac1-8b7d-3d2fc10f0b73"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15FCX76",
+      "sizeIn": 15,
+      "FsHz": 40,
+      "Qts": 0.44,
+      "VasL": 187,
+      "SdCm2": 855,
+      "XmaxMm": 7.5,
+      "PeW": 400,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 98,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/1819888b-198d-4ac1-8b7d-3d2fc10f0b73?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "a5c4849b-4ec6-4cca-9dce-b99a3f32a7cb"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15FHX76",
+      "sizeIn": 15,
+      "FsHz": 40,
+      "Qts": 0.43,
+      "VasL": 186,
+      "SdCm2": 855,
+      "XmaxMm": 7,
+      "PeW": 400,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 98,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/a5c4849b-4ec6-4cca-9dce-b99a3f32a7cb?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "c162281a-e6a2-4897-89db-324694fcbc97"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15FW76",
+      "sizeIn": 15,
+      "FsHz": 40,
+      "Qts": 0.21,
+      "VasL": 138,
+      "SdCm2": 855,
+      "XmaxMm": 7,
+      "PeW": 500,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 100,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/c162281a-e6a2-4897-89db-324694fcbc97?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "9d7be892-9a99-4549-ba96-c8e0c947d27c"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15FW88",
+      "sizeIn": 15,
+      "FsHz": 49,
+      "Qts": 0.43,
+      "VasL": 103.7,
+      "SdCm2": 855,
+      "XmaxMm": 8,
+      "PeW": 700,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 98,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/9d7be892-9a99-4549-ba96-c8e0c947d27c?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "0b3533e2-20ed-4fc2-8f9b-e4f7f7044f25"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15HCX76",
+      "sizeIn": 15,
+      "FsHz": 38,
+      "Qts": 0.28,
+      "VasL": 246,
+      "SdCm2": 855,
+      "XmaxMm": 6,
+      "PeW": 400,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 99,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/0b3533e2-20ed-4fc2-8f9b-e4f7f7044f25?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "9daae8f3-8820-49e8-894b-2e2eccaa7a65"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15HTX100",
+      "sizeIn": 15,
+      "FsHz": 52,
+      "Qts": 0.29,
+      "VasL": 78,
+      "SdCm2": 855,
+      "XmaxMm": 10,
+      "PeW": 800,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 99,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/9daae8f3-8820-49e8-894b-2e2eccaa7a65?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "21067e93-4b70-43a5-b932-a9635e44989c"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15NA100",
+      "sizeIn": 15,
+      "FsHz": 47,
+      "Qts": 0.28,
+      "VasL": 88,
+      "SdCm2": 855,
+      "XmaxMm": 10,
+      "PeW": 800,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 98,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/21067e93-4b70-43a5-b932-a9635e44989c?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "bbaaff6f-cc51-4c71-9904-569ca475e53d"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15NBX100",
+      "sizeIn": 15,
+      "FsHz": 36,
+      "Qts": 0.29,
+      "VasL": 125,
+      "SdCm2": 855,
+      "XmaxMm": 10,
+      "PeW": 1000,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 97,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/bbaaff6f-cc51-4c71-9904-569ca475e53d?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "bd11bce0-193c-4a8a-ba7f-dff95bd69658"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15NBX100",
+      "sizeIn": 15,
+      "FsHz": 37,
+      "Qts": 0.27,
+      "VasL": 109.6,
+      "SdCm2": 855,
+      "XmaxMm": 10,
+      "PeW": 1000,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 95,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/bd11bce0-193c-4a8a-ba7f-dff95bd69658?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "177d5362-d76b-4edf-a6ac-b65d59baedc8"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15NDL76",
+      "sizeIn": 15,
+      "FsHz": 37,
+      "Qts": 0.22,
+      "VasL": 195,
+      "SdCm2": 855,
+      "XmaxMm": 7,
+      "PeW": 500,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 99.5,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/177d5362-d76b-4edf-a6ac-b65d59baedc8?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "44e9df58-5aa2-4b8e-9ac2-79e266ccf3a4"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15NDL88",
+      "sizeIn": 15,
+      "FsHz": 41,
+      "Qts": 0.28,
+      "VasL": 154,
+      "SdCm2": 855,
+      "XmaxMm": 8,
+      "PeW": 700,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 99,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/44e9df58-5aa2-4b8e-9ac2-79e266ccf3a4?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "c41acbea-8ac1-4e67-a7eb-86a90158b082"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15NDL88",
+      "sizeIn": 15,
+      "FsHz": 45,
+      "Qts": 0.34,
+      "VasL": 126,
+      "SdCm2": 855,
+      "XmaxMm": 8,
+      "PeW": 700,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 99,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/c41acbea-8ac1-4e67-a7eb-86a90158b082?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "9250523b-c408-4f85-b77f-f9f101d881e9"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15NW100",
+      "sizeIn": 15,
+      "FsHz": 34,
+      "Qts": 0.23,
+      "VasL": 126.1,
+      "SdCm2": 855,
+      "XmaxMm": 9,
+      "PeW": 1000,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 95,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/9250523b-c408-4f85-b77f-f9f101d881e9?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "e8cff098-1b2e-4831-95cd-c200027690c2"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15NW100",
+      "sizeIn": 15,
+      "FsHz": 33,
+      "Qts": 0.22,
+      "VasL": 139,
+      "SdCm2": 855,
+      "XmaxMm": 9,
+      "PeW": 1000,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 97,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/e8cff098-1b2e-4831-95cd-c200027690c2?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "7a4c942e-8762-43b3-91ad-7d3136e95808"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15NW76",
+      "sizeIn": 15,
+      "FsHz": 39,
+      "Qts": 0.21,
+      "VasL": 143,
+      "SdCm2": 855,
+      "XmaxMm": 8,
+      "PeW": 600,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 99,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/7a4c942e-8762-43b3-91ad-7d3136e95808?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "9945c83d-b209-42b7-a297-0af7de876000"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15NW76",
+      "sizeIn": 15,
+      "FsHz": 42,
+      "Qts": 0.22,
+      "VasL": 130,
+      "SdCm2": 855,
+      "XmaxMm": 8,
+      "PeW": 600,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 100.5,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/9945c83d-b209-42b7-a297-0af7de876000?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "f4e4e696-62fe-41b4-91b7-a53037c0646f"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15PL100",
+      "sizeIn": 15,
+      "FsHz": 37,
+      "Qts": 0.2,
+      "VasL": 154,
+      "SdCm2": 855,
+      "XmaxMm": 7,
+      "PeW": 700,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 97,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/f4e4e696-62fe-41b4-91b7-a53037c0646f?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "3eb60602-938f-4f13-a2d3-fcd522872d0d"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15PLB76",
+      "sizeIn": 15,
+      "FsHz": 42,
+      "Qts": 0.25,
+      "VasL": 164,
+      "SdCm2": 855,
+      "XmaxMm": 5,
+      "PeW": 400,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 100,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/3eb60602-938f-4f13-a2d3-fcd522872d0d?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "b9c0db85-754e-4502-a3f8-adf68956a977"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15PS100",
+      "sizeIn": 15,
+      "FsHz": 39,
+      "Qts": 0.43,
+      "VasL": 103,
+      "SdCm2": 855,
+      "XmaxMm": 8,
+      "PeW": 700,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 95,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/b9c0db85-754e-4502-a3f8-adf68956a977?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "9975c870-eeea-4ae6-9d20-add5de4fe8c3"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15PS76",
+      "sizeIn": 15,
+      "FsHz": 38,
+      "Qts": 0.26,
+      "VasL": 164,
+      "SdCm2": 855,
+      "XmaxMm": 7.5,
+      "PeW": 550,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 99,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/9975c870-eeea-4ae6-9d20-add5de4fe8c3?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "d1fb5dd5-38d2-4532-985d-9a272a1de1a7"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15PZB100",
+      "sizeIn": 15,
+      "FsHz": 39,
+      "Qts": 0.29,
+      "VasL": 110,
+      "SdCm2": 855,
+      "XmaxMm": 8,
+      "PeW": 700,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 97,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/d1fb5dd5-38d2-4532-985d-9a272a1de1a7?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "7c104a9a-907d-4c62-a7aa-49ebd15cafa8"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15RBX100",
+      "sizeIn": 15,
+      "FsHz": 44,
+      "Qts": 0.38,
+      "VasL": 100,
+      "SdCm2": 908,
+      "XmaxMm": 9,
+      "PeW": 1000,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 95,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/7c104a9a-907d-4c62-a7aa-49ebd15cafa8?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "68fa1e2e-4d40-47c3-ab43-84ba881e7493"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15RBX100",
+      "sizeIn": 15,
+      "FsHz": 42,
+      "Qts": 0.35,
+      "VasL": 105,
+      "SdCm2": 908,
+      "XmaxMm": 9,
+      "PeW": 1000,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 94,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/68fa1e2e-4d40-47c3-ab43-84ba881e7493?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "a00cc410-bf62-4033-9f27-597f0240dcc0"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15SW100",
+      "sizeIn": 15,
+      "FsHz": 37,
+      "Qts": 0.28,
+      "VasL": 99.5,
+      "SdCm2": 855,
+      "XmaxMm": 12.5,
+      "PeW": 1500,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 95,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/a00cc410-bf62-4033-9f27-597f0240dcc0?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "b35393ec-842c-4a98-a03d-dcfe3aada413"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15SW100",
+      "sizeIn": 15,
+      "FsHz": 37,
+      "Qts": 0.31,
+      "VasL": 110,
+      "SdCm2": 855,
+      "XmaxMm": 12.5,
+      "PeW": 1500,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 95,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/b35393ec-842c-4a98-a03d-dcfe3aada413?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "366b9605-8e94-4a18-a052-4e5cd60e87bd"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15SW115",
+      "sizeIn": 15,
+      "FsHz": 34,
+      "Qts": 0.22,
+      "VasL": 105,
+      "SdCm2": 855,
+      "XmaxMm": 13.5,
+      "PeW": 1700,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 96,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/366b9605-8e94-4a18-a052-4e5cd60e87bd?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "18ec8671-6008-4640-b422-6d483cde9dda"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15SW115",
+      "sizeIn": 15,
+      "FsHz": 35,
+      "Qts": 0.24,
+      "VasL": 110,
+      "SdCm2": 855,
+      "XmaxMm": 13.5,
+      "PeW": 1700,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 96,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/18ec8671-6008-4640-b422-6d483cde9dda?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "e3468722-20f6-4439-a249-a1e155d20bf8"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15TBW100",
+      "sizeIn": 15,
+      "FsHz": 39,
+      "Qts": 0.31,
+      "VasL": 96,
+      "SdCm2": 855,
+      "XmaxMm": 12,
+      "PeW": 1500,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 96,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/e3468722-20f6-4439-a249-a1e155d20bf8?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "36a141b3-2bb7-4fcd-b1c4-8d06d9000d9a"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15TBW100",
+      "sizeIn": 15,
+      "FsHz": 39,
+      "Qts": 0.28,
+      "VasL": 88,
+      "SdCm2": 855,
+      "XmaxMm": 12,
+      "PeW": 1500,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 95,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/36a141b3-2bb7-4fcd-b1c4-8d06d9000d9a?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "4f74456b-4376-41e7-8a19-c06e43861d1a"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15TBX100",
+      "sizeIn": 15,
+      "FsHz": 35,
+      "Qts": 0.28,
+      "VasL": 113,
+      "SdCm2": 855,
+      "XmaxMm": 9,
+      "PeW": 1000,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 96,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/4f74456b-4376-41e7-8a19-c06e43861d1a?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "509dcc7d-691f-4673-ade9-4e321909e9e4"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "15TBX100",
+      "sizeIn": 15,
+      "FsHz": 34,
+      "Qts": 0.27,
+      "VasL": 129.6,
+      "SdCm2": 855,
+      "XmaxMm": 9,
+      "PeW": 1000,
+      "nominalImpedanceOhms": 4,
+      "sensitivityDb": 93,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/509dcc7d-691f-4673-ade9-4e321909e9e4?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "250610ae-eaa3-48b1-8764-ca23d8ee8a21"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "320K/C-A",
+      "sizeIn": 12,
+      "FsHz": 82,
+      "Qts": 0.59,
+      "VasL": 52,
+      "SdCm2": 522,
+      "XmaxMm": 2,
+      "PeW": 120,
+      "nominalImpedanceOhms": 16,
+      "sensitivityDb": 100,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/250610ae-eaa3-48b1-8764-ca23d8ee8a21?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    },
+    {
+      "driverRef": {
+        "kind": "bits",
+        "id": "60f46fbf-ffa8-4a1a-8c60-bc3e1559b1a7"
+      },
+      "source": "bits",
+      "brand": "B&C",
+      "model": "320K/C-A",
+      "sizeIn": 12,
+      "FsHz": 82,
+      "Qts": 0.5,
+      "VasL": 53,
+      "SdCm2": 522,
+      "XmaxMm": 2,
+      "PeW": 120,
+      "nominalImpedanceOhms": 8,
+      "sensitivityDb": 101,
+      "tsValidity": "valid",
+      "bitsUrl": "https://bits.00aud.io/drivers/60f46fbf-ffa8-4a1a-8c60-bc3e1559b1a7?utm_source=simulator.00aud.io&utm_medium=assistant&utm_campaign=assistant"
+    }
+  ],
+  "meta": {
+    "source": "bits",
+    "count": 96,
+    "total": 96,
+    "limit": 100,
+    "datasetVersion": "sim-drivers-v1:4028:2026-11-04T00:23:37.493Z"
+  }
+}

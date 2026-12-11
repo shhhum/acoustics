@@ -1,0 +1,37 @@
+CONTROL: reproduce report 36 (ME464, free mouth): reference 0.576 mm peak; margins +1.6 / +5.3 / +8.6 / +15.5 dB at 400/450/500/630 Hz
+   mine: reference 0.576 mm peak; margins +1.6 / +5.3 / +8.6 / +15.5
+   CONTROL OK
+
+MODEL vs DATASHEET sensitivity (dB, 2.83 V): 300 Hz 101.8 vs 96.8; 350 Hz 106.2 vs 102.7; 400 Hz 108.9 vs 108.0; 450 Hz 110.5 vs 108.9; 500 Hz 111.4 vs 109.6; 630 Hz 111.8 vs 110.8
+(b) margins with the B&C curve as the sensitivity (model excursion per volt kept): -2.0 / +1.7 / +5.0 / +12.2 dB at 400/450/500/630 Hz
+
+(c) reference excursion (peak, 6 dB crest) under different readings of the rating test, and the 400 / 500 Hz margins that follow:
+   300 Hz-3 kHz, V from Zmin 6.4 (report 36)    : ref 0.576 mm | model-sens margins +1.6 / +8.6 | datasheet-sens margins -2.0 / +5.0
+   300 Hz-5.5 kHz (driver band), Zmin           : ref 0.524 mm | model-sens margins +0.8 / +7.8 | datasheet-sens margins -2.8 / +4.2
+   300 Hz-20 kHz, Zmin                          : ref 0.505 mm | model-sens margins +0.5 / +7.4 | datasheet-sens margins -3.1 / +3.9
+   300 Hz-3 kHz, V from nominal 8 ohm           : ref 0.644 mm | model-sens margins +2.6 / +9.5 | datasheet-sens margins -1.0 / +6.0
+   => 400 Hz margin spans -3.1 .. +2.6 dB; 500 Hz spans +3.9 .. +9.5 dB (15 dB crest); add +3 dB for 12 dB crest; Bl uncertainty moves it about +-1 dB more (report 36).
+   => the STEP 400 -> 500 Hz is +7.0 dB (model sens) or +7.0 dB (datasheet sens): the step is robust, the absolute margin is not.
+
+(d) independent hand check: diaphragm excursion needed for the 500 Hz-octave club peak (124.3 dB at 1 m), all of it placed at one frequency
+   400 Hz: throat r 0.29, DI 3.0 dB -> 16.9 W acoustic at the peak, diaphragm 0.75 mm peak (Sd 90 cm2 [E])  vs reference 0.58 mm
+   500 Hz: throat r 0.53, DI 5.3 dB -> 10.0 W acoustic at the peak, diaphragm 0.34 mm peak (Sd 90 cm2 [E])  vs reference 0.58 mm
+   630 Hz: throat r 0.41, DI 7.5 dB -> 6.0 W acoustic at the peak, diaphragm 0.24 mm peak (Sd 90 cm2 [E])  vs reference 0.58 mm
+   (same order as the model: at 400-500 Hz club peaks need a few tenths of a millimetre; the concern in report 36 is physical, its size is uncertain)
+
+(e) lowest crossover with >= 6 dB margin, mouth area x depth; three variants
+   hypex T=2, Keele DI (report 36):   depths [0.26, 0.36, 0.46, 0.6]
+      mouth 0.073 m2: [630, 560, 500, 400]
+      mouth 0.114 m2: [630, 560, 500, 400]
+      mouth 0.253 m2: [630, 560, 500, 400]
+      mouth 0.392 m2: [630, 560, 500, 400]
+   exponential, Keele DI:   depths [0.26, 0.36, 0.46, 0.6]
+      mouth 0.073 m2: [630, 560, 500, 400]
+      mouth 0.114 m2: [630, 560, 500, 400]
+      mouth 0.253 m2: [630, 560, 500, 400]
+      mouth 0.392 m2: [630, 560, 500, 400]
+   hypex T=2, DI fixed 6 dB:   depths [0.26, 0.36, 0.46, 0.6]
+      mouth 0.073 m2: [500, 450, 400, 350]
+      mouth 0.114 m2: [500, 450, 400, 350]
+      mouth 0.253 m2: [560, 500, 450, 350]
+      mouth 0.392 m2: [560, 500, 450, 400]

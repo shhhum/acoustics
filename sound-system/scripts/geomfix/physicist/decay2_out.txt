@@ -1,0 +1,30 @@
+old*   a front corners (2 drv)                          T60(25-50) Fb34: 3 heights 0.46 s, 1.6+0.9 0.46 s | Fb29: 0.55 / 0.55 s
+old*   b front corners 2/corner (4 drv, z.25+.90)       T60(25-50) Fb34: 3 heights 0.46 s, 1.6+0.9 0.46 s | Fb29: 0.55 / 0.55 s
+old*   c front corners + rear-corner canceller          T60(25-50) Fb34: 3 heights 0.22 s, 1.6+0.9 0.21 s | Fb29: 0.29 / 0.28 s
+old*   d front corners + rear quarter pair in phase     T60(25-50) Fb34: 3 heights 0.33 s, 1.6+0.9 0.28 s | Fb29: 0.33 / 0.30 s
+old*   dH layout H (front+rear quarter pts, in phase)   T60(25-50) Fb34: 3 heights 0.33 s, 1.6+0.9 0.29 s | Fb29: 0.33 / 0.30 s
+old*   e front pair at quarter points of front wall     T60(25-50) Fb34: 3 heights 0.47 s, 1.6+0.9 0.47 s | Fb29: 0.56 / 0.56 s
+P      a front corners (2 drv)                          T60(25-50) Fb34: 3 heights 0.48 s, 1.6+0.9 0.48 s | Fb29: 0.52 / 0.52 s
+P      b front corners 2/corner (4 drv, z.25+.90)       T60(25-50) Fb34: 3 heights 0.50 s, 1.6+0.9 0.49 s | Fb29: 0.52 / 0.52 s
+P      c front corners + rear-corner canceller          T60(25-50) Fb34: 3 heights 0.26 s, 1.6+0.9 0.25 s | Fb29: 0.31 / 0.31 s
+P      d front corners + rear quarter pair in phase     T60(25-50) Fb34: 3 heights 0.34 s, 1.6+0.9 0.29 s | Fb29: 0.34 / 0.31 s
+P      dH layout H (front+rear quarter pts, in phase)   T60(25-50) Fb34: 3 heights 0.37 s, 1.6+0.9 0.31 s | Fb29: 0.37 / 0.32 s
+P      e front pair at quarter points of front wall     T60(25-50) Fb34: 3 heights 0.50 s, 1.6+0.9 0.50 s | Fb29: 0.52 / 0.52 s
+R      a front corners (2 drv)                          T60(25-50) Fb34: 3 heights 0.48 s, 1.6+0.9 0.48 s | Fb29: 0.52 / 0.52 s
+R      b front corners 2/corner (4 drv, z.25+.90)       T60(25-50) Fb34: 3 heights 0.47 s, 1.6+0.9 0.47 s | Fb29: 0.52 / 0.52 s
+R      c front corners + rear-corner canceller          T60(25-50) Fb34: 3 heights 0.26 s, 1.6+0.9 0.25 s | Fb29: 0.31 / 0.31 s
+R      d front corners + rear quarter pair in phase     T60(25-50) Fb34: 3 heights 0.34 s, 1.6+0.9 0.29 s | Fb29: 0.34 / 0.30 s
+R      dH layout H (front+rear quarter pts, in phase)   T60(25-50) Fb34: 3 heights 0.37 s, 1.6+0.9 0.31 s | Fb29: 0.37 / 0.32 s
+R      e front pair at quarter points of front wall     T60(25-50) Fb34: 3 heights 0.50 s, 1.6+0.9 0.50 s | Fb29: 0.52 / 0.52 s
+P-pos  a front corners (2 drv)                          T60(25-50) Fb34: 3 heights 0.50 s, 1.6+0.9 0.50 s | Fb29: 0.53 / 0.54 s
+P-pos  b front corners 2/corner (4 drv, z.25+.90)       T60(25-50) Fb34: 3 heights 0.51 s, 1.6+0.9 0.51 s | Fb29: 0.53 / 0.53 s
+P-pos  c front corners + rear-corner canceller          T60(25-50) Fb34: 3 heights 0.26 s, 1.6+0.9 0.25 s | Fb29: 0.32 / 0.32 s
+P-pos  d front corners + rear quarter pair in phase     T60(25-50) Fb34: 3 heights 0.34 s, 1.6+0.9 0.29 s | Fb29: 0.34 / 0.31 s
+P-pos  dH layout H (front+rear quarter pts, in phase)   T60(25-50) Fb34: 3 heights 0.37 s, 1.6+0.9 0.31 s | Fb29: 0.37 / 0.32 s
+P-pos  e front pair at quarter points of front wall     T60(25-50) Fb34: 3 heights 0.50 s, 1.6+0.9 0.50 s | Fb29: 0.55 / 0.55 s
+R-pos  a front corners (2 drv)                          T60(25-50) Fb34: 3 heights 0.50 s, 1.6+0.9 0.50 s | Fb29: 0.52 / 0.52 s
+R-pos  b front corners 2/corner (4 drv, z.25+.90)       T60(25-50) Fb34: 3 heights 0.50 s, 1.6+0.9 0.50 s | Fb29: 0.53 / 0.53 s
+R-pos  c front corners + rear-corner canceller          T60(25-50) Fb34: 3 heights 0.26 s, 1.6+0.9 0.25 s | Fb29: 0.31 / 0.31 s
+R-pos  d front corners + rear quarter pair in phase     T60(25-50) Fb34: 3 heights 0.34 s, 1.6+0.9 0.29 s | Fb29: 0.34 / 0.30 s
+R-pos  dH layout H (front+rear quarter pts, in phase)   T60(25-50) Fb34: 3 heights 0.37 s, 1.6+0.9 0.31 s | Fb29: 0.37 / 0.32 s
+R-pos  e front pair at quarter points of front wall     T60(25-50) Fb34: 3 heights 0.50 s, 1.6+0.9 0.50 s | Fb29: 0.54 / 0.54 s

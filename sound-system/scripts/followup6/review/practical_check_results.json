@@ -1,0 +1,43 @@
+{
+ "controls_ok": true,
+ "cell_mm": [
+  323,
+  384
+ ],
+ "port_corner_dia_mm_high": 100,
+ "port_corner_dia_mm_centred": 78,
+ "spacing_high_m": [
+  0.492,
+  0.444
+ ],
+ "spacing_centred_m": [
+  0.525,
+  0.477
+ ],
+ "lr4_dip_lying": {
+  "0.41": [
+   -1.92,
+   -3.15
+  ],
+  "0.447": [
+   -2.32,
+   -3.84
+  ],
+  "0.4925": [
+   -2.86,
+   -4.83
+  ],
+  "0.525": [
+   -3.3,
+   -5.65
+  ]
+ },
+ "slack_L": 48.2,
+ "altec": {
+  "mouth_m2": 0.375,
+  "depth_m": 0.36,
+  "throat_cm2": 640,
+  "ratio_cone": 4.38
+ },
+ "v_offset_dB": 1.96
+}

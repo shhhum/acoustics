@@ -1,0 +1,54 @@
+control 1 Keele B&C ME464 70x55 575x505: mine (621, 900) = report-20 (621, 900)
+control 1 Keele 18S XT1464 60x50 380x304: mine (1096, 1645) = report-20 (1096, 1645)
+control 1 Keele B&C ME90 80x60 270x270: mine (1157, 1543) = report-20 (1157, 1543)
+control 1 Keele B&C ME60 60x40 270x237: mine (1543, 2637) = report-20 (1543, 2637)
+control 2 crossover null 400 Hz / 0.45 m: mine 72.3 deg = report-20 72.3 deg
+control 3 coverage model 90x60 hs1.6 tilt-10 2pt: std_bbA 1.7812 (sweep.json 1.7812), std_4k 1.8466 (sweep.json 1.8466); max diff 0.0e+00 dB
+control 3 coverage model 60x40 hs1.6 tilt-10 2pt: std_bbA 2.0533 (sweep.json 2.0533), std_4k 2.4388 (sweep.json 2.4388); max diff 0.0e+00 dB
+CONTROLS OK
+box clear opening 0.664 x 0.544 m, max horn depth 0.604 m
+
+horn                                         thr  cov    WxHxD mm        Keele H/V   xo_est fits  12in-pair bw@xo / null   vert null  horn+drv EUR  d_std(bbA/4k) d_demand
+B&C ME464                                    1.4  80x60  575x505x460     543/825     400    True    120 / None            71.4      965           +0.00/+0.00   +0.00
+RCF HF950                                    1.4  90x50  300x300x208     926/1667    700    True     59 / 47.9            44.4      529           -0.19/-0.04   -0.89
+18 Sound XT1464                              1.4  60x50  380x304x257     1096/1645   600    True     71 / 60.0            54.3      541           +0.02/+0.43   +0.22
+BMS 2236 (2" throat)                         2.0  60x40  498x348x265     837/1796    550    True     78 / 70.9            56.5      649           +0.11/+0.51   +0.97
+JBL 2380A (2" throat)                        2.0  90x40  445x279x236     624/2240    600    True     71 / 60.0            57.3      669           -0.14/+0.08   -0.49
+FaitalPRO LTH142                             1.4  60x50  350x240x233     1190/2083   800    True     51 / 40.5            42.1      559           -0.02/+0.43   -0.07
+18 Sound XR1496C                             1.4  90x60  270x270x180     1029/1543   900    True     45 / 35.3            34.7      559           -0.21/-0.12   -1.25
+B&C ME90                                     1.4  80x60  270x270x138     1157/1543   1000   True     41 / 31.3            30.8      549           -0.18/+0.00   -1.04
+B&C ME60 (2" throat)                         2.0  60x40  270x237x202     1543/2637   900    True     45 / 35.3            36.7      -             -0.14/+0.51   -0.37
+18 Sound XR1464C                             1.4  60x40  270x270xNone    1543/2315   900    True     45 / 35.3            34.7      -             -0.14/+0.51   -0.24
+RCF HF94                                     1.4  90x40  250x250x150     1111/2500   900    True     45 / 35.3            35.9      -             -0.23/+0.08   -1.04
+RCF HF64                                     1.4  60x40  250x250x179     1667/2500   900    True     45 / 35.3            35.9      -             -0.17/+0.51   -0.43
+B&C ME148 (line-array waveguide)             1.4  120x10  240x80x175      868/31250   500    True     88 / None            None      -             -0.30/-0.41   -2.80
+Limmer 250 (1.4" or 2")                      1.4  60x40  390x280x225     1068/2232   900    True     45 / 35.3            34.1      683           +0.01/+0.51   +0.40
+JBL 2386 (2" throat)                         2.0  40x20  445x279x359     1404/4480   450    True    101 / None            None      -             +0.04/+1.30   +1.51
+JBL 2360A (2" throat)                        2.0  90x40  795x795x815     349/786     400    False   120 / None            45.9      -             +0.07/+0.08   +0.90
+Klipsch K-402 (2" throat)                    2.0  90x60  900x530x420     309/786     350    False   164 / None            None      -             -0.06/-0.12   -0.26
+Electro-Voice HP940 (2" throat)              2.0  90x40  533x330x284     521/1894    600    True     71 / 60.0            51.5      -             -0.09/+0.08   -0.14
+SEOS-30 (2" throat, DIY group buy)           2.0  90x40  762x400x250     365/1562    600    False    71 / 60.0            45.6      -             -0.04/+0.08   +0.14
+Joseph Crowe ES-290 biradial (wood, No. 1670 1.4  90x40  780x300x480     356/2083    400    False   120 / None            None      -             -0.07/+0.08   -0.11
+Azura AH-340 (round, Le Cleac'h)             1.4  60x60  505x505x460     825/825     600    True     71 / 60.0            39.2      -             +0.17/+0.39   +0.82
+at-horns A520G2 (round, 3D-print files)      1.4  80x80  520x520x174     601/601     700    True     59 / 47.9            32.2      -             -0.04/-0.07   -0.60
+Celestion "Big Red Horn" (2" throat, show pi 2.0  90x45  NonexNonexNone  -/-         500    -        88 / None            -         -             -
+B&C "Tromba" prototype (pre-ME464)           1.4  80x60  597x445x445     523/936     400    True    120 / None            None      -             +0.00/+0.00   -0.02
+Custom 90x50 horn filling the box (hypotheti 1.4  90x50  660x540x480     421/926     400    True    120 / None            65.8      -             -0.04/-0.04   +0.03
+
+ME464 as 80x60: Keele H/V 543/825 Hz, std bbA 1.87, std 4k 1.98
+ME464 as 70x55: Keele H/V 621/900 Hz, std bbA 1.97, std 4k 2.17
+
+12-inch pair (two point sources 0.33 m apart, side by side): -6 dB beamwidth and first horizontal null vs frequency
+    300 Hz  bw6  180.0 deg   first null None
+    400 Hz  bw6  120.0 deg   first null None
+    500 Hz  bw6   87.7 deg   first null None
+    600 Hz  bw6   70.5 deg   first null 60.0
+    700 Hz  bw6   59.3 deg   first null 47.9
+    800 Hz  bw6   51.3 deg   first null 40.5
+   1000 Hz  bw6   40.5 deg   first null 31.3
+
+Mouth width needed to hold a horizontal angle down to a frequency (Keele): W = 25000/(theta f)
+  60 deg: 400 Hz -> 1.04 m, 500 Hz -> 0.83 m, 600 Hz -> 0.69 m, 800 Hz -> 0.52 m
+  70 deg: 400 Hz -> 0.89 m, 500 Hz -> 0.71 m, 600 Hz -> 0.59 m, 800 Hz -> 0.45 m
+  80 deg: 400 Hz -> 0.78 m, 500 Hz -> 0.62 m, 600 Hz -> 0.52 m, 800 Hz -> 0.39 m
+  90 deg: 400 Hz -> 0.69 m, 500 Hz -> 0.56 m, 600 Hz -> 0.46 m, 800 Hz -> 0.35 m

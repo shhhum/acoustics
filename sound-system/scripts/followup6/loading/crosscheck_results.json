@@ -1,0 +1,17 @@
+{
+ "CTRL pair direct 110L Fb52": {
+  "mean_diff_dB": 0.11,
+  "max_abs_diff_dB": 0.38,
+  "exc_max_abs_diff_dB": 0.38
+ },
+ "HORN pair conical 0.15m mouth 0.264": {
+  "mean_diff_dB": 0.09,
+  "max_abs_diff_dB": 0.16,
+  "exc_max_abs_diff_dB": 0.16
+ },
+ "HORN pair conical 0.30m mouth 0.84 (does not fit)": {
+  "mean_diff_dB": 0.06,
+  "max_abs_diff_dB": 0.19,
+  "exc_max_abs_diff_dB": 0.17
+ }
+}

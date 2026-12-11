@@ -1,0 +1,2 @@
+control: max |mine - model.py| over 3 tilts x 3 ear heights x 5 distances x 5 bands = 0.0000 dB
+CONTROL OK (direct-sound geometry, tilt sign and directivity convention match tops/coverage/model.py)

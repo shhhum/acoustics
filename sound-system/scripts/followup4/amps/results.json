@@ -1,0 +1,2160 @@
+{
+ "control_reproduced": {
+  "chain_out_dBu": -57.9,
+  "DCX_MF_pad9": 29.4,
+  "DCX_MF_chain76_pad9": 11.3,
+  "recorded": "29.4 and 11.3 dB SPL (reports 24/25, README Addendum 4)",
+  "ok": true
+ },
+ "drivers": {
+  "DCX464-8 MF": {
+   "sens_1W": 111.1,
+   "sens_2V83": 111.1,
+   "need_Vpk_club": 22.0,
+   "nominal_Vrms": 29.7
+  },
+  "DCX464-8 HF": {
+   "sens_1W": 111.4,
+   "sens_2V83": 111.4,
+   "need_Vpk_club": 10.0,
+   "nominal_Vrms": 25.3
+  },
+  "DCX464-16 MF": {
+   "sens_1W": 112.7,
+   "sens_2V83": 109.7,
+   "need_Vpk_club": 25.9,
+   "nominal_Vrms": 42.0
+  },
+  "DCX464-16 HF": {
+   "sens_1W": 113.3,
+   "sens_2V83": 110.3,
+   "need_Vpk_club": 11.4,
+   "nominal_Vrms": 35.8
+  }
+ },
+ "horn_hiss_tables": {
+  "Powersoft Unica 8K8": [
+   {
+    "chain": "Powersoft Unica 8K8",
+    "z": "8",
+    "pad_dB": 0,
+    "hiss_MF": 22.5,
+    "hiss_HF": 22.8,
+    "hiss_stack_MF_plus_HF": 25.7,
+    "level_margin_MF_dB": 17.2,
+    "level_margin_HF_dB": 24.1,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Unica 8K8",
+    "z": "8",
+    "pad_dB": 6,
+    "hiss_MF": 16.5,
+    "hiss_HF": 16.8,
+    "hiss_stack_MF_plus_HF": 19.7,
+    "level_margin_MF_dB": 11.2,
+    "level_margin_HF_dB": 18.1,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Unica 8K8",
+    "z": "8",
+    "pad_dB": 9,
+    "hiss_MF": 13.5,
+    "hiss_HF": 13.8,
+    "hiss_stack_MF_plus_HF": 16.7,
+    "level_margin_MF_dB": 8.2,
+    "level_margin_HF_dB": 15.1,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Unica 8K8",
+    "z": "8",
+    "pad_dB": 12,
+    "hiss_MF": 10.5,
+    "hiss_HF": 10.8,
+    "hiss_stack_MF_plus_HF": 13.7,
+    "level_margin_MF_dB": 5.2,
+    "level_margin_HF_dB": 12.1,
+    "meets_hiss": true,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Unica 8K8",
+    "z": "8",
+    "pad_dB": 15,
+    "hiss_MF": 7.5,
+    "hiss_HF": 7.8,
+    "hiss_stack_MF_plus_HF": 10.7,
+    "level_margin_MF_dB": 2.2,
+    "level_margin_HF_dB": 9.1,
+    "meets_hiss": true,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Unica 8K8",
+    "z": "8",
+    "pad_dB": 18,
+    "hiss_MF": 4.5,
+    "hiss_HF": 4.8,
+    "hiss_stack_MF_plus_HF": 7.7,
+    "level_margin_MF_dB": -0.8,
+    "level_margin_HF_dB": 6.1,
+    "meets_hiss": true,
+    "meets_level": false
+   },
+   {
+    "chain": "Powersoft Unica 8K8",
+    "z": "16",
+    "pad_dB": 0,
+    "hiss_MF": 21.1,
+    "hiss_HF": 21.7,
+    "hiss_stack_MF_plus_HF": 24.4,
+    "level_margin_MF_dB": 15.8,
+    "level_margin_HF_dB": 23.0,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Unica 8K8",
+    "z": "16",
+    "pad_dB": 6,
+    "hiss_MF": 15.1,
+    "hiss_HF": 15.7,
+    "hiss_stack_MF_plus_HF": 18.4,
+    "level_margin_MF_dB": 9.8,
+    "level_margin_HF_dB": 17.0,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Unica 8K8",
+    "z": "16",
+    "pad_dB": 9,
+    "hiss_MF": 12.1,
+    "hiss_HF": 12.7,
+    "hiss_stack_MF_plus_HF": 15.4,
+    "level_margin_MF_dB": 6.8,
+    "level_margin_HF_dB": 14.0,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Unica 8K8",
+    "z": "16",
+    "pad_dB": 12,
+    "hiss_MF": 9.1,
+    "hiss_HF": 9.7,
+    "hiss_stack_MF_plus_HF": 12.4,
+    "level_margin_MF_dB": 3.8,
+    "level_margin_HF_dB": 11.0,
+    "meets_hiss": true,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Unica 8K8",
+    "z": "16",
+    "pad_dB": 15,
+    "hiss_MF": 6.1,
+    "hiss_HF": 6.7,
+    "hiss_stack_MF_plus_HF": 9.4,
+    "level_margin_MF_dB": 0.8,
+    "level_margin_HF_dB": 8.0,
+    "meets_hiss": true,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Unica 8K8",
+    "z": "16",
+    "pad_dB": 18,
+    "hiss_MF": 3.1,
+    "hiss_HF": 3.7,
+    "hiss_stack_MF_plus_HF": 6.4,
+    "level_margin_MF_dB": -2.2,
+    "level_margin_HF_dB": 5.0,
+    "meets_hiss": true,
+    "meets_level": false
+   }
+  ],
+  "Powersoft T904": [
+   {
+    "chain": "Powersoft T904",
+    "z": "8",
+    "pad_dB": 0,
+    "hiss_MF": 32.4,
+    "hiss_HF": 32.7,
+    "hiss_stack_MF_plus_HF": 35.6,
+    "level_margin_MF_dB": 18.0,
+    "level_margin_HF_dB": 24.9,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft T904",
+    "z": "8",
+    "pad_dB": 6,
+    "hiss_MF": 26.4,
+    "hiss_HF": 26.7,
+    "hiss_stack_MF_plus_HF": 29.6,
+    "level_margin_MF_dB": 12.0,
+    "level_margin_HF_dB": 18.9,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft T904",
+    "z": "8",
+    "pad_dB": 9,
+    "hiss_MF": 23.4,
+    "hiss_HF": 23.7,
+    "hiss_stack_MF_plus_HF": 26.6,
+    "level_margin_MF_dB": 9.0,
+    "level_margin_HF_dB": 15.9,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft T904",
+    "z": "8",
+    "pad_dB": 12,
+    "hiss_MF": 20.4,
+    "hiss_HF": 20.7,
+    "hiss_stack_MF_plus_HF": 23.6,
+    "level_margin_MF_dB": 6.0,
+    "level_margin_HF_dB": 12.9,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft T904",
+    "z": "8",
+    "pad_dB": 15,
+    "hiss_MF": 17.4,
+    "hiss_HF": 17.7,
+    "hiss_stack_MF_plus_HF": 20.6,
+    "level_margin_MF_dB": 3.0,
+    "level_margin_HF_dB": 9.9,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft T904",
+    "z": "8",
+    "pad_dB": 18,
+    "hiss_MF": 14.4,
+    "hiss_HF": 14.7,
+    "hiss_stack_MF_plus_HF": 17.6,
+    "level_margin_MF_dB": 0.0,
+    "level_margin_HF_dB": 6.9,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft T904",
+    "z": "16",
+    "pad_dB": 0,
+    "hiss_MF": 31.0,
+    "hiss_HF": 31.6,
+    "hiss_stack_MF_plus_HF": 34.3,
+    "level_margin_MF_dB": 16.6,
+    "level_margin_HF_dB": 23.8,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft T904",
+    "z": "16",
+    "pad_dB": 6,
+    "hiss_MF": 25.0,
+    "hiss_HF": 25.6,
+    "hiss_stack_MF_plus_HF": 28.3,
+    "level_margin_MF_dB": 10.6,
+    "level_margin_HF_dB": 17.8,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft T904",
+    "z": "16",
+    "pad_dB": 9,
+    "hiss_MF": 22.0,
+    "hiss_HF": 22.6,
+    "hiss_stack_MF_plus_HF": 25.3,
+    "level_margin_MF_dB": 7.6,
+    "level_margin_HF_dB": 14.8,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft T904",
+    "z": "16",
+    "pad_dB": 12,
+    "hiss_MF": 19.0,
+    "hiss_HF": 19.6,
+    "hiss_stack_MF_plus_HF": 22.3,
+    "level_margin_MF_dB": 4.6,
+    "level_margin_HF_dB": 11.8,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft T904",
+    "z": "16",
+    "pad_dB": 15,
+    "hiss_MF": 16.0,
+    "hiss_HF": 16.6,
+    "hiss_stack_MF_plus_HF": 19.3,
+    "level_margin_MF_dB": 1.6,
+    "level_margin_HF_dB": 8.8,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft T904",
+    "z": "16",
+    "pad_dB": 18,
+    "hiss_MF": 13.0,
+    "hiss_HF": 13.6,
+    "hiss_stack_MF_plus_HF": 16.3,
+    "level_margin_MF_dB": -1.4,
+    "level_margin_HF_dB": 5.8,
+    "meets_hiss": false,
+    "meets_level": false
+   }
+  ],
+  "Powersoft Mezzo 604 AD": [
+   {
+    "chain": "Powersoft Mezzo 604 AD",
+    "z": "8",
+    "pad_dB": 0,
+    "hiss_MF": 34.5,
+    "hiss_HF": 34.8,
+    "hiss_stack_MF_plus_HF": 37.7,
+    "level_margin_MF_dB": 16.2,
+    "level_margin_HF_dB": 23.0,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Mezzo 604 AD",
+    "z": "8",
+    "pad_dB": 6,
+    "hiss_MF": 28.5,
+    "hiss_HF": 28.8,
+    "hiss_stack_MF_plus_HF": 31.7,
+    "level_margin_MF_dB": 10.2,
+    "level_margin_HF_dB": 17.0,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Mezzo 604 AD",
+    "z": "8",
+    "pad_dB": 9,
+    "hiss_MF": 25.5,
+    "hiss_HF": 25.8,
+    "hiss_stack_MF_plus_HF": 28.7,
+    "level_margin_MF_dB": 7.2,
+    "level_margin_HF_dB": 14.0,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Mezzo 604 AD",
+    "z": "8",
+    "pad_dB": 12,
+    "hiss_MF": 22.5,
+    "hiss_HF": 22.8,
+    "hiss_stack_MF_plus_HF": 25.7,
+    "level_margin_MF_dB": 4.2,
+    "level_margin_HF_dB": 11.0,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Mezzo 604 AD",
+    "z": "8",
+    "pad_dB": 15,
+    "hiss_MF": 19.5,
+    "hiss_HF": 19.8,
+    "hiss_stack_MF_plus_HF": 22.7,
+    "level_margin_MF_dB": 1.2,
+    "level_margin_HF_dB": 8.0,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Mezzo 604 AD",
+    "z": "8",
+    "pad_dB": 18,
+    "hiss_MF": 16.5,
+    "hiss_HF": 16.8,
+    "hiss_stack_MF_plus_HF": 19.7,
+    "level_margin_MF_dB": -1.8,
+    "level_margin_HF_dB": 5.0,
+    "meets_hiss": false,
+    "meets_level": false
+   },
+   {
+    "chain": "Powersoft Mezzo 604 AD",
+    "z": "16",
+    "pad_dB": 0,
+    "hiss_MF": 33.1,
+    "hiss_HF": 33.7,
+    "hiss_stack_MF_plus_HF": 36.4,
+    "level_margin_MF_dB": 14.8,
+    "level_margin_HF_dB": 21.9,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Mezzo 604 AD",
+    "z": "16",
+    "pad_dB": 6,
+    "hiss_MF": 27.1,
+    "hiss_HF": 27.7,
+    "hiss_stack_MF_plus_HF": 30.4,
+    "level_margin_MF_dB": 8.8,
+    "level_margin_HF_dB": 15.9,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Mezzo 604 AD",
+    "z": "16",
+    "pad_dB": 9,
+    "hiss_MF": 24.1,
+    "hiss_HF": 24.7,
+    "hiss_stack_MF_plus_HF": 27.4,
+    "level_margin_MF_dB": 5.8,
+    "level_margin_HF_dB": 12.9,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Mezzo 604 AD",
+    "z": "16",
+    "pad_dB": 12,
+    "hiss_MF": 21.1,
+    "hiss_HF": 21.7,
+    "hiss_stack_MF_plus_HF": 24.4,
+    "level_margin_MF_dB": 2.8,
+    "level_margin_HF_dB": 9.9,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Powersoft Mezzo 604 AD",
+    "z": "16",
+    "pad_dB": 15,
+    "hiss_MF": 18.1,
+    "hiss_HF": 18.7,
+    "hiss_stack_MF_plus_HF": 21.4,
+    "level_margin_MF_dB": -0.2,
+    "level_margin_HF_dB": 6.9,
+    "meets_hiss": false,
+    "meets_level": false
+   },
+   {
+    "chain": "Powersoft Mezzo 604 AD",
+    "z": "16",
+    "pad_dB": 18,
+    "hiss_MF": 15.1,
+    "hiss_HF": 15.7,
+    "hiss_stack_MF_plus_HF": 18.4,
+    "level_margin_MF_dB": -3.2,
+    "level_margin_HF_dB": 3.9,
+    "meets_hiss": false,
+    "meets_level": false
+   }
+  ],
+  "Linea Research 48M10 (Dante)": [
+   {
+    "chain": "Linea Research 48M10 (Dante)",
+    "z": "8",
+    "pad_dB": 0,
+    "hiss_MF": 24.5,
+    "hiss_HF": 24.8,
+    "hiss_stack_MF_plus_HF": 27.7,
+    "level_margin_MF_dB": 16.2,
+    "level_margin_HF_dB": 23.0,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Linea Research 48M10 (Dante)",
+    "z": "8",
+    "pad_dB": 6,
+    "hiss_MF": 18.5,
+    "hiss_HF": 18.8,
+    "hiss_stack_MF_plus_HF": 21.7,
+    "level_margin_MF_dB": 10.2,
+    "level_margin_HF_dB": 17.0,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Linea Research 48M10 (Dante)",
+    "z": "8",
+    "pad_dB": 9,
+    "hiss_MF": 15.5,
+    "hiss_HF": 15.8,
+    "hiss_stack_MF_plus_HF": 18.7,
+    "level_margin_MF_dB": 7.2,
+    "level_margin_HF_dB": 14.0,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Linea Research 48M10 (Dante)",
+    "z": "8",
+    "pad_dB": 12,
+    "hiss_MF": 12.5,
+    "hiss_HF": 12.8,
+    "hiss_stack_MF_plus_HF": 15.7,
+    "level_margin_MF_dB": 4.2,
+    "level_margin_HF_dB": 11.0,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Linea Research 48M10 (Dante)",
+    "z": "8",
+    "pad_dB": 15,
+    "hiss_MF": 9.5,
+    "hiss_HF": 9.8,
+    "hiss_stack_MF_plus_HF": 12.7,
+    "level_margin_MF_dB": 1.2,
+    "level_margin_HF_dB": 8.0,
+    "meets_hiss": true,
+    "meets_level": true
+   },
+   {
+    "chain": "Linea Research 48M10 (Dante)",
+    "z": "8",
+    "pad_dB": 18,
+    "hiss_MF": 6.5,
+    "hiss_HF": 6.8,
+    "hiss_stack_MF_plus_HF": 9.7,
+    "level_margin_MF_dB": -1.8,
+    "level_margin_HF_dB": 5.0,
+    "meets_hiss": true,
+    "meets_level": false
+   },
+   {
+    "chain": "Linea Research 48M10 (Dante)",
+    "z": "16",
+    "pad_dB": 0,
+    "hiss_MF": 23.1,
+    "hiss_HF": 23.7,
+    "hiss_stack_MF_plus_HF": 26.4,
+    "level_margin_MF_dB": 14.8,
+    "level_margin_HF_dB": 21.9,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Linea Research 48M10 (Dante)",
+    "z": "16",
+    "pad_dB": 6,
+    "hiss_MF": 17.1,
+    "hiss_HF": 17.7,
+    "hiss_stack_MF_plus_HF": 20.4,
+    "level_margin_MF_dB": 8.8,
+    "level_margin_HF_dB": 15.9,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Linea Research 48M10 (Dante)",
+    "z": "16",
+    "pad_dB": 9,
+    "hiss_MF": 14.1,
+    "hiss_HF": 14.7,
+    "hiss_stack_MF_plus_HF": 17.4,
+    "level_margin_MF_dB": 5.8,
+    "level_margin_HF_dB": 12.9,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Linea Research 48M10 (Dante)",
+    "z": "16",
+    "pad_dB": 12,
+    "hiss_MF": 11.1,
+    "hiss_HF": 11.7,
+    "hiss_stack_MF_plus_HF": 14.4,
+    "level_margin_MF_dB": 2.8,
+    "level_margin_HF_dB": 9.9,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Linea Research 48M10 (Dante)",
+    "z": "16",
+    "pad_dB": 15,
+    "hiss_MF": 8.1,
+    "hiss_HF": 8.7,
+    "hiss_stack_MF_plus_HF": 11.4,
+    "level_margin_MF_dB": -0.2,
+    "level_margin_HF_dB": 6.9,
+    "meets_hiss": true,
+    "meets_level": false
+   },
+   {
+    "chain": "Linea Research 48M10 (Dante)",
+    "z": "16",
+    "pad_dB": 18,
+    "hiss_MF": 5.1,
+    "hiss_HF": 5.7,
+    "hiss_stack_MF_plus_HF": 8.4,
+    "level_margin_MF_dB": -3.2,
+    "level_margin_HF_dB": 3.9,
+    "meets_hiss": true,
+    "meets_level": false
+   }
+  ],
+  "Crown XTi 6002": [
+   {
+    "chain": "Crown XTi 6002",
+    "z": "8",
+    "pad_dB": 0,
+    "hiss_MF": 35.3,
+    "hiss_HF": 35.6,
+    "hiss_stack_MF_plus_HF": 38.5,
+    "level_margin_MF_dB": 16.0,
+    "level_margin_HF_dB": 22.8,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Crown XTi 6002",
+    "z": "8",
+    "pad_dB": 6,
+    "hiss_MF": 29.3,
+    "hiss_HF": 29.6,
+    "hiss_stack_MF_plus_HF": 32.5,
+    "level_margin_MF_dB": 10.0,
+    "level_margin_HF_dB": 16.8,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Crown XTi 6002",
+    "z": "8",
+    "pad_dB": 9,
+    "hiss_MF": 26.3,
+    "hiss_HF": 26.6,
+    "hiss_stack_MF_plus_HF": 29.5,
+    "level_margin_MF_dB": 7.0,
+    "level_margin_HF_dB": 13.8,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Crown XTi 6002",
+    "z": "8",
+    "pad_dB": 12,
+    "hiss_MF": 23.3,
+    "hiss_HF": 23.6,
+    "hiss_stack_MF_plus_HF": 26.5,
+    "level_margin_MF_dB": 4.0,
+    "level_margin_HF_dB": 10.8,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Crown XTi 6002",
+    "z": "8",
+    "pad_dB": 15,
+    "hiss_MF": 20.3,
+    "hiss_HF": 20.6,
+    "hiss_stack_MF_plus_HF": 23.5,
+    "level_margin_MF_dB": 1.0,
+    "level_margin_HF_dB": 7.8,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Crown XTi 6002",
+    "z": "8",
+    "pad_dB": 18,
+    "hiss_MF": 17.3,
+    "hiss_HF": 17.6,
+    "hiss_stack_MF_plus_HF": 20.5,
+    "level_margin_MF_dB": -2.0,
+    "level_margin_HF_dB": 4.8,
+    "meets_hiss": false,
+    "meets_level": false
+   },
+   {
+    "chain": "Crown XTi 6002",
+    "z": "16",
+    "pad_dB": 0,
+    "hiss_MF": 33.9,
+    "hiss_HF": 34.5,
+    "hiss_stack_MF_plus_HF": 37.2,
+    "level_margin_MF_dB": 14.6,
+    "level_margin_HF_dB": 21.7,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Crown XTi 6002",
+    "z": "16",
+    "pad_dB": 6,
+    "hiss_MF": 27.9,
+    "hiss_HF": 28.5,
+    "hiss_stack_MF_plus_HF": 31.2,
+    "level_margin_MF_dB": 8.6,
+    "level_margin_HF_dB": 15.7,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Crown XTi 6002",
+    "z": "16",
+    "pad_dB": 9,
+    "hiss_MF": 24.9,
+    "hiss_HF": 25.5,
+    "hiss_stack_MF_plus_HF": 28.2,
+    "level_margin_MF_dB": 5.6,
+    "level_margin_HF_dB": 12.7,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Crown XTi 6002",
+    "z": "16",
+    "pad_dB": 12,
+    "hiss_MF": 21.9,
+    "hiss_HF": 22.5,
+    "hiss_stack_MF_plus_HF": 25.2,
+    "level_margin_MF_dB": 2.6,
+    "level_margin_HF_dB": 9.7,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   {
+    "chain": "Crown XTi 6002",
+    "z": "16",
+    "pad_dB": 15,
+    "hiss_MF": 18.9,
+    "hiss_HF": 19.5,
+    "hiss_stack_MF_plus_HF": 22.2,
+    "level_margin_MF_dB": -0.4,
+    "level_margin_HF_dB": 6.7,
+    "meets_hiss": false,
+    "meets_level": false
+   },
+   {
+    "chain": "Crown XTi 6002",
+    "z": "16",
+    "pad_dB": 18,
+    "hiss_MF": 15.9,
+    "hiss_HF": 16.5,
+    "hiss_stack_MF_plus_HF": 19.2,
+    "level_margin_MF_dB": -3.4,
+    "level_margin_HF_dB": 3.7,
+    "meets_hiss": false,
+    "meets_level": false
+   }
+  ],
+  "Flex Eight + NCx500 @ 14.2 dB": [
+   {
+    "chain": "Flex Eight + NCx500 @ 14.2 dB",
+    "z": "8",
+    "pad_dB": 0,
+    "hiss_MF": 4.9,
+    "hiss_HF": 5.2,
+    "hiss_stack_MF_plus_HF": 8.1,
+    "level_margin_MF_dB": -3.6,
+    "level_margin_HF_dB": 3.2,
+    "meets_hiss": true,
+    "meets_level": false,
+    "chain_noise_dBu": -91.4,
+    "max_Vpk": 14.5,
+    "max_W_8ohm": 13.2
+   },
+   {
+    "chain": "Flex Eight + NCx500 @ 14.2 dB",
+    "z": "8",
+    "pad_dB": 6,
+    "hiss_MF": -1.1,
+    "hiss_HF": -0.8,
+    "hiss_stack_MF_plus_HF": 2.1,
+    "level_margin_MF_dB": -9.6,
+    "level_margin_HF_dB": -2.8,
+    "meets_hiss": true,
+    "meets_level": false,
+    "chain_noise_dBu": -91.4,
+    "max_Vpk": 14.5,
+    "max_W_8ohm": 13.2
+   },
+   {
+    "chain": "Flex Eight + NCx500 @ 14.2 dB",
+    "z": "16",
+    "pad_dB": 0,
+    "hiss_MF": 3.5,
+    "hiss_HF": 4.1,
+    "hiss_stack_MF_plus_HF": 6.8,
+    "level_margin_MF_dB": -5.0,
+    "level_margin_HF_dB": 2.1,
+    "meets_hiss": true,
+    "meets_level": false,
+    "chain_noise_dBu": -91.4,
+    "max_Vpk": 14.5,
+    "max_W_8ohm": 13.2
+   },
+   {
+    "chain": "Flex Eight + NCx500 @ 14.2 dB",
+    "z": "16",
+    "pad_dB": 6,
+    "hiss_MF": -2.5,
+    "hiss_HF": -1.9,
+    "hiss_stack_MF_plus_HF": 0.8,
+    "level_margin_MF_dB": -11.0,
+    "level_margin_HF_dB": -3.9,
+    "meets_hiss": true,
+    "meets_level": false,
+    "chain_noise_dBu": -91.4,
+    "max_Vpk": 14.5,
+    "max_W_8ohm": 13.2
+   }
+  ],
+  "Flex Eight + NCx500 @ 19.2 dB": [
+   {
+    "chain": "Flex Eight + NCx500 @ 19.2 dB",
+    "z": "8",
+    "pad_dB": 0,
+    "hiss_MF": 5.6,
+    "hiss_HF": 5.9,
+    "hiss_stack_MF_plus_HF": 8.7,
+    "level_margin_MF_dB": 1.4,
+    "level_margin_HF_dB": 8.2,
+    "meets_hiss": true,
+    "meets_level": true,
+    "chain_noise_dBu": -90.8,
+    "max_Vpk": 25.8,
+    "max_W_8ohm": 41.6
+   },
+   {
+    "chain": "Flex Eight + NCx500 @ 19.2 dB",
+    "z": "8",
+    "pad_dB": 6,
+    "hiss_MF": -0.4,
+    "hiss_HF": -0.1,
+    "hiss_stack_MF_plus_HF": 2.7,
+    "level_margin_MF_dB": -4.6,
+    "level_margin_HF_dB": 2.2,
+    "meets_hiss": true,
+    "meets_level": false,
+    "chain_noise_dBu": -90.8,
+    "max_Vpk": 25.8,
+    "max_W_8ohm": 41.6
+   },
+   {
+    "chain": "Flex Eight + NCx500 @ 19.2 dB",
+    "z": "16",
+    "pad_dB": 0,
+    "hiss_MF": 4.2,
+    "hiss_HF": 4.8,
+    "hiss_stack_MF_plus_HF": 7.5,
+    "level_margin_MF_dB": -0.0,
+    "level_margin_HF_dB": 7.1,
+    "meets_hiss": true,
+    "meets_level": false,
+    "chain_noise_dBu": -90.8,
+    "max_Vpk": 25.8,
+    "max_W_8ohm": 41.6
+   },
+   {
+    "chain": "Flex Eight + NCx500 @ 19.2 dB",
+    "z": "16",
+    "pad_dB": 6,
+    "hiss_MF": -1.8,
+    "hiss_HF": -1.2,
+    "hiss_stack_MF_plus_HF": 1.5,
+    "level_margin_MF_dB": -6.0,
+    "level_margin_HF_dB": 1.1,
+    "meets_hiss": true,
+    "meets_level": false,
+    "chain_noise_dBu": -90.8,
+    "max_Vpk": 25.8,
+    "max_W_8ohm": 41.6
+   }
+  ],
+  "Flex Eight + NCx500 @ 24.2 dB": [
+   {
+    "chain": "Flex Eight + NCx500 @ 24.2 dB",
+    "z": "8",
+    "pad_dB": 0,
+    "hiss_MF": 7.2,
+    "hiss_HF": 7.5,
+    "hiss_stack_MF_plus_HF": 10.4,
+    "level_margin_MF_dB": 6.4,
+    "level_margin_HF_dB": 13.2,
+    "meets_hiss": true,
+    "meets_level": true,
+    "chain_noise_dBu": -89.1,
+    "max_Vpk": 45.9,
+    "max_W_8ohm": 131.5
+   },
+   {
+    "chain": "Flex Eight + NCx500 @ 24.2 dB",
+    "z": "8",
+    "pad_dB": 6,
+    "hiss_MF": 1.2,
+    "hiss_HF": 1.5,
+    "hiss_stack_MF_plus_HF": 4.4,
+    "level_margin_MF_dB": 0.4,
+    "level_margin_HF_dB": 7.2,
+    "meets_hiss": true,
+    "meets_level": true,
+    "chain_noise_dBu": -89.1,
+    "max_Vpk": 45.9,
+    "max_W_8ohm": 131.5
+   },
+   {
+    "chain": "Flex Eight + NCx500 @ 24.2 dB",
+    "z": "16",
+    "pad_dB": 0,
+    "hiss_MF": 5.8,
+    "hiss_HF": 6.4,
+    "hiss_stack_MF_plus_HF": 9.1,
+    "level_margin_MF_dB": 5.0,
+    "level_margin_HF_dB": 12.1,
+    "meets_hiss": true,
+    "meets_level": true,
+    "chain_noise_dBu": -89.1,
+    "max_Vpk": 45.9,
+    "max_W_8ohm": 131.5
+   },
+   {
+    "chain": "Flex Eight + NCx500 @ 24.2 dB",
+    "z": "16",
+    "pad_dB": 6,
+    "hiss_MF": -0.2,
+    "hiss_HF": 0.4,
+    "hiss_stack_MF_plus_HF": 3.1,
+    "level_margin_MF_dB": -1.0,
+    "level_margin_HF_dB": 6.1,
+    "meets_hiss": true,
+    "meets_level": false,
+    "chain_noise_dBu": -89.1,
+    "max_Vpk": 45.9,
+    "max_W_8ohm": 131.5
+   }
+  ],
+  "Flex Eight + NCx500 @ 26.8 dB": [
+   {
+    "chain": "Flex Eight + NCx500 @ 26.8 dB",
+    "z": "8",
+    "pad_dB": 0,
+    "hiss_MF": 8.6,
+    "hiss_HF": 8.9,
+    "hiss_stack_MF_plus_HF": 11.7,
+    "level_margin_MF_dB": 9.0,
+    "level_margin_HF_dB": 15.8,
+    "meets_hiss": true,
+    "meets_level": true,
+    "chain_noise_dBu": -87.8,
+    "max_Vpk": 61.9,
+    "max_W_8ohm": 239.3
+   },
+   {
+    "chain": "Flex Eight + NCx500 @ 26.8 dB",
+    "z": "8",
+    "pad_dB": 6,
+    "hiss_MF": 2.6,
+    "hiss_HF": 2.9,
+    "hiss_stack_MF_plus_HF": 5.7,
+    "level_margin_MF_dB": 3.0,
+    "level_margin_HF_dB": 9.8,
+    "meets_hiss": true,
+    "meets_level": true,
+    "chain_noise_dBu": -87.8,
+    "max_Vpk": 61.9,
+    "max_W_8ohm": 239.3
+   },
+   {
+    "chain": "Flex Eight + NCx500 @ 26.8 dB",
+    "z": "16",
+    "pad_dB": 0,
+    "hiss_MF": 7.2,
+    "hiss_HF": 7.8,
+    "hiss_stack_MF_plus_HF": 10.5,
+    "level_margin_MF_dB": 7.6,
+    "level_margin_HF_dB": 14.7,
+    "meets_hiss": true,
+    "meets_level": true,
+    "chain_noise_dBu": -87.8,
+    "max_Vpk": 61.9,
+    "max_W_8ohm": 239.3
+   },
+   {
+    "chain": "Flex Eight + NCx500 @ 26.8 dB",
+    "z": "16",
+    "pad_dB": 6,
+    "hiss_MF": 1.2,
+    "hiss_HF": 1.8,
+    "hiss_stack_MF_plus_HF": 4.5,
+    "level_margin_MF_dB": 1.6,
+    "level_margin_HF_dB": 8.7,
+    "meets_hiss": true,
+    "meets_level": true,
+    "chain_noise_dBu": -87.8,
+    "max_Vpk": 61.9,
+    "max_W_8ohm": 239.3
+   }
+  ],
+  "4 Vrms balanced DSP + NCx500 unbuffered 11.5 dB [E: no specific DSP verified]": [
+   {
+    "chain": "bal DSP + unbuffered",
+    "z": "8",
+    "pad_dB": 0,
+    "hiss_MF": -0.6,
+    "hiss_HF": -0.3,
+    "hiss_stack_MF_plus_HF": 2.5,
+    "level_margin_MF_dB": -0.3,
+    "level_margin_HF_dB": 6.6,
+    "meets_hiss": true,
+    "meets_level": false,
+    "chain_noise_dBu": -97.0,
+    "max_Vpk": 21.3
+   },
+   {
+    "chain": "bal DSP + unbuffered",
+    "z": "16",
+    "pad_dB": 0,
+    "hiss_MF": -2.1,
+    "hiss_HF": -1.5,
+    "hiss_stack_MF_plus_HF": 1.3,
+    "level_margin_MF_dB": -1.7,
+    "level_margin_HF_dB": 5.4,
+    "meets_hiss": true,
+    "meets_level": false,
+    "chain_noise_dBu": -97.0,
+    "max_Vpk": 21.3
+   }
+  ]
+ },
+ "horn_best_pad": {
+  "Powersoft Unica 8K8": {
+   "8": {
+    "chain": "Powersoft Unica 8K8",
+    "z": "8",
+    "pad_dB": 15,
+    "hiss_MF": 7.5,
+    "hiss_HF": 7.8,
+    "hiss_stack_MF_plus_HF": 10.7,
+    "level_margin_MF_dB": 2.2,
+    "level_margin_HF_dB": 9.1,
+    "meets_hiss": true,
+    "meets_level": true
+   },
+   "16": {
+    "chain": "Powersoft Unica 8K8",
+    "z": "16",
+    "pad_dB": 15,
+    "hiss_MF": 6.1,
+    "hiss_HF": 6.7,
+    "hiss_stack_MF_plus_HF": 9.4,
+    "level_margin_MF_dB": 0.8,
+    "level_margin_HF_dB": 8.0,
+    "meets_hiss": true,
+    "meets_level": true
+   }
+  },
+  "Powersoft T904": {
+   "8": {
+    "chain": "Powersoft T904",
+    "z": "8",
+    "pad_dB": 18,
+    "hiss_MF": 14.4,
+    "hiss_HF": 14.7,
+    "hiss_stack_MF_plus_HF": 17.6,
+    "level_margin_MF_dB": 0.0,
+    "level_margin_HF_dB": 6.9,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   "16": {
+    "chain": "Powersoft T904",
+    "z": "16",
+    "pad_dB": 15,
+    "hiss_MF": 16.0,
+    "hiss_HF": 16.6,
+    "hiss_stack_MF_plus_HF": 19.3,
+    "level_margin_MF_dB": 1.6,
+    "level_margin_HF_dB": 8.8,
+    "meets_hiss": false,
+    "meets_level": true
+   }
+  },
+  "Powersoft Mezzo 604 AD": {
+   "8": {
+    "chain": "Powersoft Mezzo 604 AD",
+    "z": "8",
+    "pad_dB": 15,
+    "hiss_MF": 19.5,
+    "hiss_HF": 19.8,
+    "hiss_stack_MF_plus_HF": 22.7,
+    "level_margin_MF_dB": 1.2,
+    "level_margin_HF_dB": 8.0,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   "16": {
+    "chain": "Powersoft Mezzo 604 AD",
+    "z": "16",
+    "pad_dB": 12,
+    "hiss_MF": 21.1,
+    "hiss_HF": 21.7,
+    "hiss_stack_MF_plus_HF": 24.4,
+    "level_margin_MF_dB": 2.8,
+    "level_margin_HF_dB": 9.9,
+    "meets_hiss": false,
+    "meets_level": true
+   }
+  },
+  "Linea Research 48M10 (Dante)": {
+   "8": {
+    "chain": "Linea Research 48M10 (Dante)",
+    "z": "8",
+    "pad_dB": 15,
+    "hiss_MF": 9.5,
+    "hiss_HF": 9.8,
+    "hiss_stack_MF_plus_HF": 12.7,
+    "level_margin_MF_dB": 1.2,
+    "level_margin_HF_dB": 8.0,
+    "meets_hiss": true,
+    "meets_level": true
+   },
+   "16": {
+    "chain": "Linea Research 48M10 (Dante)",
+    "z": "16",
+    "pad_dB": 12,
+    "hiss_MF": 11.1,
+    "hiss_HF": 11.7,
+    "hiss_stack_MF_plus_HF": 14.4,
+    "level_margin_MF_dB": 2.8,
+    "level_margin_HF_dB": 9.9,
+    "meets_hiss": false,
+    "meets_level": true
+   }
+  },
+  "Crown XTi 6002": {
+   "8": {
+    "chain": "Crown XTi 6002",
+    "z": "8",
+    "pad_dB": 15,
+    "hiss_MF": 20.3,
+    "hiss_HF": 20.6,
+    "hiss_stack_MF_plus_HF": 23.5,
+    "level_margin_MF_dB": 1.0,
+    "level_margin_HF_dB": 7.8,
+    "meets_hiss": false,
+    "meets_level": true
+   },
+   "16": {
+    "chain": "Crown XTi 6002",
+    "z": "16",
+    "pad_dB": 12,
+    "hiss_MF": 21.9,
+    "hiss_HF": 22.5,
+    "hiss_stack_MF_plus_HF": 25.2,
+    "level_margin_MF_dB": 2.6,
+    "level_margin_HF_dB": 9.7,
+    "meets_hiss": false,
+    "meets_level": true
+   }
+  },
+  "Flex Eight + NCx500 @ 14.2 dB": {
+   "8": null,
+   "16": null
+  },
+  "Flex Eight + NCx500 @ 19.2 dB": {
+   "8": {
+    "chain": "Flex Eight + NCx500 @ 19.2 dB",
+    "z": "8",
+    "pad_dB": 0,
+    "hiss_MF": 5.6,
+    "hiss_HF": 5.9,
+    "hiss_stack_MF_plus_HF": 8.7,
+    "level_margin_MF_dB": 1.4,
+    "level_margin_HF_dB": 8.2,
+    "meets_hiss": true,
+    "meets_level": true,
+    "chain_noise_dBu": -90.8,
+    "max_Vpk": 25.8,
+    "max_W_8ohm": 41.6
+   },
+   "16": null
+  },
+  "Flex Eight + NCx500 @ 24.2 dB": {
+   "8": {
+    "chain": "Flex Eight + NCx500 @ 24.2 dB",
+    "z": "8",
+    "pad_dB": 6,
+    "hiss_MF": 1.2,
+    "hiss_HF": 1.5,
+    "hiss_stack_MF_plus_HF": 4.4,
+    "level_margin_MF_dB": 0.4,
+    "level_margin_HF_dB": 7.2,
+    "meets_hiss": true,
+    "meets_level": true,
+    "chain_noise_dBu": -89.1,
+    "max_Vpk": 45.9,
+    "max_W_8ohm": 131.5
+   },
+   "16": {
+    "chain": "Flex Eight + NCx500 @ 24.2 dB",
+    "z": "16",
+    "pad_dB": 0,
+    "hiss_MF": 5.8,
+    "hiss_HF": 6.4,
+    "hiss_stack_MF_plus_HF": 9.1,
+    "level_margin_MF_dB": 5.0,
+    "level_margin_HF_dB": 12.1,
+    "meets_hiss": true,
+    "meets_level": true,
+    "chain_noise_dBu": -89.1,
+    "max_Vpk": 45.9,
+    "max_W_8ohm": 131.5
+   }
+  },
+  "Flex Eight + NCx500 @ 26.8 dB": {
+   "8": {
+    "chain": "Flex Eight + NCx500 @ 26.8 dB",
+    "z": "8",
+    "pad_dB": 6,
+    "hiss_MF": 2.6,
+    "hiss_HF": 2.9,
+    "hiss_stack_MF_plus_HF": 5.7,
+    "level_margin_MF_dB": 3.0,
+    "level_margin_HF_dB": 9.8,
+    "meets_hiss": true,
+    "meets_level": true,
+    "chain_noise_dBu": -87.8,
+    "max_Vpk": 61.9,
+    "max_W_8ohm": 239.3
+   },
+   "16": {
+    "chain": "Flex Eight + NCx500 @ 26.8 dB",
+    "z": "16",
+    "pad_dB": 6,
+    "hiss_MF": 1.2,
+    "hiss_HF": 1.8,
+    "hiss_stack_MF_plus_HF": 4.5,
+    "level_margin_MF_dB": 1.6,
+    "level_margin_HF_dB": 8.7,
+    "meets_hiss": true,
+    "meets_level": true,
+    "chain_noise_dBu": -87.8,
+    "max_Vpk": 61.9,
+    "max_W_8ohm": 239.3
+   }
+  },
+  "4 Vrms balanced DSP + NCx500 unbuffered 11.5 dB [E: no specific DSP verified]": {
+   "8": null,
+   "16": null
+  }
+ },
+ "lowmid_and_sub_voltage": {
+  "Powersoft Quattrocanali 8804 DSP+D": {
+   "one_12_per_ch_8ohm": {
+    "Vpk_burst": 175,
+    "Vpk_sine_rated": 160.0,
+    "margin_vs_need_dB": 1.2,
+    "margin_vs_limiter_dB": -0.2
+   },
+   "pair_parallel_4ohm": {
+    "Vpk_sine_rated": 138.6,
+    "margin_rated_vs_need_dB": -0.9,
+    "peak_current_at_need_A": 47.8,
+    "amp_Apk": 55
+   },
+   "sub_4ohm_Vrms": 98.0,
+   "sub_margin_vs_90V_dB": 0.7
+  },
+  "Powersoft T904": {
+   "one_12_per_ch_8ohm": {
+    "Vpk_burst": 175,
+    "Vpk_sine_rated": 160.0,
+    "margin_vs_need_dB": 1.2,
+    "margin_vs_limiter_dB": -0.2
+   },
+   "pair_parallel_4ohm": {
+    "Vpk_sine_rated": 126.5,
+    "margin_rated_vs_need_dB": -1.7,
+    "peak_current_at_need_A": 47.8,
+    "amp_Apk": 55
+   },
+   "sub_4ohm_Vrms": 89.4,
+   "sub_margin_vs_90V_dB": -0.1
+  },
+  "Powersoft Unica 8K8": {
+   "one_12_per_ch_8ohm": {
+    "Vpk_burst": 160,
+    "Vpk_sine_rated": 126.5,
+    "margin_vs_need_dB": 0.4,
+    "margin_vs_limiter_dB": -1.0
+   },
+   "pair_parallel_4ohm": {
+    "Vpk_sine_rated": 89.4,
+    "margin_rated_vs_need_dB": -4.7,
+    "peak_current_at_need_A": 47.8,
+    "amp_Apk": 48
+   },
+   "sub_4ohm_Vrms": 63.2,
+   "sub_margin_vs_90V_dB": -3.1
+  },
+  "Linea Research 44M10 (Dante)": {
+   "one_12_per_ch_8ohm": {
+    "Vpk_burst": 154.9,
+    "Vpk_sine_rated": 154.9,
+    "margin_vs_need_dB": 0.1,
+    "margin_vs_limiter_dB": -1.3
+   },
+   "pair_parallel_4ohm": {
+    "Vpk_sine_rated": 141.4,
+    "margin_rated_vs_need_dB": -0.7,
+    "peak_current_at_need_A": 47.8,
+    "amp_Apk": null
+   },
+   "sub_4ohm_Vrms": 100.0,
+   "sub_margin_vs_90V_dB": 0.9
+  },
+  "Linea Research 48M10 (Dante)": {
+   "one_12_per_ch_8ohm": {
+    "Vpk_burst": 141.4,
+    "Vpk_sine_rated": 141.4,
+    "margin_vs_need_dB": -0.7,
+    "margin_vs_limiter_dB": -2.0
+   },
+   "pair_parallel_4ohm": {
+    "Vpk_sine_rated": 100.0,
+    "margin_rated_vs_need_dB": -3.7,
+    "peak_current_at_need_A": 47.8,
+    "amp_Apk": null
+   },
+   "sub_4ohm_Vrms": 70.7,
+   "sub_margin_vs_90V_dB": -2.1
+  },
+  "Dynacord L3600FD": {
+   "one_12_per_ch_8ohm": {
+    "Vpk_burst": 120.0,
+    "Vpk_sine_rated": 123.3,
+    "margin_vs_need_dB": -1.9,
+    "margin_vs_limiter_dB": -3.2
+   },
+   "pair_parallel_4ohm": {
+    "Vpk_sine_rated": 120.0,
+    "margin_rated_vs_need_dB": -2.1,
+    "peak_current_at_need_A": 47.8,
+    "amp_Apk": null
+   },
+   "sub_4ohm_Vrms": 84.9,
+   "sub_margin_vs_90V_dB": -0.5
+  },
+  "Crown XTi 6002": {
+   "one_12_per_ch_8ohm": {
+    "Vpk_burst": 138.6,
+    "Vpk_sine_rated": 138.6,
+    "margin_vs_need_dB": -0.9,
+    "margin_vs_limiter_dB": -2.2
+   },
+   "pair_parallel_4ohm": {
+    "Vpk_sine_rated": 129.6,
+    "margin_rated_vs_need_dB": -1.4,
+    "peak_current_at_need_A": 47.8,
+    "amp_Apk": null
+   },
+   "sub_4ohm_Vrms": 91.7,
+   "sub_margin_vs_90V_dB": 0.2
+  }
+ },
+ "lowmid_hiss_1p5m": {
+  "Powersoft Quattrocanali 8804 DSP+D": {
+   "one_driver_per_ch": 2.5,
+   "two_ch_per_top": 5.5
+  },
+  "Powersoft Unica 8K8": {
+   "one_driver_per_ch": -7.4,
+   "two_ch_per_top": -4.4
+  }
+ },
+ "mains_expected_tops": {
+  "lowmid_Vrms_per_driver": 27.2,
+  "lowmid_W_per_driver": 92,
+  "two_tops_output_W": 381,
+  "note": "[S] 15 dB crest, peaks at 153 Vpk, 70 % efficiency [E]"
+ },
+ "mains": {
+  "A": {
+   "package": "A",
+   "items": [
+    {
+     "name": "8804 DSP+D (4 subs)",
+     "W_eighth": 1690,
+     "W_expected": 1690
+    },
+    {
+     "name": "Unica 8K8 (2 tops)",
+     "W_eighth": 1370,
+     "W_expected": 610
+    }
+   ],
+   "eighth_power": {
+    "W": 3060,
+    "A110": 29.3,
+    "A220": 14.6
+   },
+   "expected_club": {
+    "W": 2300,
+    "A110": 22.0,
+    "A220": 11.0
+   },
+   "sub_circuit_220V": {
+    "A_eighth": 8.1,
+    "A_quarter_limiters_working": 16.2,
+    "breaker_A": 20,
+    "continuous_limit_A": 16
+   },
+   "tops_circuit": {
+    "A110_eighth": 13.1,
+    "A220_eighth": 6.6,
+    "A110_expected": 5.8
+   }
+  },
+  "B": {
+   "package": "B",
+   "items": [
+    {
+     "name": "8804 DSP+D (4 subs)",
+     "W_eighth": 1690,
+     "W_expected": 1690
+    },
+    {
+     "name": "8804 DSP+D (4 x 12in)",
+     "W_eighth": 1690,
+     "W_expected": 562
+    },
+    {
+     "name": "2 x NCx500 stereo + Flex Eight",
+     "W_eighth": 60,
+     "W_expected": 60
+    }
+   ],
+   "eighth_power": {
+    "W": 3440,
+    "A110": 32.9,
+    "A220": 16.5
+   },
+   "expected_club": {
+    "W": 2312,
+    "A110": 22.1,
+    "A220": 11.1
+   },
+   "sub_circuit_220V": {
+    "A_eighth": 8.1,
+    "A_quarter_limiters_working": 16.2,
+    "breaker_A": 20,
+    "continuous_limit_A": 16
+   },
+   "tops_circuit": {
+    "A110_eighth": 16.7,
+    "A220_eighth": 8.4,
+    "A110_expected": 6.0
+   }
+  },
+  "C": {
+   "package": "C",
+   "items": [
+    {
+     "name": "2 x L3600FD (4 subs)",
+     "W_eighth": 1446,
+     "W_expected": 1446
+    },
+    {
+     "name": "1 x L3600FD (4 x 12in, pairs in parallel)",
+     "W_eighth": 723,
+     "W_expected": 625
+    },
+    {
+     "name": "2 x FA252",
+     "W_eighth": 40,
+     "W_expected": 40
+    }
+   ],
+   "eighth_power": {
+    "W": 2209,
+    "A110": 21.1,
+    "A220": 10.6
+   },
+   "expected_club": {
+    "W": 2110,
+    "A110": 20.2,
+    "A220": 10.1
+   },
+   "sub_circuit_220V": {
+    "A_eighth": 6.9,
+    "A_quarter_limiters_working": 13.8,
+    "breaker_A": 20,
+    "continuous_limit_A": 16
+   },
+   "tops_circuit": {
+    "A110_eighth": 7.3,
+    "A220_eighth": 3.7,
+    "A110_expected": 6.4
+   }
+  }
+ },
+ "limiters": {
+  "horn": [
+   {
+    "driver": "DCX464-8 MF",
+    "pad_dB": 0,
+    "need_Vpk_at_driver": 22.0,
+    "club_peak_limiter_Vpk_at_amp": 31.0,
+    "club_rms_limiter_Vrms_at_amp": 14.8,
+    "ambient_peak_limiter_Vpk_at_amp": 9.8,
+    "nominal_Vrms_at_driver": 29.7
+   },
+   {
+    "driver": "DCX464-8 MF",
+    "pad_dB": 12,
+    "need_Vpk_at_driver": 22.0,
+    "club_peak_limiter_Vpk_at_amp": 123.5,
+    "club_rms_limiter_Vrms_at_amp": 59.0,
+    "ambient_peak_limiter_Vpk_at_amp": 39.1,
+    "nominal_Vrms_at_driver": 29.7
+   },
+   {
+    "driver": "DCX464-8 HF",
+    "pad_dB": 0,
+    "need_Vpk_at_driver": 10.0,
+    "club_peak_limiter_Vpk_at_amp": 14.1,
+    "club_rms_limiter_Vrms_at_amp": 12.6,
+    "ambient_peak_limiter_Vpk_at_amp": 4.5,
+    "nominal_Vrms_at_driver": 25.3
+   },
+   {
+    "driver": "DCX464-8 HF",
+    "pad_dB": 12,
+    "need_Vpk_at_driver": 10.0,
+    "club_peak_limiter_Vpk_at_amp": 56.1,
+    "club_rms_limiter_Vrms_at_amp": 50.4,
+    "ambient_peak_limiter_Vpk_at_amp": 17.8,
+    "nominal_Vrms_at_driver": 25.3
+   },
+   {
+    "driver": "DCX464-16 MF",
+    "pad_dB": 0,
+    "need_Vpk_at_driver": 25.9,
+    "club_peak_limiter_Vpk_at_amp": 36.5,
+    "club_rms_limiter_Vrms_at_amp": 21.0,
+    "ambient_peak_limiter_Vpk_at_amp": 11.5,
+    "nominal_Vrms_at_driver": 42.0
+   },
+   {
+    "driver": "DCX464-16 MF",
+    "pad_dB": 12,
+    "need_Vpk_at_driver": 25.9,
+    "club_peak_limiter_Vpk_at_amp": 145.3,
+    "club_rms_limiter_Vrms_at_amp": 83.5,
+    "ambient_peak_limiter_Vpk_at_amp": 46.0,
+    "nominal_Vrms_at_driver": 42.0
+   },
+   {
+    "driver": "DCX464-16 HF",
+    "pad_dB": 0,
+    "need_Vpk_at_driver": 11.4,
+    "club_peak_limiter_Vpk_at_amp": 16.0,
+    "club_rms_limiter_Vrms_at_amp": 17.9,
+    "ambient_peak_limiter_Vpk_at_amp": 5.1,
+    "nominal_Vrms_at_driver": 35.8
+   },
+   {
+    "driver": "DCX464-16 HF",
+    "pad_dB": 12,
+    "need_Vpk_at_driver": 11.4,
+    "club_peak_limiter_Vpk_at_amp": 63.8,
+    "club_rms_limiter_Vrms_at_amp": 71.2,
+    "ambient_peak_limiter_Vpk_at_amp": 20.2,
+    "nominal_Vrms_at_driver": 35.8
+   }
+  ],
+  "lowmid_per_12in": {
+   "club_peak_Vpk": 175,
+   "club_rms_Vrms": 63.2,
+   "ambient": "10 dB lower",
+   "note": "[E] 12NW100 1000 W nominal assumed; peak = amp ceiling (driver limiter 179 Vpk, report 23)"
+  },
+  "sub_per_driver": {
+   "club_peak_Vpk": 127,
+   "club_rms_Vrms": 63,
+   "ambient_rms_Vrms": 32,
+   "hpf": "BW4 ~27-29 Hz",
+   "note": "[E] after report 06: 90 Vrms sine ceiling, RMS -3 dB, 2-5 s"
+  }
+ },
+ "packages": [
+  {
+   "name": "A - one brand, DSP on board (Powersoft)",
+   "models": [
+    "1 x Quattrocanali 8804 DSP+D",
+    "1 x Unica 8K8",
+    "4 x 12 dB autoformer (4:1) at the horn drivers"
+   ],
+   "channels": 12,
+   "total_rated_W": 17600,
+   "hiss_MF_dBSPL_1p5m": 10.5,
+   "hiss_HF_dBSPL_1p5m": 10.8,
+   "hiss_per_stack": 13.7,
+   "hiss_MF_16ohm_driver": 9.1,
+   "horn_level_margin_dB": 5.2,
+   "lowmid_margin_vs_need_dB": 0.4,
+   "sub_margin_vs_90V_dB": 0.7,
+   "price_usd": [
+    11628,
+    16342
+   ],
+   "rack_units": 2,
+   "mains": {
+    "package": "A",
+    "items": [
+     {
+      "name": "8804 DSP+D (4 subs)",
+      "W_eighth": 1690,
+      "W_expected": 1690
+     },
+     {
+      "name": "Unica 8K8 (2 tops)",
+      "W_eighth": 1370,
+      "W_expected": 610
+     }
+    ],
+    "eighth_power": {
+     "W": 3060,
+     "A110": 29.3,
+     "A220": 14.6
+    },
+    "expected_club": {
+     "W": 2300,
+     "A110": 22.0,
+     "A220": 11.0
+    },
+    "sub_circuit_220V": {
+     "A_eighth": 8.1,
+     "A_quarter_limiters_working": 16.2,
+     "breaker_A": 20,
+     "continuous_limit_A": 16
+    },
+    "tops_circuit": {
+     "A110_eighth": 13.1,
+     "A220_eighth": 6.6,
+     "A110_expected": 5.8
+    }
+   },
+   "external_dsp": "none",
+   "upgrade_to_4_tops": "add 1 x Unica 8K8 (+4 autoformers): +1U, +USD 5.2-9.4k",
+   "fan": "both units fan-cooled: rack must be outside the room"
+  },
+  {
+   "name": "B - quietest for lying/seated sessions",
+   "models": [
+    "2 x Quattrocanali 8804 DSP+D (subs; 4 x 12in)",
+    "1 x miniDSP Flex Eight (horn DSP)",
+    "2 x Hypex NCx500 stereo amp, 19.2 dB gain (horns, no pad)"
+   ],
+   "channels": 12,
+   "total_rated_W": 20720,
+   "hiss_MF_dBSPL_1p5m": 5.6,
+   "hiss_HF_dBSPL_1p5m": 5.9,
+   "hiss_per_stack": 8.7,
+   "hiss_MF_16ohm_driver": 4.2,
+   "horn_level_margin_dB": 1.4,
+   "lowmid_margin_vs_need_dB": 1.2,
+   "sub_margin_vs_90V_dB": 0.7,
+   "price_usd": [
+    15500,
+    16444
+   ],
+   "rack_units": 7,
+   "mains": {
+    "package": "B",
+    "items": [
+     {
+      "name": "8804 DSP+D (4 subs)",
+      "W_eighth": 1690,
+      "W_expected": 1690
+     },
+     {
+      "name": "8804 DSP+D (4 x 12in)",
+      "W_eighth": 1690,
+      "W_expected": 562
+     },
+     {
+      "name": "2 x NCx500 stereo + Flex Eight",
+      "W_eighth": 60,
+      "W_expected": 60
+     }
+    ],
+    "eighth_power": {
+     "W": 3440,
+     "A110": 32.9,
+     "A220": 16.5
+    },
+    "expected_club": {
+     "W": 2312,
+     "A110": 22.1,
+     "A220": 11.1
+    },
+    "sub_circuit_220V": {
+     "A_eighth": 8.1,
+     "A_quarter_limiters_working": 16.2,
+     "breaker_A": 20,
+     "continuous_limit_A": 16
+    },
+    "tops_circuit": {
+     "A110_eighth": 16.7,
+     "A220_eighth": 8.4,
+     "A110_expected": 6.0
+    }
+   },
+   "external_dsp": "miniDSP Flex Eight for the 4 horn channels (4 outputs spare for rear tops)",
+   "upgrade_to_4_tops": "add 1 x 8804 DSP+D + 2 x NCx500 stereo: +5U, +USD 8.4-8.9k (Flex Eight already has the outputs)",
+   "fan": "8804s fan-cooled (outside the room); horn amps and DSP fanless"
+  },
+  {
+   "name": "C - lowest cost that still works",
+   "models": [
+    "3 x Dynacord L3600FD (2 for subs, 1 for the 12in pairs in parallel)",
+    "2 x Hypex FusionAmp FA252 (one in each horn box)"
+   ],
+   "channels": 10,
+   "total_rated_W": 11400,
+   "hiss_MF_dBSPL_1p5m": null,
+   "hiss_HF_dBSPL_1p5m": null,
+   "hiss_per_stack": null,
+   "hiss_MF_16ohm_driver": null,
+   "hiss_note": "FA252 output noise is not published: NOT computed. If it matched the NCx500 buffered figure (20 uV) it would be about 4.6 dB SPL [E]",
+   "horn_level_margin_dB": 7.0,
+   "lowmid_margin_vs_need_dB": -2.1,
+   "sub_margin_vs_90V_dB": -0.5,
+   "price_usd": [
+    6117,
+    7267
+   ],
+   "rack_units": 6,
+   "mains": {
+    "package": "C",
+    "items": [
+     {
+      "name": "2 x L3600FD (4 subs)",
+      "W_eighth": 1446,
+      "W_expected": 1446
+     },
+     {
+      "name": "1 x L3600FD (4 x 12in, pairs in parallel)",
+      "W_eighth": 723,
+      "W_expected": 625
+     },
+     {
+      "name": "2 x FA252",
+      "W_eighth": 40,
+      "W_expected": 40
+     }
+    ],
+    "eighth_power": {
+     "W": 2209,
+     "A110": 21.1,
+     "A220": 10.6
+    },
+    "expected_club": {
+     "W": 2110,
+     "A110": 20.2,
+     "A220": 10.1
+    },
+    "sub_circuit_220V": {
+     "A_eighth": 6.9,
+     "A_quarter_limiters_working": 13.8,
+     "breaker_A": 20,
+     "continuous_limit_A": 16
+    },
+    "tops_circuit": {
+     "A110_eighth": 7.3,
+     "A220_eighth": 3.7,
+     "A110_expected": 6.4
+    }
+   },
+   "external_dsp": "none (FIR-Drive in the L3600FD, HFD in the FA252); no network, three separate preset recalls",
+   "upgrade_to_4_tops": "add 1 x L3600FD + 2 x FA252: +2U, +USD 2.7-3.2k",
+   "fan": "L3600FD fan-cooled (outside the room); FA252 fanless but needs mains at each top"
+  }
+ ],
+ "fb464": {
+  "spec": "[D] 2-way 3.6 kHz, 18 dB/oct low-pass + 12 dB/oct high-pass, 8 or 16 ohm, for DCX464 on ME464; FB464 has lamp protection, FB464V2 has none; retailer lists 250 W RMS",
+  "channels_two_tops": {
+   "active": 8,
+   "with_fb464": 6
+  },
+  "channels_four_tops": {
+   "active": 16,
+   "with_fb464": 12
+  },
+  "hiss_change_dB": -3.0,
+  "hiss_note": "[S] one amp channel instead of two per horn: per-stack hiss falls by 10log(2) = 3 dB",
+  "src": [
+   "https://bcspeakers.com/en/products/crossovers/0/8/FB464V2",
+   "https://www.bcspeakers.com/en/print/crossovers/0/8/FB464",
+   "https://www.parts-express.com/B-C-FB464-8-2-Way-3-500-Hz-Passive-Crossover-For-DCX464-8-Coaxial-Compression-Driver-294-6061"
+  ]
+ },
+ "amplifiers": {
+  "Powersoft Quattrocanali 8804 DSP+D": {
+   "ch": 4,
+   "W8": 1600,
+   "W4": 2400,
+   "W2": 1800,
+   "vpk": 175,
+   "apk": 55,
+   "gain": "26-35 dB hardware selectable",
+   "noise_dbu": -63.9,
+   "noise_basis": "[E] S/N 108 dB(A) taken from T904 (same 175 Vpk platform); 8804 figure not found",
+   "dsp": "ArmoniaPlus: IIR + custom FIR, peak/RMS-V/RMS-I/TruePower limiters, 100 ms out delay",
+   "net": "Dante/AES67",
+   "fan": "variable-speed fan, front-to-back",
+   "draw_1_8": {
+    "W115": 1702,
+    "A115": 15.6,
+    "W230": 1676,
+    "A230": 8.2
+   },
+   "idleW": 34,
+   "ru": 1,
+   "kg": 7.0,
+   "usd": [
+    6220,
+    6692
+   ],
+   "verified": "power, Vpk, draw, DSP: yes (maker page). noise: NO",
+   "src": [
+    "https://www.powersoft.com/en/products/install-amps/quattrocanali-8804-dspd",
+    "https://www.sweetwater.com/store/detail/Quat8804DSPD--powersoft-quattrocanali-8804-dspd-9600-watt-4-channel-power-amplifier-with-dante",
+    "https://www.economik.com/powersoft/quattrocanali-8804-dsp-plus-d/"
+   ]
+  },
+  "Powersoft T904": {
+   "ch": 4,
+   "W8": 1600,
+   "W4": 2000,
+   "W2": 1800,
+   "vpk": 175,
+   "apk": 55,
+   "gain": "32 dB (3.10 Vrms sens.)",
+   "noise_dbu": -63.9,
+   "noise_basis": "[S] from S/N 108 dB(A) re 175 Vpk (datasheet copy via search summary, not read directly)",
+   "dsp": "ArmoniaPlus: FIR to 42.6 ms, raised-cosine EQ, TruePower/RMS/peak limiters",
+   "net": "Dante, AES3, analog",
+   "fan": "variable-speed fan",
+   "draw_1_8": {
+    "W115": 1702,
+    "A115": 15.0,
+    "W230": 1676,
+    "A230": 8.2
+   },
+   "idleW": 32,
+   "ru": 1,
+   "kg": 7.8,
+   "usd": [
+    7159,
+    7159
+   ],
+   "verified": "power, Vpk, draw: yes (maker page). S/N + gain: secondary",
+   "src": [
+    "https://www.powersoft.com/en/products/touring-amps/t-series/t904",
+    "https://soundpro.com/products/powersoft-t904"
+   ]
+  },
+  "Powersoft Unica 8K8": {
+   "ch": 8,
+   "W8": 1000,
+   "W4": 1000,
+   "W2": 1000,
+   "vpk": 160,
+   "apk": 48,
+   "gain": "32 dB default (2.84 Vrms sens.)",
+   "noise_dbu": -73.8,
+   "noise_basis": "[D] output noise floor -76 dBV(A) typical, Dante/AES67 input (-72 dBV(A) analog)",
+   "dsp": "ArmoniaPlus: IIR + custom FIR, RMS-V/RMS-I/peak/TruePower limiters, dynamic EQ, 100 ms out delay, 50 snapshots, 2.6 ms latency",
+   "net": "Dante/AES67 (8 in), 3 x GbE",
+   "fan": "fan-cooled 1U (fan curve not found)",
+   "draw_1_8": {
+    "W115": 1380,
+    "A115": 12.0,
+    "W230": 1360,
+    "A230": 6.1
+   },
+   "idleW": 65,
+   "ru": 1,
+   "kg": 7.9,
+   "usd": [
+    5208,
+    9350
+   ],
+   "verified": "yes (datasheet text read); price conflicting between two listings",
+   "src": [
+    "https://www.audiovision.ro/static/files/ps-unicak8-ds-en.pdf",
+    "https://www.powersoft.com/en/products/install-amps/unica-series/unica-4k8",
+    "https://soundpro.com/collections/powersoft-unica"
+   ]
+  },
+  "Powersoft Unica 4K8": {
+   "ch": 8,
+   "W8": 500,
+   "W4": 500,
+   "W2": 500,
+   "vpk": 160,
+   "apk": 40,
+   "gain": "32 dB default",
+   "noise_dbu": -73.8,
+   "noise_basis": "[D] same datasheet line as 8K8",
+   "dsp": "as 8K8",
+   "net": "Dante/AES67",
+   "fan": "fan-cooled 1U",
+   "draw_1_8": {
+    "W115": 729,
+    "A115": 6.44,
+    "W230": 724,
+    "A230": 3.51
+   },
+   "idleW": 65,
+   "ru": 1,
+   "kg": 7.9,
+   "usd": [
+    7743,
+    7743
+   ],
+   "verified": "yes (datasheet); price single listing",
+   "src": [
+    "https://www.audiovision.ro/static/files/ps-unicak8-ds-en.pdf",
+    "https://soundpro.com/collections/powersoft-unica"
+   ]
+  },
+  "Powersoft Mezzo 604 AD": {
+   "ch": 4,
+   "W8": 150,
+   "W4": 150,
+   "W2": 150,
+   "vpk": 142,
+   "apk": 15.6,
+   "gain": "auto (set by max-voltage mode)",
+   "noise_dbu": -61.8,
+   "noise_basis": "[S] S/N >102 dB(A) analog, Dante 2 dB better (datasheet copy via search summary) re 100 Vrms",
+   "dsp": "ArmoniaPlus DSP",
+   "net": "Dante/AES67",
+   "fan": "fan: still <=1 W/ch, whisper <=30 dBA @1 m, regulated <=45 dBA",
+   "draw_1_8": {
+    "W115": 130,
+    "A115": 1.17,
+    "W230": 129,
+    "A230": 0.67
+   },
+   "idleW": 16,
+   "ru": 0.5,
+   "kg": null,
+   "usd": [
+    2163,
+    2163
+   ],
+   "verified": "power, Vpk, draw, fan: yes. S/N: secondary",
+   "src": [
+    "https://www.powersoft.com/en/products/install-amps/mezzo-604-ad",
+    "https://www.la-bs.com/objetsmultimedia/58294/FR/MEZZO324AD_POWERSOFT_me.pdf",
+    "https://soundpro.com/products/powersoft-mezzo-604-ad"
+   ]
+  },
+  "Linea Research 44M10 (Dante)": {
+   "ch": 4,
+   "W8": 1500,
+   "W4": 2500,
+   "W2": 2500,
+   "vpk": 154.9,
+   "apk": null,
+   "gain": "32 dB",
+   "noise_dbu": -71.0,
+   "noise_basis": "[S] dynamic range 114 dB(A) digital in, re the 8 ohm rated voltage (110 Vrms); peak voltage NOT published in the brochure -> [E]",
+   "dsp": "LIR/FIR crossovers, VX multiband limiters, X-Max excursion limiter, 50 presets",
+   "net": "Dante, AES3, analog",
+   "fan": "dual vari-speed fans",
+   "draw_1_8": null,
+   "idleW": null,
+   "ru": 2,
+   "kg": 12.5,
+   "usd": [
+    4630,
+    6260
+   ],
+   "verified": "power, DR, gain, DSP: yes (brochure). Vpk: no. price GBP 3647-4933 converted at 1.27",
+   "src": [
+    "https://www.pacificav.co.nz/wp-content/uploads/2019/04/44M-Brochure.pdf",
+    "https://stagesupply.co.uk/?p=43436"
+   ]
+  },
+  "Linea Research 48M10 (Dante)": {
+   "ch": 8,
+   "W8": 1250,
+   "W4": 1250,
+   "W2": 1250,
+   "vpk": 141.4,
+   "apk": null,
+   "gain": "32 dB",
+   "noise_dbu": -71.8,
+   "noise_basis": "[E] 44M-series DR 114 dB(A) assumed to apply; re 100 Vrms",
+   "dsp": "as 44M",
+   "net": "Dante, AES3, analog",
+   "fan": "vari-speed fans",
+   "draw_1_8": null,
+   "idleW": null,
+   "ru": 2,
+   "kg": null,
+   "usd": [
+    5690,
+    7540
+   ],
+   "verified": "power: retailer/spec-sheet summary only. noise: NO. price GBP 4483-5936 converted at 1.27",
+   "src": [
+    "https://stagesupply.co.uk/?p=43412",
+    "https://leisuretec.co.uk/products/48-m6-8-channel-dsp-power-amplifer-8x750w-4-100v-2u"
+   ]
+  },
+  "Dynacord L3600FD": {
+   "ch": 2,
+   "W8": 950,
+   "W4": 1800,
+   "W2": null,
+   "vpk": 120.0,
+   "apk": null,
+   "gain": "32 dB",
+   "noise_dbu": null,
+   "noise_basis": "S/N not found",
+   "dsp": "FIR-Drive, PEQ, crossover, delay, limiters; SONICUE over USB",
+   "net": "none (USB only)",
+   "fan": "fan-cooled 2U, 18.2 kg",
+   "draw_1_8": null,
+   "idleW": null,
+   "ru": 2,
+   "kg": 18.2,
+   "usd": [
+    1699,
+    2009
+   ],
+   "verified": "4 ohm power, gain, size: yes (retailers quoting maker). 8 ohm power: 950-1100 W conflicting. noise: NO",
+   "src": [
+    "https://products.dynacord.com/na/de/l3600fd",
+    "https://www.musiciansfriend.com/pro-audio/dynacord-l3600fd-dsp-power-amplifier",
+    "https://www.fullcompass.com/prod/537124-dynacord-l3600fd-us-dsp-power-amplifier-2-x-1800w"
+   ]
+  },
+  "Crown XTi 6002": {
+   "ch": 2,
+   "W8": 1200,
+   "W4": 2100,
+   "W2": 3000,
+   "vpk": 138.6,
+   "apk": null,
+   "gain": "1.4 V sensitivity",
+   "noise_dbu": -61.0,
+   "noise_basis": "[S] 103 dB(A) (unconfirmed line in a manual listing) re 8 ohm rated",
+   "dsp": "basic: crossover, 6 PEQ, delay, PeakX limiter (no FIR)",
+   "net": "USB/HiQnet",
+   "fan": "fan-cooled 2U",
+   "draw_1_8": null,
+   "idleW": null,
+   "ru": 2,
+   "kg": null,
+   "usd": [
+    3089,
+    3089
+   ],
+   "verified": "power, price: yes (retailers). S/N: unconfirmed",
+   "src": [
+    "https://www.fullcompass.com/prod/183615-crown-xti-6002-2-channel-power-amplifier-2100w-at-4-ohms"
+   ]
+  },
+  "Hypex NCx500 stereo (Buckeye build, medium gain 19.2 dB)": {
+   "ch": 2,
+   "W8": 380,
+   "W4": 700,
+   "W2": 700,
+   "vpk": 25.8,
+   "apk": 27,
+   "gain": "14.2 / 19.2 / 24.2 dB (builder) or 26.8 dB (Hypex buffer); module itself 11.5 dB unbuffered",
+   "noise_dbu": -91.8,
+   "noise_basis": "[D] module: 7 uV unbuffered, 20 uV buffered (Hypex datasheet R2). 20 uV used for the builder's gain stage = [E]; vpk listed is with a 2 Vrms DSP in front",
+   "dsp": "none (needs external DSP)",
+   "net": "none",
+   "fan": "fanless",
+   "draw_1_8": null,
+   "idleW": 11,
+   "ru": 2,
+   "kg": null,
+   "usd": [
+    1095,
+    1095
+   ],
+   "verified": "module specs: yes (datasheet read). builder gain options + price: secondary. multichannel NCx500 chassis: not found",
+   "src": [
+    "https://www.hypex.nl/media/48/42/e3/1723282260/NCX500 - Datasheet R2.pdf",
+    "https://equipboard.com/items/buckeye-amps-hypex-ncx500-2-channel"
+   ]
+  },
+  "Hypex FusionAmp FA252 (plate amp, per top)": {
+   "ch": 2,
+   "W8": 150,
+   "W4": 250,
+   "W2": null,
+   "vpk": 49.0,
+   "apk": null,
+   "gain": "DSP-set",
+   "noise_dbu": null,
+   "noise_basis": "output noise not published on the product page -> unverified",
+   "dsp": "on board: 15 biquads, FIR option, delay, 3 presets (Hypex Filter Design); clip + thermal protection only, no driver limiter listed",
+   "net": "none; analog XLR/RCA, AES/EBU, S/PDIF, Toslink in",
+   "fan": "fanless plate",
+   "draw_1_8": null,
+   "idleW": null,
+   "ru": 0,
+   "kg": null,
+   "usd": [
+    510,
+    620
+   ],
+   "verified": "power, DSP, inputs: yes (maker page). noise: NO. price EUR 471-570 converted at 1.085",
+   "src": [
+    "https://www.hypex.nl/products/amplifier-families/fusion-amplifier-family/fusionamp-fa252",
+    "https://www.soundimports.eu/en/hypex-fa252.html"
+   ]
+  }
+ },
+ "dsp_boxes": {
+  "miniDSP Flex Eight": {
+   "outs": 8,
+   "vmax": 2.0,
+   "snr": 125,
+   "noise_dbu": -116.76543413684658,
+   "note": "2 in (analog RCA/USB/SPDIF/Toslink) x 8 RCA out, 2 Vrms, SNR 125-128 dB(A) per retailers, 4 presets; FIR/limiter details not verified",
+   "usd": 870,
+   "src": [
+    "https://www.soundimports.eu/en/minidsp-flex-eight.html",
+    "https://www.audiophonics.fr/en/dsp-av-processors/minidsp-flex-eight-digital-audio-processor-dsp-2x8-channels-sharc-adsp21489-xmos-bluetooth-50-aptx-hd-ldac-p-16775.html"
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+2026-12-09. Pixel measurement of public product renders on nnnn.no (images not stored here).
+Run in a folder holding the downloaded PNGs: uv run --with numpy --with pillow python3 nnnn_image_measure.py
+Sources [D]: https://nnnn.no/trent-25/ (800 mm wide), https://nnnn.no/devor-30/ (800 mm wide)
+ https://nnnn.no/wp-content/uploads/2023/09/Trent25_front_flat-768x769.png
+ https://nnnn.no/wp-content/uploads/2023/07/Devor30_front_flat-768x769.png
+Trent 25: body 624 px = 800 mm -> 1.28 mm/px. Hex row: opening ~30 px (38 mm), web ~9.5 px (12 mm), pitch ~39.5 px (50 mm).
+  Open area of a hex lattice = (opening/pitch)^2 = 0.58. Dark foam visible behind every cell. Sheet looks thin (countersunk screws), thickness not published.
+Devor 30: body 539 px = 800 mm -> 1.48 mm/px.
+  Centre hex plate: opening ~24.5 px (36 mm), web ~4.5 px (7 mm), pitch 29 px (43 mm) -> ~71 % open.
+  Large honeycomb over the horn mouth: opening ~43 px (64 mm), web ~9 px (13 mm), pitch 52 px (77 mm) -> ~68 % open; cell walls visible in depth, so this one is a thick panel (est. 15-20 mm).
+All of these are [E]: read off renders, +-10 %.

@@ -1,0 +1,743 @@
+{
+ "rect_by_yaw": [
+  {
+   "yaw": 0,
+   "front_wall": 1.43,
+   "side_wall": 0.737,
+   "farthest": 1.6087476495709323,
+   "baffle_plane": 0.737,
+   "sealed": 0.0,
+   "sealed_formula": 0.0,
+   "taken": 1.0578,
+   "wasted": 0.04683000000000015,
+   "clear_mid": 3.3800000000000003,
+   "recess_margin": 0.7200000000000004,
+   "opening_clear": 2.173,
+   "mouth": [
+    0.725,
+    0.737
+   ],
+   "person_unusable": 1.0767873852123406,
+   "person_not_box": 0.0658173852123407
+  },
+  {
+   "yaw": 5,
+   "front_wall": 1.4871251918594321,
+   "side_wall": 0.8571611958059796,
+   "farthest": 1.658522268971198,
+   "baffle_plane": 0.861088974071974,
+   "sealed": 0.08630748550490604,
+   "sealed_formula": 0.11956147612983471,
+   "taken": 1.1904000000000001,
+   "wasted": 0.1794300000000002,
+   "clear_mid": 3.265749616281136,
+   "recess_margin": 0.6628748081405682,
+   "opening_clear": 2.0528388041940206,
+   "mouth": [
+    0.7848079297047516,
+    0.7957163971688805
+   ],
+   "person_unusable": 1.1861873852123406,
+   "person_not_box": 0.17521738521234065
+  },
+  {
+   "yaw": 10,
+   "front_wall": 1.5330846751344023,
+   "side_wall": 0.970951089420125,
+   "farthest": 1.6963431926800514,
+   "baffle_plane": 0.9812933196581792,
+   "sealed": 0.16999256173644045,
+   "sealed_formula": 0.20423054074165747,
+   "taken": 1.316,
+   "wasted": 0.30503000000000013,
+   "clear_mid": 3.1738306497311957,
+   "recess_margin": 0.6169153248655981,
+   "opening_clear": 1.9390489105798752,
+   "mouth": [
+    0.8387952092607956,
+    0.8485291241649391
+   ],
+   "person_unusable": 1.2961873852123407,
+   "person_not_box": 0.28521738521234075
+  },
+  {
+   "yaw": 15,
+   "front_wall": 1.5675286704060938,
+   "side_wall": 1.0775036710438162,
+   "farthest": 1.7218886294258802,
+   "baffle_plane": 1.0939948974278317,
+   "sealed": 0.24851249999999994,
+   "sealed_formula": 0.2842503053732428,
+   "taken": 1.4423,
+   "wasted": 0.43133,
+   "clear_mid": 3.1049426591878126,
+   "recess_margin": 0.5824713295939066,
+   "opening_clear": 1.832496328956184,
+   "mouth": [
+    0.8865509628723006,
+    0.895036244246539
+   ],
+   "person_unusable": 1.3994873852123406,
+   "person_not_box": 0.3885173852123407
+  },
+  {
+   "yaw": 20,
+   "front_wall": 1.5901950380726353,
+   "side_wall": 1.1760080111926892,
+   "farthest": 1.7349416861480578,
+   "baffle_plane": 1.1957995201112417,
+   "sealed": 0.3194815117044522,
+   "sealed_formula": 0.35664810118314283,
+   "taken": 1.5511000000000001,
+   "wasted": 0.5401300000000002,
+   "clear_mid": 3.0596099238547296,
+   "recess_margin": 0.5598049619273651,
+   "opening_clear": 1.733991988807311,
+   "mouth": [
+    0.9277117404185699,
+    0.9348838101480927
+   ],
+   "person_unusable": 1.5008873852123408,
+   "person_not_box": 0.48991738521234085
+  },
+  {
+   "yaw": 25,
+   "front_wall": 1.600911273389758,
+   "side_wall": 1.265714432359664,
+   "farthest": 1.7353902536134915,
+   "baffle_plane": 1.2836398533744264,
+   "sealed": 0.38074323934121,
+   "sealed_formula": 0.41914111683246424,
+   "taken": 1.6428,
+   "wasted": 0.6318300000000001,
+   "clear_mid": 3.0381774532204844,
+   "recess_margin": 0.5490887266102424,
+   "opening_clear": 1.644285567640336,
+   "mouth": [
+    0.9619642835289197,
+    0.9677685578324711
+   ],
+   "person_unusable": 1.5849873852123406,
+   "person_not_box": 0.5740173852123411
+  },
+  {
+   "yaw": 30,
+   "front_wall": 1.5995958193360584,
+   "side_wall": 1.3459402145134423,
+   "farthest": 1.7232269565608396,
+   "baffle_plane": 1.3548684177437178,
+   "sealed": 0.43043627631596054,
+   "sealed_formula": 0.4698200729180334,
+   "taken": 1.7201,
+   "wasted": 0.70913,
+   "clear_mid": 3.0408083613278833,
+   "recess_margin": 0.5504041806639419,
+   "opening_clear": 1.5640597854865579,
+   "mouth": [
+    0.9890479096680291,
+    0.9934402145134424
+   ],
+   "person_unusable": 1.6462873852123405,
+   "person_not_box": 0.6353173852123406
+  },
+  {
+   "yaw": 35,
+   "front_wall": 1.5862586873111784,
+   "side_wall": 1.4160747910101819,
+   "farthest": 1.6985490279740134,
+   "baffle_plane": 1.407337867266866,
+   "sealed": 0.46705072484611604,
+   "sealed_formula": 0.5071513391091553,
+   "taken": 1.7726,
+   "wasted": 0.76163,
+   "clear_mid": 3.0674826253776435,
+   "recess_margin": 0.563741312688822,
+   "opening_clear": 1.4939252089898183,
+   "mouth": [
+    1.0087564960874391,
+    1.0117034033826946
+   ],
+   "person_unusable": 1.6794873852123404,
+   "person_not_box": 0.6685173852123405
+  },
+  {
+   "yaw": 40,
+   "front_wall": 1.5610013809430074,
+   "side_wall": 1.4755843953743275,
+   "farthest": 1.661558086537734,
+   "baffle_plane": 1.4394661069297168,
+   "sealed": 0.48947407344089255,
+   "sealed_formula": 0.5300093079747624,
+   "taken": 1.8101,
+   "wasted": 0.7991300000000001,
+   "clear_mid": 3.1179972381139853,
+   "recess_margin": 0.5889986190569929,
+   "opening_clear": 1.4344156046256726,
+   "mouth": [
+    1.020940048544128,
+    1.0224191305453174
+   ],
+   "person_unusable": 1.6971873852123407,
+   "person_not_box": 0.686217385212341
+  },
+  {
+   "yaw": 45,
+   "front_wall": 1.5240161235837864,
+   "side_wall": 1.5240161235837864,
+   "farthest": 1.6125599112677274,
+   "baffle_plane": 1.4502842712474617,
+   "sealed": 0.49702499999999994,
+   "sealed_formula": 0.5377058224589212,
+   "taken": 1.8249000000000002,
+   "wasted": 0.8139300000000003,
+   "clear_mid": 3.1919677528324275,
+   "recess_margin": 0.625983876416214,
+   "opening_clear": 1.3859838764162138,
+   "mouth": [
+    1.0255058428472705,
+    1.0255058428472705
+   ],
+   "person_unusable": 1.7084873852123406,
+   "person_not_box": 0.6975173852123411
+  },
+  {
+   "yaw": 50,
+   "front_wall": 1.4755843953743275,
+   "side_wall": 1.5610013809430077,
+   "farthest": 1.6615580865377342,
+   "baffle_plane": 1.439466106929717,
+   "sealed": 0.48947407344089267,
+   "sealed_formula": 0.5300093079747625,
+   "taken": 1.8101,
+   "wasted": 0.7991300000000001,
+   "clear_mid": 3.288831209251345,
+   "recess_margin": 0.6744156046256728,
+   "opening_clear": 1.3489986190569925,
+   "mouth": [
+    1.0224191305453174,
+    1.0209400485441282
+   ],
+   "person_unusable": 1.6971873852123407,
+   "person_not_box": 0.6862173852123408
+  },
+  {
+   "yaw": 55,
+   "front_wall": 1.4160747910101819,
+   "side_wall": 1.5862586873111784,
+   "farthest": 1.6985490279740134,
+   "baffle_plane": 1.407337867266866,
+   "sealed": 0.46705072484611604,
+   "sealed_formula": 0.5071513391091553,
+   "taken": 1.7726,
+   "wasted": 0.76163,
+   "clear_mid": 3.4078504179796365,
+   "recess_margin": 0.7339252089898185,
+   "opening_clear": 1.3237413126888218,
+   "mouth": [
+    1.0117034033826946,
+    1.0087564960874391
+   ],
+   "person_unusable": 1.6794873852123404,
+   "person_not_box": 0.6685173852123405
+  },
+  {
+   "yaw": 60,
+   "front_wall": 1.3459402145134427,
+   "side_wall": 1.5995958193360584,
+   "farthest": 1.7232269565608396,
+   "baffle_plane": 1.3548684177437182,
+   "sealed": 0.43043627631596065,
+   "sealed_formula": 0.46982007291803357,
+   "taken": 1.7201,
+   "wasted": 0.70913,
+   "clear_mid": 3.548119570973115,
+   "recess_margin": 0.8040597854865577,
+   "opening_clear": 1.3104041806639417,
+   "mouth": [
+    0.9934402145134427,
+    0.9890479096680292
+   ],
+   "person_unusable": 1.6462873852123405,
+   "person_not_box": 0.6353173852123406
+  },
+  {
+   "yaw": 65,
+   "front_wall": 1.265714432359664,
+   "side_wall": 1.600911273389758,
+   "farthest": 1.7353902536134915,
+   "baffle_plane": 1.2836398533744264,
+   "sealed": 0.38074323934121,
+   "sealed_formula": 0.41914111683246413,
+   "taken": 1.6428,
+   "wasted": 0.6318300000000001,
+   "clear_mid": 3.708571135280672,
+   "recess_margin": 0.8842855676403363,
+   "opening_clear": 1.3090887266102422,
+   "mouth": [
+    0.9677685578324711,
+    0.9619642835289197
+   ],
+   "person_unusable": 1.5849873852123406,
+   "person_not_box": 0.5740173852123411
+  },
+  {
+   "yaw": 70,
+   "front_wall": 1.1760080111926892,
+   "side_wall": 1.5901950380726353,
+   "farthest": 1.7349416861480578,
+   "baffle_plane": 1.1957995201112417,
+   "sealed": 0.31948151170445227,
+   "sealed_formula": 0.3566481011831429,
+   "taken": 1.5511000000000001,
+   "wasted": 0.5401300000000002,
+   "clear_mid": 3.887983977614622,
+   "recess_margin": 0.9739919888073112,
+   "opening_clear": 1.3198049619273649,
+   "mouth": [
+    0.9348838101480927,
+    0.92771174041857
+   ],
+   "person_unusable": 1.5008873852123408,
+   "person_not_box": 0.48991738521234107
+  },
+  {
+   "yaw": 75,
+   "front_wall": 1.0775036710438162,
+   "side_wall": 1.5675286704060938,
+   "farthest": 1.7218886294258802,
+   "baffle_plane": 1.0939948974278317,
+   "sealed": 0.24851249999999994,
+   "sealed_formula": 0.2842503053732428,
+   "taken": 1.4423,
+   "wasted": 0.43133,
+   "clear_mid": 4.084992657912368,
+   "recess_margin": 1.0724963289561842,
+   "opening_clear": 1.3424713295939064,
+   "mouth": [
+    0.895036244246539,
+    0.8865509628723006
+   ],
+   "person_unusable": 1.3994873852123406,
+   "person_not_box": 0.3885173852123407
+  },
+  {
+   "yaw": 80,
+   "front_wall": 0.9709510894201251,
+   "side_wall": 1.5330846751344023,
+   "farthest": 1.6963431926800514,
+   "baffle_plane": 0.9812933196581792,
+   "sealed": 0.16999256173644053,
+   "sealed_formula": 0.2042305407416575,
+   "taken": 1.316,
+   "wasted": 0.30503000000000013,
+   "clear_mid": 4.29809782115975,
+   "recess_margin": 1.1790489105798754,
+   "opening_clear": 1.3769153248655979,
+   "mouth": [
+    0.8485291241649391,
+    0.8387952092607956
+   ],
+   "person_unusable": 1.2961873852123407,
+   "person_not_box": 0.28521738521234075
+  },
+  {
+   "yaw": 85,
+   "front_wall": 0.8571611958059796,
+   "side_wall": 1.4871251918594321,
+   "farthest": 1.658522268971198,
+   "baffle_plane": 0.861088974071974,
+   "sealed": 0.08630748550490601,
+   "sealed_formula": 0.11956147612983471,
+   "taken": 1.1904000000000001,
+   "wasted": 0.1794300000000002,
+   "clear_mid": 4.525677608388041,
+   "recess_margin": 1.2928388041940209,
+   "opening_clear": 1.422874808140568,
+   "mouth": [
+    0.7957163971688805,
+    0.7848079297047516
+   ],
+   "person_unusable": 1.1861873852123406,
+   "person_not_box": 0.17521738521234065
+  },
+  {
+   "yaw": 90,
+   "front_wall": 0.7370000000000001,
+   "side_wall": 1.43,
+   "farthest": 1.6087476495709323,
+   "baffle_plane": 0.7370000000000001,
+   "sealed": 6.086800753462131e-17,
+   "sealed_formula": 0.0,
+   "taken": 1.0578,
+   "wasted": 0.04683000000000015,
+   "clear_mid": 4.766,
+   "recess_margin": 1.4130000000000003,
+   "opening_clear": 1.4800000000000002,
+   "mouth": [
+    0.7370000000000001,
+    0.725
+   ],
+   "person_unusable": 1.0767873852123406,
+   "person_not_box": 0.0658173852123407
+  }
+ ],
+ "door": {
+  "rect_sub": {
+   "min_width": 0.705,
+   "length": 0.717,
+   "upright": true,
+   "on_side": false
+  },
+  "pent_whole": {
+   "min_width": 1.032,
+   "length": 1.737,
+   "upright": false,
+   "on_side": false
+  },
+  "pent_half": {
+   "min_width": 0.729,
+   "length": 1.228,
+   "upright": true,
+   "on_side": false
+  },
+  "tri_whole": {
+   "min_width": 1.006,
+   "length": 2.011,
+   "upright": false,
+   "on_side": false
+  },
+  "tri_half": {
+   "min_width": 0.711,
+   "length": 1.422,
+   "upright": true,
+   "on_side": false
+  },
+  "top_box": {
+   "min_width": 0.7,
+   "length": 0.717,
+   "upright": true,
+   "on_side": true
+  }
+ },
+ "alternatives": [
+  {
+   "name": "rigid rectangular stack at 0 deg",
+   "box": 1.01097,
+   "taken_shadow": 1.0578,
+   "person_unusable": 1.0767873852123406,
+   "front_wall": 1.43,
+   "side_wall": 0.737,
+   "farthest": 1.6087476495709323,
+   "clear_mid": 3.3800000000000003,
+   "recess_margin": 0.7200000000000004,
+   "opening_clear": 2.173,
+   "mouth_from_walls": [
+    0.725,
+    0.737
+   ],
+   "sub_centre_to_nearest_wall": 0.55475,
+   "sub_centre_to_corner": 1.065614144362705,
+   "note": ""
+  },
+  {
+   "name": "rigid rectangular stack at 40 deg",
+   "box": 1.0109699999999997,
+   "taken_shadow": 1.8101,
+   "person_unusable": 1.6971873852123407,
+   "front_wall": 1.5610013809430074,
+   "side_wall": 1.4755843953743275,
+   "farthest": 1.661558086537734,
+   "clear_mid": 3.1179972381139853,
+   "recess_margin": 0.5889986190569929,
+   "opening_clear": 1.4344156046256726,
+   "mouth_from_walls": [
+    1.020940048544128,
+    1.0224191305453174
+   ],
+   "sub_centre_to_nearest_wall": 0.7733729402377503,
+   "sub_centre_to_corner": 1.4869563547811842,
+   "note": ""
+  },
+  {
+   "name": "rigid rectangular stack at 45 deg",
+   "box": 1.0109699999999995,
+   "taken_shadow": 1.8249000000000002,
+   "person_unusable": 1.7084873852123406,
+   "front_wall": 1.5240161235837864,
+   "side_wall": 1.5240161235837864,
+   "farthest": 1.6125599112677274,
+   "clear_mid": 3.1919677528324275,
+   "recess_margin": 0.625983876416214,
+   "opening_clear": 1.3859838764162138,
+   "mouth_from_walls": [
+    1.0255058428472705,
+    1.0255058428472705
+   ],
+   "sub_centre_to_nearest_wall": 0.7762507024790124,
+   "sub_centre_to_corner": 1.492508196770718,
+   "note": ""
+  },
+  {
+   "name": "rigid rectangular stack at 50 deg",
+   "box": 1.01097,
+   "taken_shadow": 1.8101,
+   "person_unusable": 1.6971873852123407,
+   "front_wall": 1.4755843953743275,
+   "side_wall": 1.5610013809430077,
+   "farthest": 1.6615580865377342,
+   "clear_mid": 3.288831209251345,
+   "recess_margin": 0.6744156046256728,
+   "opening_clear": 1.3489986190569925,
+   "mouth_from_walls": [
+    1.0224191305453174,
+    1.0209400485441282
+   ],
+   "sub_centre_to_nearest_wall": 0.7733729402377503,
+   "sub_centre_to_corner": 1.4869563547811842,
+   "note": ""
+  },
+  {
+   "name": "rigid rectangular stack at 55 deg",
+   "box": 1.01097,
+   "taken_shadow": 1.7726,
+   "person_unusable": 1.6794873852123404,
+   "front_wall": 1.4160747910101819,
+   "side_wall": 1.5862586873111784,
+   "farthest": 1.6985490279740134,
+   "clear_mid": 3.4078504179796365,
+   "recess_margin": 0.7339252089898185,
+   "opening_clear": 1.3237413126888218,
+   "mouth_from_walls": [
+    1.0117034033826946,
+    1.0087564960874391
+   ],
+   "sub_centre_to_nearest_wall": 0.7647615550222602,
+   "sub_centre_to_corner": 1.4703436725291505,
+   "note": ""
+  },
+  {
+   "name": "rigid rectangular stack at 90 deg",
+   "box": 1.01097,
+   "taken_shadow": 1.0578,
+   "person_unusable": 1.0767873852123406,
+   "front_wall": 0.7370000000000001,
+   "side_wall": 1.43,
+   "farthest": 1.6087476495709323,
+   "clear_mid": 4.766,
+   "recess_margin": 1.4130000000000003,
+   "opening_clear": 1.4800000000000002,
+   "mouth_from_walls": [
+    0.7370000000000001,
+    0.725
+   ],
+   "sub_centre_to_nearest_wall": 0.5547500000000001,
+   "sub_centre_to_corner": 1.065614144362705,
+   "note": ""
+  },
+  {
+   "name": "five-sided base at 45 deg, top flush with baffle",
+   "box": 1.0109699999999997,
+   "taken_shadow": 1.0571000000000002,
+   "person_unusable": 1.0852873852123406,
+   "front_wall": 1.2480044788191937,
+   "side_wall": 1.2480044788191937,
+   "farthest": 1.272991793343222,
+   "clear_mid": 3.7439910423616127,
+   "recess_margin": 0.9019955211808066,
+   "opening_clear": 1.6619955211808064,
+   "mouth_from_walls": [
+    0.7494941980826778,
+    0.7494941980826778
+   ],
+   "sub_centre_to_nearest_wall": 0.5002390577144198,
+   "sub_centre_to_corner": 1.11702254047051,
+   "note": ""
+  },
+  {
+   "name": "base flat on FRONT wall + whole top at 45 deg",
+   "box": 1.01097,
+   "taken_shadow": 1.0578,
+   "person_unusable": 1.0767873852123406,
+   "front_wall": 1.43,
+   "side_wall": 0.737,
+   "farthest": 1.6087476495709323,
+   "clear_mid": 3.3800000000000003,
+   "recess_margin": 0.7200000000000004,
+   "opening_clear": 2.173,
+   "mouth_from_walls": [
+    0.7744829355260462,
+    0.7744829355260463
+   ],
+   "sub_centre_to_nearest_wall": 0.55475,
+   "sub_centre_to_corner": 1.065614144362705,
+   "note": "top overhangs, see D"
+  },
+  {
+   "name": "base flat on SIDE wall + whole top at 45 deg",
+   "box": 1.01097,
+   "taken_shadow": 1.0578,
+   "person_unusable": 1.0767873852123406,
+   "front_wall": 0.7370000000000001,
+   "side_wall": 1.43,
+   "farthest": 1.6087476495709323,
+   "clear_mid": 4.766,
+   "recess_margin": 1.4130000000000003,
+   "opening_clear": 1.4800000000000002,
+   "mouth_from_walls": [
+    0.7744829355260462,
+    0.7744829355260463
+   ],
+   "sub_centre_to_nearest_wall": 0.5547500000000001,
+   "sub_centre_to_corner": 1.065614144362705,
+   "note": "top overhangs, see D"
+  },
+  {
+   "name": "all flat on front wall, only a 0.62x0.50 horn box at 45",
+   "box": 1.01097,
+   "taken_shadow": 1.0578,
+   "person_unusable": 1.0767873852123406,
+   "front_wall": 1.43,
+   "side_wall": 0.737,
+   "farthest": 1.6087476495709323,
+   "clear_mid": 3.3800000000000003,
+   "recess_margin": 0.7200000000000004,
+   "opening_clear": 2.173,
+   "mouth_from_walls": [
+    0.5927564927611035,
+    0.5927564927611035
+   ],
+   "sub_centre_to_nearest_wall": 0.55475,
+   "sub_centre_to_corner": 1.065614144362705,
+   "note": "horn in the corner end; low-mid pair faces 0 deg - NOT modelled"
+  },
+  {
+   "name": "Addendum 5: corner sub at 45 + second sub flat beside",
+   "box": 1.0109700000000001,
+   "taken_shadow": 1.4686000000000001,
+   "person_unusable": 1.4189873852123407,
+   "front_wall": 1.7305058428472706,
+   "side_wall": 1.0255058428472705,
+   "farthest": 1.8809092142175663,
+   "clear_mid": 2.778988314305459,
+   "recess_margin": 0.41949415715272975,
+   "opening_clear": 1.8844941571527296,
+   "mouth_from_walls": [
+    0.7762507024790125,
+    0.7762507024790126
+   ],
+   "sub_centre_to_nearest_wall": 0.7566253512395062,
+   "sub_centre_to_corner": 1.3302481848933991,
+   "note": "the layout before the 1.41 m base"
+  }
+ ],
+ "overhang": {
+  "whole top 0.70 x 0.717 (low-mid + horn boxes)": {
+   "prow": 0.2849703089413379,
+   "area": 0.07839999999999997,
+   "mouth": 0.7744829355260462
+  },
+  "horn box only 0.62 x 0.50": {
+   "prow": 0.07495959492893323,
+   "area": 0.00489999999999996,
+   "mouth": 0.5927564927611035
+  }
+ },
+ "sightline": {
+  "rigid rectangle 0 deg": {
+   "top": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "base": [
+    0.001799788990256315,
+    0.010178117048346057,
+    0.002544529262086514
+   ]
+  },
+  "rigid rectangle 40 deg": {
+   "top": [
+    6.286145335680161e-05,
+    0.002577319587628866,
+    0.0
+   ],
+   "base": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "rigid rectangle 45 deg": {
+   "top": [
+    0.0002501563477173233,
+    0.002564102564102564,
+    0.0
+   ],
+   "base": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "rigid rectangle 50 deg": {
+   "top": [
+    0.000628614533568016,
+    0.002577319587628866,
+    0.0
+   ],
+   "base": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "rigid rectangle 55 deg": {
+   "top": [
+    0.000817198893638421,
+    0.002577319587628866,
+    0.002577319587628866
+   ],
+   "base": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "rigid rectangle 90 deg": {
+   "top": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "base": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "five-sided base 45 deg": {
+   "top": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "base": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "base flat on front wall + top at 45 deg": {
+   "top": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "base": [
+    0.0009955201592832255,
+    0.007653061224489796,
+    0.0
+   ]
+  }
+ }
+}

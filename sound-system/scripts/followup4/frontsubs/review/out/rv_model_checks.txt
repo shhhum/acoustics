@@ -1,0 +1,66 @@
+== 0. control (must equal specialist step1: A1 9.9/12.4/10.7/13.2/11.4 dec8, 0.50 s; REF-C 3.1/4.9/7.4/8.9/12.0, 0.26 s)
+   A1     dec8  9.9 / 12.4 / 10.7 / 13.2 / 11.4  dec16 11.1 / 11.1 / 12.4 / 12.7 / 11.5  decay 0.50 s
+   REF-C  dec8  3.1 /  4.9 /  7.4 /  8.9 / 12.0  dec16  3.0 /  4.0 /  6.2 /  9.8 / 12.2  decay 0.26 s
+
+== 1. decay 25-50 Hz with the room EQ included (specialist method + one common filter)
+   columns: T(-5..-25)x3 [their metric] | time to -10 / -20 / -30 dB | late slope T(-25..-35)x6
+   A1 no EQ (as reported)                                                      0.50 s | 0.14 / 0.23 / 0.31 s | 0.51 s
+   A1 + its own flat-max PEQ [(28.5, -4.0, 0.7), (28.5, -2.5, 8.0)]            0.44 s | 0.12 / 0.20 / 0.29 s | 0.62 s
+   REF-C no EQ (as reported)                                                   0.26 s | 0.09 / 0.13 / 0.17 s | 0.30 s
+   REF-C + its own flat-max PEQ [(78.0, -7.5, 0.7), (34.5, -5.0, 11.0)]        0.47 s | 0.09 / 0.18 / 0.26 s | 0.45 s
+   A1 + ONE fitted notch (29.75 Hz, -6.0 dB, Q 5.6) -> 0.26 s | 0.12 / 0.16 / 0.20 s | 0.30 s
+   seat-average level at 90 V, dB, 25/28/30/35/40/45/50 Hz:
+     A1 no EQ        122.3 / 133.1 / 137.6 / 134.0 / 129.7 / 127.6 / 128.5
+     A1 fitted notch 121.1 / 129.0 / 131.6 / 132.6 / 129.2 / 127.3 / 128.4
+     REF-C no EQ     114.8 / 120.8 / 124.5 / 127.8 / 126.4 / 125.0 / 124.8
+   walls x0.7: A1 no EQ 0.68 s, A1 + same fixed notch 0.45 s, REF-C 0.35 s
+   walls x1.3: A1 no EQ 0.39 s, A1 + same fixed notch 0.27 s, REF-C 0.23 s
+   notch mistuned -1 Hz: A1 0.38 s
+   notch mistuned +1 Hz: A1 0.44 s
+
+== 2. wall admittance scale beyond +-30 % (canceller setting held fixed). dec = 8x8 28/35/40/45/50
+   beta x0.5: A1 12.0 / 13.2 / 12.0 / 15.3 / 14.3 decay 0.95 s | REF-C  4.4 /  4.5 /  7.3 /  9.3 / 13.0 decay 0.58 s | gap  7.6 /  8.7 /  4.6 /  6.0 /  1.2
+   beta x0.7: A1 11.3 / 12.9 / 11.5 / 14.1 / 12.9 decay 0.68 s | REF-C  3.6 /  4.2 /  7.1 /  9.2 / 12.6 decay 0.35 s | gap  7.7 /  8.7 /  4.4 /  5.0 /  0.2
+   beta x1.0: A1  9.9 / 12.4 / 10.7 / 13.2 / 11.4 decay 0.50 s | REF-C  3.1 /  4.9 /  7.4 /  8.9 / 12.0 decay 0.26 s | gap  6.8 /  7.5 /  3.4 /  4.3 / -0.7
+   beta x1.3: A1  8.9 / 11.7 / 10.1 / 11.5 / 10.7 decay 0.39 s | REF-C  3.0 /  5.2 /  6.4 /  8.8 / 11.0 decay 0.23 s | gap  5.9 /  6.4 /  3.7 /  2.7 / -0.3
+   beta x2.0: A1  7.0 /  9.1 /  8.3 /  9.6 / 10.0 decay 0.29 s | REF-C  3.4 /  5.1 /  7.7 /  9.8 / 10.1 decay 0.22 s | gap  3.6 /  4.0 /  0.6 / -0.2 / -0.1
+   beta x3.0: A1  4.8 /  6.8 /  7.2 /  8.6 /  8.8 decay 0.24 s | REF-C  4.1 /  4.7 /  7.0 /  7.5 /  8.2 decay 0.22 s | gap  0.8 /  2.2 /  0.2 /  1.1 /  0.6
+
+== 3. A1 geometry with the corner box rotated 45 deg (acoustic centre 0.76/0.76 m; inner box flat, centre x 1.36 m)
+   dec8 10.0 / 12.3 / 10.7 / 12.6 / 12.0  dec16 11.3 / 10.9 / 12.4 / 12.2 / 11.5  decay 0.50 s  flat max 128.0 dB (A1 as modelled 128.8)
+   front wall used per side: toed corner box 1.01 m + inner box 0.705 m = 1.71 m; free centre 2.82 m (recess 1.94 m)
+   square-on (specialist): 2 x 0.705 = 1.41 m + margins -> 1.56 m per side; free centre 3.12 m
+
+== 4. level at the DJ position (x W/2, y 0.9 m, z 1.6 m) re position average, 28/35/40/45/50 Hz
+   A1      +2.5 /  +7.0 /  +8.3 /  +8.6 /  +8.0
+   REF-C   +0.7 /  +4.4 /  +5.4 /  +6.4 /  +7.1
+
+== 5. deficit by ear height, 8x8 -> 16x16, 28/35/40/45/50 Hz
+   A1     lying 0.3     8x8 10.0 / 11.7 /  9.5 / 12.1 / 10.7   16x16 11.7 / 10.4 / 11.7 / 11.5 / 11.2
+   A1     seated 0.9    8x8 10.0 / 12.0 / 10.0 / 11.5 / 10.5   16x16 11.2 / 11.0 / 12.0 / 12.0 / 10.1
+   A1     standing 1.6  8x8  9.8 / 13.7 / 12.3 / 12.5 / 11.5   16x16 10.4 / 11.9 / 12.2 / 13.0 / 11.6
+   REF-C  lying 0.3     8x8  3.2 /  6.1 / 10.5 /  8.4 / 14.3   16x16  3.2 /  4.8 /  8.0 / 11.9 / 12.9
+   REF-C  seated 0.9    8x8  2.3 /  4.6 /  7.8 / 12.5 /  8.5   16x16  2.4 /  3.8 /  5.9 /  9.8 / 12.9
+   REF-C  standing 1.6  8x8  1.9 /  3.0 /  4.5 /  6.8 / 12.0   16x16  2.0 /  2.6 /  3.8 /  5.7 /  8.9
+   lying+seated pooled (the ambient audience), 16x16:
+   A1     11.5 / 10.7 / 12.1 / 11.8 / 10.9
+   REF-C   2.9 /  4.7 /  7.4 / 10.3 / 13.0
+
+== 6. per-frequency complex weights, A1 boxes: specialist random search vs refined (Nelder-Mead from 12 best of 40k draws)
+   random search (mine)   5.8 /  6.5 /  7.0 /  7.3 /  7.2
+   after local refinement  5.7 /  4.5 /  5.6 /  5.8 /  6.7   (specialist A1 bound: see out/step2_dsp.txt)
+
+== 7. decision rule: gap (A1 minus REF-C worst-tenth deficit) estimated from 25 random floor positions x 2 heights (0.3, 0.9 m)
+   model 'true' gap on the dense grid 28/35/40 Hz:  7.9 /  7.6 /  5.0 (mean 6.8)
+   25-position estimate: mean  7.5 /  6.7 /  4.5, sd  1.7 /  2.3 /  2.5; 28-40 Hz mean gap: 6.2 +- 1.3 dB (5th..95th pct 3.9..8.3)
+   share of draws where the 3-frequency mean gap reads under 3 dB although the model gap is 6.8 dB: 1.2 %
+
+== 8. own headroom cross-check: min over 28-80 Hz of the seat-average level with all boxes at their limit
+   A1     weakest band 46.0 Hz at 127.5 dB; (+3 dB tolerance -> 130.5 dB)
+   A2     weakest band 74.5 Hz at 127.0 dB; (+3 dB tolerance -> 130.0 dB)
+   REF-B  weakest band 74.5 Hz at 128.1 dB; (+3 dB tolerance -> 131.1 dB)
+   REF-C  weakest band 28.0 Hz at 120.8 dB; (+3 dB tolerance -> 123.8 dB)
+   A1 minus REF-C: 6.7 dB (specialist: 4.1 dB)
+
+== 9. hand-over at 110 Hz, own re-derivation: share of positions with a summation dip worse than 3 dB
+   sub under top 14 % (specialist 14 %, circular-mean delay); A1 16 % (specialist 18 %)  [mine = best possible common delay]

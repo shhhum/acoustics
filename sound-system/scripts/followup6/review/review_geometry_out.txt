@@ -1,0 +1,33 @@
+--- sub base arithmetic
+ two boxes 1.0110 m2 -> legs 1.422 m, face 2.011 m, depth on diagonal 1.005 m   [41: 1.422 / 2.011 / 1.006]
+ outer volume 0.986 m3 whole, 0.493 each half   [41: 0.986 / 0.493]
+ turned pair: front face at 1.422 m on the diagonal, reaches 1.504 m along each wall, dead triangle 0.497 m2, total 1.508 m2   [41: 1.422 / 1.50 / 0.50 / 1.51]
+ saving: 0.50 m2 and 0.417 m of projection   [41: 0.50 m2, 0.42 m]
+ free front wall between two triangles in a 6.24 m wall: 3.40 m   [41: 3.40]
+ inner leg: whole 1.335 m, half 0.926 m, inner height 0.921 m; half gross 395 L vs box 409 L   [41: 0.926 m, 0.921 m, 395 / 409 L]
+--- standing waves, closed form (m,n,p)
+ whole triangle : 128.5 (1, 0, 0), 181.7 (1, 1, 0), 186.2 (0, 0, 1), 226.2 (1, 0, 1), 256.9 (2, 0, 0)   [41: 128, 182, 186, 226]
+ one half       : 185.2 (1, 0, 0), 186.2 (0, 0, 1), 261.9 (1, 1, 0), 262.6 (1, 0, 1)   [41: 185, 186, 262, 263]
+ rectangular box: 186.2, 256.4, 258.7   [41: 186, 256, 259]
+ finite elements, whole triangle, in-plane (24 / 48 / extrapolated): 128.3 / 128.4 / 128.5, 181.5 / 181.6 / 181.7, 256.2 / 256.7 / 256.9  [closed form 128.5, 181.7, 256.9]
+ lowest mode on the centre line (x + y = a): max |pressure| = 3.3e-16 (0 = node there: symmetric drivers cannot drive it)
+ LR4 low-pass at 100 Hz is 11.4 dB down at 128.5 Hz, 22.1 dB at 185 Hz   [41: 7-11 dB; 16 dB or more]
+ LR4 low-pass at 120 Hz is 7.3 dB down at 128.5 Hz, 16.5 dB at 185 Hz   [41: 7-11 dB; 16 dB or more]
+--- top on the triangle
+ box 0.70 wide toed 45 deg: rear corners at 0.350 m on the diagonal; front at 1.067; overhang 0.062 m; max depth without overhang 0.655 m   [41: 62 mm, 0.656 m]
+ two 62 mm chamfers remove 1.6 L (outside)   [41: 1.6 L]
+--- low-mid face
+ inside 0.664 x 0.384 x 0.681 m = 173.6 L   [41: 173.6]
+ two 319 mm frames in 664 mm: 26 mm spare; centre spacing 332 mm min, 341 mm with an 18 mm divider
+ cell 0.323 x 0.384 = 0.1240 m2 -> mouth/cone 2.34, 10log = 3.68 dB   [41: 2.34, +3.7]
+ analysts' mouth 0.33 x 0.40 = 2.49 x cone; two of them are 0.68 m wide and 0.40 m tall: larger than the 0.664 x 0.384 m inside face
+ ratio 4: mouth height 0.640 m, box 0.676 m, stack 2.231 m   [41: 0.640, 0.676, 2.231]
+ mouth rule (circumference = wavelength) one cell: free space 275 Hz, against one large surface 194 Hz
+ mouth rule (circumference = wavelength) both cells: free space 194 Hz, against one large surface 137 Hz
+ mouth rule (circumference = wavelength) one 0.33x0.40: free space 266 Hz, against one large surface 188 Hz
+ mouth rule (circumference = wavelength) both 0.33x0.40: free space 188 Hz, against one large surface 133 Hz
+ mouth area for 100 Hz: free space 0.94 m2, against one surface 0.47 m2   [38 table 2.2 says 0.94 m2 "against one wall"; 41 and Addendum 4 say 0.47]
+--- cone height in the low-mid box (stack: sub 0.975, low-mid 0.42, horn box 0.58)
+ horn centre used by report 40 1.710 m: cone as high as possible 0.492 m below it, cone or mouth centred 0.525 m; difference 0.032 m
+ horn box centre 1.685 m: cone as high as possible 0.468 m below it, cone or mouth centred 0.500 m; difference 0.032 m
+ horn mouth resting on the box floor 1.661 m: cone as high as possible 0.444 m below it, cone or mouth centred 0.476 m; difference 0.032 m

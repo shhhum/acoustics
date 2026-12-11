@@ -1,0 +1,20 @@
+=== 1. top on the five-sided base at 45 deg ===
+  top standing   0 mm proud of the base baffle: back corners    -5 mm from the wall surface,   -25 mm inside the base outline; horn mouth 0.749 m from each wall
+  top standing  10 mm proud of the base baffle: back corners    +2 mm from the wall surface,   -18 mm inside the base outline; horn mouth 0.757 m from each wall
+  top standing  25 mm proud of the base baffle: back corners   +13 mm from the wall surface,    -7 mm inside the base outline; horn mouth 0.767 m from each wall
+  top standing  35 mm proud of the base baffle: back corners   +20 mm from the wall surface,    -0 mm inside the base outline; horn mouth 0.774 m from each wall
+  top standing  50 mm proud of the base baffle: back corners   +30 mm from the wall surface,   +10 mm inside the base outline; horn mouth 0.785 m from each wall
+  depth of the base behind its baffle: 1.032 m on the centre line but 0.682 m at the top box's back corners (0.35 m off centre); the top is 0.717 m deep.
+  a 0.70 x 0.717 m box at 45 deg tucked into the corner (20 mm gap) has its mouth 0.774 m from each wall - the closest any 45 deg rectangular top can get.
+    the same top re-aimed to 35 deg in the corner: mouth 0.718 / 0.808 m from side / front wall, reaches 1.005 / 1.009 m along the walls
+    the same top re-aimed to 40 deg in the corner: mouth 0.749 / 0.794 m from side / front wall, reaches 1.017 / 1.019 m along the walls
+    the same top re-aimed to 45 deg in the corner: mouth 0.774 / 0.774 m from side / front wall, reaches 1.022 / 1.022 m along the walls
+    the same top re-aimed to 50 deg in the corner: mouth 0.794 / 0.749 m from side / front wall, reaches 1.019 / 1.017 m along the walls
+    the same top re-aimed to 55 deg in the corner: mouth 0.808 / 0.718 m from side / front wall, reaches 1.009 / 1.005 m along the walls
+
+=== 2. 100 Hz hand-over, same-stack path difference (21-inch pair minus 12-inch pair), direct sound ===
+  control, rigid stack  0 deg: recorded +0.04 / -0.14..+0.26 / 0.70 m   reproduced +0.039 / -0.136..+0.256 / 0.702 m   OK
+  control, rigid stack 45 deg: recorded +0.06 / -0.14..+0.31 / 0.85 m   reproduced +0.056 / -0.139..+0.309 / 0.845 m   OK
+  base flat on the front wall, top turned 45 deg in the corner: median +0.100 m, 10th-90th -0.074..+0.319 m, worst 0.749 m   (quarter wave at 100 Hz = 0.86 m)
+    12-inch pair at [[0.684, 0.921, 1.185], [0.921, 0.684, 1.185]], 21-inch pair at [[0.372, 0.777, 0.25], [1.078, 0.777, 0.25]]
+  base flat on the side wall,  top turned 45 deg in the corner: median +0.100 m, 10th-90th -0.079..+0.318 m, worst 0.741 m

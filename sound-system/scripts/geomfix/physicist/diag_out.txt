@@ -1,0 +1,29 @@
+(1) canceller vs seat window (a 0.75, scan tau 12-22):
+  old*  depth 1.5-5.0 (rear wall 1.2 m behind last row) front-only J 9.37 dec40 13.2 | canceller a 0.75 tau 18.0: J 4.74 dec40 5.0 dec45 8.1 dec50 10.8
+  old*  depth 1.5-5.4 (0.8 m from rear wall)           front-only J 9.38 dec40 12.2 | canceller a 0.75 tau 18.0: J 4.82 dec40 4.8 dec45 7.4 dec50 9.4
+  P     depth 1.5-5.0 (0.8 m from rear wall) [spec]    front-only J 9.37 dec40 11.3 | canceller a 0.75 tau 17.5: J 6.17 dec40 7.5 dec45 8.8 dec50 11.7
+  P     depth 1.5-4.6 (1.2 m from rear wall)           front-only J 9.46 dec40 12.8 | canceller a 0.75 tau 17.5: J 5.88 dec40 7.2 dec45 8.6 dec50 11.9
+  P     depth 1.5-4.2                                  front-only J 9.34 dec40 14.2 | canceller a 0.80 tau 17.5: J 5.64 dec40 7.7 dec45 10.4 dec50 11.3
+
+(2) low modes: f, (nx,ny,nz) in room.py frame, Q;  zero-order Helmholtz f_H
+   wall beta(Re) at 28/40/60/120 Hz (pure wall, no aperture): [0.0744, 0.0882, 0.136, 0.2495]  beta_ap 0.12
+   old (3 ap) : 27.7(np.int64(1), np.int64(0), np.int64(0))Q6.4 29.6(np.int64(0), np.int64(1), np.int64(0))Q6.7 40.5(np.int64(1), np.int64(1), np.int64(0))Q6.0 55.3(np.int64(2), np.int64(0), np.int64(0))Q7.4 59.1(np.int64(0), np.int64(2), np.int64(0))Q7.8 60.4(np.int64(0), np.int64(0), np.int64(1))Q11.6 | f_H 10.6 Hz
+   P uniform  : 27.7(np.int64(1), np.int64(0), np.int64(0))Q6.5 29.6(np.int64(0), np.int64(1), np.int64(0))Q6.8 40.5(np.int64(1), np.int64(1), np.int64(0))Q6.1 55.3(np.int64(2), np.int64(0), np.int64(0))Q7.4 59.1(np.int64(0), np.int64(2), np.int64(0))Q7.8 60.4(np.int64(0), np.int64(0), np.int64(1))Q11.6 | f_H 8.7 Hz
+   R uniform  : 27.7(np.int64(1), np.int64(0), np.int64(0))Q6.4 29.6(np.int64(0), np.int64(1), np.int64(0))Q6.7 40.5(np.int64(1), np.int64(1), np.int64(0))Q6.0 55.3(np.int64(2), np.int64(0), np.int64(0))Q7.4 59.1(np.int64(0), np.int64(2), np.int64(0))Q7.8 60.4(np.int64(0), np.int64(0), np.int64(1))Q11.6 | f_H 10.6 Hz
+   P pos-res  : 27.7(np.int64(1), np.int64(0), np.int64(0))Q6.4 29.6(np.int64(0), np.int64(1), np.int64(0))Q6.9 40.5(np.int64(1), np.int64(1), np.int64(0))Q6.2 55.3(np.int64(2), np.int64(0), np.int64(0))Q7.4 59.1(np.int64(0), np.int64(2), np.int64(0))Q7.8 60.4(np.int64(0), np.int64(0), np.int64(1))Q11.6 | f_H 8.7 Hz
+   R pos-res  : 27.7(np.int64(1), np.int64(0), np.int64(0))Q6.4 29.6(np.int64(0), np.int64(1), np.int64(0))Q6.8 40.5(np.int64(1), np.int64(1), np.int64(0))Q6.2 55.3(np.int64(2), np.int64(0), np.int64(0))Q7.5 59.1(np.int64(0), np.int64(2), np.int64(0))Q7.8 60.4(np.int64(0), np.int64(0), np.int64(1))Q11.6 | f_H 10.6 Hz
+   (room.py frame: nx = 6.2 m axis, ny = 5.8 m axis. New orientation: nx = width, ny = depth.)
+
+(3) total opening leak index, 25-80 Hz band, sum over openings (each 2.1 m2) re pooled seat average [dB]:
+   old*  a front corners (2 drv)                          +5.7  (side y=0 +0.4, side y=5.8 +0.4, rear x=6.2 +1.7)
+   old*  b front corners 2/corner (4 drv, z.25+.90)       +6.0  (side y=0 +0.4, side y=5.8 +0.4, rear x=6.2 +2.4)
+   old*  c front corners + rear-corner canceller          +7.1  (side y=0 +1.6, side y=5.8 +1.6, rear x=6.2 +3.5)
+   old*  dH layout H (front+rear quarter pts, in phase)   +6.0  (side y=0 +0.4, side y=5.8 +0.4, rear x=6.2 +2.5)
+   P     a front corners (2 drv)                          +2.0  (side L (x=0) -1.0, side R (x=6.2) -1.0)
+   P     b front corners 2/corner (4 drv, z.25+.90)       +2.2  (side L (x=0) -0.8, side R (x=6.2) -0.8)
+   P     c front corners + rear-corner canceller          +2.2  (side L (x=0) -0.8, side R (x=6.2) -0.8)
+   P     dH layout H (front+rear quarter pts, in phase)   +2.1  (side L (x=0) -0.9, side R (x=6.2) -0.9)
+   R     a front corners (2 drv)                          +6.0  (side L (x=0) -1.0, side R (x=6.2) -1.0, rear (y=5.8) +3.8)
+   R     b front corners 2/corner (4 drv, z.25+.90)       +6.4  (side L (x=0) -0.8, side R (x=6.2) -0.8, rear (y=5.8) +4.3)
+   R     c front corners + rear-corner canceller          +6.8  (side L (x=0) -0.8, side R (x=6.2) -0.8, rear (y=5.8) +5.0)
+   R     dH layout H (front+rear quarter pts, in phase)   +5.8  (side L (x=0) -0.9, side R (x=6.2) -0.9, rear (y=5.8) +3.3)

@@ -1,0 +1,99 @@
+CONTROL old geometry, a corners z1.6 G: +11.0 +13.4 +9.8 +3.2 +1.0 +1.0 +3.2 +6.4 +6.6 +5.5 +1.7 +2.8
+   stored layouts_out.txt              : +11.0 +13.4  +9.8  +3.2  +1.0  +1.0  +3.2  +6.4  +6.6  +5.5  +1.7  +2.8
+CONTROL canceller (rear corners, 1.6+0.9): J 3.69 pol -1 a 0.75 tau 18.0 ms  (stored: J 3.69 pol -1 a 0.75 tau 18.0)
+make_room(3) vs Room max rel diff 0.0
+
+===== old*: canceller optimum, wide scan (tau 0-30 ms, a 0-1.2, both pol)
+   3 heights: J 4.74 pol -1 a 0.75 tau 18.0  | front only J 9.37
+   1.6+0.9  : J 4.21 pol -1 a 0.75 tau 18.0
+   delay robustness (fraction of J benefit kept): -3ms keep 42%; -2ms keep 68%; -1ms keep 90%; +1ms keep 82%; +2ms keep 58%; +3ms keep 38%
+   beta x0.7: front-only J 10.67; fixed setting J 5.08; re-opt J 4.99 a 0.8 tau 18.0
+   beta x1.3: front-only J 8.44; fixed setting J 4.65; re-opt J 4.60 a 0.7 tau 18.0
+  [corners] G stand : +10.3 +13.0  +9.7  +3.4  +1.0  +0.8  +2.6  +5.6  +6.5  +5.3  +1.2  +1.0
+  [corners] G pooled: +10.4 +13.0  +9.5  +2.5  -0.3  -0.9  +0.7  +4.1  +6.3  +5.2  +2.4  +3.0
+  [corners] dec pooled 28/40/45/50: 10.2/13.2/11.9/14.0 | stand 9.9/12.4/13.7/12.0 | sd pooled 4.9/6.2/6.1/6.4
+  [canc_opt] G stand :  +3.2  +2.0  +1.0  -0.5  -1.7  -2.4  -3.0  -3.0  -0.9  +1.2  -1.5  +0.0
+  [canc_opt] G pooled:  +2.6  +1.3  +0.2  -1.7  -3.2  -4.3  -5.0  -5.0  -2.1  +0.7  -0.4  +1.5
+  [canc_opt] dec pooled 28/40/45/50: 1.9/5.0/8.1/10.8 | stand 1.4/2.6/3.5/5.2 | sd pooled 1.3/3.1/4.2/5.1
+  [canc_.75_17.5] G stand :  +3.3  +1.9  +0.7  -0.7  -1.7  -2.3  -2.5  -2.8  -1.4  +1.0  -1.7  -0.2
+  [canc_.75_17.5] G pooled:  +2.8  +1.2  -0.2  -1.9  -3.2  -4.1  -4.5  -4.6  -2.7  +0.5  -0.2  +1.3
+  [canc_.75_17.5] dec pooled 28/40/45/50: 3.0/5.1/7.5/9.6 | stand 2.6/2.2/3.5/5.2 | sd pooled 2.0/3.1/4.1/5.1
+  [canc_.75_18] G stand :  +3.2  +2.0  +1.0  -0.5  -1.7  -2.4  -3.0  -3.0  -0.9  +1.2  -1.5  +0.0
+  [canc_.75_18] G pooled:  +2.6  +1.3  +0.2  -1.7  -3.2  -4.3  -5.0  -5.0  -2.1  +0.7  -0.4  +1.5
+  [canc_.75_18] dec pooled 28/40/45/50: 1.9/5.0/8.1/10.8 | stand 1.4/2.6/3.5/5.2 | sd pooled 1.3/3.1/4.2/5.1
+  16x16 grid [corners] dec pooled 28/40/45/50: 9.7/12.7/12.8/13.1
+  16x16 grid [canc_opt] dec pooled 28/40/45/50: 1.8/4.9/7.0/9.0
+
+===== P: canceller optimum, wide scan (tau 0-30 ms, a 0-1.2, both pol)
+   3 heights: J 6.17 pol -1 a 0.75 tau 17.5  | front only J 9.37
+   1.6+0.9  : J 5.61 pol -1 a 0.7 tau 17.5
+   delay robustness (fraction of J benefit kept): -3ms keep 22%; -2ms keep 59%; -1ms keep 83%; +1ms keep 88%; +2ms keep 60%; +3ms keep 33%
+   beta x0.7: front-only J 10.70; fixed setting J 6.74; re-opt J 6.73 a 0.8 tau 17.5
+   beta x1.3: front-only J 8.43; fixed setting J 5.69; re-opt J 5.63 a 0.65 tau 17.5
+  [corners] G stand :  +8.0 +11.8 +12.7  +4.6  +1.1  +0.5  +2.3  +6.0  +6.6  +4.9  +0.6  +0.5
+  [corners] G pooled:  +8.0 +11.8 +12.6  +4.0  -0.0  -0.9  +0.9  +4.9  +6.6  +5.6  +2.1  +2.5
+  [corners] dec pooled 28/40/45/50: 10.0/11.3/13.7/11.7 | stand 9.8/12.4/12.8/13.1 | sd pooled 5.1/6.2/6.6/6.1
+      opening L x=0: band25-80 -1.0; @28/40/50 -9.9/-9.2/-2.5
+      opening R x=6.2: band25-80 -1.0; @28/40/50 -9.9/-9.2/-2.5
+      SUM openings 25-80 re seats: +2.0 dB
+  [canc_opt] G stand :  +2.3  +1.5  +1.5  -0.3  -1.4  -2.0  -1.9  -1.3  +0.2  +1.3  -2.1  -0.3
+  [canc_opt] G pooled:  +1.7  +0.8  +0.7  -1.4  -2.7  -3.4  -3.3  -2.4  -0.7  +1.0  -0.2  +1.5
+  [canc_opt] dec pooled 28/40/45/50: 3.1/7.5/8.8/11.7 | stand 1.9/4.3/6.5/11.6 | sd pooled 1.9/4.0/5.9/6.0
+      opening L x=0: band25-80 -0.8; @28/40/50 -3.5/-9.3/-5.7
+      opening R x=6.2: band25-80 -0.8; @28/40/50 -3.5/-9.3/-5.7
+      SUM openings 25-80 re seats: +2.2 dB
+  [canc_.75_17.5] G stand :  +2.3  +1.5  +1.5  -0.3  -1.4  -2.0  -1.9  -1.3  +0.2  +1.3  -2.1  -0.3
+  [canc_.75_17.5] G pooled:  +1.7  +0.8  +0.7  -1.4  -2.7  -3.4  -3.3  -2.4  -0.7  +1.0  -0.2  +1.5
+  [canc_.75_17.5] dec pooled 28/40/45/50: 3.1/7.5/8.8/11.7 | stand 1.9/4.3/6.5/11.6 | sd pooled 1.9/4.0/5.9/6.0
+      opening L x=0: band25-80 -0.8; @28/40/50 -3.5/-9.3/-5.7
+      opening R x=6.2: band25-80 -0.8; @28/40/50 -3.5/-9.3/-5.7
+      SUM openings 25-80 re seats: +2.2 dB
+  [canc_.75_18] G stand :  +2.3  +1.7  +2.2  +0.1  -1.3  -2.1  -2.3  -1.8  +0.4  +1.4  -1.9  -0.1
+  [canc_.75_18] G pooled:  +1.6  +0.9  +1.5  -1.0  -2.6  -3.5  -3.7  -2.9  -0.4  +1.1  -0.6  +1.7
+  [canc_.75_18] dec pooled 28/40/45/50: 4.3/7.3/8.8/12.6 | stand 3.2/4.2/6.8/9.7 | sd pooled 2.6/4.0/6.1/6.2
+      opening L x=0: band25-80 -0.4; @28/40/50 -3.8/-9.6/-6.4
+      opening R x=6.2: band25-80 -0.4; @28/40/50 -3.8/-9.6/-6.4
+      SUM openings 25-80 re seats: +2.6 dB
+  16x16 grid [corners] dec pooled 28/40/45/50: 10.5/12.5/12.6/11.8
+  16x16 grid [canc_opt] dec pooled 28/40/45/50: 2.9/6.1/9.6/11.4
+
+===== R: canceller optimum, wide scan (tau 0-30 ms, a 0-1.2, both pol)
+   3 heights: J 6.12 pol -1 a 0.75 tau 17.5  | front only J 9.34
+   1.6+0.9  : J 5.57 pol -1 a 0.7 tau 17.5
+   delay robustness (fraction of J benefit kept): -3ms keep 23%; -2ms keep 59%; -1ms keep 83%; +1ms keep 88%; +2ms keep 61%; +3ms keep 34%
+   beta x0.7: front-only J 10.67; fixed setting J 6.69; re-opt J 6.68 a 0.8 tau 17.5
+   beta x1.3: front-only J 8.39; fixed setting J 5.64; re-opt J 5.59 a 0.7 tau 17.5
+  [corners] G stand :  +8.1 +11.8 +12.6  +4.6  +1.1  +0.5  +2.3  +6.0  +6.6  +4.9  +0.6  +0.5
+  [corners] G pooled:  +8.1 +11.8 +12.5  +4.0  +0.0  -0.9  +1.0  +4.9  +6.6  +5.6  +2.1  +2.5
+  [corners] dec pooled 28/40/45/50: 9.8/11.2/14.0/11.8 | stand 9.6/12.2/12.7/13.3 | sd pooled 5.0/6.2/6.6/6.1
+      opening L x=0: band25-80 -1.0; @28/40/50 -9.8/-9.1/-2.5
+      opening R x=6.2: band25-80 -1.0; @28/40/50 -9.8/-9.1/-2.5
+      opening rear y=5.8: band25-80 +3.8; @28/40/50 +4.9/+1.6/-3.6
+      SUM openings 25-80 re seats: +6.0 dB
+  [canc_opt] G stand :  +2.7  +1.8  +1.6  -0.2  -1.4  -1.9  -1.9  -1.3  +0.2  +1.3  -2.1  -0.3
+  [canc_opt] G pooled:  +2.1  +1.0  +0.9  -1.3  -2.7  -3.4  -3.3  -2.4  -0.6  +1.0  -0.2  +1.5
+  [canc_opt] dec pooled 28/40/45/50: 3.0/7.3/8.8/11.7 | stand 1.8/4.3/6.5/11.7 | sd pooled 1.8/4.0/5.9/6.0
+      opening L x=0: band25-80 -0.8; @28/40/50 -3.3/-9.2/-5.7
+      opening R x=6.2: band25-80 -0.8; @28/40/50 -3.3/-9.2/-5.7
+      opening rear y=5.8: band25-80 +5.0; @28/40/50 +2.8/+4.1/+6.2
+      SUM openings 25-80 re seats: +6.8 dB
+  [canc_.75_17.5] G stand :  +2.7  +1.8  +1.6  -0.2  -1.4  -1.9  -1.9  -1.3  +0.2  +1.3  -2.1  -0.3
+  [canc_.75_17.5] G pooled:  +2.1  +1.0  +0.9  -1.3  -2.7  -3.4  -3.3  -2.4  -0.6  +1.0  -0.2  +1.5
+  [canc_.75_17.5] dec pooled 28/40/45/50: 3.0/7.3/8.8/11.7 | stand 1.8/4.3/6.5/11.7 | sd pooled 1.8/4.0/5.9/6.0
+      opening L x=0: band25-80 -0.8; @28/40/50 -3.3/-9.2/-5.7
+      opening R x=6.2: band25-80 -0.8; @28/40/50 -3.3/-9.2/-5.7
+      opening rear y=5.8: band25-80 +5.0; @28/40/50 +2.8/+4.1/+6.2
+      SUM openings 25-80 re seats: +6.8 dB
+  [canc_.75_18] G stand :  +2.7  +1.9  +2.3  +0.1  -1.2  -2.0  -2.3  -1.7  +0.4  +1.4  -1.9  -0.1
+  [canc_.75_18] G pooled:  +2.0  +1.1  +1.6  -0.9  -2.6  -3.5  -3.7  -2.9  -0.4  +1.1  -0.6  +1.7
+  [canc_.75_18] dec pooled 28/40/45/50: 4.1/7.4/8.8/12.6 | stand 3.0/4.2/6.8/9.7 | sd pooled 2.5/4.0/6.1/6.2
+      opening L x=0: band25-80 -0.4; @28/40/50 -3.5/-9.5/-6.4
+      opening R x=6.2: band25-80 -0.4; @28/40/50 -3.5/-9.5/-6.4
+      opening rear y=5.8: band25-80 +5.1; @28/40/50 +3.4/+4.5/+6.6
+      SUM openings 25-80 re seats: +7.1 dB
+  16x16 grid [corners] dec pooled 28/40/45/50: 10.2/12.6/12.7/11.8
+  16x16 grid [canc_opt] dec pooled 28/40/45/50: 2.8/6.1/9.6/11.4
+
+lowest modes (nx across 6.2, ny depth 5.8, nz): [(np.float64(27.7), (np.int64(1), np.int64(0), np.int64(0)), np.float64(6.5)), (np.float64(29.6), (np.int64(0), np.int64(1), np.int64(0)), np.float64(6.8)), (np.float64(40.5), (np.int64(1), np.int64(1), np.int64(0)), np.float64(6.1)), (np.float64(55.3), (np.int64(2), np.int64(0), np.int64(0)), np.float64(7.4)), (np.float64(59.1), (np.int64(0), np.int64(2), np.int64(0)), np.float64(7.8)), (np.float64(60.4), (np.int64(0), np.int64(0), np.int64(1)), np.float64(11.6)), (np.float64(62.7), (np.int64(2), np.int64(1), np.int64(0)), np.float64(6.3)), (np.float64(65.3), (np.int64(1), np.int64(2), np.int64(0)), np.float64(6.5)), (np.float64(66.4), (np.int64(1), np.int64(0), np.int64(1)), np.float64(8.7)), (np.float64(67.2), (np.int64(0), np.int64(1), np.int64(1)), np.float64(8.7))]
+  P: Helmholtz f_H 8.69 Hz
+  R: Helmholtz f_H 10.64 Hz

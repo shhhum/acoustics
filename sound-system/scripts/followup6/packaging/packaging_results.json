@@ -1,0 +1,564 @@
+{
+ "controls": [
+  {
+   "name": "low-mid box gross internal volume (report 25: 'about 174 L')",
+   "recorded": 174,
+   "reproduced": 173.6387,
+   "tol": 1.0,
+   "ok": true
+  },
+  {
+   "name": "stack height 0.975+0.42+0.58 (task brief)",
+   "recorded": 1.975,
+   "reproduced": 1.975,
+   "tol": 0.0005,
+   "ok": true
+  },
+  {
+   "name": "sub box gross internal (report 13: 408 L)",
+   "recorded": 408,
+   "reproduced": 408.5068,
+   "tol": 1.0,
+   "ok": true
+  },
+  {
+   "name": "top acoustic centre to each wall (Add. 4: 0.76 m)",
+   "recorded": 0.76,
+   "reproduced": 0.7566,
+   "tol": 0.005,
+   "ok": true
+  },
+  {
+   "name": "square needed in the corner (Add. 4: 1.0 m)",
+   "recorded": 1.0,
+   "reproduced": 1.0041,
+   "tol": 0.01,
+   "ok": true
+  },
+  {
+   "name": "overhang over a square-on 0.705 m sub (Add. 4: 0.30 m)",
+   "recorded": 0.3,
+   "reproduced": 0.2991,
+   "tol": 0.005,
+   "ok": true
+  },
+  {
+   "name": "mouth for 100 Hz, half space (Add. 4: 0.47 m2)",
+   "recorded": 0.47,
+   "reproduced": 0.4681,
+   "tol": 0.005,
+   "ok": true
+  },
+  {
+   "name": "Keele: 0.70 m mouth holds 90 deg above (report 27/31: 403 Hz)",
+   "recorded": 403,
+   "reproduced": 403.1746,
+   "tol": 1.0,
+   "ok": true
+  },
+  {
+   "name": "report 27 volume lost, 60 mm recess/flare as a 0.62x0.35 m slab",
+   "recorded": 13,
+   "reproduced": 13.02,
+   "tol": 2.2,
+   "ok": true
+  },
+  {
+   "name": "report 27 volume lost, 100 mm recess/flare as a 0.62x0.35 m slab",
+   "recorded": 21,
+   "reproduced": 21.7,
+   "tol": 2.2,
+   "ok": true
+  },
+  {
+   "name": "report 27 volume lost, 150 mm recess/flare as a 0.62x0.35 m slab",
+   "recorded": 32,
+   "reproduced": 32.55,
+   "tol": 2.2,
+   "ok": true
+  },
+  {
+   "name": "report 27 volume lost, 300 mm recess/flare as a 0.62x0.35 m slab",
+   "recorded": 63,
+   "reproduced": 65.1,
+   "tol": 2.2,
+   "ok": true
+  }
+ ],
+ "face": {
+  "Wi": 0.6639999999999999,
+  "Hi": 0.384,
+  "spare_width_mm": 25.99999999999991,
+  "cell_w_div": 0.32299999999999995,
+  "cell_w_nodiv": 0.33199999999999996
+ },
+ "volume_budget": {
+  "gross_L": 173.63865599999997,
+  "need_gross_L": 125.4,
+  "slack_L": 48.23865599999996
+ },
+ "horn_options": [
+  {
+   "L_mm": 100.0,
+   "side_angle": 11.859779120947959,
+   "top_angle": 27.248467426644748,
+   "area_ratio": 2.3358192090395478,
+   "gain_bound_dB": 3.6843922561716456,
+   "quarter_wave_Hz": 857.5,
+   "flare_fc_Hz": 231.56120749021866,
+   "horn_air_L": 18.25010456546622,
+   "ply_m2": 0.3238798764343995,
+   "ply_kg": 2.6428597917047,
+   "depth_wedge_m": 0.6146296086011195,
+   "depth_slab_m": 0.6458109939759038,
+   "growth_wedge_mm": -102.37039139888049,
+   "growth_slab_mm": -71.18900602409617
+  },
+  {
+   "L_mm": 150.0,
+   "side_angle": 7.969610394321347,
+   "top_angle": 18.949054681919716,
+   "area_ratio": 2.3358192090395478,
+   "gain_bound_dB": 3.6843922561716456,
+   "quarter_wave_Hz": 571.6666666666667,
+   "flare_fc_Hz": 154.37413832681244,
+   "horn_air_L": 27.375156848199325,
+   "ply_m2": 0.460113117611091,
+   "ply_kg": 3.7545230397065033,
+   "depth_wedge_m": 0.6568290751268059,
+   "depth_slab_m": 0.6958109939759037,
+   "growth_wedge_mm": -60.17092487319409,
+   "growth_slab_mm": -21.189006024096237
+  },
+  {
+   "L_mm": 200.0,
+   "side_angle": 5.99409294910846,
+   "top_angle": 14.439965121002711,
+   "area_ratio": 2.3358192090395478,
+   "gain_bound_dB": 3.6843922561716456,
+   "quarter_wave_Hz": 428.75,
+   "flare_fc_Hz": 115.78060374510933,
+   "horn_air_L": 36.50020913093244,
+   "ply_m2": 0.6009584491821153,
+   "ply_kg": 4.903820945326061,
+   "depth_wedge_m": 0.6992456016296352,
+   "depth_slab_m": 0.7458109939759038,
+   "growth_wedge_mm": -17.754398370364743,
+   "growth_slab_mm": 28.81099397590381
+  },
+  {
+   "L_mm": 250.0,
+   "side_angle": 4.80157334987375,
+   "top_angle": 11.640100426260542,
+   "area_ratio": 2.3358192090395478,
+   "gain_bound_dB": 3.6843922561716456,
+   "quarter_wave_Hz": 343.0,
+   "flare_fc_Hz": 92.62448299608747,
+   "horn_air_L": 45.62526141366555,
+   "ply_m2": 0.743822946374239,
+   "ply_kg": 6.06959524241379,
+   "depth_wedge_m": 0.7417571566349634,
+   "depth_slab_m": 0.7958109939759037,
+   "growth_wedge_mm": 24.757156634963472,
+   "growth_slab_mm": 78.81099397590374
+  },
+  {
+   "L_mm": 300.0,
+   "side_angle": 4.004172940709381,
+   "top_angle": 9.74083041986571,
+   "area_ratio": 2.3358192090395478,
+   "gain_bound_dB": 3.6843922561716456,
+   "quarter_wave_Hz": 285.83333333333337,
+   "flare_fc_Hz": 77.18706916340622,
+   "horn_air_L": 54.75031369639865,
+   "ply_m2": 0.8877375588597618,
+   "ply_kg": 7.243938480295657,
+   "depth_wedge_m": 0.7843181334820368,
+   "depth_slab_m": 0.8458109939759038,
+   "growth_wedge_mm": 67.31813348203686,
+   "growth_slab_mm": 128.81099397590378
+  }
+ ],
+ "mouth_rule_Hz": {
+  "one_cell": 194.2707052844458,
+  "pair": 137.3701330925249
+ },
+ "variants": {
+  "shared_ratio": 2.4009039548022595,
+  "vfront_depth_mm": 247.17807346121947,
+  "vfront_ratio": 3.3199999999999994,
+  "sealed_free_L": 82.23865599999996
+ },
+ "altec": [
+  {
+   "ratio": 2.4,
+   "mouth_m2": 0.25488,
+   "box_h": 0.419855421686747,
+   "stack": 1.974855421686747,
+   "fc": 150,
+   "L_exp": 0.15930655245265546,
+   "L_quarter": 0.5716666666666667
+  },
+  {
+   "ratio": 2.4,
+   "mouth_m2": 0.25488,
+   "box_h": 0.419855421686747,
+   "stack": 1.974855421686747,
+   "fc": 200,
+   "L_exp": 0.1194799143394916,
+   "L_quarter": 0.42875
+  },
+  {
+   "ratio": 3.0,
+   "mouth_m2": 0.3186,
+   "box_h": 0.5158192771084338,
+   "stack": 2.0708192771084337,
+   "fc": 150,
+   "L_exp": 0.19991134888359754,
+   "L_quarter": 0.5716666666666667
+  },
+  {
+   "ratio": 3.0,
+   "mouth_m2": 0.3186,
+   "box_h": 0.5158192771084338,
+   "stack": 2.0708192771084337,
+   "fc": 200,
+   "L_exp": 0.14993351166269814,
+   "L_quarter": 0.42875
+  },
+  {
+   "ratio": 4.0,
+   "mouth_m2": 0.4248,
+   "box_h": 0.6757590361445784,
+   "stack": 2.2307590361445784,
+   "fc": 150,
+   "L_exp": 0.2522600361745317,
+   "L_quarter": 0.5716666666666667
+  },
+  {
+   "ratio": 4.0,
+   "mouth_m2": 0.4248,
+   "box_h": 0.6757590361445784,
+   "stack": 2.2307590361445784,
+   "fc": 200,
+   "L_exp": 0.18919502713089872,
+   "L_quarter": 0.42875
+  },
+  {
+   "ratio": 4.2,
+   "mouth_m2": 0.44604000000000005,
+   "box_h": 0.7077469879518075,
+   "stack": 2.2627469879518074,
+   "fc": 150,
+   "L_exp": 0.2611382433746242,
+   "L_quarter": 0.5716666666666667
+  },
+  {
+   "ratio": 4.2,
+   "mouth_m2": 0.44604000000000005,
+   "box_h": 0.7077469879518075,
+   "stack": 2.2627469879518074,
+   "fc": 200,
+   "L_exp": 0.19585368253096813,
+   "L_quarter": 0.42875
+  }
+ ],
+ "altec_give": {
+  "extra_height_m": 0.25575903614457846,
+  "new_sub_h": 0.7442409638554215,
+  "sub_loss_L": 102.35247820481935
+ },
+ "triangle": {
+  "leg": 1.4219493661871367,
+  "face": 2.0109400786696754,
+  "proj": 1.0054700393348375,
+  "area": 1.01097,
+  "pair45_front": 1.422,
+  "pair45_wall": 1.5040161235837863,
+  "pair45_hull": 1.5079949999999998,
+  "front_wall_free": 3.3961012676257267,
+  "half_inner_leg": 0.9260141952121217,
+  "half_gross_L": 394.87980442266974,
+  "rect_gross_L": 408.50678699999986,
+  "ply_rect": 4.97673,
+  "ply_half": 5.8438554970868575,
+  "modes_full": [
+   {
+    "f": 128.46079390389204,
+    "m": 1,
+    "n": 0,
+    "p": 0
+   },
+   {
+    "f": 181.67099697209915,
+    "m": 1,
+    "n": 1,
+    "p": 0
+   },
+   {
+    "f": 186.21064060803477,
+    "m": 0,
+    "n": 0,
+    "p": 1
+   },
+   {
+    "f": 226.2224088061855,
+    "m": 1,
+    "n": 0,
+    "p": 1
+   },
+   {
+    "f": 256.9215878077841,
+    "m": 2,
+    "n": 0,
+    "p": 0
+   },
+   {
+    "f": 260.15140556316646,
+    "m": 1,
+    "n": 1,
+    "p": 1
+   },
+   {
+    "f": 287.2470676126932,
+    "m": 2,
+    "n": 1,
+    "p": 0
+   },
+   {
+    "f": 317.30601153669875,
+    "m": 2,
+    "n": 0,
+    "p": 1
+   }
+  ],
+  "modes_half": [
+   {
+    "f": 185.20234450694846,
+    "m": 1,
+    "n": 0,
+    "p": 0
+   },
+   {
+    "f": 186.21064060803477,
+    "m": 0,
+    "n": 0,
+    "p": 1
+   },
+   {
+    "f": 261.9156673850208,
+    "m": 1,
+    "n": 1,
+    "p": 0
+   },
+   {
+    "f": 262.6296081680912,
+    "m": 1,
+    "n": 0,
+    "p": 1
+   },
+   {
+    "f": 321.36306492407545,
+    "m": 1,
+    "n": 1,
+    "p": 1
+   },
+   {
+    "f": 370.4046890138969,
+    "m": 2,
+    "n": 0,
+    "p": 0
+   },
+   {
+    "f": 372.42128121606953,
+    "m": 0,
+    "n": 0,
+    "p": 2
+   }
+  ],
+  "modes_rect": [
+   186.21064060803474,
+   256.3527653213752,
+   258.67269984917044
+  ],
+  "fd_check": {
+   "fd_extrap": [
+    128.41812455812175,
+    181.67669410404406,
+    256.987687798395
+   ],
+   "formula": [
+    128.46079390389204,
+    181.67099697209915,
+    256.9215878077841
+   ]
+  }
+ },
+ "fit_on_triangle": [
+  {
+   "label": "now, flat baffle",
+   "depth": 0.717,
+   "overhang_mm": 61.52996066516248,
+   "chamfer_mm": 61.52996066516248,
+   "chamfer_loss_L": 1.5900931449717053
+  },
+  {
+   "label": "horn 100 mm, wedges kept",
+   "depth": 0.717,
+   "overhang_mm": 61.52996066516248,
+   "chamfer_mm": 68.62174326962352,
+   "depth_with_chamfer": 0.7240917826044609
+  },
+  {
+   "label": "horn 100 mm, slab lost",
+   "depth": 0.6458109939759038,
+   "overhang_mm": -9.659045358933692,
+   "chamfer_mm": 0.0,
+   "depth_with_chamfer": 0.6458109939759038
+  },
+  {
+   "label": "horn 150 mm, wedges kept",
+   "depth": 0.717,
+   "overhang_mm": 61.52996066516248,
+   "chamfer_mm": 68.62174326962352,
+   "depth_with_chamfer": 0.7240917826044609
+  },
+  {
+   "label": "horn 150 mm, slab lost",
+   "depth": 0.6958109939759037,
+   "overhang_mm": 40.34095464106624,
+   "chamfer_mm": 43.14431610520104,
+   "depth_with_chamfer": 0.6986143554400386
+  },
+  {
+   "label": "horn 200 mm, wedges kept",
+   "depth": 0.717,
+   "overhang_mm": 61.52996066516248,
+   "chamfer_mm": 68.62174326962352,
+   "depth_with_chamfer": 0.7240917826044609
+  },
+  {
+   "label": "horn 200 mm, slab lost",
+   "depth": 0.7458109939759038,
+   "overhang_mm": 90.34095464106629,
+   "chamfer_mm": 107.8625285269507,
+   "depth_with_chamfer": 0.7633325678617882
+  },
+  {
+   "label": "horn 250 mm, wedges kept",
+   "depth": 0.7417571566349634,
+   "overhang_mm": 86.28711730012606,
+   "chamfer_mm": 101.93619556150016,
+   "depth_with_chamfer": 0.7574062348963375
+  },
+  {
+   "label": "horn 250 mm, slab lost",
+   "depth": 0.7958109939759037,
+   "overhang_mm": 140.34095464106633,
+   "chamfer_mm": 201.47181868143585,
+   "depth_with_chamfer": 0.8569418580162732
+  },
+  {
+   "label": "horn 300 mm, wedges kept",
+   "depth": 0.7843181334820368,
+   "overhang_mm": 128.84809414719945,
+   "chamfer_mm": 174.93674686210156,
+   "depth_with_chamfer": 0.830406786196939
+  },
+  {
+   "label": "horn 300 mm, slab lost",
+   "depth": 0.8458109939759038,
+   "overhang_mm": 190.34095464106616,
+   "chamfer_mm": NaN,
+   "depth_with_chamfer": NaN
+  }
+ ],
+ "corner_horn": {
+  "L": 0.6354700393348375,
+  "mouth_m2": 0.7722009902091552,
+  "ratio": 7.271195764681311,
+  "rear_L": 47.57913599999999
+ },
+ "cost": [
+  {
+   "L_mm": 100.0,
+   "mode": "wedges kept",
+   "extra_m2": 0.3238798764343995,
+   "extra_kg": 2.6428597917047,
+   "eur_lo": 218.94697277141236,
+   "eur_hi": 511.57828795235395
+  },
+  {
+   "L_mm": 100.0,
+   "mode": "slab lost",
+   "extra_m2": 0.424518111374159,
+   "extra_kg": 3.8746717873673564,
+   "eur_lo": 224.8343095153883,
+   "eur_hi": 521.3905158589805
+  },
+  {
+   "L_mm": 150.0,
+   "mode": "wedges kept",
+   "extra_m2": 0.460113117611091,
+   "extra_kg": 3.7545230397065033,
+   "eur_lo": 266.91661738024885,
+   "eur_hi": 584.8610289670814
+  },
+  {
+   "L_mm": 150.0,
+   "mode": "slab lost",
+   "extra_m2": 0.6691513525508503,
+   "extra_kg": 6.313151035369158,
+   "eur_lo": 279.14535412422475,
+   "eur_hi": 605.2422568737079
+  },
+  {
+   "L_mm": 200.0,
+   "mode": "wedges kept",
+   "extra_m2": 0.6009584491821153,
+   "extra_kg": 4.903820945326061,
+   "eur_lo": 275.15606927715373,
+   "eur_hi": 658.5934487952562
+  },
+  {
+   "L_mm": 200.0,
+   "mode": "slab lost",
+   "extra_m2": 0.9183966841218747,
+   "extra_kg": 8.789264940988716,
+   "eur_lo": 293.72620602112966,
+   "eur_hi": 689.5436767018828
+  },
+  {
+   "L_mm": 250.0,
+   "mode": "wedges kept",
+   "extra_m2": 0.7974964619588397,
+   "extra_kg": 6.7265590731693035,
+   "eur_lo": 326.6535430245921,
+   "eur_hi": 737.7559050409869
+  },
+  {
+   "L_mm": 250.0,
+   "mode": "slab lost",
+   "extra_m2": 1.169661181313998,
+   "extra_kg": 11.281855238076442,
+   "eur_lo": 348.4251791068689,
+   "eur_hi": 774.0419651781149
+  },
+  {
+   "L_mm": 300.0,
+   "mode": "wedges kept",
+   "extra_m2": 1.0336832722488176,
+   "extra_kg": 9.030314012177701,
+   "eur_lo": 380.47047142655583,
+   "eur_hi": 820.7841190442597
+  },
+  {
+   "L_mm": 300.0,
+   "mode": "slab lost",
+   "extra_m2": 1.4219757937995212,
+   "extra_kg": 13.78301447595831,
+   "eur_lo": 403.185583937272,
+   "eur_hi": 858.6426398954534
+  }
+ ]
+}

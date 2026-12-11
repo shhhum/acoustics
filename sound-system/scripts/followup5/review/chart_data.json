@@ -1,0 +1,846 @@
+{
+ "note": "Review of the horn-shape question (report 37). Nothing is measured. All values computed by scripts in scripts/followup5/review/ unless marked [DS].",
+ "series": {
+  "crossover_tradeoff_me464": {
+   "note": "What each low-mid/horn crossover frequency costs with the ME464. USE lobe_lying_1p5m, pair_width and cone_margin_left from this series. The four excursion_margin_* lines here use report 36's method (horn equalised flat far below the crossover) and are SUPERSEDED by the series excursion_margin_corrected; they are kept only to document the error.",
+   "x": {
+    "label": "crossover frequency",
+    "unit": "Hz",
+    "values": [
+     400,
+     450,
+     500,
+     560,
+     630,
+     800
+    ]
+   },
+   "y": {
+    "excursion_margin_report36": {
+     "unit": "dB",
+     "note": "as printed in report 36 (model sensitivity)",
+     "values": [
+      1.6,
+      5.3,
+      8.6,
+      12.0,
+      15.5,
+      21.3
+     ]
+    },
+    "excursion_margin_vs_bc_curve": {
+     "unit": "dB",
+     "note": "same, with B&C published response as the sensitivity (review)",
+     "values": [
+      -2.0,
+      1.7,
+      5.0,
+      8.6,
+      12.2,
+      19.0
+     ]
+    },
+    "excursion_margin_low": {
+     "unit": "dB",
+     "note": "lowest of the readings of B&C rating test",
+     "values": [
+      -3.1,
+      0.5,
+      3.9,
+      7.5,
+      11.1,
+      17.8
+     ]
+    },
+    "excursion_margin_high": {
+     "unit": "dB",
+     "note": "highest of the readings of B&C rating test",
+     "values": [
+      2.6,
+      6.2,
+      9.5,
+      13.0,
+      16.4,
+      22.3
+     ]
+    },
+    "lobe_lying_1p5m": {
+     "unit": "dB",
+     "note": "level at the crossover frequency for a person lying 1.5 m from the stack, re a perfect sum (0.41 m spacing)",
+     "values": [
+      -1.9,
+      -2.5,
+      -3.2,
+      -4.1,
+      -5.5,
+      -10.9
+     ]
+    },
+    "pair_width": {
+     "unit": "deg",
+     "note": "horizontal -6 dB width of the two side-by-side 12-inch cones at that frequency (piston model); the horn is nominally 80 deg",
+     "values": [
+      109,
+      93,
+      82,
+      71,
+      62,
+      48
+     ]
+    },
+    "cone_margin_left": {
+     "unit": "dB",
+     "note": "what is left of the 12-inch pair +1.4 dB club margin (report 36 values; 560 Hz interpolated)",
+     "values": [
+      1.4,
+      0.9,
+      0.5,
+      0.1,
+      -0.2,
+      -0.8
+     ]
+    }
+   }
+  },
+  "bc_mid_response": {
+   "note": "B&C published response of the DCX464 mid section, 2.83 V / 1 m, digitised by report 36 [DS]. Shows the knee near 385 Hz, not 300 Hz.",
+   "x": {
+    "label": "frequency",
+    "unit": "Hz",
+    "values": [
+     200.0,
+     220.2,
+     242.3,
+     266.7,
+     293.6,
+     323.2,
+     355.7,
+     391.5,
+     430.9,
+     474.3,
+     522.1,
+     574.7,
+     632.5,
+     696.2,
+     766.3,
+     843.5,
+     928.4,
+     1021.9,
+     1124.8,
+     1238.1,
+     1362.8,
+     1500.0,
+     1651.0,
+     1817.3,
+     2000.3,
+     2201.7,
+     2423.4
+    ]
+   },
+   "y": {
+    "unit": "dB SPL",
+    "values": [
+     83.51,
+     86.15,
+     88.78,
+     92.55,
+     96.11,
+     99.27,
+     103.4,
+     107.81,
+     108.63,
+     109.2,
+     109.97,
+     109.95,
+     110.81,
+     111.36,
+     111.53,
+     112.34,
+     113.31,
+     113.64,
+     113.98,
+     114.11,
+     114.45,
+     114.28,
+     115.28,
+     115.56,
+     114.14,
+     113.0,
+     111.92
+    ]
+   },
+   "markers": {
+    "minus3dB_Hz": 391,
+    "minus6dB_Hz": 366,
+    "plateau_dB": 110.7
+   }
+  },
+  "me464_label_vs_room_result": {
+   "note": "Which parametric horn stands for the ME464: fit error to the digitised B&C -12 dB contour, and the room evenness each gives (hmodel.py of report 35, toe 45, best tilt). 70x55 p1.3 and 80x60 p1.5 fit about equally and give the same room result.",
+   "rows": [
+    {
+     "ah": 70,
+     "av": 55,
+     "p": 1.3,
+     "rms12": 1.18,
+     "rms_all": 2.99,
+     "sd": 2.14,
+     "p10": -12.8,
+     "tilt": -15
+    },
+    {
+     "ah": 80,
+     "av": 60,
+     "p": 1.3,
+     "rms12": 1.79,
+     "rms_all": 3.72,
+     "sd": 1.98,
+     "p10": -12.0,
+     "tilt": -15
+    },
+    {
+     "ah": 80,
+     "av": 60,
+     "p": 1.5,
+     "rms12": 1.58,
+     "rms_all": 3.65,
+     "sd": 2.12,
+     "p10": -12.2,
+     "tilt": -15
+    },
+    {
+     "ah": 80,
+     "av": 60,
+     "p": 1.6,
+     "rms12": 1.75,
+     "rms_all": 4.09,
+     "sd": 2.19,
+     "p10": -12.3,
+     "tilt": -15
+    },
+    {
+     "ah": 80,
+     "av": 60,
+     "p": 1.7,
+     "rms12": 2.09,
+     "rms_all": 4.53,
+     "sd": 2.26,
+     "p10": -12.3,
+     "tilt": -15
+    },
+    {
+     "ah": 80,
+     "av": 60,
+     "p": 1.8,
+     "rms12": 2.56,
+     "rms_all": 5.1,
+     "sd": 2.33,
+     "p10": -12.4,
+     "tilt": -15
+    },
+    {
+     "ah": 80,
+     "av": 60,
+     "p": 2.0,
+     "rms12": 3.75,
+     "rms_all": 6.36,
+     "sd": 2.47,
+     "p10": -12.4,
+     "tilt": -20
+    },
+    {
+     "ah": 66,
+     "av": 58,
+     "p": 1.3,
+     "rms12": 1.23,
+     "rms_all": 2.82,
+     "sd": 2.22,
+     "p10": -13.0,
+     "tilt": -15
+    },
+    {
+     "ah": 60,
+     "av": 52,
+     "p": 1.2,
+     "rms12": 1.46,
+     "rms_all": 2.68,
+     "sd": 2.24,
+     "p10": -13.6,
+     "tilt": -15
+    }
+   ],
+   "units": {
+    "rms12": "dB rms at the -12 dB contour",
+    "rms_all": "dB rms, all contours",
+    "sd": "dB, sd of level over the floor",
+    "p10": "dB re 1 m on axis, level of the quiet tenth"
+   }
+  },
+  "horizontal_angle_independent": {
+   "note": "Independent direct-sound-only model (review): sd of level over the floor (dB) and quiet-tenth level vs horn angles, lobe exponent 1.3 and 1.7. Reproduces report 35: 90x60 minus 70x55 = -0.25 dB sd, +1.3 dB quiet tenth.",
+   "rows": [
+    {
+     "p": 1.3,
+     "ah": 50,
+     "av": 40,
+     "sd": 3.69,
+     "p10": -18.7
+    },
+    {
+     "p": 1.3,
+     "ah": 60,
+     "av": 40,
+     "sd": 3.25,
+     "p10": -17.4
+    },
+    {
+     "p": 1.3,
+     "ah": 70,
+     "av": 55,
+     "sd": 2.89,
+     "p10": -15.8
+    },
+    {
+     "p": 1.3,
+     "ah": 80,
+     "av": 60,
+     "sd": 2.73,
+     "p10": -15.0
+    },
+    {
+     "p": 1.3,
+     "ah": 90,
+     "av": 60,
+     "sd": 2.64,
+     "p10": -14.5
+    },
+    {
+     "p": 1.3,
+     "ah": 100,
+     "av": 50,
+     "sd": 2.63,
+     "p10": -14.5
+    },
+    {
+     "p": 1.3,
+     "ah": 120,
+     "av": 60,
+     "sd": 2.52,
+     "p10": -13.6
+    },
+    {
+     "p": 1.3,
+     "ah": 60,
+     "av": 80,
+     "sd": 3.16,
+     "p10": -16.5
+    },
+    {
+     "p": 1.7,
+     "ah": 50,
+     "av": 40,
+     "sd": 4.92,
+     "p10": -21.3
+    },
+    {
+     "p": 1.7,
+     "ah": 60,
+     "av": 40,
+     "sd": 4.07,
+     "p10": -18.7
+    },
+    {
+     "p": 1.7,
+     "ah": 70,
+     "av": 55,
+     "sd": 3.36,
+     "p10": -16.3
+    },
+    {
+     "p": 1.7,
+     "ah": 80,
+     "av": 60,
+     "sd": 3.03,
+     "p10": -15.2
+    },
+    {
+     "p": 1.7,
+     "ah": 90,
+     "av": 60,
+     "sd": 2.85,
+     "p10": -14.6
+    },
+    {
+     "p": 1.7,
+     "ah": 100,
+     "av": 50,
+     "sd": 2.83,
+     "p10": -14.5
+    },
+    {
+     "p": 1.7,
+     "ah": 120,
+     "av": 60,
+     "sd": 2.62,
+     "p10": -13.4
+    },
+    {
+     "p": 1.7,
+     "ah": 60,
+     "av": 80,
+     "sd": 3.8,
+     "p10": -16.9
+    }
+   ],
+   "units": {
+    "sd": "dB",
+    "p10": "dB re 1 m on axis"
+   }
+  },
+  "like_for_like": {
+   "note": "hmodel.py: 70x55, 80x60 and a hypothetical 90x60 with the same lobe exponent p. The gap between the ME464 (80x60) and 90x60 is 0.10-0.24 dB sd and 0.5-0.7 dB at the quiet tenth: a tie.",
+   "rows": [
+    {
+     "p": 1.3,
+     "sd70": 2.140389120188923,
+     "sd80": 1.9774246582955832,
+     "sd90": 1.8728086466157836,
+     "p10_70": -12.839673844518845,
+     "p10_80": -12.021674731511805,
+     "p10_90": -11.527354645670258
+    },
+    {
+     "p": 1.6,
+     "sd70": 2.446322171099291,
+     "sd80": 2.1886587686102694,
+     "sd90": 2.022565275882949,
+     "p10_70": -13.251080544201432,
+     "p10_80": -12.259523095769838,
+     "p10_90": -11.657386002543046
+    },
+    {
+     "p": 1.7,
+     "sd70": 2.5438790111048695,
+     "sd80": 2.261300186851603,
+     "sd90": 2.0735264111550933,
+     "p10_70": -13.279755916243749,
+     "p10_80": -12.339918096561057,
+     "p10_90": -11.683951098974116
+    },
+    {
+     "p": 2.0,
+     "sd70": 2.831133663306173,
+     "sd80": 2.46638375990345,
+     "sd90": 2.2236151785943687,
+     "p10_70": -13.509533648885725,
+     "p10_80": -12.44378156914256,
+     "p10_90": -11.80057110107001
+    }
+   ],
+   "units": {
+    "sd": "dB",
+    "p10": "dB"
+   }
+  },
+  "pair_beamwidth": {
+   "note": "Horizontal -6 dB width of the 12-inch pair: point sources 0.33 m apart (report 34), pistons 0.335 m apart (report 36), and one cone alone.",
+   "rows": [
+    {
+     "f": 400,
+     "points": 120.0,
+     "pistons": 109.0,
+     "single": 180.0,
+     "null": null
+    },
+    {
+     "f": 500,
+     "points": 88.0,
+     "pistons": 82.0,
+     "single": 180.0,
+     "null": null
+    },
+    {
+     "f": 600,
+     "points": 71.0,
+     "pistons": 66.0,
+     "single": 180.0,
+     "null": 60.01561247312225
+    },
+    {
+     "f": 630,
+     "points": 67.0,
+     "pistons": 62.0,
+     "single": 180.0,
+     "null": 55.57995819700635
+    },
+    {
+     "f": 700,
+     "points": 59.0,
+     "pistons": 56.0,
+     "single": 180.0,
+     "null": 47.93833533352082
+    },
+    {
+     "f": 800,
+     "points": 51.0,
+     "pistons": 48.0,
+     "single": 180.0,
+     "null": 40.51304897642005
+    },
+    {
+     "f": 1000,
+     "points": 41.0,
+     "pistons": 38.0,
+     "single": 137.0,
+     "null": 31.311927019697592
+    }
+   ],
+   "unit": "deg"
+  },
+  "depth_vs_mouth": {
+   "note": "Lowest crossover (Hz) with >= 6 dB excursion margin vs horn depth and mouth area in the 1-D model, three variants. With the directivity term fixed, a bigger mouth is one step WORSE and everything is one step lower: depth dominates, the exact figures are soft.",
+   "hypex T=2, Keele DI (report 36)": [
+    [
+     630,
+     560,
+     500,
+     400
+    ],
+    [
+     630,
+     560,
+     500,
+     400
+    ],
+    [
+     630,
+     560,
+     500,
+     400
+    ],
+    [
+     630,
+     560,
+     500,
+     400
+    ]
+   ],
+   "exponential, Keele DI": [
+    [
+     630,
+     560,
+     500,
+     400
+    ],
+    [
+     630,
+     560,
+     500,
+     400
+    ],
+    [
+     630,
+     560,
+     500,
+     400
+    ],
+    [
+     630,
+     560,
+     500,
+     400
+    ]
+   ],
+   "hypex T=2, DI fixed 6 dB": [
+    [
+     500,
+     450,
+     400,
+     350
+    ],
+    [
+     500,
+     450,
+     400,
+     350
+    ],
+    [
+     560,
+     500,
+     450,
+     350
+    ],
+    [
+     560,
+     500,
+     450,
+     400
+    ]
+   ],
+   "areas_m2": [
+    0.073,
+    0.114,
+    0.253,
+    0.392
+   ],
+   "depths_m": [
+    0.26,
+    0.36,
+    0.46,
+    0.6
+   ],
+   "unit": "Hz"
+  },
+  "excursion_margin_corrected": {
+   "note": "ME464: diaphragm excursion margin at club peaks vs crossover (0 dB = same peak travel as B&C 110 W rating test in the same model). report36 = horn equalised flat at every frequency incl. far below the crossover; the other lines freeze the equaliser below the crossover. Uncertainty about +-2 dB plus 3 dB if the crest factor is 12 dB.",
+   "x": {
+    "label": "crossover frequency",
+    "unit": "Hz",
+    "values": [
+     350,
+     400,
+     450,
+     500,
+     630
+    ]
+   },
+   "y": {
+    "report36_flat_eq_everywhere": {
+     "unit": "dB",
+     "values": [
+      -2.4,
+      1.6,
+      5.3,
+      8.6,
+      15.5
+     ]
+    },
+    "eq_frozen_model_sensitivity": {
+     "unit": "dB",
+     "values": [
+      9.0,
+      13.7,
+      16.7,
+      18.6,
+      21.2
+     ]
+    },
+    "eq_frozen_bc_curve": {
+     "unit": "dB",
+     "values": [
+      5.7,
+      12.7,
+      15.3,
+      17.3,
+      20.4
+     ]
+    },
+    "eq_frozen_bc_curve_lr48": {
+     "unit": "dB",
+     "values": [
+      9.0,
+      15.2,
+      17.0,
+      18.1,
+      20.2
+     ]
+    }
+   }
+  },
+  "lowest_crossover_by_horn_size_corrected": {
+   "note": "Lowest crossover (Hz) with >= 6 dB excursion margin for horns of five sizes in the 1-D model (size-only stand-ins, not the real products): report 36 method vs equaliser frozen below the crossover. Also sensitivity at 400 Hz (dB, 2.83 V) and club peak volts at 400 / 500 / 630 / 800 Hz.",
+   "rows": [
+    {
+     "horn": "ME464 (538x470 aperture, 0.46 m)",
+     "report36_Hz": 500,
+     "corrected_Hz": 350,
+     "sens_400_dB": 108.9,
+     "by_crossover": {
+      "400": {
+       "margin": 13.7,
+       "v_peak": 15.6,
+       "p_avg": 0.78
+      },
+      "500": {
+       "margin": 18.6,
+       "v_peak": 13.5,
+       "p_avg": 0.56
+      },
+      "630": {
+       "margin": 21.2,
+       "v_peak": 11.9,
+       "p_avg": 0.41
+      },
+      "800": {
+       "margin": 23.9,
+       "v_peak": 10.2,
+       "p_avg": 0.3
+      }
+     }
+    },
+    {
+     "horn": "XT1464-size (0.38x0.30, 0.26 m)",
+     "report36_Hz": 630,
+     "corrected_Hz": 450,
+     "sens_400_dB": 100.8,
+     "by_crossover": {
+      "400": {
+       "margin": 5.1,
+       "v_peak": 23.9,
+       "p_avg": 1.89
+      },
+      "500": {
+       "margin": 13.9,
+       "v_peak": 16.5,
+       "p_avg": 0.95
+      },
+      "630": {
+       "margin": 19.2,
+       "v_peak": 12.6,
+       "p_avg": 0.49
+      },
+      "800": {
+       "margin": 22.9,
+       "v_peak": 9.8,
+       "p_avg": 0.27
+      }
+     }
+    },
+    {
+     "horn": "ME90-size (0.27x0.27, 0.14 m)",
+     "report36_Hz": 710,
+     "corrected_Hz": 560,
+     "sens_400_dB": 92.5,
+     "by_crossover": {
+      "400": {
+       "margin": -3.8,
+       "v_peak": 54.4,
+       "p_avg": 8.85
+      },
+      "500": {
+       "margin": 5.8,
+       "v_peak": 32.7,
+       "p_avg": 4.12
+      },
+      "630": {
+       "margin": 13.0,
+       "v_peak": 22.6,
+       "p_avg": 1.78
+      },
+      "800": {
+       "margin": 17.2,
+       "v_peak": 15.9,
+       "p_avg": 0.73
+      }
+     }
+    },
+    {
+     "horn": "Max box 0.70x0.56, 0.46 m",
+     "report36_Hz": 500,
+     "corrected_Hz": 350,
+     "sens_400_dB": 108.9,
+     "by_crossover": {
+      "400": {
+       "margin": 13.4,
+       "v_peak": 15.2,
+       "p_avg": 0.74
+      },
+      "500": {
+       "margin": 18.8,
+       "v_peak": 13.1,
+       "p_avg": 0.53
+      },
+      "630": {
+       "margin": 21.3,
+       "v_peak": 11.6,
+       "p_avg": 0.39
+      },
+      "800": {
+       "margin": 24.1,
+       "v_peak": 9.9,
+       "p_avg": 0.28
+      }
+     }
+    },
+    {
+     "horn": "Max box 0.70x0.56, 0.60 m",
+     "report36_Hz": 400,
+     "corrected_Hz": 300,
+     "sens_400_dB": 111.4,
+     "by_crossover": {
+      "400": {
+       "margin": 15.8,
+       "v_peak": 14.5,
+       "p_avg": 0.66
+      },
+      "500": {
+       "margin": 19.0,
+       "v_peak": 12.9,
+       "p_avg": 0.5
+      },
+      "630": {
+       "margin": 21.9,
+       "v_peak": 11.3,
+       "p_avg": 0.37
+      },
+      "800": {
+       "margin": 24.4,
+       "v_peak": 9.8,
+       "p_avg": 0.27
+      }
+     }
+    }
+   ]
+  },
+  "horn_options_table": {
+   "note": "The one table for the owner-facing section (report 37 section 9). Costs: horn + one DCX464, EUR ex VAT, from report 34 ([M] where marked there).",
+   "columns": [
+    "option",
+    "size W x H x D mm",
+    "maker coverage deg",
+    "workable crossover Hz",
+    "cone-pair club margin left dB",
+    "cost per top EUR",
+    "data with this driver"
+   ],
+   "rows": [
+    [
+     "B&C ME464",
+     "575 x 505 x 460",
+     "80 x 60 (older sheet 70 x 55)",
+     "400-450",
+     "+1.4 to +0.9",
+     965,
+     "B&C response, impedance, both directivity maps; two press tests"
+    ],
+    [
+     "18 Sound XT1464",
+     "380 x 304 x 257",
+     "60 x 50",
+     "500-650",
+     "+0.5 to -0.3",
+     541,
+     "maker polars; forum measurements"
+    ],
+    [
+     "RCF HF950",
+     "300 x 300 x 208",
+     "90 x 50",
+     "about 600-700 [E]",
+     "about -0.1 to -0.5",
+     529,
+     "none"
+    ],
+    [
+     "Custom horn filling the box",
+     "up to 660 x 540 x 600",
+     "90 x 50",
+     "350-400",
+     "+1.4",
+     "about the same or more [E]",
+     "none until built and measured"
+    ]
+   ]
+  }
+ }
+}

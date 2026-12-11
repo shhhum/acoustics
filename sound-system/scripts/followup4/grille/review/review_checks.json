@@ -1,0 +1,188 @@
+{
+ "il_hex_xi=sqrt(s": {
+  "100": 0.0003030424802714103,
+  "400": 0.004846144024711711,
+  "1000": 0.030200058631016796,
+  "4000": 0.4596763120922678
+ },
+ "lowmid_rereferenced": {
+  "LM1 hex 3 mm 58 %, 30 mm gap": {
+   "report_min": 0.31,
+   "report_max": 1.94,
+   "vs_frame_min": 0.02,
+   "vs_frame_max": 0.22
+  },
+  "LM2 perf steel 51 %": {
+   "report_min": 0.3,
+   "report_max": 1.82,
+   "vs_frame_min": 0.01,
+   "vs_frame_max": 0.09
+  },
+  "LM3 hex 18 mm ply": {
+   "report_min": 0.4,
+   "report_max": 2.66,
+   "vs_frame_min": 0.11,
+   "vs_frame_max": 0.93
+  },
+  "LM4 FRP grating": {
+   "report_min": 0.55,
+   "report_max": 3.47,
+   "vs_frame_min": 0.26,
+   "vs_frame_max": 1.74
+  },
+  "LM5 slats 50 %": {
+   "report_min": 0.55,
+   "report_max": 4.11,
+   "vs_frame_min": 0.27,
+   "vs_frame_max": 2.4
+  },
+  "LM6 slats 25 %, 30 mm": {
+   "report_min": 0.61,
+   "report_max": 6.61,
+   "vs_frame_min": 0.33,
+   "vs_frame_max": 4.96
+  },
+  "LM7 slats 25 %, 100 mm": {
+   "report_min": -0.47,
+   "report_max": 10.21,
+   "vs_frame_min": -2.82,
+   "vs_frame_max": 5.94
+  },
+  "LM8 slats 10 %, 100 mm": {
+   "report_min": -7.04,
+   "report_max": 13.99,
+   "vs_frame_min": -9.39,
+   "vs_frame_max": 10.84
+  }
+ },
+ "port": {
+  "as specialist (zeta0=0, QL=7)|0.58": {
+   "28": -1.08,
+   "30": -1.46,
+   "34": -1.71,
+   "40": -0.57
+  },
+  "as specialist (zeta0=0, QL=7)|0.8": {
+   "28": -0.26,
+   "30": -0.37,
+   "34": -0.45,
+   "40": -0.12
+  },
+  "as specialist (zeta0=0, QL=7)|0.9": {
+   "28": -0.1,
+   "30": -0.14,
+   "34": -0.17,
+   "40": -0.04
+  },
+  "open port already has exit loss zeta0=1 [E]|0.58": {
+   "28": -0.93,
+   "30": -1.2,
+   "34": -1.38,
+   "40": -0.54
+  },
+  "open port already has exit loss zeta0=1 [E]|0.8": {
+   "28": -0.22,
+   "30": -0.3,
+   "34": -0.35,
+   "40": -0.12
+  },
+  "open port already has exit loss zeta0=1 [E]|0.9": {
+   "28": -0.08,
+   "30": -0.11,
+   "34": -0.13,
+   "40": -0.04
+  },
+  "QL=15 (tight box)|0.58": {
+   "28": -1.14,
+   "30": -1.75,
+   "34": -2.44,
+   "40": -0.65
+  },
+  "QL=15 (tight box)|0.8": {
+   "28": -0.28,
+   "30": -0.46,
+   "34": -0.7,
+   "40": -0.14
+  },
+  "QL=15 (tight box)|0.9": {
+   "28": -0.1,
+   "30": -0.18,
+   "34": -0.27,
+   "40": -0.05
+  },
+  "zeta -30 %|0.58": {
+   "28": -0.8,
+   "30": -1.1,
+   "34": -1.29,
+   "40": -0.4
+  },
+  "zeta -30 %|0.8": {
+   "28": -0.19,
+   "30": -0.27,
+   "34": -0.32,
+   "40": -0.09
+  },
+  "zeta -30 %|0.9": {
+   "28": -0.07,
+   "30": -0.1,
+   "34": -0.12,
+   "40": -0.03
+  },
+  "zeta +30 %|0.58": {
+   "28": -1.33,
+   "30": -1.78,
+   "34": -2.07,
+   "40": -0.72
+  },
+  "zeta +30 %|0.8": {
+   "28": -0.34,
+   "30": -0.48,
+   "34": -0.57,
+   "40": -0.16
+  },
+  "zeta +30 %|0.9": {
+   "28": -0.13,
+   "30": -0.18,
+   "34": -0.22,
+   "40": -0.06
+  }
+ },
+ "panel": {
+  "steel 1.5 mm": {
+   "whole sub front, edges simply supported": 11.1,
+   "fixings 200 mm: specialist (line support, 19.74)": 145,
+   "fixings 200 mm: point supports, cylindrical mode (9.87)": 72,
+   "fixings 200 mm: corner-point-supported square (7.12)": 52,
+   "fixings 150 mm: specialist (line support, 19.74)": 258,
+   "fixings 150 mm: point supports, cylindrical mode (9.87)": 129,
+   "fixings 150 mm: corner-point-supported square (7.12)": 93
+  },
+  "steel 3 mm": {
+   "whole sub front, edges simply supported": 22.1,
+   "fixings 200 mm: specialist (line support, 19.74)": 290,
+   "fixings 200 mm: point supports, cylindrical mode (9.87)": 145,
+   "fixings 200 mm: corner-point-supported square (7.12)": 105,
+   "fixings 150 mm: specialist (line support, 19.74)": 515,
+   "fixings 150 mm: point supports, cylindrical mode (9.87)": 258,
+   "fixings 150 mm: corner-point-supported square (7.12)": 186
+  },
+  "ply 12 mm": {
+   "whole sub front, edges simply supported": 63.8,
+   "fixings 200 mm: specialist (line support, 19.74)": 835,
+   "fixings 200 mm: point supports, cylindrical mode (9.87)": 418,
+   "fixings 200 mm: corner-point-supported square (7.12)": 301,
+   "fixings 150 mm: specialist (line support, 19.74)": 1485,
+   "fixings 150 mm: point supports, cylindrical mode (9.87)": 742,
+   "fixings 150 mm: corner-point-supported square (7.12)": 536
+  },
+  "ply 18 mm": {
+   "whole sub front, edges simply supported": 95.7,
+   "fixings 200 mm: specialist (line support, 19.74)": 1253,
+   "fixings 200 mm: point supports, cylindrical mode (9.87)": 626,
+   "fixings 200 mm: corner-point-supported square (7.12)": 452,
+   "fixings 150 mm: specialist (line support, 19.74)": 2227,
+   "fixings 150 mm: point supports, cylindrical mode (9.87)": 1114,
+   "fixings 150 mm: corner-point-supported square (7.12)": 803
+  }
+ }
+}

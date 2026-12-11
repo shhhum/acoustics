@@ -1,0 +1,714 @@
+[
+ {
+  "id": "ME464",
+  "name": "B&C ME464",
+  "throat": 1.4,
+  "cov": [
+   80,
+   60
+  ],
+  "cov_alt": [
+   70,
+   55
+  ],
+  "dims": [
+   575,
+   505,
+   460
+  ],
+  "cutoff": 300,
+  "rec_xo": null,
+  "xo_est": 400,
+  "xo_basis": "B&C: loads to 300 Hz; trade-press test of DCX354 on it: output to ~350 Hz",
+  "kg": 4.8,
+  "material": "polyurethane",
+  "price_eur": 506,
+  "price_note": "EUR 506 ex VAT Sonovente [RT]; USD 780 Parts Express [RT]; ~EUR 428-466 blue-music (qty) [RT]",
+  "polar": "colour maps (H and V) in datasheet, measured with DCX464; no beamwidth table or CLF/GLL found",
+  "status": "current",
+  "group": "baseline",
+  "src": [
+   "https://www.bcspeakers.com/en/products/horn/1-4/0/ME464",
+   "https://marketing.bcspeakers.com/ME464.pdf",
+   "https://hifi-selbstbau.de/images/stories/chassis/BC_DCX464+SEOS30/ME464_Horn.pdf",
+   "https://www.sonovente.com/en-gb/b-and-c-me464-p74367.html"
+  ]
+ },
+ {
+  "id": "HF950",
+  "name": "RCF HF950",
+  "throat": 1.4,
+  "cov": [
+   90,
+   50
+  ],
+  "dims": [
+   300,
+   300,
+   208
+  ],
+  "cutoff": 400,
+  "rec_xo": null,
+  "xo_est": 700,
+  "xo_basis": "[E] maker says \"loading down to 400 Hz\" but mouth is 0.30 m; planned as 1.75 x cutoff",
+  "kg": null,
+  "material": "structural polyurethane",
+  "price_eur": 70,
+  "price_note": "price not found; ~EUR 70 [M]",
+  "polar": "datasheet polars",
+  "status": "current",
+  "group": "shortlist",
+  "src": [
+   "https://www.lautsprechershop.de/pdf/rcf/rcf_hf950.pdf",
+   "https://www.rcf.it/en/products/product-detail/hf950"
+  ]
+ },
+ {
+  "id": "XT1464",
+  "name": "18 Sound XT1464",
+  "throat": 1.4,
+  "cov": [
+   60,
+   50
+  ],
+  "dims": [
+   380,
+   304,
+   257
+  ],
+  "cutoff": 500,
+  "rec_xo": 800,
+  "xo_est": 600,
+  "xo_basis": "forum builders ran the DCX464 on it at 500-650 Hz [FORUM]; maker says usable >500 Hz, crossover >=800 Hz",
+  "kg": 1.3,
+  "material": "polyurethane",
+  "price_eur": 82,
+  "price_note": "EUR 82 Thomann guideline [RT]",
+  "polar": "beamwidth, DI and polar maps in datasheet",
+  "status": "current",
+  "group": "shortlist",
+  "src": [
+   "https://en.toutlehautparleur.com/media/catalog/product/datasheet/eighteen_sound/XT1464.pdf",
+   "https://thomann.ae/eighteensound_xt_1464.htm"
+  ]
+ },
+ {
+  "id": "BMS2236",
+  "name": "BMS 2236 (2\" throat)",
+  "throat": 2.0,
+  "cov": [
+   60,
+   40
+  ],
+  "dims": [
+   498,
+   348,
+   265
+  ],
+  "cutoff": 400,
+  "rec_xo": null,
+  "xo_est": 550,
+  "xo_basis": "[E] 400 Hz cutoff [DS/RT], planned as ~1.4 x cutoff; no DCX464 data",
+  "kg": null,
+  "material": "fibreglass",
+  "price_eur": 150,
+  "price_note": "price not found; ~EUR 150 [M]; Adam Hall shows an archive page as well as a shop page",
+  "polar": "datasheet",
+  "status": "check stock",
+  "group": "shortlist",
+  "src": [
+   "https://www.adamhall.com/shop/en/diy-speakers/2236-bms2236",
+   "https://en.toutlehautparleur.com:443/horn-bms-2236-for-compression-driver-with-2-inch-exit.html"
+  ]
+ },
+ {
+  "id": "JBL2380A",
+  "name": "JBL 2380A (2\" throat)",
+  "throat": 2.0,
+  "cov": [
+   90,
+   40
+  ],
+  "dims": [
+   445,
+   279,
+   236
+  ],
+  "cutoff": 400,
+  "rec_xo": 500,
+  "xo_est": 600,
+  "xo_basis": "JBL brochure: usable to 400 Hz, crossover >=500 Hz; [E] +adapter, diffraction-slot horn",
+  "kg": 2.2,
+  "material": "structural foam / fibreglass",
+  "price_eur": 170,
+  "price_note": "~USD 190 [M]; listed by Adorama [RT], price not captured",
+  "polar": "full JBL polar set",
+  "status": "current (old design, 1980s)",
+  "group": "shortlist",
+  "src": [
+   "https://www.fullcompass.com/common/files/7942-2380ASpecsSheet.pdf",
+   "https://www.audio-database.com/JBL/unit/2380a.html",
+   "https://jblpro.com/en-US/products/2380a"
+  ]
+ },
+ {
+  "id": "LTH142",
+  "name": "FaitalPRO LTH142",
+  "throat": 1.4,
+  "cov": [
+   60,
+   50
+  ],
+  "dims": [
+   350,
+   240,
+   233
+  ],
+  "cutoff": 500,
+  "rec_xo": 800,
+  "xo_est": 800,
+  "xo_basis": "maker: range from 0.5 kHz, recommended crossover 0.8 kHz",
+  "kg": 0.89,
+  "material": "aluminium",
+  "price_eur": 100,
+  "price_note": "EUR 72 ex VAT Sonovente, EUR 100 Soundimports, USD 170 Parts Express [RT]",
+  "polar": "datasheet",
+  "status": "current",
+  "group": "shortlist",
+  "src": [
+   "https://www.lautsprechershop.de/pdf/faital_pro/faital_pro_lth142.pdf",
+   "https://www.soundimports.eu/en/faitalpro-lth142.html"
+  ]
+ },
+ {
+  "id": "XR1496C",
+  "name": "18 Sound XR1496C",
+  "throat": 1.4,
+  "cov": [
+   90,
+   60
+  ],
+  "dims": [
+   270,
+   270,
+   180
+  ],
+  "cutoff": null,
+  "rec_xo": 800,
+  "xo_est": 900,
+  "xo_basis": "maker: constant directivity down to 1.2 kHz; retailer: 0.8 kHz cutoff",
+  "kg": 1.4,
+  "material": "composite",
+  "price_eur": 100,
+  "price_note": "GBP 87 incl VAT Bax [RT]",
+  "polar": "beamwidth, DI and polar maps in datasheet",
+  "status": "current",
+  "group": "shortlist",
+  "src": [
+   "https://en.toutlehautparleur.com/media/catalog/product/datasheet/eighteen_sound/XR1496C.pdf",
+   "https://www.bax-shop.co.uk/horns/18-sound-xr1496c-1-4-inch-horn"
+  ]
+ },
+ {
+  "id": "ME90",
+  "name": "B&C ME90",
+  "throat": 1.4,
+  "cov": [
+   80,
+   60
+  ],
+  "dims": [
+   270,
+   270,
+   138
+  ],
+  "cutoff": 900,
+  "rec_xo": null,
+  "xo_est": 1000,
+  "xo_basis": "maker cutoff 0.9 kHz",
+  "kg": 1.45,
+  "material": "cast aluminium",
+  "price_eur": 90,
+  "price_note": "~EUR 90 [M]",
+  "polar": "datasheet",
+  "status": "current",
+  "group": "too small",
+  "src": [
+   "https://www.bcspeakers.com/en/products/horn/1-4/0/ME90"
+  ]
+ },
+ {
+  "id": "ME60",
+  "name": "B&C ME60 (2\" throat)",
+  "throat": 2.0,
+  "cov": [
+   60,
+   40
+  ],
+  "dims": [
+   270,
+   237,
+   202
+  ],
+  "cutoff": 800,
+  "rec_xo": null,
+  "xo_est": 900,
+  "xo_basis": "maker cutoff 0.8 kHz",
+  "kg": 1.69,
+  "material": "cast aluminium",
+  "price_eur": null,
+  "price_note": "not found",
+  "polar": "datasheet",
+  "status": "current",
+  "group": "too small",
+  "src": [
+   "https://www.bcspeakers.com/en/products/horn/2-0/0/ME60"
+  ]
+ },
+ {
+  "id": "XR1464C",
+  "name": "18 Sound XR1464C",
+  "throat": 1.4,
+  "cov": [
+   60,
+   40
+  ],
+  "dims": [
+   270,
+   270,
+   null
+  ],
+  "cutoff": 800,
+  "rec_xo": 800,
+  "xo_est": 900,
+  "xo_basis": "maker: usable above 800 Hz",
+  "kg": null,
+  "material": "composite",
+  "price_eur": null,
+  "price_note": "not found",
+  "polar": "datasheet",
+  "status": "current",
+  "group": "too small",
+  "src": [
+   "https://en.toutlehautparleur.com/media/catalog/product/datasheet/eighteen_sound/XR1464C.pdf"
+  ]
+ },
+ {
+  "id": "HF94",
+  "name": "RCF HF94",
+  "throat": 1.4,
+  "cov": [
+   90,
+   40
+  ],
+  "dims": [
+   250,
+   250,
+   150
+  ],
+  "cutoff": 500,
+  "rec_xo": null,
+  "xo_est": 900,
+  "xo_basis": "[E] maker cutoff 500 Hz, mouth 0.25 m",
+  "kg": 1.3,
+  "material": "aluminium",
+  "price_eur": null,
+  "price_note": "not found",
+  "polar": "datasheet polars",
+  "status": "current",
+  "group": "too small",
+  "src": [
+   "https://www.lautsprechershop.de/pdf/rcf/rcf_hf94.pdf"
+  ]
+ },
+ {
+  "id": "HF64",
+  "name": "RCF HF64",
+  "throat": 1.4,
+  "cov": [
+   60,
+   40
+  ],
+  "dims": [
+   250,
+   250,
+   179
+  ],
+  "cutoff": 500,
+  "rec_xo": null,
+  "xo_est": 900,
+  "xo_basis": "[E] maker cutoff 500 Hz, mouth 0.25 m",
+  "kg": null,
+  "material": "aluminium",
+  "price_eur": null,
+  "price_note": "one retailer lists it as discontinued",
+  "polar": "datasheet polars",
+  "status": "possibly discontinued",
+  "group": "too small",
+  "src": [
+   "https://www.lautsprechershop.de/pdf/rcf/rcf_hf64.pdf"
+  ]
+ },
+ {
+  "id": "ME148",
+  "name": "B&C ME148 (line-array waveguide)",
+  "throat": 1.4,
+  "cov": [
+   120,
+   10
+  ],
+  "dims": [
+   240,
+   80,
+   175
+  ],
+  "cutoff": 500,
+  "rec_xo": null,
+  "xo_est": 500,
+  "xo_basis": "B&C: for DCX464 use to 500 Hz, in arrays only",
+  "kg": 0.75,
+  "material": "polycarbonate",
+  "price_eur": null,
+  "price_note": "not found",
+  "polar": "datasheet",
+  "status": "current",
+  "group": "wrong type",
+  "src": [
+   "https://www.bcspeakers.com/en/products/horn/1-4/0/ME148"
+  ]
+ },
+ {
+  "id": "Limmer250",
+  "name": "Limmer 250 (1.4\" or 2\")",
+  "throat": 1.4,
+  "cov": [
+   60,
+   40
+  ],
+  "dims": [
+   390,
+   280,
+   225
+  ],
+  "cutoff": 800,
+  "rec_xo": null,
+  "xo_est": 900,
+  "xo_basis": "retailer: usable cutoff 800 Hz",
+  "kg": null,
+  "material": "fibreglass/PU",
+  "price_eur": 224,
+  "price_note": "EUR 224 ex VAT Sonovente (2\" version) [RT]; coverage is [M]",
+  "polar": "none found",
+  "status": "current",
+  "group": "too small",
+  "src": [
+   "https://www.sonovente.com/en-gb/limmer-horns-250-2-p71497.html"
+  ]
+ },
+ {
+  "id": "JBL2386",
+  "name": "JBL 2386 (2\" throat)",
+  "throat": 2.0,
+  "cov": [
+   40,
+   20
+  ],
+  "dims": [
+   445,
+   279,
+   359
+  ],
+  "cutoff": 350,
+  "rec_xo": 400,
+  "xo_est": 450,
+  "xo_basis": "JBL: usable 350-400 Hz, crossover >=400 Hz",
+  "kg": 5.5,
+  "material": "fibreglass",
+  "price_eur": null,
+  "price_note": "not found",
+  "polar": "full JBL polar set",
+  "status": "current/old",
+  "group": "wrong coverage",
+  "src": [
+   "https://www.fullcompass.com/common/files/7945-2386SpecsSheet.pdf"
+  ]
+ },
+ {
+  "id": "JBL2360A",
+  "name": "JBL 2360A (2\" throat)",
+  "throat": 2.0,
+  "cov": [
+   90,
+   40
+  ],
+  "dims": [
+   795,
+   795,
+   815
+  ],
+  "cutoff": 350,
+  "rec_xo": null,
+  "xo_est": 400,
+  "xo_basis": "JBL brochure: full loading to 350 Hz",
+  "kg": null,
+  "material": "fibreglass",
+  "price_eur": null,
+  "price_note": "used only; depth is [M]",
+  "polar": "full JBL polar set",
+  "status": "discontinued",
+  "group": "does not fit",
+  "src": [
+   "https://manualmachine.com/jbl/2360a/2364098-brochure"
+  ]
+ },
+ {
+  "id": "K402",
+  "name": "Klipsch K-402 (2\" throat)",
+  "throat": 2.0,
+  "cov": [
+   90,
+   60
+  ],
+  "dims": [
+   900,
+   530,
+   420
+  ],
+  "cutoff": null,
+  "rec_xo": null,
+  "xo_est": 350,
+  "xo_basis": "forum: used at 200-500 Hz [FORUM]; coverage is [M]",
+  "kg": null,
+  "material": "ABS",
+  "price_eur": null,
+  "price_note": "not sold as a catalogue part",
+  "polar": "none public",
+  "status": "not a catalogue part",
+  "group": "does not fit",
+  "src": [
+   "https://www.diyaudio.com/community/goto/post?id=4967627"
+  ]
+ },
+ {
+  "id": "EVHP940",
+  "name": "Electro-Voice HP940 (2\" throat)",
+  "throat": 2.0,
+  "cov": [
+   90,
+   40
+  ],
+  "dims": [
+   533,
+   330,
+   284
+  ],
+  "cutoff": 500,
+  "rec_xo": null,
+  "xo_est": 600,
+  "xo_basis": "EV: horizontal control from 500 Hz, vertical from 1.2 kHz",
+  "kg": 3.2,
+  "material": "fibreglass",
+  "price_eur": null,
+  "price_note": "used only [M]",
+  "polar": "EV data sheet",
+  "status": "discontinued [M]",
+  "group": "discontinued",
+  "src": [
+   "https://www.manualsdir.com/manuals/80979/electro-voice-constant-directivity-horn-hp940.html"
+  ]
+ },
+ {
+  "id": "SEOS30",
+  "name": "SEOS-30 (2\" throat, DIY group buy)",
+  "throat": 2.0,
+  "cov": [
+   90,
+   40
+  ],
+  "dims": [
+   762,
+   400,
+   250
+  ],
+  "cutoff": null,
+  "rec_xo": null,
+  "xo_est": 600,
+  "xo_basis": "forum: a Celestion measurement of the Axi2050 on it falls below 600 Hz [FORUM]; dims and coverage are [M]",
+  "kg": null,
+  "material": "fibreglass",
+  "price_eur": null,
+  "price_note": "availability not confirmed",
+  "polar": "none official",
+  "status": "availability unknown",
+  "group": "does not fit",
+  "src": [
+   "https://www.diyaudio.com/community/goto/post?id=5926765"
+  ]
+ },
+ {
+  "id": "ES290",
+  "name": "Joseph Crowe ES-290 biradial (wood, No. 1670)",
+  "throat": 1.4,
+  "cov": [
+   90,
+   40
+  ],
+  "dims": [
+   780,
+   300,
+   480
+  ],
+  "cutoff": 290,
+  "rec_xo": null,
+  "xo_est": 400,
+  "xo_basis": "290 Hz exponential flare; maker tested the DCX464 on it; dims and coverage are [M]",
+  "kg": null,
+  "material": "CNC wood / 3D-print plans",
+  "price_eur": null,
+  "price_note": "CAD plans or finished wood horn; price not retrieved (site rate-limited)",
+  "polar": "maker blog measurements; not constant directivity",
+  "status": "made to order",
+  "group": "does not fit",
+  "src": [
+   "https://josephcrowe.com/blogs/news/b-c-fb464-16-passive-crossover-test"
+  ]
+ },
+ {
+  "id": "AH340",
+  "name": "Azura AH-340 (round, Le Cleac'h)",
+  "throat": 1.4,
+  "cov": [
+   60,
+   60
+  ],
+  "dims": [
+   505,
+   505,
+   460
+  ],
+  "cutoff": 340,
+  "rec_xo": null,
+  "xo_est": 600,
+  "xo_basis": "[M] round Le Cleac'h horns are normally crossed at ~2 x cutoff; dims from a used-sale post [FORUM]; coverage narrows with frequency (not constant)",
+  "kg": null,
+  "material": "fibreglass",
+  "price_eur": null,
+  "price_note": "used pair ~AUD 500 [FORUM]",
+  "polar": "none",
+  "status": "small maker (NZ)",
+  "group": "wrong type",
+  "src": [
+   "https://www.stereonet.com/forums/topic/34996-fs-azurahorn-ah-340-horns/"
+  ]
+ },
+ {
+  "id": "A520G2",
+  "name": "at-horns A520G2 (round, 3D-print files)",
+  "throat": 1.4,
+  "cov": [
+   80,
+   80
+  ],
+  "dims": [
+   520,
+   520,
+   174
+  ],
+  "cutoff": null,
+  "rec_xo": null,
+  "xo_est": 700,
+  "xo_basis": "designer: A460G2 matches it \"down to about 600 Hz\"; coverage is [M]",
+  "kg": null,
+  "material": "3D print",
+  "price_eur": null,
+  "price_note": "files via Cults3D",
+  "polar": "BEM simulations and designer measurements",
+  "status": "DIY files only",
+  "group": "wrong type",
+  "src": [
+   "https://at-horns.eu/gen2.html"
+  ]
+ },
+ {
+  "id": "BigRed",
+  "name": "Celestion \"Big Red Horn\" (2\" throat, show piece)",
+  "throat": 2.0,
+  "cov": [
+   90,
+   45
+  ],
+  "dims": [
+   null,
+   null,
+   null
+  ],
+  "cutoff": 400,
+  "rec_xo": null,
+  "xo_est": 500,
+  "xo_basis": "press: 400 Hz cutoff, built for the Axi2050",
+  "kg": null,
+  "material": "fibreglass",
+  "price_eur": null,
+  "price_note": "not a catalogue product",
+  "polar": "none",
+  "status": "not for sale",
+  "group": "not purchasable",
+  "src": [
+   "https://www.audioxpress.com/news/celestion-features-big-red-horn-for-axi2050-axiperiodic-driver-at-prolight-sound-2019"
+  ]
+ },
+ {
+  "id": "Tromba",
+  "name": "B&C \"Tromba\" prototype (pre-ME464)",
+  "throat": 1.4,
+  "cov": [
+   80,
+   60
+  ],
+  "dims": [
+   597,
+   445,
+   445
+  ],
+  "cutoff": 300,
+  "rec_xo": null,
+  "xo_est": 400,
+  "xo_basis": "press test: DCX464 -3 dB at 300 Hz on it",
+  "kg": null,
+  "material": "3D print + fibreglass",
+  "price_eur": null,
+  "price_note": "never sold; became the ME464",
+  "polar": "horizontal 0-45 deg only (press test)",
+  "status": "not for sale",
+  "group": "not purchasable",
+  "src": [
+   "https://audioxpress.com/article/test-bench-b-c-speakers-dcx464-high-power-coaxial-compression-driver-and-horn"
+  ]
+ },
+ {
+  "id": "CUSTOM90",
+  "name": "Custom 90x50 horn filling the box (hypothetical)",
+  "throat": 1.4,
+  "cov": [
+   90,
+   50
+  ],
+  "dims": [
+   660,
+   540,
+   480
+  ],
+  "cutoff": 300,
+  "rec_xo": null,
+  "xo_est": 400,
+  "xo_basis": "[E] same flare rate and length as the ME464",
+  "kg": null,
+  "material": "CNC ply or 3D print + fibreglass",
+  "price_eur": null,
+  "price_note": "one-off; not priced here",
+  "polar": "none until built and measured",
+  "status": "does not exist",
+  "group": "custom",
+  "src": []
+ }
+]

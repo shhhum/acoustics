@@ -1,0 +1,70 @@
+BEAMWIDTH (-6 dB, degrees; 180 = no control)
+  f Hz | 12-in pair H (side by side) | 12-in pair V | ME464 (digitised map) H/V | XT1464-size 60x50, 0.38x0.30 m H/V | ME90-size 80x60, 0.27x0.27 m H/V | custom 90x50, 0.70x0.56 m H/V
+    315 |   180 |   180 |  180/ 180 |  180/ 180 |  180/ 180 |  115/ 143
+    400 |   109 |   180 |  180/ 180 |  166/ 180 |  180/ 180 |   90/ 113
+    500 |    82 |   180 |  124/ 129 |  133/ 169 |  180/ 180 |   90/  90
+    630 |    62 |   180 |   91/  96 |  106/ 134 |  149/ 149 |   90/  72
+    800 |    48 |   180 |   86/  77 |   83/ 105 |  117/ 117 |   90/  56
+   1000 |    38 |   137 |   97/  66 |   67/  84 |   94/  94 |   90/  50
+   1250 |    30 |    96 |   87/  87 |   60/  67 |   80/  75 |   90/  50
+   1600 |    24 |    71 |   93/  73 |   60/  53 |   80/  60 |   90/  50
+
+DIRECTIVITY INDEX (Molloy, dB; 3.0 = half-space, no control): how much each source concentrates sound forward
+  f Hz | 12-in pair | ME464 (digitised map) | XT1464-size 60x50 | ME90-size 80x60 | custom 90x50
+    315 |   3.0 |   3.0 |   3.0 |   3.0 |   5.3
+    400 |   5.2 |   3.0 |   3.4 |   3.0 |   7.0
+    500 |   6.4 |   5.3 |   4.4 |   3.0 |   7.8
+    630 |   7.6 |   7.5 |   5.8 |   4.2 |   8.7
+    800 |   8.7 |   8.5 |   7.5 |   5.9 |   9.6
+   1000 |  10.1 |   8.7 |   9.2 |   7.5 |  10.2
+   1250 |  12.0 |   8.0 |  10.5 |   8.9 |  10.2
+   1600 |  14.2 |   8.5 |  11.5 |   9.8 |  10.2
+
+MATCH at candidate crossovers: horn minus pair, beamwidth H / V (deg) and DI (dB)
+  ME464 (digitised map): 400 Hz H +71 V +0 DI -2.2; 450 Hz H +87 V +0 DI -2.9; 500 Hz H +43 V -51 DI -1.1; 630 Hz H +29 V -84 DI -0.1; 800 Hz H +38 V -103 DI -0.2; 1000 Hz H +59 V -71 DI -1.3; 1200 Hz H +57 V -18 DI -3.6 | DI within 1 dB over [528, 955] Hz
+  XT1464-size 60x50, 0.38x0.30 m: 400 Hz H +57 V +0 DI -1.8; 450 Hz H +55 V +0 DI -2.0; 500 Hz H +52 V -11 DI -2.1; 630 Hz H +43 V -46 DI -1.8; 800 Hz H +35 V -75 DI -1.2; 1000 Hz H +28 V -53 DI -0.9; 1200 Hz H +28 V -32 DI -1.4 | DI within 1 dB over [868, 1113] Hz
+  ME90-size 80x60, 0.27x0.27 m: 400 Hz H +71 V +0 DI -2.2; 450 Hz H +87 V +0 DI -2.9; 500 Hz H +98 V +0 DI -3.4; 630 Hz H +86 V -31 DI -3.4; 800 Hz H +69 V -63 DI -2.9; 1000 Hz H +56 V -43 DI -2.6; 1200 Hz H +48 V -24 DI -2.9 | DI within 1 dB over None Hz
+  custom 90x50, 0.70x0.56 m: 400 Hz H -19 V -67 DI +1.8; 450 Hz H -3 V -80 DI +1.5; 500 Hz H +8 V -90 DI +1.3; 630 Hz H +28 V -108 DI +1.1; 800 Hz H +42 V -124 DI +0.9; 1000 Hz H +52 V -87 DI +0.1; 1200 Hz H +58 V -52 DI -1.5 | DI within 1 dB over [690, 1123] Hz
+  (stacked pair instead of side by side simply swaps the pair H and V columns: e.g. 500 Hz pair H 180 / V 82)
+
+CONTROL vs report 24 item 9 (fc 400 Hz, d 0.41 m, lying 1.5 m): report -2.0 dB @400, -2.7 dB @500, -3.0/-4.0 for d 0.49
+   aligned at (3.0, 0.9): d0.41 -1.9 @400, -2.4 @500;  d0.49 -2.8 @400, -3.5 @500
+   aligned at (3.6, 0.9): d0.41 -2.2 @400, -2.8 @500;  d0.49 -3.3 @400, -4.0 @500
+   aligned at (4.26, 0.9): d0.41 -2.5 @400, -3.1 @500;  d0.49 -3.7 @400, -4.4 @500
+   aligned at (4.26, 1.6): d0.41 -5.0 @400, -5.6 @500;  d0.49 -7.8 @400, -7.2 @500
+
+CROSSOVER LOBE: summed level at the crossover frequency, dB re perfect sum.  Null angle = degrees below horizontal (far field).
+ centre-to-centre 0.31 m (small horn directly above the cones)
+   fc   400 Hz: nulls at none deg (none inside the 2-44 deg listener window) | lying 1.5 m -1.1, seated 1.5 m -0.2, standing 1.5 m -0.3, lying 3 m -0.2, standing 3 m -0.3, lying 5 m -0.0, standing 5 m -0.3
+   fc   450 Hz: nulls at [-75.6] deg (none inside the 2-44 deg listener window) | lying 1.5 m -1.4, seated 1.5 m -0.2, standing 1.5 m -0.4, lying 3 m -0.2, standing 3 m -0.4, lying 5 m -0.0, standing 5 m -0.4
+   fc   500 Hz: nulls at [-57.8] deg (none inside the 2-44 deg listener window) | lying 1.5 m -1.7, seated 1.5 m -0.3, standing 1.5 m -0.5, lying 3 m -0.3, standing 3 m -0.5, lying 5 m -0.0, standing 5 m -0.4
+   fc   630 Hz: nulls at [-38.1] deg (none inside the 2-44 deg listener window) | lying 1.5 m -2.8, seated 1.5 m -0.5, standing 1.5 m -0.8, lying 3 m -0.4, standing 3 m -0.7, lying 5 m -0.0, standing 5 m -0.7
+   fc   800 Hz: nulls at [72.2, -25.5] deg (none inside the 2-44 deg listener window) | lying 1.5 m -5.0, seated 1.5 m -0.8, standing 1.5 m -1.4, lying 3 m -0.7, standing 3 m -1.2, lying 5 m -0.0, standing 5 m -1.2
+   fc  1000 Hz: nulls at [54.5, -17.0] deg (none inside the 2-44 deg listener window) | lying 1.5 m -9.1, seated 1.5 m -1.3, standing 1.5 m -2.3, lying 3 m -1.1, standing 3 m -2.0, lying 5 m -0.0, standing 5 m -1.9
+   fc  1200 Hz: nulls at [46.2, -11.6] deg (none inside the 2-44 deg listener window) | lying 1.5 m -18.9, seated 1.5 m -1.9, standing 1.5 m -3.4, lying 3 m -1.6, standing 3 m -2.9, lying 5 m -0.0, standing 5 m -2.8
+ centre-to-centre 0.41 m (ME464, cones mounted high)
+   fc   400 Hz: nulls at [-51.7] deg (none inside the 2-44 deg listener window) | lying 1.5 m -1.9, seated 1.5 m -0.3, standing 1.5 m -0.7, lying 3 m -0.3, standing 3 m -0.5, lying 5 m -0.0, standing 5 m -0.5
+   fc   450 Hz: nulls at [-42.0] deg (none inside the 2-44 deg listener window) | lying 1.5 m -2.5, seated 1.5 m -0.4, standing 1.5 m -0.9, lying 3 m -0.4, standing 3 m -0.7, lying 5 m -0.0, standing 5 m -0.6
+   fc   500 Hz: nulls at [-35.2] deg (none inside the 2-44 deg listener window) | lying 1.5 m -3.2, seated 1.5 m -0.5, standing 1.5 m -1.1, lying 3 m -0.5, standing 3 m -0.8, lying 5 m -0.0, standing 5 m -0.7
+   fc   630 Hz: nulls at [67.6, -23.8] deg (none inside the 2-44 deg listener window) | lying 1.5 m -5.5, seated 1.5 m -0.8, standing 1.5 m -1.8, lying 3 m -0.8, standing 3 m -1.3, lying 5 m -0.0, standing 5 m -1.2
+   fc   800 Hz: nulls at [51.6, -15.2] deg (none inside the 2-44 deg listener window) | lying 1.5 m -10.9, seated 1.5 m -1.2, standing 1.5 m -3.0, lying 3 m -1.3, standing 3 m -2.2, lying 5 m -0.1, standing 5 m -2.0
+   fc  1000 Hz: nulls at [42.8, -9.1, -83.8] deg (INSIDE 2-44 deg listener window: [42.8]) | lying 1.5 m -29.9, seated 1.5 m -2.0, standing 1.5 m -5.0, lying 3 m -2.0, standing 3 m -3.7, lying 5 m -0.1, standing 5 m -3.2
+   fc  1200 Hz: nulls at [37.5, -5.0, -51.7] deg (INSIDE 2-44 deg listener window: [37.5]) | lying 1.5 m -9.2, seated 1.5 m -3.0, standing 1.5 m -8.2, lying 3 m -3.0, standing 3 m -5.8, lying 5 m -0.1, standing 5 m -5.0
+ centre-to-centre 0.44 m (0.56 m tall custom horn)
+   fc   400 Hz: nulls at [-45.5] deg (none inside the 2-44 deg listener window) | lying 1.5 m -2.2, seated 1.5 m -0.3, standing 1.5 m -0.8, lying 3 m -0.4, standing 3 m -0.6, lying 5 m -0.0, standing 5 m -0.5
+   fc   450 Hz: nulls at [-37.3] deg (none inside the 2-44 deg listener window) | lying 1.5 m -2.9, seated 1.5 m -0.4, standing 1.5 m -1.0, lying 3 m -0.4, standing 3 m -0.8, lying 5 m -0.0, standing 5 m -0.7
+   fc   500 Hz: nulls at [-31.3] deg (none inside the 2-44 deg listener window) | lying 1.5 m -3.7, seated 1.5 m -0.5, standing 1.5 m -1.3, lying 3 m -0.6, standing 3 m -1.0, lying 5 m -0.0, standing 5 m -0.8
+   fc   630 Hz: nulls at [61.6, -21.0] deg (none inside the 2-44 deg listener window) | lying 1.5 m -6.6, seated 1.5 m -0.8, standing 1.5 m -2.1, lying 3 m -0.9, standing 3 m -1.6, lying 5 m -0.0, standing 5 m -1.4
+   fc   800 Hz: nulls at [48.4, -13.1] deg (none inside the 2-44 deg listener window) | lying 1.5 m -14.2, seated 1.5 m -1.4, standing 1.5 m -3.6, lying 3 m -1.5, standing 3 m -2.6, lying 5 m -0.1, standing 5 m -2.3
+   fc  1000 Hz: nulls at [40.6, -7.4, -65.3] deg (INSIDE 2-44 deg listener window: [40.6]) | lying 1.5 m -16.6, seated 1.5 m -2.2, standing 1.5 m -6.3, lying 3 m -2.4, standing 3 m -4.4, lying 5 m -0.1, standing 5 m -3.8
+   fc  1200 Hz: nulls at [35.8, -3.7, -45.5] deg (INSIDE 2-44 deg listener window: [35.8]) | lying 1.5 m -6.5, seated 1.5 m -3.4, standing 1.5 m -10.9, lying 3 m -3.6, standing 3 m -7.0, lying 5 m -0.2, standing 5 m -5.9
+
+12NW100 PAIR IF THE CROSSOVER MOVES UP
+   fc   400 Hz: ka of one cone 0.95; pair beamwidth H 109 / V 180 deg; extra acoustic demand on the pair +0.0 dB -> report-23 margin +1.4 dB becomes +1.4 dB (flat-sensitivity assumption)
+   fc   450 Hz: ka of one cone 1.07; pair beamwidth H 93 / V 180 deg; extra acoustic demand on the pair +0.5 dB -> report-23 margin +1.4 dB becomes +0.9 dB (flat-sensitivity assumption)
+   fc   500 Hz: ka of one cone 1.19; pair beamwidth H 82 / V 180 deg; extra acoustic demand on the pair +0.9 dB -> report-23 margin +1.4 dB becomes +0.5 dB (flat-sensitivity assumption)
+   fc   630 Hz: ka of one cone 1.50; pair beamwidth H 62 / V 180 deg; extra acoustic demand on the pair +1.6 dB -> report-23 margin +1.4 dB becomes -0.2 dB (flat-sensitivity assumption)
+   fc   800 Hz: ka of one cone 1.91; pair beamwidth H 48 / V 180 deg; extra acoustic demand on the pair +2.2 dB -> report-23 margin +1.4 dB becomes -0.8 dB (flat-sensitivity assumption)
+   fc  1000 Hz: ka of one cone 2.38; pair beamwidth H 38 / V 137 deg; extra acoustic demand on the pair +2.6 dB -> report-23 margin +1.4 dB becomes -1.2 dB (flat-sensitivity assumption)
+   fc  1200 Hz: ka of one cone 2.86; pair beamwidth H 32 / V 102 deg; extra acoustic demand on the pair +3.0 dB -> report-23 margin +1.4 dB becomes -1.6 dB (flat-sensitivity assumption)
+   12NW100 voice-coil inductance corner Re/(2 pi Le) = 427 Hz [C from DS Re 5.1 ohm, Le 1.9 mH]; B&C rated range 45-1500 Hz [DS]

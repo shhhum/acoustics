@@ -1,0 +1,368 @@
+[
+ {
+  "name": "C1 12CXN88 coax LF vented 50L Fb60",
+  "model": "12CXN88",
+  "n": 1,
+  "Vcheck": 2.828,
+  "sens283": 96.4,
+  "sens283_150_1k": 96.8,
+  "sens1w": 96.4,
+  "f_minus3": 56.0,
+  "f_minus6": 50.8,
+  "f_hi_minus3": 1206.0,
+  "f_hi_minus6": 1770.0,
+  "resp": {
+   "60": 94.8,
+   "80": 94.4,
+   "100": 93.9,
+   "120": 94.2,
+   "150": 95.0,
+   "200": 96.3,
+   "300": 97.7,
+   "500": 97.8,
+   "700": 96.5,
+   "1000": 94.4,
+   "1500": 91.4
+  },
+  "Vth": 63.2,
+  "maxspl": {
+   "80": {
+    "xmax_lim": 126.4,
+    "volt_lim": 121.4,
+    "limit": 121.4,
+    "by": "thermal",
+    "room3m": 111.8
+   },
+   "100": {
+    "xmax_lim": 127.1,
+    "volt_lim": 120.9,
+    "limit": 120.9,
+    "by": "thermal",
+    "room3m": 111.3
+   },
+   "120": {
+    "xmax_lim": 128.9,
+    "volt_lim": 121.2,
+    "limit": 121.2,
+    "by": "thermal",
+    "room3m": 111.7
+   },
+   "150": {
+    "xmax_lim": 131.8,
+    "volt_lim": 122.0,
+    "limit": 122.0,
+    "by": "thermal",
+    "room3m": 112.5
+   },
+   "200": {
+    "xmax_lim": 136.1,
+    "volt_lim": 123.3,
+    "limit": 123.3,
+    "by": "thermal",
+    "room3m": 112.0
+   },
+   "300": {
+    "xmax_lim": 142.7,
+    "volt_lim": 124.7,
+    "limit": 124.7,
+    "by": "thermal",
+    "room3m": 112.1
+   },
+   "500": {
+    "xmax_lim": 151.4,
+    "volt_lim": 124.8,
+    "limit": 124.8,
+    "by": "thermal",
+    "room3m": 112.2
+   },
+   "1000": {
+    "xmax_lim": 163.3,
+    "volt_lim": 121.4,
+    "limit": 121.4,
+    "by": "thermal",
+    "room3m": 108.8
+   }
+  },
+  "xo": {
+   "80": {
+    "at_fc": {
+     "V": 64.5,
+     "x_mm": 5.98,
+     "x_over_xmax": 0.57,
+     "port_ms": 12.6,
+     "box_gd_ms": 4.25,
+     "lr4_sum_gd_ms": 5.63
+    },
+    "max_x_mm": 10.26,
+    "max_x_f": 33.0,
+    "max_x_over_xmax": 0.98,
+    "max_V": 250.0,
+    "max_V_f": 1460.9,
+    "V_over_Vth": 3.95,
+    "P_peak_W_system": 6122.0,
+    "P_avg_W_12dBcrest": 386.0,
+    "band": {
+     "400": {
+      "V": 130.3,
+      "f": 247.6,
+      "V_over_Vth": 2.06,
+      "P_W": 2671
+     },
+     "1000": {
+      "V": 181.0,
+      "f": 995.3,
+      "V_over_Vth": 2.86,
+      "P_W": 4409
+     }
+    }
+   },
+   "100": {
+    "at_fc": {
+     "V": 68.1,
+     "x_mm": 5.53,
+     "x_over_xmax": 0.53,
+     "port_ms": 6.5,
+     "box_gd_ms": 1.94,
+     "lr4_sum_gd_ms": 4.5
+    },
+    "max_x_mm": 6.05,
+    "max_x_f": 120.6,
+    "max_x_over_xmax": 0.58,
+    "max_V": 250.0,
+    "max_V_f": 1460.9,
+    "V_over_Vth": 3.95,
+    "P_peak_W_system": 6122.0,
+    "P_avg_W_12dBcrest": 386.0,
+    "band": {
+     "400": {
+      "V": 128.3,
+      "f": 247.6,
+      "V_over_Vth": 2.03,
+      "P_W": 2590
+     },
+     "1000": {
+      "V": 181.0,
+      "f": 995.3,
+      "V_over_Vth": 2.86,
+      "P_W": 4408
+     }
+    }
+   },
+   "120": {
+    "at_fc": {
+     "V": 65.7,
+     "x_mm": 4.49,
+     "x_over_xmax": 0.43,
+     "port_ms": 3.7,
+     "box_gd_ms": 1.34,
+     "lr4_sum_gd_ms": 3.75
+    },
+    "max_x_mm": 4.66,
+    "max_x_f": 132.7,
+    "max_x_over_xmax": 0.44,
+    "max_V": 250.0,
+    "max_V_f": 1460.9,
+    "V_over_Vth": 3.95,
+    "P_peak_W_system": 6122.0,
+    "P_avg_W_12dBcrest": 386.0,
+    "band": {
+     "400": {
+      "V": 124.9,
+      "f": 247.6,
+      "V_over_Vth": 1.97,
+      "P_W": 2452
+     },
+     "1000": {
+      "V": 181.0,
+      "f": 995.3,
+      "V_over_Vth": 2.86,
+      "P_W": 4407
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "C2 15CXN88 coax LF vented 90L Fb52",
+  "model": "15CXN88",
+  "n": 1,
+  "Vcheck": 2.828,
+  "sens283": 98.2,
+  "sens283_150_1k": 97.7,
+  "sens1w": 98.2,
+  "f_minus3": 53.3,
+  "f_minus6": 46.2,
+  "f_hi_minus3": 904.0,
+  "f_hi_minus6": 1461.0,
+  "resp": {
+   "60": 96.1,
+   "80": 96.6,
+   "100": 97.0,
+   "120": 97.4,
+   "150": 97.9,
+   "200": 98.5,
+   "300": 98.7,
+   "500": 97.8,
+   "700": 96.5,
+   "1000": 94.6,
+   "1500": 91.8
+  },
+  "Vth": 63.2,
+  "maxspl": {
+   "80": {
+    "xmax_lim": 127.5,
+    "volt_lim": 123.6,
+    "limit": 123.6,
+    "by": "thermal",
+    "room3m": 114.1
+   },
+   "100": {
+    "xmax_lim": 129.4,
+    "volt_lim": 124.0,
+    "limit": 124.0,
+    "by": "thermal",
+    "room3m": 114.4
+   },
+   "120": {
+    "xmax_lim": 131.7,
+    "volt_lim": 124.4,
+    "limit": 124.4,
+    "by": "thermal",
+    "room3m": 114.8
+   },
+   "150": {
+    "xmax_lim": 134.8,
+    "volt_lim": 124.9,
+    "limit": 124.9,
+    "by": "thermal",
+    "room3m": 115.4
+   },
+   "200": {
+    "xmax_lim": 139.3,
+    "volt_lim": 125.5,
+    "limit": 125.5,
+    "by": "thermal",
+    "room3m": 114.2
+   },
+   "300": {
+    "xmax_lim": 146.1,
+    "volt_lim": 125.7,
+    "limit": 125.7,
+    "by": "thermal",
+    "room3m": 113.1
+   },
+   "500": {
+    "xmax_lim": 154.7,
+    "volt_lim": 124.8,
+    "limit": 124.8,
+    "by": "thermal",
+    "room3m": 112.3
+   },
+   "1000": {
+    "xmax_lim": 166.7,
+    "volt_lim": 121.6,
+    "limit": 121.6,
+    "by": "thermal",
+    "room3m": 109.0
+   }
+  },
+  "xo": {
+   "80": {
+    "at_fc": {
+     "V": 49.8,
+     "x_mm": 4.77,
+     "x_over_xmax": 0.5,
+     "port_ms": 6.1,
+     "box_gd_ms": 3.8,
+     "lr4_sum_gd_ms": 5.63
+    },
+    "max_x_mm": 5.45,
+    "max_x_f": 99.5,
+    "max_x_over_xmax": 0.57,
+    "max_V": 240.6,
+    "max_V_f": 1460.9,
+    "V_over_Vth": 3.8,
+    "P_peak_W_system": 6099.0,
+    "P_avg_W_12dBcrest": 385.0,
+    "band": {
+     "400": {
+      "V": 113.8,
+      "f": 381.3,
+      "V_over_Vth": 1.8,
+      "P_W": 2732
+     },
+     "1000": {
+      "V": 177.8,
+      "f": 995.3,
+      "V_over_Vth": 2.81,
+      "P_W": 4487
+     }
+    }
+   },
+   "100": {
+    "at_fc": {
+     "V": 47.8,
+     "x_mm": 3.84,
+     "x_over_xmax": 0.4,
+     "port_ms": 3.1,
+     "box_gd_ms": 2.28,
+     "lr4_sum_gd_ms": 4.5
+    },
+    "max_x_mm": 4.02,
+    "max_x_f": 114.9,
+    "max_x_over_xmax": 0.42,
+    "max_V": 240.6,
+    "max_V_f": 1460.9,
+    "V_over_Vth": 3.8,
+    "P_peak_W_system": 6099.0,
+    "P_avg_W_12dBcrest": 385.0,
+    "band": {
+     "400": {
+      "V": 113.5,
+      "f": 381.3,
+      "V_over_Vth": 1.79,
+      "P_W": 2717
+     },
+     "1000": {
+      "V": 177.8,
+      "f": 995.3,
+      "V_over_Vth": 2.81,
+      "P_W": 4487
+     }
+    }
+   },
+   "120": {
+    "at_fc": {
+     "V": 45.6,
+     "x_mm": 2.96,
+     "x_over_xmax": 0.31,
+     "port_ms": 1.8,
+     "box_gd_ms": 1.66,
+     "lr4_sum_gd_ms": 3.75
+    },
+    "max_x_mm": 3.02,
+    "max_x_f": 132.7,
+    "max_x_over_xmax": 0.32,
+    "max_V": 240.6,
+    "max_V_f": 1460.9,
+    "V_over_Vth": 3.8,
+    "P_peak_W_system": 6099.0,
+    "P_avg_W_12dBcrest": 385.0,
+    "band": {
+     "400": {
+      "V": 112.9,
+      "f": 381.3,
+      "V_over_Vth": 1.79,
+      "P_W": 2690
+     },
+     "1000": {
+      "V": 177.8,
+      "f": 995.3,
+      "V_over_Vth": 2.81,
+      "P_W": 4486
+     }
+    }
+   }
+  }
+ }
+]

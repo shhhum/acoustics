@@ -1,0 +1,39 @@
+=== 1. self-checks ===
+on-axis 1/2/4 m, 1 kHz, dB re 1 m:  [-5.0000e-03 -6.0310e+00 -1.2061e+01] (expect 0, -6.02, -12.04 minus air 0.005 dB/m)
+mirror symmetry L vs R, max |diff| dB: 2.6645352591003757e-15
+power budget sums to 1.0  DI (A-wtd mean of bands) 11.1 dB
+floor image, 1 kHz: model 0.013323  hand 0.013323
+
+=== 2. lobe vs digitised ME464 contours (half-angles, deg) ===
+band   H: -6   -12   -18   -24 |  V: -6   -12   -18   -24   (TABLE anchors; -12..-24 are the digitised data by construction)
+  500   46.0  76.3 115.2 170.0 |  55.0  79.4 111.2 170.0
+ 1000   40.0  63.7  90.7 151.1 |  30.0  54.3  83.3 131.5
+ 2000   40.0  62.4  82.9 110.5 |  30.0  50.2  69.1 101.8
+ 4000   40.0  57.6  72.1  95.4 |  30.0  49.2  65.7  91.0
+ 8000   40.0  54.3  66.8  83.6 |  30.0  45.2  59.0  79.2
+lobe COS (80x60): rms error at the digitised -12/-18/-24 dB contour angles = 8.3 dB
+lobe P13 (80x60): rms error at the digitised -12/-18/-24 dB contour angles = 3.6 dB
+
+=== 3. CONTROL vs report 35 (reflections off, 45 deg, source 0.76/0.76/1.70 m, tilt 10 deg, r35 floor) ===
+horn    lobe   | sd direct-only | sd r35-like refl. | sd dead | sd medium | q10 direct | recorded r35 sd (its own reflections)
+70x55   TABLE  |      2.95      |        2.32       |   2.44  |    2.19   |    -15.3   | 2.14-2.16
+70x55   COS    |      3.64      |        3.10       |   3.18  |    2.94   |    -16.5   | 2.14-2.16
+70x55   P13    |      2.83      |        2.20       |   2.32  |    2.08   |    -15.6   | 2.14-2.16
+80x60   TABLE  |      2.98      |        2.34       |   2.46  |    2.21   |    -15.0   | 1.98
+80x60   COS    |      3.33      |        2.78       |   2.87  |    2.63   |    -15.6   | 1.98
+80x60   P13    |      2.72      |        2.07       |   2.20  |    1.95   |    -15.0   | 1.98
+90x60   TABLE  |      2.95      |        2.32       |   2.44  |    2.19   |    -14.8   | 1.87
+90x60   COS    |      3.15      |        2.58       |   2.68  |    2.44   |    -15.1   | 1.87
+90x60   P13    |      2.67      |        2.01       |   2.14  |    1.89   |    -14.7   | 1.87
+
+Toe-in at the fixed control position, 70x55 (recorded r35 sd: 20:2.46 30:2.24 35:2.19 40:2.16 45:2.14 50:2.17 55:2.26 60:2.44;
+   recorded stereo overlap: 20:0.22 30:0.39 35:0.48 40:0.60 45:0.65 50:0.63 55:0.58 60:0.54)
+toe  | TABLE sd dir | P13 sd dir | P13 sd r35-like | P13 overlap(3 dB) | TABLE overlap(3 dB)
+ 20  |     3.28     |    3.10    |     2.64    |       0.22        |   0.23
+ 30  |     3.03     |    2.86    |     2.37    |       0.46        |   0.47
+ 35  |     2.97     |    2.82    |     2.28    |       0.57        |   0.58
+ 40  |     2.94     |    2.80    |     2.22    |       0.65        |   0.64
+ 45  |     2.95     |    2.83    |     2.20    |       0.66        |   0.63
+ 50  |     3.02     |    2.92    |     2.26    |       0.64        |   0.60
+ 55  |     3.17     |    3.10    |     2.40    |       0.60        |   0.54
+ 60  |     3.40     |    3.36    |     2.63    |       0.56        |   0.50

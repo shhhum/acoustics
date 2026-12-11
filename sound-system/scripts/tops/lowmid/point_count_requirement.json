@@ -1,0 +1,36 @@
+{
+ "4-point T118": {
+  "per_top_at_3m": 113.8,
+  "worst_seat": [
+   3.1,
+   2.9
+  ],
+  "gain_vs_single_top_at_3m": 4.2
+ },
+ "2-point T118": {
+  "per_top_at_3m": 120.1,
+  "worst_seat": [
+   0.8,
+   5.0
+  ],
+  "gain_vs_single_top_at_3m": -2.1
+ },
+ "4-point T115": {
+  "per_top_at_3m": 110.8,
+  "worst_seat": [
+   3.1,
+   2.9
+  ],
+  "gain_vs_single_top_at_3m": 4.2
+ },
+ "2-point T115": {
+  "per_top_at_3m": 117.1,
+  "worst_seat": [
+   0.8,
+   5.0
+  ],
+  "gain_vs_single_top_at_3m": -2.1
+ },
+ "4-point spread_dB": 10.4,
+ "2-point spread_dB": 10.5
+}

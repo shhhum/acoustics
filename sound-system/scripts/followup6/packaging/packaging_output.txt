@@ -1,0 +1,151 @@
+
+==============================================================================
+0. CONTROLS (recorded number -> reproduced here)
+==============================================================================
+  [OK ] low-mid box gross internal volume (report 25: 'about 174 L'): recorded 174 L, reproduced 173.6 L (tol 1.0)
+  [OK ] stack height 0.975+0.42+0.58 (task brief): recorded 1.975 m, reproduced 1.975 m (tol 0.0005)
+  [OK ] sub box gross internal (report 13: 408 L): recorded 408 L, reproduced 408.5 L (tol 1.0)
+  [OK ] top acoustic centre to each wall (Add. 4: 0.76 m): recorded 0.76 m, reproduced 0.7566 m (tol 0.005)
+  [OK ] square needed in the corner (Add. 4: 1.0 m): recorded 1.0 m, reproduced 1.004 m (tol 0.01)
+  [OK ] overhang over a square-on 0.705 m sub (Add. 4: 0.30 m): recorded 0.3 m, reproduced 0.2991 m (tol 0.005)
+  [OK ] mouth for 100 Hz, half space (Add. 4: 0.47 m2): recorded 0.47 m2, reproduced 0.4681 m2 (tol 0.005)
+  [OK ] Keele: 0.70 m mouth holds 90 deg above (report 27/31: 403 Hz): recorded 403 Hz, reproduced 403.2 Hz (tol 1.0)
+  [OK ] report 27 volume lost, 60 mm recess/flare as a 0.62x0.35 m slab: recorded 13 L, reproduced 13.02 L (tol 2.2)
+  [OK ] report 27 volume lost, 100 mm recess/flare as a 0.62x0.35 m slab: recorded 21 L, reproduced 21.7 L (tol 2.2)
+  [OK ] report 27 volume lost, 150 mm recess/flare as a 0.62x0.35 m slab: recorded 32 L, reproduced 32.55 L (tol 2.2)
+  [OK ] report 27 volume lost, 300 mm recess/flare as a 0.62x0.35 m slab: recorded 63 L, reproduced 65.1 L (tol 2.2)
+  ALL CONTROLS OK
+
+==============================================================================
+1. WHAT FITS ON THE 0.70 x 0.42 m FACE
+==============================================================================
+  internal face 664 x 384 mm = 0.2550 m2 (external 0.294 m2)
+  12NW100 [datasheet]: OD 319, bolt circle 299, cut-out 281, depth 137, flange 13 mm, 8.2 kg, Sd 531 cm2
+  two frames side by side: 2 x 319 = 638 mm in 664 mm -> 26 mm spare in total
+     e.g. 6.5 mm to each side wall and 13.0 mm between the frames
+  height: 384 - 319 = 65 mm spare (today used by the port slot under the drivers)
+  per-driver horn cell at the mouth: 332 x 384 mm without a centre wall, 323 x 384 mm with an 18 mm centre wall
+  throat = cut-out circle 0.0620 m2; cone area Sd 0.0531 m2
+
+==============================================================================
+2. SMALL WAVEGUIDE PER DRIVER, DEPTH 0.10-0.30 m (one variable: horn depth)
+==============================================================================
+  reflex port for Fb 52 Hz in 110 L (Helmholtz, end correction 1.46 x equivalent radius):
+     2 x 100 mm round (report 19's size)    area   157 cm2  physical length    54 mm  volume  0.9 L
+     slot 664 x 45 mm (under the drivers)   area   299 cm2  physical length   157 mm  volume  4.7 L
+     slot 664 x 30 mm                       area   199 cm2  physical length    83 mm  volume  1.7 L
+     2 x side slot 300 x 40 mm              area   240 cm2  physical length   113 mm  volume  2.7 L
+  gross internal needed for 110 L net: 110 + 5.4 (drivers) + 6 (bracing, guess) + 4 (port, guess) = 125.4 L
+  gross internal today 173.6 L -> slack 48.2 L (unassigned in reports 23/25)
+
+  L = horn depth. 'wedges kept' = the space between the horn walls and the box walls stays part of the
+  box (fixed horn, like the Altec). 'slab lost' = bolt-on horn insert in front of a flat sealed baffle.
+  gain bound = 10*log10(mouth area / cone area): the most a travelling-wave horn of this area ratio can add
+  on axis; it is only approached above about the quarter-wave frequency c/(4L) AND the mouth frequency.
+  L mm | side/top wall angle | area ratio | gain bound | c/4L Hz | flare fc Hz | horn air L | ply m2 / kg | depth needed: wedges kept / slab lost | growth mm
+   100 | 11.9 / 27.2 deg      | 2.34       | +3.7 dB    |   858   |   232       |  18.3      | 0.32 /  2.6 | 0.615 / 0.646 m                    |  -102 /   -71
+   150 |  8.0 / 18.9 deg      | 2.34       | +3.7 dB    |   572   |   154       |  27.4      | 0.46 /  3.8 | 0.657 / 0.696 m                    |   -60 /   -21
+   200 |  6.0 / 14.4 deg      | 2.34       | +3.7 dB    |   429   |   116       |  36.5      | 0.60 /  4.9 | 0.699 / 0.746 m                    |   -18 /   +29
+   250 |  4.8 / 11.6 deg      | 2.34       | +3.7 dB    |   343   |    93       |  45.6      | 0.74 /  6.1 | 0.742 / 0.796 m                    |   +25 /   +79
+   300 |  4.0 /  9.7 deg      | 2.34       | +3.7 dB    |   286   |    77       |  54.8      | 0.89 /  7.2 | 0.784 / 0.846 m                    |   +67 /  +129
+  mouth rule (circumference = wavelength, half space): one cell 0.124 m2 -> 194 Hz; both cells together 0.248 m2 -> 137 Hz
+  horizontal flare available per side: (323 - 281)/2 = 21 mm; vertical: 51 mm
+  to pull the driver out through the throat the opening must pass the 319 mm frame: cell is 323 mm wide -> 4 mm total side clearance, no horizontal flare at all
+
+==============================================================================
+2b. VARIANTS IN THE SAME FACE (geometry only, not simulated)
+==============================================================================
+  one shared mouth, no centre wall: 0.255 m2 / (2 Sd = 0.1062) = ratio 2.40 -> bound +3.8 dB
+  V-front (each 12" on one wall of a wedge, slot throat 200 mm): wall half-angle 43 deg, wedge depth 247 mm,
+     throat 0.077 m2 (compression 1.38:1), mouth 0.255 m2, ratio 3.32 -> bound +5.2 dB, air in the wedge 41 L
+     path difference across the wedge about 339 mm = half a wavelength at 506 Hz (so usable only to roughly half of that)
+  sealed 80 L alternative (report 19): needs 91 L gross -> frees 82 L for a horn, no port needed
+
+==============================================================================
+3. THE 'REAL ALTEC' ALTERNATIVE: A HORN THAT LOADS TO 150-200 Hz
+==============================================================================
+  mouth area by the circumference = wavelength rule:
+     100 Hz: full space 0.936  half space 0.468  quarter space 0.234 m2
+     150 Hz: full space 0.416  half space 0.208  quarter space 0.104 m2
+     200 Hz: full space 0.234  half space 0.117  quarter space 0.059 m2
+     250 Hz: full space 0.150  half space 0.075  quarter space 0.037 m2
+  face available now: internal 0.255 m2 -> meets the half-space rule down to 135 Hz. The mouth is NOT the limit.
+  the limit is the area ratio (two 12-inch cones are already 42 % of the face) and the length:
+  Altec 828 [from memory, +-20 %]: mouth about 0.36 m2 for one 15-inch (Sd 0.0855 m2): ratio 4.2 -> bound +6.2 dB
+     ratio 2.4: mouth 0.255 m2 = 664 x 384 mm -> box 0.420 m tall -> stack 1.975 m (-25 mm vs 2.00, -155 mm vs soffit); exp. horn length 159 mm (150 Hz) / 119 mm (200 Hz); quarter wave 572 / 429 mm
+     ratio 3.0: mouth 0.319 m2 = 664 x 480 mm -> box 0.516 m tall -> stack 2.071 m (+71 mm vs 2.00, -59 mm vs soffit); exp. horn length 200 mm (150 Hz) / 150 mm (200 Hz); quarter wave 572 / 429 mm
+     ratio 4.0: mouth 0.425 m2 = 664 x 640 mm -> box 0.676 m tall -> stack 2.231 m (+231 mm vs 2.00, +101 mm vs soffit); exp. horn length 252 mm (150 Hz) / 189 mm (200 Hz); quarter wave 572 / 429 mm
+     ratio 4.2: mouth 0.446 m2 = 664 x 672 mm -> box 0.708 m tall -> stack 2.263 m (+263 mm vs 2.00, +133 mm vs soffit); exp. horn length 261 mm (150 Hz) / 196 mm (200 Hz); quarter wave 572 / 429 mm
+  what would have to give for ratio 4 (box 0.68 m tall, +0.256 m):
+     (a) sub height 0.975 -> 0.744 m: loses 102 L of 409 L gross per box (25 %) unless the footprint grows by x1.31
+     (b) or the 2.00 m limit: stack 2.231 m is above even the 2.13 m soffit
+     (c) or the horn box: the ME464 mouth raked 10 deg is 497 mm tall; + 2 x 18 mm ply = 533 mm, so the 0.58 m box can give
+         at most about 32 mm (15 mm kept for the flange and the raked baffle) - not 256 mm
+
+==============================================================================
+5. TRIANGULAR-PRISM SUB BASE: INDEPENDENT ARITHMETIC CHECK
+==============================================================================
+  two boxes 0.705 x 0.717: footprint 1.0110 m2, outer volume 0.9857 m3
+  right-isosceles triangle of the same area: legs 1.4219 m (claimed 1.42), front face 2.0109 m (claimed 2.0), depth on the diagonal 1.0055 m (claimed 1.0)
+  each half: legs 1.0055 m, wall side 1.4219 m, area 0.5055 m2, outer volume 0.4928 m3 (one box: 0.4928)
+  rectangular pair side by side turned 45 deg: back at 0.705 m, front at 1.422 m on the diagonal (claimed about 1.42);
+     reaches 1.504 m along each wall; floor taken incl. the dead triangle behind 1.508 m2 (dead 0.497 m2)
+  triangle: 1.422 m along each wall, 1.011 m2, no dead space -> saves 0.497 m2 and 0.417 m of projection per corner
+  room: front wall free between the two triangles 3.40 m (Addendum 5 corner-pair layout: 2.82 m); recess 1.94 m wide is clear by 0.73 m each side;
+     side-wall openings start 2.91 m from the front wall: clear by 1.49 m; floor for two corners 2.02 m2 (Addendum 5: about 2.4 m2)
+  if the prism must stand 50 mm off both walls (report 13 kept 100 mm to the rockwool): front face at 1.076 m on the diagonal, reaches 1.472 m along each wall... 
+  if the prism must stand 100 mm off both walls (report 13 kept 100 mm to the rockwool): front face at 1.147 m on the diagonal, reaches 1.522 m along each wall... 
+  cutting the two sharp wall-end tips back by 150 mm (square to the wall) costs 11 L outer each and shortens the wall run to 1.27 m
+  half prism inside (18 mm walls, 36 mm baffle and top): legs 0.926 m, height 0.921 m, gross 395 L vs 409 L rectangular (-3.3 %)
+  ply per box: rectangular 4.98 m2, half prism 5.84 m2 (+17 %), i.e. 72 kg vs 61 kg of panels
+
+  standing waves, rigid right-isosceles prism: f = c/2 * sqrt((m^2+n^2)/a^2 + (p/h)^2), a = inner leg
+     full triangle, no centre wall: inner leg 1.335 m -> 128 Hz (100), 182 Hz (110), 186 Hz (001), 226 Hz (101), 257 Hz (200), 260 Hz (111)
+     one half: inner leg 0.926 m -> 185 Hz (100), 186 Hz (001), 262 Hz (110), 263 Hz (101), 321 Hz (111), 370 Hz (200)
+     rectangular box now: 186 Hz, 256 Hz, 259 Hz (height, depth, width)
+  numerical check (finite differences, cell-centred, rigid walls) of the full-triangle in-plane modes:
+     N=30: 124.3, 177.1, 248.2, 277.3 Hz
+     N=60: 126.3, 179.4, 252.6, 282.4 Hz
+     extrapolated (first order): 128.4, 181.7, 257.0 Hz; formula: 128.5, 181.7, 256.9 Hz
+     lowest full-triangle mode on the split plane: max |psi| = 0.0e+00 (a node: two drivers moving together do not drive it; a centre wall removes it)
+
+==============================================================================
+5b. DOES THE 0.70 x 0.717 m LOW-MID BOX FIT ON THE TRIANGLE?
+==============================================================================
+  now, flat baffle: depth 0.717 m -> rear at 0.350, front at 1.067 m on the diagonal; sub face at 1.0055 m -> overhang 62 mm
+     to sit flush: chamfer both rear vertical corners 62 x 62 mm (loses 1.6 L outer) or shorten the box by 62 mm (loses 15.7 L)
+  horn 100 mm, wedges kept: box depth 0.717 m -> overhang 62 mm; or flush with 69 mm chamfers and depth 0.724 m
+  horn 100 mm, slab lost: box depth 0.646 m -> overhang -10 mm; fits flush, no chamfer
+  horn 150 mm, wedges kept: box depth 0.717 m -> overhang 62 mm; or flush with 69 mm chamfers and depth 0.724 m
+  horn 150 mm, slab lost: box depth 0.696 m -> overhang 40 mm; or flush with 43 mm chamfers and depth 0.699 m
+  horn 200 mm, wedges kept: box depth 0.717 m -> overhang 62 mm; or flush with 69 mm chamfers and depth 0.724 m
+  horn 200 mm, slab lost: box depth 0.746 m -> overhang 90 mm; or flush with 108 mm chamfers and depth 0.763 m
+  horn 250 mm, wedges kept: box depth 0.742 m -> overhang 86 mm; or flush with 102 mm chamfers and depth 0.757 m
+  horn 250 mm, slab lost: box depth 0.796 m -> overhang 140 mm; or flush with 201 mm chamfers and depth 0.857 m
+  horn 300 mm, wedges kept: box depth 0.784 m -> overhang 129 mm; or flush with 175 mm chamfers and depth 0.830 m
+  horn 300 mm, slab lost: box depth 0.846 m -> overhang 190 mm; NO chamfered 0.70 m box fits flush (the rear would come to a point); it overhangs or must be wider
+  width of the triangle at the rear of the box: at the wall it is exactly the box width (0.70 m at 0.35 m from the corner); the platform is 2.01 m wide at the front
+
+==============================================================================
+5c. UNREVIEWED LEAD: LOW-MID HORN USING THE WIDTH OF THE TRIANGULAR PLATFORM (geometry only)
+==============================================================================
+  baffle across the corner at 0.37 m from the corner, both 12-inch on it; side walls run along the room walls at 45 deg
+  horn length 0.64 m (quarter wave at 135 Hz); mouth 2.01 x 0.384 m = 0.77 m2; ratio to 2 Sd 7.3 -> bound +8.6 dB;
+     ratio to the baffle area 3.0; first floor-to-roof cross mode 447 Hz
+  rear chamber left behind the baffle: about 48 L gross (sealed only; 110 L vented does not fit)
+     12NW100 pair (Vas 2 x 44 L) in 42 L: closed-box resonance about 74 Hz, Qtc about 0.35
+
+==============================================================================
+3b. EXTRA PLY, WEIGHT, COST (prices are guesses)
+==============================================================================
+  low-mid box now: 2.06 m2 of 18 mm ply = 25.3 kg + 2 drivers 16.4 kg + braces about 4 kg = 46 kg
+  horn 100 mm, wedges kept: +0.32 m2 ply, + 2.6 kg, 5-8 h -> EUR 219-512 per top
+  horn 100 mm, slab lost  : +0.42 m2 ply, + 3.9 kg, 5-8 h -> EUR 225-521 per top
+  horn 150 mm, wedges kept: +0.46 m2 ply, + 3.8 kg, 6-9 h -> EUR 267-585 per top
+  horn 150 mm, slab lost  : +0.67 m2 ply, + 6.3 kg, 6-9 h -> EUR 279-605 per top
+  horn 200 mm, wedges kept: +0.60 m2 ply, + 4.9 kg, 6-10 h -> EUR 275-659 per top
+  horn 200 mm, slab lost  : +0.92 m2 ply, + 8.8 kg, 6-10 h -> EUR 294-690 per top
+  horn 250 mm, wedges kept: +0.80 m2 ply, + 6.7 kg, 7-11 h -> EUR 327-738 per top
+  horn 250 mm, slab lost  : +1.17 m2 ply, +11.3 kg, 7-11 h -> EUR 348-774 per top
+  horn 300 mm, wedges kept: +1.03 m2 ply, + 9.0 kg, 8-12 h -> EUR 380-821 per top
+  horn 300 mm, slab lost  : +1.42 m2 ply, +13.8 kg, 8-12 h -> EUR 403-859 per top

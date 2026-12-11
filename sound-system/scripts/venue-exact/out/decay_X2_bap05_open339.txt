@@ -1,0 +1,6 @@
+[X2_bap05_open339] P      a front corners (2 drv)                          T60(25-50) Fb34: 3 heights 0.41 s, 1.6+0.9 0.41 s | Fb29: 0.47 / 0.47 s
+[X2_bap05_open339] P      b front corners 2/corner (4 drv, z.25+.90)       T60(25-50) Fb34: 3 heights 0.42 s, 1.6+0.9 0.41 s | Fb29: 0.47 / 0.47 s
+[X2_bap05_open339] P      c front corners + rear-corner canceller          T60(25-50) Fb34: 3 heights 0.24 s, 1.6+0.9 0.23 s | Fb29: 0.27 / 0.26 s
+[X2_bap05_open339] P-pos  a front corners (2 drv)                          T60(25-50) Fb34: 3 heights 0.48 s, 1.6+0.9 0.48 s | Fb29: 0.52 / 0.52 s
+[X2_bap05_open339] P-pos  b front corners 2/corner (4 drv, z.25+.90)       T60(25-50) Fb34: 3 heights 0.50 s, 1.6+0.9 0.48 s | Fb29: 0.53 / 0.53 s
+[X2_bap05_open339] P-pos  c front corners + rear-corner canceller          T60(25-50) Fb34: 3 heights 0.25 s, 1.6+0.9 0.25 s | Fb29: 0.31 / 0.31 s

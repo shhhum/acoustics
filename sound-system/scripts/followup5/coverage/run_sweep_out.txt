@@ -1,0 +1,4 @@
+factorial done 73 s 2520
+sens done 139 s 5052
+4pt done 190 s 6996
+all done 206 s 6996 cases

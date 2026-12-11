@@ -1,0 +1,12 @@
+common floor 26.4 m2; 45-deg floor 26.8 m2
+room none done
+room dead done
+room medium done
+room live done
+variant table_66deg done
+variant cos_80x60 done
+variant p13_70x55 done
+variant setback_0.23 done
+variant keepout_1.0 done
+variant tilt_15 done
+wrote sweep_results.json

@@ -1,0 +1,100 @@
+{
+ "control": {
+  "pad9_typical": 29.4,
+  "pad9_chain76": 11.3
+ },
+ "unica_noise_uV": 158.5,
+ "unica_noise_dBu": -73.8,
+ "A_hiss_MF_pad12": 10.5,
+ "A_hiss_HF_pad12": 10.8,
+ "A_hiss_stack": 13.7,
+ "A_hiss_MF_pad12_analog_in": 14.5,
+ "A_hiss_MF_pad12_typ_plus3dB_unit": 13.5,
+ "A_horn_level_left_MF_dB": 5.2,
+ "dcx16_vs_8_hiss_change_if_1W_nominal": -1.4,
+ "dcx16_vs_8_hiss_change_if_2V83": 1.6,
+ "dcx16_vs_8_Zmin_ratio_dB": 1.3,
+ "lowmid_unica": {
+  "vs_need_at_160Vpk": 0.4,
+  "vs_need_at_1500W_8ohm": 0.1,
+  "vs_need_at_1500W_into_Zmin": -1.0,
+  "vs_need_at_1000W_rated": -1.7,
+  "vs_driver_limit_179V": -1.0,
+  "vs_2kW_spec": -1.2,
+  "four_12in_at_1500W_total_W": 6000,
+  "amp_total_W": 8000
+ },
+ "lowmid_8804_vs_need": 1.2,
+ "unica_asym_4ohm": {
+  "Vrms": 89.4,
+  "pair_vs_need_dB": -1.7,
+  "sub_vs_90V_dB": -0.05,
+  "note": "specialist used the symmetric 1000 W figure: -4.7 dB and -3.1 dB"
+ },
+ "sub_8804_vs_90V": 0.7,
+ "B_hiss_MF_nopad_amp7uV": 0.4,
+ "B_hiss_MF_nopad_amp20uV": 5.6,
+ "B_hiss_stack": 8.7,
+ "B_max_Vpk": 25.8,
+ "B_max_W_8ohm": 41.6,
+ "B_level_left_dB": 1.4,
+ "B_max_cont_SPL_1m_MF": 127.3,
+ "B_hiss_MF_if_analog_feed_minus90dBu": 25.6,
+ "n8804_dBu": -63.9,
+ "lm_hiss_unica": {
+  "per_ch_sens89p4": -7.4,
+  "per_ch_sens96": -0.8,
+  "two_ch_sens96": 2.2
+ },
+ "lm_hiss_8804": {
+  "per_ch_sens89p4": 2.5,
+  "per_ch_sens96": 9.1,
+  "two_ch_sens96": 12.1
+ },
+ "whole_stack_hiss_1p5m": {
+  "A": 14.0,
+  "B_as_specified_12in_on_8804": 13.7,
+  "fallback_horns_NCx_12in_on_Unica": 9.6
+ },
+ "mains_8804_220V": {
+  "eighth": 8.0,
+  "quarter": 15.9,
+  "at_rms_limiters_63V_all4": 26.1,
+  "at_rms_limiters_63V_front_rear_minus2p5": 20.5,
+  "Vrms_per_sub_for_16A_all_equal": 49.2,
+  "Vrms_front_for_16A_rear_minus2p5": 55.6
+ },
+ "mains_unica_110V_eighth_A": 12.5,
+ "tops_expected_W_in": 611,
+ "tops_expected_A_110V": 5.8,
+ "limiters": {
+  "HF_peak_limiter_as_sine_Vrms_at_amp": 39.6,
+  "HF_rms_limiter_Vrms_at_amp": 50,
+  "HF_rms_limiter_can_act": false,
+  "MF_rms_limiter_W_at_driver": 28.1,
+  "MF_rms_limiter_cont_SPL_1m": 125.6,
+  "MF_rms_limiter_cont_SPL_1p5m": 122.1,
+  "MF_peak_need_as_sine_Vrms": 15.6,
+  "MF_rms_for_club_average_12dB_crest_Vrms_driver": 5.5,
+  "unica_max_Vrms_at_driver_pad12": 28.3,
+  "unica_max_W_into_HF_8ohm": 100,
+  "max_cont_SPL_1m_MF_through_pad": 131.1
+ },
+ "resistor_pad_12dB": {
+  "R_series": 6.0,
+  "R_shunt": 2.67,
+  "source_Z_seen_by_driver": 1.85,
+  "W_in_pad_at_MF_rms_limiter_59V": 408,
+  "W_in_pad_at_club_average": 57.3
+ },
+ "price_A_usd": {
+  "specialist": [
+   11628,
+   16342
+  ],
+  "with_8K8_listings_found_in_review": [
+   14377,
+   16342
+  ]
+ }
+}

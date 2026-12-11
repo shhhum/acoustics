@@ -1,0 +1,254 @@
+{
+ "base (architect: 103 dBA+15 crest, tilt +6/+6, xo 100)": {
+  "K1 2-way": {
+   "2pt": -5.7,
+   "4pt": -0.5,
+   "fill": -3.3
+  },
+  "K2 3-way horn-mid": {
+   "2pt": 1.9,
+   "4pt": 7.4,
+   "fill": 4.3
+  },
+  "K3 coax 3-way": {
+   "2pt": 1.4,
+   "4pt": 6.9,
+   "fill": 3.9
+  },
+  "K4 MEH3b": {
+   "2pt": -0.6,
+   "4pt": 4.9,
+   "fill": 1.7
+  },
+  "K5 coax 2-way": {
+   "2pt": -3.4,
+   "4pt": 1.4,
+   "fill": -1.2
+  },
+  "K0 hi-fi DR 3-way (reference)": {
+   "2pt": -6.5,
+   "4pt": -3.4,
+   "fill": -5.1
+  },
+  "K6 2-way": {
+   "2pt": -1.5,
+   "4pt": 3.7,
+   "fill": 0.8
+  },
+  "K7 2-way": {
+   "2pt": 0.2,
+   "4pt": 5.1,
+   "fill": 2.5
+  }
+ },
+ "tilt +4/+3 at 125/250 [M]": {
+  "K1 2-way": {
+   "2pt": -4.1,
+   "4pt": 0.9,
+   "fill": -1.8
+  },
+  "K2 3-way horn-mid": {
+   "2pt": 3.7,
+   "4pt": 9.3,
+   "fill": 6.2
+  },
+  "K3 coax 3-way": {
+   "2pt": 3.2,
+   "4pt": 8.7,
+   "fill": 5.7
+  },
+  "K4 MEH3b": {
+   "2pt": 1.0,
+   "4pt": 6.5,
+   "fill": 3.3
+  },
+  "K5 coax 2-way": {
+   "2pt": -2.2,
+   "4pt": 2.3,
+   "fill": -0.1
+  },
+  "K0 hi-fi DR 3-way (reference)": {
+   "2pt": -6.9,
+   "4pt": -3.8,
+   "fill": -5.5
+  },
+  "K6 2-way": {
+   "2pt": -0.0,
+   "4pt": 5.0,
+   "fill": 2.3
+  },
+  "K7 2-way": {
+   "2pt": 1.5,
+   "4pt": 6.1,
+   "fill": 3.6
+  }
+ },
+ "103 dBA + 12 dB crest (-3 dB)": {
+  "K1 2-way": {
+   "2pt": -2.7,
+   "4pt": 2.5,
+   "fill": -0.3
+  },
+  "K2 3-way horn-mid": {
+   "2pt": 4.9,
+   "4pt": 10.4,
+   "fill": 7.3
+  },
+  "K3 coax 3-way": {
+   "2pt": 4.4,
+   "4pt": 9.9,
+   "fill": 6.9
+  },
+  "K4 MEH3b": {
+   "2pt": 2.4,
+   "4pt": 7.9,
+   "fill": 4.7
+  },
+  "K5 coax 2-way": {
+   "2pt": -0.4,
+   "4pt": 4.4,
+   "fill": 1.8
+  },
+  "K0 hi-fi DR 3-way (reference)": {
+   "2pt": -3.5,
+   "4pt": -0.4,
+   "fill": -2.1
+  },
+  "K6 2-way": {
+   "2pt": 1.5,
+   "4pt": 6.7,
+   "fill": 3.8
+  },
+  "K7 2-way": {
+   "2pt": 3.2,
+   "4pt": 8.1,
+   "fill": 5.5
+  }
+ },
+ "100 dBA + 12 dB crest (-6 dB)": {
+  "K1 2-way": {
+   "2pt": 0.3,
+   "4pt": 5.5,
+   "fill": 2.7
+  },
+  "K2 3-way horn-mid": {
+   "2pt": 7.9,
+   "4pt": 13.4,
+   "fill": 10.3
+  },
+  "K3 coax 3-way": {
+   "2pt": 7.4,
+   "4pt": 12.9,
+   "fill": 9.9
+  },
+  "K4 MEH3b": {
+   "2pt": 5.4,
+   "4pt": 10.9,
+   "fill": 7.7
+  },
+  "K5 coax 2-way": {
+   "2pt": 2.6,
+   "4pt": 7.4,
+   "fill": 4.8
+  },
+  "K0 hi-fi DR 3-way (reference)": {
+   "2pt": -0.5,
+   "4pt": 2.6,
+   "fill": 0.9
+  },
+  "K6 2-way": {
+   "2pt": 4.5,
+   "4pt": 9.7,
+   "fill": 6.8
+  },
+  "K7 2-way": {
+   "2pt": 6.2,
+   "4pt": 11.1,
+   "fill": 8.5
+  }
+ },
+ "sub/top xo 120 Hz": {
+  "K1 2-way": {
+   "2pt": -4.7,
+   "4pt": 0.5,
+   "fill": -2.3
+  },
+  "K2 3-way horn-mid": {
+   "2pt": 3.3,
+   "4pt": 8.8,
+   "fill": 5.8
+  },
+  "K3 coax 3-way": {
+   "2pt": 2.6,
+   "4pt": 8.1,
+   "fill": 5.2
+  },
+  "K4 MEH3b": {
+   "2pt": -0.6,
+   "4pt": 4.9,
+   "fill": 1.7
+  },
+  "K5 coax 2-way": {
+   "2pt": -2.8,
+   "4pt": 1.9,
+   "fill": -0.5
+  },
+  "K0 hi-fi DR 3-way (reference)": {
+   "2pt": -6.5,
+   "4pt": -3.4,
+   "fill": -5.1
+  },
+  "K6 2-way": {
+   "2pt": -0.5,
+   "4pt": 4.6,
+   "fill": 1.9
+  },
+  "K7 2-way": {
+   "2pt": 1.1,
+   "4pt": 5.9,
+   "fill": 3.4
+  }
+ },
+ "tilt +4/+3 and xo 120": {
+  "K1 2-way": {
+   "2pt": -3.1,
+   "4pt": 1.8,
+   "fill": -0.8
+  },
+  "K2 3-way horn-mid": {
+   "2pt": 5.3,
+   "4pt": 10.1,
+   "fill": 7.8
+  },
+  "K3 coax 3-way": {
+   "2pt": 4.5,
+   "4pt": 10.0,
+   "fill": 7.1
+  },
+  "K4 MEH3b": {
+   "2pt": 1.0,
+   "4pt": 6.5,
+   "fill": 3.3
+  },
+  "K5 coax 2-way": {
+   "2pt": -1.6,
+   "4pt": 2.8,
+   "fill": 0.4
+  },
+  "K0 hi-fi DR 3-way (reference)": {
+   "2pt": -6.9,
+   "4pt": -3.8,
+   "fill": -5.5
+  },
+  "K6 2-way": {
+   "2pt": 1.0,
+   "4pt": 5.9,
+   "fill": 3.2
+  },
+  "K7 2-way": {
+   "2pt": 2.3,
+   "4pt": 6.8,
+   "fill": 4.4
+  }
+ }
+}

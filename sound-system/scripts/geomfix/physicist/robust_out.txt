@@ -1,0 +1,34 @@
+== old*
+  beta x1.0: corners only          sd 4.9/6.2/6.1/6.4  dec 10.2/13.2/11.9/14.0
+  beta x1.0: canceller tau 15.0 ms   sd 5.8/4.0/4.6/6.0  dec 13.0/6.9/7.7/9.7
+  beta x1.0: canceller tau 17.0 ms   sd 2.8/3.2/4.2/5.1  dec 4.5/5.4/7.4/9.2
+  beta x1.0: canceller tau 18.0 ms   sd 1.3/3.1/4.2/5.1  dec 1.9/5.0/8.1/10.8
+  beta x1.0: canceller tau 19.0 ms   sd 1.6/3.1/4.4/6.2  dec 2.3/5.0/8.4/10.9
+  beta x1.0: canceller tau 21.0 ms   sd 3.8/3.7/5.4/6.5  dec 6.6/6.3/10.1/13.5
+  beta x0.7: corners only          sd 5.5/6.8/6.6/6.9  dec 12.2/14.5/12.5/15.1
+  beta x0.7: canceller tau 18.0 ms   sd 1.4/3.0/4.1/5.2  dec 1.9/4.8/7.6/9.6
+  beta x1.3: corners only          sd 4.4/5.8/5.8/6.3  dec 8.5/11.9/11.6/12.9
+  beta x1.3: canceller tau 18.0 ms   sd 1.5/3.3/4.2/5.3  dec 2.0/4.8/7.9/10.6
+== P
+  beta x1.0: corners only          sd 5.1/6.2/6.6/6.1  dec 10.0/11.3/13.7/11.7
+  beta x1.0: canceller tau 14.5 ms   sd 2.7/5.1/5.6/6.1  dec 4.3/9.5/10.5/11.3
+  beta x1.0: canceller tau 16.5 ms   sd 1.4/4.1/5.5/5.9  dec 2.4/7.1/9.2/11.7
+  beta x1.0: canceller tau 17.5 ms   sd 1.9/4.0/5.9/6.0  dec 3.1/7.5/8.8/11.7
+  beta x1.0: canceller tau 18.5 ms   sd 3.5/4.1/6.4/6.5  dec 6.6/7.3/9.1/13.6
+  beta x1.0: canceller tau 20.5 ms   sd 8.5/4.6/6.6/7.9  dec 16.8/7.8/13.8/13.8
+  beta x0.7: corners only          sd 5.5/6.6/7.0/6.6  dec 11.5/12.1/13.8/12.4
+  beta x0.7: canceller tau 17.5 ms   sd 2.4/4.0/5.8/6.1  dec 3.6/6.9/9.0/13.0
+  beta x1.3: corners only          sd 4.6/5.8/6.3/5.8  dec 8.8/10.5/12.4/11.0
+  beta x1.3: canceller tau 17.5 ms   sd 1.9/4.1/6.0/5.9  dec 3.0/6.5/8.7/11.3
+== R
+  beta x1.0: corners only          sd 5.0/6.2/6.6/6.1  dec 9.8/11.2/14.0/11.8
+  beta x1.0: canceller tau 14.5 ms   sd 2.6/5.1/5.6/6.2  dec 4.1/9.4/10.7/11.3
+  beta x1.0: canceller tau 16.5 ms   sd 1.4/4.1/5.5/5.9  dec 2.3/7.2/9.1/11.7
+  beta x1.0: canceller tau 17.5 ms   sd 1.8/4.0/5.9/6.0  dec 3.0/7.3/8.8/11.7
+  beta x1.0: canceller tau 18.5 ms   sd 3.3/4.1/6.3/6.5  dec 6.4/7.4/9.0/13.5
+  beta x1.0: canceller tau 20.5 ms   sd 8.3/4.6/6.6/7.8  dec 16.3/7.7/13.8/13.8
+  beta x0.7: corners only          sd 5.5/6.6/7.0/6.6  dec 11.3/12.2/13.8/12.5
+  beta x0.7: canceller tau 17.5 ms   sd 2.3/4.0/5.8/6.1  dec 3.5/6.9/9.0/13.0
+  beta x1.3: corners only          sd 4.5/5.9/6.4/5.8  dec 8.6/10.4/12.4/11.0
+  beta x1.3: canceller tau 17.5 ms   sd 1.8/4.1/5.9/5.9  dec 3.0/6.6/8.6/11.3
+(sd and decile deficit at 28/40/45/50 Hz, dB)

@@ -1,0 +1,197 @@
+{
+ "hiss": [
+  {
+   "driver": "DE250 1in on horn, 108.5 dB/1W (datasheet)",
+   "chain": "pro amp 32 dB gain, DSP -90 dBu in front",
+   "vn_uV": 1025,
+   "spl_1m": 39.7,
+   "spl_1p5m": 36.2
+  },
+  {
+   "driver": "DE250 1in on horn, 108.5 dB/1W (datasheet)",
+   "chain": "pro amp alone, 300 uV output noise",
+   "vn_uV": 300,
+   "spl_1m": 29.0,
+   "spl_1p5m": 25.5
+  },
+  {
+   "driver": "DE250 1in on horn, 108.5 dB/1W (datasheet)",
+   "chain": "low-gain amp (14 dB, 50 uV self) + DSP",
+   "vn_uV": 132,
+   "spl_1m": 21.9,
+   "spl_1p5m": 18.4
+  },
+  {
+   "driver": "DE250 1in on horn, 108.5 dB/1W (datasheet)",
+   "chain": "low-gain amp + 10 dB passive pad on HF",
+   "vn_uV": 42,
+   "spl_1m": 11.9,
+   "spl_1p5m": 8.4
+  },
+  {
+   "driver": "cone mid 10MD26, 100 dB/1W (datasheet)",
+   "chain": "pro amp 32 dB gain, DSP -90 dBu in front",
+   "vn_uV": 1025,
+   "spl_1m": 31.2,
+   "spl_1p5m": 27.7
+  },
+  {
+   "driver": "cone mid 10MD26, 100 dB/1W (datasheet)",
+   "chain": "pro amp alone, 300 uV output noise",
+   "vn_uV": 300,
+   "spl_1m": 20.5,
+   "spl_1p5m": 17.0
+  },
+  {
+   "driver": "cone mid 10MD26, 100 dB/1W (datasheet)",
+   "chain": "low-gain amp (14 dB, 50 uV self) + DSP",
+   "vn_uV": 132,
+   "spl_1m": 13.4,
+   "spl_1p5m": 9.9
+  },
+  {
+   "driver": "cone mid 10MD26, 100 dB/1W (datasheet)",
+   "chain": "low-gain amp + 10 dB passive pad on HF",
+   "vn_uV": 42,
+   "spl_1m": 3.4,
+   "spl_1p5m": -0.1
+  },
+  {
+   "driver": "2in-exit driver on big 500 Hz horn, ~110 dB (assumed)",
+   "chain": "pro amp 32 dB gain, DSP -90 dBu in front",
+   "vn_uV": 1025,
+   "spl_1m": 41.2,
+   "spl_1p5m": 37.7
+  },
+  {
+   "driver": "2in-exit driver on big 500 Hz horn, ~110 dB (assumed)",
+   "chain": "pro amp alone, 300 uV output noise",
+   "vn_uV": 300,
+   "spl_1m": 30.5,
+   "spl_1p5m": 27.0
+  },
+  {
+   "driver": "2in-exit driver on big 500 Hz horn, ~110 dB (assumed)",
+   "chain": "low-gain amp (14 dB, 50 uV self) + DSP",
+   "vn_uV": 132,
+   "spl_1m": 23.4,
+   "spl_1p5m": 19.9
+  },
+  {
+   "driver": "2in-exit driver on big 500 Hz horn, ~110 dB (assumed)",
+   "chain": "low-gain amp + 10 dB passive pad on HF",
+   "vn_uV": 42,
+   "spl_1m": 13.4,
+   "spl_1p5m": 9.9
+  }
+ ],
+ "fit": [
+  {
+   "name": "Danley SH50",
+   "W": 0.711,
+   "H": 0.711,
+   "D": 0.648,
+   "kg": 60.3,
+   "spl_claim": 133,
+   "src": "datasheet danleysoundlabs.com (28x28x25.5 in, 133 lb, 133 dB peak)",
+   "fits_0p78_top": true,
+   "fits_1p0_top": true
+  },
+  {
+   "name": "Funktion-One Res 2 (2022 drawing 484x975)",
+   "W": 0.484,
+   "H": 0.975,
+   "D": null,
+   "kg": 48,
+   "spl_claim": null,
+   "src": "datasheet F1 (dims conflict 564x1100 in 2015 sheet)",
+   "fits_0p78_top": false,
+   "fits_1p0_top": true
+  },
+  {
+   "name": "JBL 4344",
+   "W": 0.635,
+   "H": 1.051,
+   "D": 0.435,
+   "kg": 96,
+   "spl_claim": null,
+   "src": "audio-database.com (93 dB/W)",
+   "fits_0p78_top": false,
+   "fits_1p0_top": false
+  },
+  {
+   "name": "ATC SCM150ASL Pro",
+   "W": 0.498,
+   "H": 0.884,
+   "D": 0.568,
+   "kg": 75,
+   "spl_claim": 117,
+   "src": "ATC sheet via retailers (117 dB max continuous)",
+   "fits_0p78_top": false,
+   "fits_1p0_top": true
+  },
+  {
+   "name": "KV2 ESD15",
+   "W": 0.45,
+   "H": 0.7,
+   "D": 0.45,
+   "kg": 35,
+   "spl_claim": 129,
+   "src": "KV2 tech sheet dims; 129 dB from 3rd-party price list",
+   "fits_0p78_top": true,
+   "fits_1p0_top": true
+  },
+  {
+   "name": "Klipschorn AK6",
+   "W": 0.794,
+   "H": 1.346,
+   "D": 0.718,
+   "kg": 100,
+   "spl_claim": 121,
+   "src": "Klipsch spec via retailers (121 dB continuous)",
+   "fits_0p78_top": false,
+   "fits_1p0_top": false
+  }
+ ],
+ "spl_calc": {
+  "La Scala AL5: 105 dB/2.83V + 100 W cont / 400 W peak": [
+   125.0,
+   131.0
+  ],
+  "Res 2 mid band: 106 dB + 200 W": 129.0,
+  "Res 2 bass band: 102 dB + 400 W": 128.0,
+  "JBL 4344: 93 dB + 300 W (assumed amp)": 117.8,
+  "15NW100 vented: 97 dB + 1000 W nominal": 127.0,
+  "10MD26: 100 dB + 350 W nominal": 125.4,
+  "12PE32: 101 dB + 250 W": 125.0,
+  "DE250: 108.5 dB + 60 W nominal": 126.3,
+  "12CXN76 LF: 99 dB + 350 W": 124.4,
+  "12CXN76 HF: 105 dB + 80 W": 124.0
+ },
+ "horn_mouth_m2": {
+  "80": {
+   "full": 1.463,
+   "half": 0.731,
+   "quarter": 0.366
+  },
+  "100": {
+   "full": 0.936,
+   "half": 0.468,
+   "quarter": 0.234
+  },
+  "150": {
+   "full": 0.416,
+   "half": 0.208,
+   "quarter": 0.104
+  },
+  "250": {
+   "full": 0.15,
+   "half": 0.075,
+   "quarter": 0.037
+  }
+ },
+ "top_face_area_m2": {
+  "0.64x0.78": 0.499,
+  "0.70x1.00": 0.7
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "REF-A front corners only, 2 boxes": [
+  {
+   "tops": "on the corner sub",
+   "top_xy": [
+    0.5,
+    0.78
+   ],
+   "mean_offset_ms": 0.23546015369526996,
+   "spread_deg_p10_p90": [
+    -72.69491482803244,
+    66.60952608389871
+   ],
+   "spread_ms": 3.517788911917453,
+   "sum_err_worst_tenth_db": -4.960578587655401,
+   "sum_err_median_db": -0.5354797411389896,
+   "frac_worse_than_3dB": 0.13541666666666666
+  }
+ ],
+ "REF-C front corners + rear inverted delayed pair (current recommendation)": [
+  {
+   "tops": "on the corner sub",
+   "top_xy": [
+    0.5,
+    0.78
+   ],
+   "mean_offset_ms": 0.23546015369526996,
+   "spread_deg_p10_p90": [
+    -72.69491482803244,
+    66.60952608389871
+   ],
+   "spread_ms": 3.517788911917453,
+   "sum_err_worst_tenth_db": -4.960578587655401,
+   "sum_err_median_db": -0.5354797411389896,
+   "frac_worse_than_3dB": 0.13541666666666666
+  }
+ ],
+ "A1 two per front corner, side by side (upright)": [
+  {
+   "tops": "on the corner (outer) sub",
+   "top_xy": [
+    0.5,
+    0.78
+   ],
+   "mean_offset_ms": -0.2410776261559666,
+   "spread_deg_p10_p90": [
+    -80.05768774460073,
+    81.66638027902555
+   ],
+   "spread_ms": 4.083941111707734,
+   "sum_err_worst_tenth_db": -5.703939569154586,
+   "sum_err_median_db": -0.49532376840534365,
+   "frac_worse_than_3dB": 0.18229166666666666
+  },
+  {
+   "tops": "on the inner sub",
+   "top_xy": [
+    1.21,
+    0.78
+   ],
+   "mean_offset_ms": 0.7206042063436439,
+   "spread_deg_p10_p90": [
+    -95.71346585870829,
+    73.28843033380834
+   ],
+   "spread_ms": 4.267724651326177,
+   "sum_err_worst_tenth_db": -6.092469233635538,
+   "sum_err_median_db": -0.6770238414176535,
+   "frac_worse_than_3dB": 0.19270833333333334
+  }
+ ],
+ "A2 two per front corner, stacked 2 high (1.95 m)": [
+  {
+   "tops": "on a 1.0 m stand inboard of the sub stack",
+   "top_xy": [
+    1.21,
+    0.6
+   ],
+   "mean_offset_ms": 0.7460906108781783,
+   "spread_deg_p10_p90": [
+    -88.82554752181042,
+    79.24877456346331
+   ],
+   "spread_ms": 4.244301062759438,
+   "sum_err_worst_tenth_db": -5.7696259874740905,
+   "sum_err_median_db": -0.7651401493939844,
+   "frac_worse_than_3dB": 0.171875
+  }
+ ],
+ "B1 spread at 1/8, 3/8, 5/8, 7/8 of the width": [
+  {
+   "tops": "on the outer subs",
+   "top_xy": [
+    0.78,
+    0.78
+   ],
+   "mean_offset_ms": -0.09325849318819573,
+   "spread_deg_p10_p90": [
+    -120.64702257189712,
+    122.75700569737832
+   ],
+   "spread_ms": 6.146566370436249,
+   "sum_err_worst_tenth_db": -12.110395768609566,
+   "sum_err_median_db": -1.0604240799894793,
+   "frac_worse_than_3dB": 0.3125
+  }
+ ],
+ "B2 corners + quarter points": [
+  {
+   "tops": "on the corner subs",
+   "top_xy": [
+    0.5,
+    0.78
+   ],
+   "mean_offset_ms": -0.35864638856237047,
+   "spread_deg_p10_p90": [
+    -84.15081364816595,
+    96.69974485580255
+   ],
+   "spread_ms": 4.56693329555476,
+   "sum_err_worst_tenth_db": -7.541229084666682,
+   "sum_err_median_db": -0.5399302067845979,
+   "frac_worse_than_3dB": 0.20833333333333334
+  },
+  {
+   "tops": "on the quarter-point subs",
+   "top_xy": [
+    1.56,
+    0.78
+   ],
+   "mean_offset_ms": 0.7521089061895367,
+   "spread_deg_p10_p90": [
+    -109.69994930032497,
+    86.34342167836009
+   ],
+   "spread_ms": 4.950590176229421,
+   "sum_err_worst_tenth_db": -8.455800675515588,
+   "sum_err_median_db": -0.6700065506891618,
+   "frac_worse_than_3dB": 0.22395833333333334
+  }
+ ],
+ "C1 lying plinth, centred (3.9 m long, 0.71 m high)": [
+  {
+   "tops": "on the plinth ends + 0.26 m riser",
+   "top_xy": [
+    1.66,
+    0.78
+   ],
+   "mean_offset_ms": -0.22641081698477844,
+   "spread_deg_p10_p90": [
+    -87.57243323638251,
+    111.47803701473904
+   ],
+   "spread_ms": 5.026527026543474,
+   "sum_err_worst_tenth_db": -6.906371793523852,
+   "sum_err_median_db": -1.022330348739008,
+   "frac_worse_than_3dB": 0.2552083333333333
+  },
+  {
+   "tops": "in the corners on 1.0 m stands",
+   "top_xy": [
+    0.5,
+    0.78
+   ],
+   "mean_offset_ms": -0.5607954921969062,
+   "spread_deg_p10_p90": [
+    -126.31970018443349,
+    143.84000725622678
+   ],
+   "spread_ms": 6.822214834360107,
+   "sum_err_worst_tenth_db": -15.279296221058498,
+   "sum_err_median_db": -2.16868193994996,
+   "frac_worse_than_3dB": 0.4427083333333333
+  }
+ ],
+ "C2 lying plinth in two wings from the corners (centre 2.3 m free)": [
+  {
+   "tops": "on the outer plinth box + 0.26 m riser",
+   "top_xy": [
+    0.51,
+    0.78
+   ],
+   "mean_offset_ms": -0.403731337715395,
+   "spread_deg_p10_p90": [
+    -80.85010185636216,
+    92.71414069995195
+   ],
+   "spread_ms": 4.382935418088741,
+   "sum_err_worst_tenth_db": -6.753608128392301,
+   "sum_err_median_db": -0.48929199873086315,
+   "frac_worse_than_3dB": 0.203125
+  }
+ ],
+ "D1 two corners + two at the front-wall centre": [
+  {
+   "tops": "on the corner subs",
+   "top_xy": [
+    0.5,
+    0.78
+   ],
+   "mean_offset_ms": 0.37019422103407124,
+   "spread_deg_p10_p90": [
+    -134.5892643636587,
+    128.07378742769967
+   ],
+   "spread_ms": 6.632905348266625,
+   "sum_err_worst_tenth_db": -12.63340901078429,
+   "sum_err_median_db": -1.5430847475589955,
+   "frac_worse_than_3dB": 0.3854166666666667
+  }
+ ],
+ "D2 all four as one centre block (2 wide x 2 high)": [
+  {
+   "tops": "in the corners on 1.0 m stands",
+   "top_xy": [
+    0.5,
+    0.78
+   ],
+   "mean_offset_ms": 3.5730702594107924,
+   "spread_deg_p10_p90": [
+    -139.4591043106837,
+    125.26285755766428
+   ],
+   "spread_ms": 6.684898026978485,
+   "sum_err_worst_tenth_db": -14.60481659169435,
+   "sum_err_median_db": -1.837734292964898,
+   "frac_worse_than_3dB": 0.390625
+  },
+  {
+   "tops": "flanking the block on 1.0 m stands",
+   "top_xy": [
+    1.82,
+    0.6
+   ],
+   "mean_offset_ms": -1.186403513047317,
+   "spread_deg_p10_p90": [
+    -98.22731306880927,
+    76.45042702937037
+   ],
+   "spread_ms": 4.4110540428833245,
+   "sum_err_worst_tenth_db": -4.230333411667678,
+   "sum_err_median_db": -1.0285979777947092,
+   "frac_worse_than_3dB": 0.17708333333333334
+  }
+ ]
+}

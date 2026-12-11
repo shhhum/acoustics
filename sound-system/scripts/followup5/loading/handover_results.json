@@ -1,0 +1,973 @@
+{
+ "beamwidth": {
+  "f_Hz": [
+   315,
+   400,
+   500,
+   630,
+   800,
+   1000,
+   1250,
+   1600
+  ],
+  "pair_H": [
+   180.0,
+   109.4,
+   81.60000000000001,
+   62.400000000000006,
+   48.2,
+   38.2,
+   30.400000000000002,
+   23.6
+  ],
+  "pair_V": [
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   137.0,
+   96.2,
+   71.2
+  ],
+  "ME464 (digitised map)": {
+   "H": [
+    180.0,
+    180.0,
+    124.5,
+    91.5,
+    85.8,
+    97.3,
+    87.3,
+    92.9
+   ],
+   "V": [
+    180.0,
+    180.0,
+    128.7,
+    95.9,
+    77.2,
+    65.8,
+    87.3,
+    73.0
+   ]
+  },
+  "XT1464-size 60x50, 0.38x0.30 m": {
+   "H": [
+    180.0,
+    166.4,
+    133.2,
+    105.7,
+    83.2,
+    66.6,
+    60.0,
+    60.0
+   ],
+   "V": [
+    180.0,
+    180.0,
+    168.7,
+    133.9,
+    105.4,
+    84.3,
+    67.5,
+    52.7
+   ]
+  },
+  "ME90-size 80x60, 0.27x0.27 m": {
+   "H": [
+    180.0,
+    180.0,
+    180.0,
+    148.7,
+    117.1,
+    93.7,
+    80.0,
+    80.0
+   ],
+   "V": [
+    180.0,
+    180.0,
+    180.0,
+    148.7,
+    117.1,
+    93.7,
+    75.0,
+    60.0
+   ]
+  },
+  "custom 90x50, 0.70x0.56 m": {
+   "H": [
+    114.7,
+    90.4,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0
+   ],
+   "V": [
+    143.4,
+    112.9,
+    90.4,
+    71.7,
+    56.5,
+    50.0,
+    50.0,
+    50.0
+   ]
+  }
+ },
+ "lobe": {
+  "0.31": {
+   "400": {
+    "null_deg_below_horizontal": [],
+    "nulls_in_listener_window": [],
+    "level_dB": {
+     "lying 1.5 m": -1.1,
+     "seated 1.5 m": -0.2,
+     "standing 1.5 m": -0.3,
+     "lying 3 m": -0.2,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -0.3,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.3
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -1.4,
+     "seated 1.5 m": -0.3,
+     "standing 1.5 m": -0.4,
+     "lying 3 m": -0.2,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -0.4,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.4
+    }
+   },
+   "450": {
+    "null_deg_below_horizontal": [
+     -75.6
+    ],
+    "nulls_in_listener_window": [],
+    "level_dB": {
+     "lying 1.5 m": -1.4,
+     "seated 1.5 m": -0.2,
+     "standing 1.5 m": -0.4,
+     "lying 3 m": -0.2,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -0.4,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.4
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -1.7,
+     "seated 1.5 m": -0.3,
+     "standing 1.5 m": -0.5,
+     "lying 3 m": -0.3,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -0.5,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.5
+    }
+   },
+   "500": {
+    "null_deg_below_horizontal": [
+     -57.8
+    ],
+    "nulls_in_listener_window": [],
+    "level_dB": {
+     "lying 1.5 m": -1.7,
+     "seated 1.5 m": -0.3,
+     "standing 1.5 m": -0.5,
+     "lying 3 m": -0.3,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -0.5,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.4
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -2.1,
+     "seated 1.5 m": -0.4,
+     "standing 1.5 m": -0.7,
+     "lying 3 m": -0.3,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -0.6,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.6
+    }
+   },
+   "630": {
+    "null_deg_below_horizontal": [
+     -38.1
+    ],
+    "nulls_in_listener_window": [],
+    "level_dB": {
+     "lying 1.5 m": -2.8,
+     "seated 1.5 m": -0.5,
+     "standing 1.5 m": -0.8,
+     "lying 3 m": -0.4,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -0.7,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.7
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -3.5,
+     "seated 1.5 m": -0.6,
+     "standing 1.5 m": -1.1,
+     "lying 3 m": -0.5,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -1.0,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.9
+    }
+   },
+   "800": {
+    "null_deg_below_horizontal": [
+     72.2,
+     -25.5
+    ],
+    "nulls_in_listener_window": [],
+    "level_dB": {
+     "lying 1.5 m": -5.0,
+     "seated 1.5 m": -0.8,
+     "standing 1.5 m": -1.4,
+     "lying 3 m": -0.7,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -1.2,
+     "lying 5 m": -0.0,
+     "standing 5 m": -1.2
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -6.0,
+     "seated 1.5 m": -1.0,
+     "standing 1.5 m": -1.8,
+     "lying 3 m": -0.9,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -1.5,
+     "lying 5 m": -0.0,
+     "standing 5 m": -1.5
+    }
+   },
+   "1000": {
+    "null_deg_below_horizontal": [
+     54.5,
+     -17.0
+    ],
+    "nulls_in_listener_window": [],
+    "level_dB": {
+     "lying 1.5 m": -9.1,
+     "seated 1.5 m": -1.3,
+     "standing 1.5 m": -2.3,
+     "lying 3 m": -1.1,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -2.0,
+     "lying 5 m": -0.0,
+     "standing 5 m": -1.9
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -10.6,
+     "seated 1.5 m": -1.6,
+     "standing 1.5 m": -2.8,
+     "lying 3 m": -1.4,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -2.5,
+     "lying 5 m": -0.0,
+     "standing 5 m": -2.3
+    }
+   },
+   "1200": {
+    "null_deg_below_horizontal": [
+     46.2,
+     -11.6
+    ],
+    "nulls_in_listener_window": [],
+    "level_dB": {
+     "lying 1.5 m": -18.9,
+     "seated 1.5 m": -1.9,
+     "standing 1.5 m": -3.4,
+     "lying 3 m": -1.6,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -2.9,
+     "lying 5 m": -0.0,
+     "standing 5 m": -2.8
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -20.7,
+     "seated 1.5 m": -2.3,
+     "standing 1.5 m": -4.2,
+     "lying 3 m": -2.0,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -3.6,
+     "lying 5 m": -0.1,
+     "standing 5 m": -3.4
+    }
+   }
+  },
+  "0.41": {
+   "400": {
+    "null_deg_below_horizontal": [
+     -51.7
+    ],
+    "nulls_in_listener_window": [],
+    "level_dB": {
+     "lying 1.5 m": -1.9,
+     "seated 1.5 m": -0.3,
+     "standing 1.5 m": -0.7,
+     "lying 3 m": -0.3,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -0.5,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.5
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -2.4,
+     "seated 1.5 m": -0.4,
+     "standing 1.5 m": -0.9,
+     "lying 3 m": -0.4,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -0.7,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.6
+    }
+   },
+   "450": {
+    "null_deg_below_horizontal": [
+     -42.0
+    ],
+    "nulls_in_listener_window": [],
+    "level_dB": {
+     "lying 1.5 m": -2.5,
+     "seated 1.5 m": -0.4,
+     "standing 1.5 m": -0.9,
+     "lying 3 m": -0.4,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -0.7,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.6
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -3.1,
+     "seated 1.5 m": -0.5,
+     "standing 1.5 m": -1.1,
+     "lying 3 m": -0.5,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -0.9,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.8
+    }
+   },
+   "500": {
+    "null_deg_below_horizontal": [
+     -35.2
+    ],
+    "nulls_in_listener_window": [],
+    "level_dB": {
+     "lying 1.5 m": -3.2,
+     "seated 1.5 m": -0.5,
+     "standing 1.5 m": -1.1,
+     "lying 3 m": -0.5,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -0.8,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.7
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -3.9,
+     "seated 1.5 m": -0.6,
+     "standing 1.5 m": -1.4,
+     "lying 3 m": -0.6,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -1.1,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.9
+    }
+   },
+   "630": {
+    "null_deg_below_horizontal": [
+     67.6,
+     -23.8
+    ],
+    "nulls_in_listener_window": [],
+    "level_dB": {
+     "lying 1.5 m": -5.5,
+     "seated 1.5 m": -0.8,
+     "standing 1.5 m": -1.8,
+     "lying 3 m": -0.8,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -1.3,
+     "lying 5 m": -0.0,
+     "standing 5 m": -1.2
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -6.6,
+     "seated 1.5 m": -1.0,
+     "standing 1.5 m": -2.2,
+     "lying 3 m": -1.0,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -1.7,
+     "lying 5 m": -0.0,
+     "standing 5 m": -1.5
+    }
+   },
+   "800": {
+    "null_deg_below_horizontal": [
+     51.6,
+     -15.2
+    ],
+    "nulls_in_listener_window": [],
+    "level_dB": {
+     "lying 1.5 m": -10.9,
+     "seated 1.5 m": -1.2,
+     "standing 1.5 m": -3.0,
+     "lying 3 m": -1.3,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -2.2,
+     "lying 5 m": -0.1,
+     "standing 5 m": -2.0
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -12.5,
+     "seated 1.5 m": -1.6,
+     "standing 1.5 m": -3.7,
+     "lying 3 m": -1.6,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -2.8,
+     "lying 5 m": -0.1,
+     "standing 5 m": -2.5
+    }
+   },
+   "1000": {
+    "null_deg_below_horizontal": [
+     42.8,
+     -9.1,
+     -83.8
+    ],
+    "nulls_in_listener_window": [
+     42.8
+    ],
+    "level_dB": {
+     "lying 1.5 m": -29.9,
+     "seated 1.5 m": -2.0,
+     "standing 1.5 m": -5.0,
+     "lying 3 m": -2.0,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -3.7,
+     "lying 5 m": -0.1,
+     "standing 5 m": -3.2
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -31.4,
+     "seated 1.5 m": -2.5,
+     "standing 1.5 m": -6.1,
+     "lying 3 m": -2.5,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -4.5,
+     "lying 5 m": -0.1,
+     "standing 5 m": -4.0
+    }
+   },
+   "1200": {
+    "null_deg_below_horizontal": [
+     37.5,
+     -5.0,
+     -51.7
+    ],
+    "nulls_in_listener_window": [
+     37.5
+    ],
+    "level_dB": {
+     "lying 1.5 m": -9.2,
+     "seated 1.5 m": -3.0,
+     "standing 1.5 m": -8.2,
+     "lying 3 m": -3.0,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -5.8,
+     "lying 5 m": -0.1,
+     "standing 5 m": -5.0
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -11.8,
+     "seated 1.5 m": -3.7,
+     "standing 1.5 m": -9.6,
+     "lying 3 m": -3.7,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -6.9,
+     "lying 5 m": -0.2,
+     "standing 5 m": -6.0
+    }
+   }
+  },
+  "0.44": {
+   "400": {
+    "null_deg_below_horizontal": [
+     -45.5
+    ],
+    "nulls_in_listener_window": [],
+    "level_dB": {
+     "lying 1.5 m": -2.2,
+     "seated 1.5 m": -0.3,
+     "standing 1.5 m": -0.8,
+     "lying 3 m": -0.4,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -0.6,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.5
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -2.8,
+     "seated 1.5 m": -0.4,
+     "standing 1.5 m": -1.0,
+     "lying 3 m": -0.5,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -0.8,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.7
+    }
+   },
+   "450": {
+    "null_deg_below_horizontal": [
+     -37.3
+    ],
+    "nulls_in_listener_window": [],
+    "level_dB": {
+     "lying 1.5 m": -2.9,
+     "seated 1.5 m": -0.4,
+     "standing 1.5 m": -1.0,
+     "lying 3 m": -0.4,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -0.8,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.7
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -3.6,
+     "seated 1.5 m": -0.5,
+     "standing 1.5 m": -1.3,
+     "lying 3 m": -0.6,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -1.0,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.9
+    }
+   },
+   "500": {
+    "null_deg_below_horizontal": [
+     -31.3
+    ],
+    "nulls_in_listener_window": [],
+    "level_dB": {
+     "lying 1.5 m": -3.7,
+     "seated 1.5 m": -0.5,
+     "standing 1.5 m": -1.3,
+     "lying 3 m": -0.6,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -1.0,
+     "lying 5 m": -0.0,
+     "standing 5 m": -0.8
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -4.5,
+     "seated 1.5 m": -0.7,
+     "standing 1.5 m": -1.6,
+     "lying 3 m": -0.7,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -1.2,
+     "lying 5 m": -0.0,
+     "standing 5 m": -1.1
+    }
+   },
+   "630": {
+    "null_deg_below_horizontal": [
+     61.6,
+     -21.0
+    ],
+    "nulls_in_listener_window": [],
+    "level_dB": {
+     "lying 1.5 m": -6.6,
+     "seated 1.5 m": -0.8,
+     "standing 1.5 m": -2.1,
+     "lying 3 m": -0.9,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -1.6,
+     "lying 5 m": -0.0,
+     "standing 5 m": -1.4
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -7.8,
+     "seated 1.5 m": -1.1,
+     "standing 1.5 m": -2.7,
+     "lying 3 m": -1.1,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -2.0,
+     "lying 5 m": -0.1,
+     "standing 5 m": -1.7
+    }
+   },
+   "800": {
+    "null_deg_below_horizontal": [
+     48.4,
+     -13.1
+    ],
+    "nulls_in_listener_window": [],
+    "level_dB": {
+     "lying 1.5 m": -14.2,
+     "seated 1.5 m": -1.4,
+     "standing 1.5 m": -3.6,
+     "lying 3 m": -1.5,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -2.6,
+     "lying 5 m": -0.1,
+     "standing 5 m": -2.3
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -16.0,
+     "seated 1.5 m": -1.8,
+     "standing 1.5 m": -4.5,
+     "lying 3 m": -1.9,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -3.3,
+     "lying 5 m": -0.1,
+     "standing 5 m": -2.8
+    }
+   },
+   "1000": {
+    "null_deg_below_horizontal": [
+     40.6,
+     -7.4,
+     -65.3
+    ],
+    "nulls_in_listener_window": [
+     40.6
+    ],
+    "level_dB": {
+     "lying 1.5 m": -16.6,
+     "seated 1.5 m": -2.2,
+     "standing 1.5 m": -6.3,
+     "lying 3 m": -2.4,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -4.4,
+     "lying 5 m": -0.1,
+     "standing 5 m": -3.8
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -19.0,
+     "seated 1.5 m": -2.8,
+     "standing 1.5 m": -7.5,
+     "lying 3 m": -3.0,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -5.3,
+     "lying 5 m": -0.1,
+     "standing 5 m": -4.6
+    }
+   },
+   "1200": {
+    "null_deg_below_horizontal": [
+     35.8,
+     -3.7,
+     -45.5
+    ],
+    "nulls_in_listener_window": [
+     35.8
+    ],
+    "level_dB": {
+     "lying 1.5 m": -6.5,
+     "seated 1.5 m": -3.4,
+     "standing 1.5 m": -10.9,
+     "lying 3 m": -3.6,
+     "seated 3 m (aligned)": 0.0,
+     "standing 3 m": -7.0,
+     "lying 5 m": -0.2,
+     "standing 5 m": -5.9
+    },
+    "worst_within_third_octave_dB": {
+     "lying 1.5 m": -9.3,
+     "seated 1.5 m": -4.1,
+     "standing 1.5 m": -12.4,
+     "lying 3 m": -4.4,
+     "seated 3 m (aligned)": -0.0,
+     "standing 3 m": -8.2,
+     "lying 5 m": -0.2,
+     "standing 5 m": -7.0
+    }
+   }
+  }
+ },
+ "demand": {
+  "400": {
+   "ka": 0.95,
+   "pair_bw_H": 109.4,
+   "pair_bw_V": 180.0,
+   "extra_demand_dB": 0.0,
+   "margin_dB": 1.4
+  },
+  "450": {
+   "ka": 1.07,
+   "pair_bw_H": 93.0,
+   "pair_bw_V": 180.0,
+   "extra_demand_dB": 0.5,
+   "margin_dB": 0.9
+  },
+  "500": {
+   "ka": 1.19,
+   "pair_bw_H": 81.60000000000001,
+   "pair_bw_V": 180.0,
+   "extra_demand_dB": 0.88,
+   "margin_dB": 0.52
+  },
+  "630": {
+   "ka": 1.5,
+   "pair_bw_H": 62.400000000000006,
+   "pair_bw_V": 180.0,
+   "extra_demand_dB": 1.58,
+   "margin_dB": -0.18
+  },
+  "800": {
+   "ka": 1.91,
+   "pair_bw_H": 48.2,
+   "pair_bw_V": 180.0,
+   "extra_demand_dB": 2.17,
+   "margin_dB": -0.77
+  },
+  "1000": {
+   "ka": 2.38,
+   "pair_bw_H": 38.2,
+   "pair_bw_V": 137.0,
+   "extra_demand_dB": 2.65,
+   "margin_dB": -1.25
+  },
+  "1200": {
+   "ka": 2.86,
+   "pair_bw_H": 31.6,
+   "pair_bw_V": 101.80000000000001,
+   "extra_demand_dB": 3.0,
+   "margin_dB": -1.6
+  }
+ },
+ "di": {
+  "f_Hz": [
+   315,
+   400,
+   500,
+   630,
+   800,
+   1000,
+   1250,
+   1600
+  ],
+  "pair": [
+   3.0,
+   5.2,
+   6.4,
+   7.6,
+   8.7,
+   10.1,
+   12.0,
+   14.2
+  ],
+  "ME464 (digitised map)": [
+   3.0,
+   3.0,
+   5.3,
+   7.5,
+   8.5,
+   8.7,
+   8.0,
+   8.5
+  ],
+  "XT1464-size 60x50, 0.38x0.30 m": [
+   3.0,
+   3.4,
+   4.4,
+   5.8,
+   7.5,
+   9.2,
+   10.5,
+   11.5
+  ],
+  "ME90-size 80x60, 0.27x0.27 m": [
+   3.0,
+   3.0,
+   3.0,
+   4.2,
+   5.9,
+   7.5,
+   8.9,
+   9.8
+  ],
+  "custom 90x50, 0.70x0.56 m": [
+   5.3,
+   7.0,
+   7.8,
+   8.7,
+   9.6,
+   10.2,
+   10.2,
+   10.2
+  ]
+ },
+ "match": {
+  "ME464 (digitised map)": {
+   "400": {
+    "dH": 71,
+    "dV": 0,
+    "dDI": -2.2
+   },
+   "450": {
+    "dH": 87,
+    "dV": 0,
+    "dDI": -2.9
+   },
+   "500": {
+    "dH": 43,
+    "dV": -51,
+    "dDI": -1.1
+   },
+   "630": {
+    "dH": 29,
+    "dV": -84,
+    "dDI": -0.1
+   },
+   "800": {
+    "dH": 38,
+    "dV": -103,
+    "dDI": -0.2
+   },
+   "1000": {
+    "dH": 59,
+    "dV": -71,
+    "dDI": -1.3
+   },
+   "1200": {
+    "dH": 57,
+    "dV": -18,
+    "dDI": -3.6
+   },
+   "di_within_1dB_Hz": [
+    528,
+    955
+   ]
+  },
+  "XT1464-size 60x50, 0.38x0.30 m": {
+   "400": {
+    "dH": 57,
+    "dV": 0,
+    "dDI": -1.8
+   },
+   "450": {
+    "dH": 55,
+    "dV": 0,
+    "dDI": -2.0
+   },
+   "500": {
+    "dH": 52,
+    "dV": -11,
+    "dDI": -2.1
+   },
+   "630": {
+    "dH": 43,
+    "dV": -46,
+    "dDI": -1.8
+   },
+   "800": {
+    "dH": 35,
+    "dV": -75,
+    "dDI": -1.2
+   },
+   "1000": {
+    "dH": 28,
+    "dV": -53,
+    "dDI": -0.9
+   },
+   "1200": {
+    "dH": 28,
+    "dV": -32,
+    "dDI": -1.4
+   },
+   "di_within_1dB_Hz": [
+    868,
+    1113
+   ]
+  },
+  "ME90-size 80x60, 0.27x0.27 m": {
+   "400": {
+    "dH": 71,
+    "dV": 0,
+    "dDI": -2.2
+   },
+   "450": {
+    "dH": 87,
+    "dV": 0,
+    "dDI": -2.9
+   },
+   "500": {
+    "dH": 98,
+    "dV": 0,
+    "dDI": -3.4
+   },
+   "630": {
+    "dH": 86,
+    "dV": -31,
+    "dDI": -3.4
+   },
+   "800": {
+    "dH": 69,
+    "dV": -63,
+    "dDI": -2.9
+   },
+   "1000": {
+    "dH": 56,
+    "dV": -43,
+    "dDI": -2.6
+   },
+   "1200": {
+    "dH": 48,
+    "dV": -24,
+    "dDI": -2.9
+   },
+   "di_within_1dB_Hz": null
+  },
+  "custom 90x50, 0.70x0.56 m": {
+   "400": {
+    "dH": -19,
+    "dV": -67,
+    "dDI": 1.8
+   },
+   "450": {
+    "dH": -3,
+    "dV": -80,
+    "dDI": 1.5
+   },
+   "500": {
+    "dH": 8,
+    "dV": -90,
+    "dDI": 1.3
+   },
+   "630": {
+    "dH": 28,
+    "dV": -108,
+    "dDI": 1.1
+   },
+   "800": {
+    "dH": 42,
+    "dV": -124,
+    "dDI": 0.9
+   },
+   "1000": {
+    "dH": 52,
+    "dV": -87,
+    "dDI": 0.1
+   },
+   "1200": {
+    "dH": 58,
+    "dV": -52,
+    "dDI": -1.5
+   },
+   "di_within_1dB_Hz": [
+    690,
+    1123
+   ]
+  }
+ }
+}
