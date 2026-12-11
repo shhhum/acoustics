@@ -565,3 +565,23 @@ coverage model, two adversarial reviewers); reports 44–48, scripts `scripts/fo
    2.20 vs 2.14–2.16); sealed triangle 0.50 m² not 0.52. Unmodelled: the open pocket behind a rectangular stack
    at 45° is a quarter-wave well near 35–40 Hz; soffits, recess and cabinet shadow are not in the reflection
    models.
+
+## Addendum 9 (2026-12-11) — owner's decision: five-sided ("trapezoidal") corner sub base at 45°; port layout for it is NOT yet designed
+
+- **Decision (owner, 2026-12-11):** "let's go with the trapezoidal sub design" — option (a) of Addendum 8 item 7:
+  the five-sided corner base at exactly 45°, built as two mirror-image halves. Footprint, corner at the origin
+  and walls along the axes (m): (0,0) → (1.228,0) → (1.228,0.231) → (0.231,1.228) → (0,1.228); front face
+  1.41 m; split along the diagonal to the face midpoint (0.7295,0.7295), 1.032 m from the corner. Each half is
+  a four-sided box with sides 1.228 / 0.231 / 0.705 / 1.032 m and angles 90° / 135° / 90° / 45°, 0.975 m tall,
+  plan area 0.5055 m² — the same outer volume (≈ 493 L) as one 705 × 717 × 975 mm box.
+- **Volume accounting (lead's hand calculation, estimates):** outer ≈ 493 L; plywood ≈ 90 L (the perimeter is
+  ~12 % longer than the rectangle's, so ~6 L more wood than the audited rectangular box: 408 L inside → ~402 L);
+  port and shelf ≈ 78 L; driver 17 L (estimate carried from the first pass); bracing ≈ 10 L; working air ≈ 298 L
+  against the 304 L audited for the rectangular box. Not audited by a second party.
+- **Open problem — the port must be redesigned for this shape.** The rectangular box's 604 × 177 mm floor slot,
+  ~0.7 m long, does not fit: the depth behind the front face falls from 1.03 m at the dividing wall to 0.33 m
+  at the outer end, so a full-width slot of that length runs into the wall-side panel. Candidates (none
+  modelled): a narrower, taller port against the dividing wall; a folded port; a smaller-area shorter port
+  (higher air speed). Tuning (34 Hz), port air speed and net volume need re-checking before any cut list.
+- Also still open from Addenda 7–8: the provisional 2 dB low-mid drive-voltage finding (control not yet re-run);
+  HTML report, Mandarin PNGs and the Blender model do not yet show this decision.
