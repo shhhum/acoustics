@@ -1,0 +1,109 @@
+exact geometry Lx 6.24 Ly 5.81 openings centred 3.39 m; freqs [28.0, 35.0, 40.0, 45.0, 50.0, 60.0, 80.0]
+
+### REF-A front corners only, 2 boxes   [2 boxes, footprint 1.01 m2]
+  deficit 8x8   :  9.9 / 12.9 / 11.3 / 13.5 / 11.6 /  9.0 / 13.3   16x16: 10.6 / 11.5 / 12.4 / 12.7 / 11.7 /  9.0 / 12.4
+  seat sd 8x8   :  5.1 /  5.6 /  6.2 /  6.5 /  6.0 /  4.8 /  7.1   16x16:  5.1 /  5.6 /  6.3 /  6.8 /  6.3 /  4.8 /  6.6
+  deficit lying : 10.0 / 12.4 / 10.2 / 12.4 /  9.1 /  5.2 /  9.3   seated:  9.9 / 11.8 / 10.4 / 12.1 / 10.5 / 10.5 / 10.5   standing:  9.8 / 13.3 / 12.3 / 12.5 / 13.3 /  5.7 / 12.9
+  room gain G   : +11.9 /  +3.9 /  -0.0 /  -0.8 /  +1.2 /  +7.0 /  +2.6   objective J 9.35
+  decay 25-50 Hz 0.48 s | flat max 124.0 dB -> headroom vs 119: +5.0 dB (limited @ 80.0 Hz; PEQ [(31.0, -3.5, 0.7), (29.0, -2.0, 11.0)])
+  worst-tenth level at flat max, 30/35/40/45/50/60/80: 115.6 / 112.9 / 110.9 / 107.5 / 111.3 / 120.1 / 112.7
+  openings re seat average @28/40/50: -4.4 / -12.3 / -3.8
+
+### REF-B study "4 in front corners" (2 drivers per corner, z .25+.90, same x)   [4 boxes, footprint 2.02 m2]
+  deficit 8x8   :  9.9 / 13.0 / 11.7 / 13.2 / 11.5 /  9.5 / 12.6   16x16: 10.7 / 11.5 / 12.4 / 12.7 / 11.5 /  9.1 / 13.2
+  seat sd 8x8   :  5.0 /  5.6 /  6.2 /  6.7 /  6.0 /  5.4 /  7.2   16x16:  5.1 /  5.6 /  6.2 /  6.8 /  6.4 /  5.3 /  6.9
+  deficit lying :  9.9 / 12.6 / 10.8 / 12.6 /  9.8 /  7.1 /  8.8   seated:  9.9 / 12.1 / 10.8 / 11.0 /  9.3 / 12.9 / 10.1   standing:  9.8 / 13.3 / 12.6 / 12.4 / 12.7 /  6.1 / 13.7
+  room gain G   : +11.9 /  +4.0 /  +0.1 /  -0.8 /  +1.2 /  +5.9 /  +0.7   objective J 9.25
+  decay 25-50 Hz 0.48 s | flat max 130.6 dB -> headroom vs 119: +11.6 dB (limited @ 80.0 Hz; PEQ [(29.0, -5.5, 2.0), (59.5, -2.0, 11.0)])
+  worst-tenth level at flat max, 30/35/40/45/50/60/80: 120.3 / 118.1 / 116.8 / 114.5 / 118.0 / 123.0 / 117.5
+  openings re seat average @28/40/50: -4.3 / -12.8 / -4.4
+
+### REF-C front corners + rear inverted delayed pair (current recommendation)   [4 boxes, footprint 2.02 m2]
+  deficit 8x8   :  3.1 /  4.9 /  7.4 /  8.9 / 12.0 / 14.8 /  9.1   16x16:  3.0 /  4.0 /  6.2 /  9.8 / 12.2 / 13.7 /  9.3
+  seat sd 8x8   :  1.9 /  2.7 /  4.1 /  5.8 /  6.0 /  7.2 /  5.8   16x16:  1.8 /  2.5 /  3.8 /  5.5 /  6.4 /  6.8 /  5.7
+  deficit lying :  3.2 /  6.1 / 10.5 /  8.4 / 14.3 / 11.7 /  6.2   seated:  2.3 /  4.6 /  7.8 / 12.5 /  8.5 / 17.1 /  4.8   standing:  1.9 /  3.0 /  4.5 /  6.8 / 12.0 /  9.4 / 14.3
+  room gain G   :  +0.7 /  -1.4 /  -2.7 /  -3.3 /  -3.1 /  +0.2 /  +1.6   objective J 6.31
+  decay 25-50 Hz 0.26 s | flat max 124.7 dB -> headroom vs 119: +5.7 dB (limited @ 28.0 Hz; PEQ [(78.0, -7.5, 0.7), (34.5, -5.0, 11.0)])
+  worst-tenth level at flat max, 30/35/40/45/50/60/80: 121.7 / 118.4 / 118.0 / 114.5 / 110.5 / 109.6 / 116.3
+  openings re seat average @28/40/50: -2.8 / -11.1 / -5.0
+
+### A1 two per front corner, side by side (upright)   [4 boxes, footprint 2.02 m2]
+  deficit 8x8   :  9.9 / 12.4 / 10.7 / 13.2 / 11.4 / 10.5 / 12.1   16x16: 11.1 / 11.1 / 12.4 / 12.7 / 11.5 /  9.8 / 11.6
+  seat sd 8x8   :  5.1 /  5.5 /  6.0 /  7.0 /  6.0 /  4.9 /  6.7   16x16:  5.2 /  5.6 /  6.1 /  6.5 /  6.4 /  4.9 /  6.4
+  deficit lying : 10.0 / 11.7 /  9.5 / 12.1 / 10.7 /  4.4 /  8.0   seated: 10.0 / 12.0 / 10.0 / 11.5 / 10.5 /  9.3 /  8.5   standing:  9.8 / 13.7 / 12.3 / 12.5 / 11.5 /  7.3 / 13.0
+  room gain G   : +11.9 /  +3.7 /  -0.6 /  -1.9 /  -0.5 /  +6.4 /  +1.1   objective J 9.42
+  decay 25-50 Hz 0.50 s | flat max 128.8 dB -> headroom vs 119: +9.8 dB (limited @ 80.0 Hz; PEQ [(28.5, -4.0, 0.7), (28.5, -2.5, 8.0)])
+  worst-tenth level at flat max, 30/35/40/45/50/60/80: 120.4 / 118.8 / 116.7 / 112.6 / 115.8 / 124.0 / 118.4
+  openings re seat average @28/40/50: -4.2 / -11.9 / -6.2
+
+### A2 two per front corner, stacked 2 high (1.95 m)   [4 boxes, footprint 1.01 m2]
+  deficit 8x8   :  9.9 / 12.9 / 11.9 / 12.3 / 11.5 / 10.2 / 12.5   16x16: 10.6 / 11.6 / 12.4 / 12.5 / 11.7 / 10.5 / 11.7
+  seat sd 8x8   :  5.0 /  5.6 /  6.2 /  7.0 /  6.1 /  5.4 /  6.4   16x16:  5.1 /  5.6 /  6.2 /  6.8 /  6.4 /  5.6 /  6.3
+  deficit lying :  9.9 / 12.0 / 10.2 / 12.7 / 10.7 /  9.8 /  9.0   seated:  9.9 / 12.5 / 11.2 / 10.2 /  9.7 / 12.6 / 11.0   standing:  9.8 / 13.2 / 12.6 / 12.4 / 12.2 /  6.1 / 14.4
+  room gain G   : +11.9 /  +4.0 /  +0.1 /  -0.7 /  +1.3 /  +5.0 /  -0.9   objective J 9.20
+  decay 25-50 Hz 0.50 s | flat max 129.9 dB -> headroom vs 119: +10.9 dB (limited @ 80.0 Hz; PEQ [(31.0, -7.0, 2.0), (57.5, -1.5, 11.0)])
+  worst-tenth level at flat max, 30/35/40/45/50/60/80: 118.9 / 116.3 / 115.5 / 114.7 / 117.6 / 122.5 / 116.0
+  openings re seat average @28/40/50: -4.3 / -13.1 / -4.9
+
+### B1 spread at 1/8, 3/8, 5/8, 7/8 of the width   [4 boxes, footprint 2.02 m2]
+  deficit 8x8   : 10.0 / 12.1 / 10.3 / 10.8 / 11.6 / 12.6 / 10.5   16x16: 11.9 / 11.2 / 12.7 / 12.5 / 11.9 / 12.7 / 13.4
+  seat sd 8x8   :  5.1 /  5.4 /  5.9 /  5.8 /  6.1 /  5.8 /  8.1   16x16:  5.3 /  5.6 /  5.8 /  5.9 /  6.3 /  6.0 /  7.4
+  deficit lying : 11.0 / 11.3 / 17.0 / 12.7 / 13.3 /  4.4 / 10.1   seated: 10.5 / 12.6 / 14.5 /  8.7 / 11.2 / 11.3 /  9.0   standing:  9.8 / 14.2 / 11.7 / 17.6 / 13.4 / 11.9 / 18.5
+  room gain G   : +11.9 /  +3.3 /  -1.7 /  -4.0 /  -3.9 /  +5.7 /  -1.1   objective J 10.24
+  decay 25-50 Hz 0.50 s | flat max 126.2 dB -> headroom vs 119: +7.2 dB (limited @ 80.0 Hz; PEQ [(30.5, -5.0, 1.0), (62.5, -2.0, 11.0)])
+  worst-tenth level at flat max, 30/35/40/45/50/60/80: 120.2 / 117.9 / 115.4 / 112.6 / 112.0 / 120.1 / 117.8
+  openings re seat average @28/40/50: -3.9 / -7.3 / -2.1
+
+### B2 corners + quarter points   [4 boxes, footprint 2.02 m2]
+  deficit 8x8   : 10.0 / 12.4 / 10.6 / 12.2 / 11.7 / 10.4 / 11.7   16x16: 11.4 / 10.9 / 12.3 / 12.2 / 11.5 /  9.6 / 11.0
+  seat sd 8x8   :  5.1 /  5.5 /  5.9 /  6.3 /  6.4 /  5.0 /  6.8   16x16:  5.2 /  5.6 /  5.9 /  6.4 /  6.4 /  5.1 /  6.4
+  deficit lying : 10.2 / 10.9 / 10.8 / 10.1 / 12.1 /  4.5 /  6.6   seated: 10.0 / 12.2 /  9.8 / 11.2 /  8.8 /  9.6 /  8.1   standing:  9.8 / 14.0 / 11.7 / 12.7 / 10.8 /  9.0 / 13.1
+  room gain G   : +11.9 /  +3.6 /  -1.0 /  -2.6 /  -1.7 /  +6.0 /  +0.2   objective J 9.57
+  decay 25-50 Hz 0.50 s | flat max 127.8 dB -> headroom vs 119: +8.8 dB (limited @ 80.0 Hz; PEQ [(28.5, -5.5, 1.0)])
+  worst-tenth level at flat max, 30/35/40/45/50/60/80: 119.8 / 117.7 / 115.8 / 112.6 / 114.2 / 123.8 / 117.9
+  openings re seat average @28/40/50: -4.2 / -10.7 / -7.7
+
+### C1 lying plinth, centred (3.9 m long, 0.71 m high)   [4 boxes, footprint 2.80 m2]
+  deficit 8x8   : 10.1 / 11.8 / 11.9 / 11.8 / 10.2 /  9.5 / 11.5   16x16: 12.0 / 11.0 / 11.8 / 12.9 / 10.7 /  9.5 / 11.4
+  seat sd 8x8   :  5.2 /  5.4 /  6.2 /  6.5 /  5.8 /  5.0 /  6.5   16x16:  5.4 /  5.7 /  6.2 /  6.8 /  5.9 /  5.1 /  6.6
+  deficit lying : 10.6 / 10.5 / 11.7 / 10.7 / 11.5 /  4.6 /  7.3   seated: 10.1 / 11.5 / 10.1 /  9.4 /  8.2 /  9.7 /  8.6   standing:  9.9 / 13.8 / 10.9 / 13.5 /  9.7 /  6.5 / 13.7
+  room gain G   : +11.9 /  +3.1 /  -1.9 /  -3.8 /  -2.3 /  +6.0 /  -0.4   objective J 10.03
+  decay 25-50 Hz 0.50 s | flat max 126.7 dB -> headroom vs 119: +7.7 dB (limited @ 80.0 Hz; PEQ [(31.0, -4.5, 1.0), (61.5, -1.0, 11.0)])
+  worst-tenth level at flat max, 30/35/40/45/50/60/80: 120.4 / 118.3 / 113.8 / 111.9 / 115.0 / 123.8 / 117.5
+  openings re seat average @28/40/50: -3.7 / -3.7 / +2.8
+
+### C2 lying plinth in two wings from the corners (centre 2.3 m free)   [4 boxes, footprint 2.80 m2]
+  deficit 8x8   : 10.0 / 12.4 / 10.8 / 12.8 / 11.9 /  9.9 / 11.9   16x16: 11.2 / 11.0 / 12.4 / 12.1 / 11.3 /  9.9 / 11.1
+  seat sd 8x8   :  5.1 /  5.5 /  5.9 /  6.3 /  6.2 /  5.0 /  6.6   16x16:  5.2 /  5.5 /  5.9 /  6.5 /  6.4 /  5.1 /  6.4
+  deficit lying : 10.1 / 10.8 / 10.5 / 10.8 / 11.2 /  4.6 /  6.8   seated: 10.0 / 12.3 /  9.4 / 11.7 /  8.5 / 10.2 /  8.2   standing:  9.8 / 13.9 / 11.8 / 12.3 / 10.7 /  8.7 / 13.6
+  room gain G   : +11.9 /  +3.6 /  -0.9 /  -2.5 /  -1.5 /  +5.8 /  +0.1   objective J 9.46
+  decay 25-50 Hz 0.50 s | flat max 128.0 dB -> headroom vs 119: +9.0 dB (limited @ 80.0 Hz; PEQ [(31.0, -4.5, 1.0), (62.0, -1.5, 8.0)])
+  worst-tenth level at flat max, 30/35/40/45/50/60/80: 121.0 / 118.2 / 115.9 / 112.3 / 114.2 / 122.9 / 117.6
+  openings re seat average @28/40/50: -4.2 / -10.9 / -7.6
+
+### D1 two corners + two at the front-wall centre   [4 boxes, footprint 2.02 m2]
+  deficit 8x8   : 10.0 / 12.2 / 10.4 / 10.5 / 12.5 / 13.2 / 11.7   16x16: 11.9 / 11.2 / 12.6 / 12.7 / 12.2 / 13.1 / 13.6
+  seat sd 8x8   :  5.1 /  5.4 /  6.0 /  5.8 /  6.2 /  5.8 /  7.9   16x16:  5.3 /  5.6 /  5.8 /  6.0 /  6.5 /  6.1 /  7.3
+  deficit lying : 11.0 / 11.0 / 16.8 / 11.8 / 11.7 /  4.4 / 10.0   seated: 10.4 / 12.6 / 14.4 /  9.2 / 11.0 / 11.4 /  9.3   standing:  9.8 / 14.2 / 11.7 / 17.7 / 12.8 / 11.7 / 15.5
+  room gain G   : +11.9 /  +3.3 /  -1.6 /  -3.9 /  -3.9 /  +5.7 /  -0.9   objective J 10.28
+  decay 25-50 Hz 0.50 s | flat max 126.2 dB -> headroom vs 119: +7.2 dB (limited @ 80.0 Hz; PEQ [(32.0, -4.5, 1.0), (62.0, -2.5, 11.0)])
+  worst-tenth level at flat max, 30/35/40/45/50/60/80: 120.8 / 118.0 / 115.4 / 112.9 / 111.0 / 119.0 / 116.7
+  openings re seat average @28/40/50: -3.9 / -7.1 / -1.7
+
+### D2 all four as one centre block (2 wide x 2 high)   [4 boxes, footprint 1.01 m2]
+  deficit 8x8   : 10.0 / 12.4 / 11.4 / 12.1 /  9.2 /  9.6 / 11.5   16x16: 11.8 / 12.0 / 12.7 / 12.0 /  9.4 /  9.0 / 10.9
+  seat sd 8x8   :  5.2 /  5.6 /  6.4 /  6.2 /  5.5 /  5.5 /  6.2   16x16:  5.4 /  5.9 /  6.7 /  6.3 /  5.4 /  5.2 /  6.2
+  deficit lying : 10.0 / 12.1 / 10.9 / 12.0 /  9.2 /  9.1 /  9.4   seated: 10.0 / 11.5 / 12.9 / 11.8 /  9.1 / 12.9 / 10.5   standing:  9.9 / 12.3 / 11.0 / 10.8 /  8.6 /  5.0 / 11.3
+  room gain G   : +11.9 /  +3.2 /  -1.4 /  -2.4 /  +0.3 /  +5.0 /  -0.2   objective J 9.79
+  decay 25-50 Hz 0.50 s | flat max 128.1 dB -> headroom vs 119: +9.1 dB (limited @ 80.0 Hz; PEQ [(28.5, -5.0, 1.0), (28.5, -3.0, 11.0)])
+  worst-tenth level at flat max, 30/35/40/45/50/60/80: 119.1 / 117.6 / 114.8 / 113.0 / 118.7 / 123.6 / 117.6
+  openings re seat average @28/40/50: -3.5 / -1.9 / +3.9
+
+### G1 two per corner, one behind the other (2 deep, protrudes 1.43 m)   [4 boxes, footprint 2.02 m2]
+  deficit 8x8   :  9.8 / 12.9 / 12.6 / 12.9 / 12.5 /  6.6 / 16.6   16x16: 10.2 / 11.9 / 12.5 / 12.8 / 12.5 /  6.9 / 13.9
+  seat sd 8x8   :  5.0 /  6.0 /  6.8 /  7.1 /  7.0 /  4.4 /  7.7   16x16:  5.1 /  6.0 /  6.8 /  7.1 /  6.4 /  4.2 /  7.8
+  deficit lying : 10.0 / 12.4 / 11.1 / 12.7 / 11.4 /  3.1 /  8.7   seated:  9.8 / 12.7 / 12.5 / 12.2 / 12.3 /  7.5 /  7.0   standing:  9.5 / 12.5 / 13.1 / 13.5 / 11.0 /  4.4 / 18.6
+  room gain G   : +10.9 /  +2.6 /  -1.3 /  -1.8 /  +0.5 /  +6.8 /  +1.3   objective J 9.85
+  decay 25-50 Hz 0.49 s | flat max 129.0 dB -> headroom vs 119: +10.0 dB (limited @ 80.0 Hz; PEQ [(30.5, -3.5, 0.7), (61.5, -2.0, 11.0)])
+  worst-tenth level at flat max, 30/35/40/45/50/60/80: 122.4 / 117.7 / 114.4 / 113.1 / 115.8 / 126.8 / 114.1
+  openings re seat average @28/40/50: -4.6 / -9.0 / -0.2

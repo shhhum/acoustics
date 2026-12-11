@@ -1,0 +1,64 @@
+R1: wall admittance scale (beta x0.7 = walls 30 % 'harder', x1.3 = 30 % 'softer'); freqs [28.0, 35.0, 40.0, 45.0, 50.0, 60.0, 80.0]
+
+## A1 side by side, in phase
+   beta x1.0              deficit 8x8  9.9 / 12.4 / 10.7 / 13.2 / 11.4 / 10.5 / 12.1  16x16 11.1 / 11.1 / 12.4 / 12.7 / 11.5 /  9.8 / 11.6  J 9.42  decay 0.50 s
+   beta x0.7              deficit 8x8 11.3 / 12.9 / 11.5 / 14.1 / 12.9 /  8.5 / 11.7  16x16 12.7 / 12.2 / 13.5 / 14.0 / 13.0 /  8.0 / 12.5  J 10.67  decay 0.68 s
+   beta x1.3              deficit 8x8  8.9 / 11.7 / 10.1 / 11.5 / 10.7 / 10.6 / 11.5  16x16  9.4 / 10.1 / 11.4 / 11.1 / 11.0 / 10.2 / 10.5  J 8.50  decay 0.39 s
+
+## A2 stacked, in phase
+   beta x1.0              deficit 8x8  9.9 / 12.9 / 11.9 / 12.3 / 11.5 / 10.2 / 12.5  16x16 10.6 / 11.6 / 12.4 / 12.5 / 11.7 / 10.5 / 11.7  J 9.20  decay 0.50 s
+   beta x0.7              deficit 8x8 11.4 / 14.1 / 12.7 / 13.0 / 12.1 /  9.6 / 13.1  16x16 12.2 / 12.9 / 13.3 / 13.7 / 12.8 /  9.6 / 12.4  J 10.54  decay 0.70 s
+   beta x1.3              deficit 8x8  8.8 / 11.5 / 10.6 / 11.8 / 10.7 / 11.2 / 11.3  16x16  8.9 / 10.3 / 11.4 / 11.2 / 11.0 / 10.9 / 10.9  J 8.18  decay 0.39 s
+
+## C2 plinth wings, in phase
+   beta x1.0              deficit 8x8 10.0 / 12.4 / 10.8 / 12.8 / 11.9 /  9.9 / 11.9  16x16 11.2 / 11.0 / 12.4 / 12.1 / 11.3 /  9.9 / 11.1  J 9.46  decay 0.50 s
+   beta x0.7              deficit 8x8 11.3 / 12.8 / 11.6 / 14.3 / 12.7 /  8.4 / 11.9  16x16 12.9 / 11.9 / 13.5 / 13.4 / 12.7 /  8.0 / 12.3  J 10.60  decay 0.68 s
+   beta x1.3              deficit 8x8  9.0 / 11.6 / 10.0 / 11.4 / 11.1 / 10.9 / 10.7  16x16  9.5 / 10.0 / 11.4 / 10.9 / 10.6 / 11.0 / 10.2  J 8.61  decay 0.39 s
+
+## REF-C canceller (-2.5 dB, 17.5 ms)
+   beta x1.0              deficit 8x8  3.1 /  4.9 /  7.4 /  8.9 / 12.0 / 14.8 /  9.1  16x16  3.0 /  4.0 /  6.2 /  9.8 / 12.2 / 13.7 /  9.3  J 6.31  decay 0.26 s
+   beta x0.7              deficit 8x8  3.6 /  4.2 /  7.1 /  9.2 / 12.6 / 12.6 / 10.3  16x16  3.5 /  4.1 /  6.3 /  9.8 / 12.4 / 12.7 / 10.1  J 6.88  decay 0.35 s
+   beta x1.3              deficit 8x8  3.0 /  5.2 /  6.4 /  8.8 / 11.0 / 14.3 /  8.5  16x16  2.8 /  4.4 /  6.6 /  9.8 / 11.2 / 13.7 /  9.0  J 5.79  decay 0.23 s
+
+## A1 + free asymmetric DSP (step 2 ii)
+   beta x1.0              deficit 8x8  8.1 /  8.2 /  8.4 / 10.6 / 10.0 /  9.3 / 11.7  16x16  8.0 /  7.8 /  8.3 / 10.1 / 10.3 /  8.3 / 11.6  J 6.16  decay 0.46 s
+   beta x0.7              deficit 8x8  7.4 /  9.7 /  9.5 / 12.9 / 10.7 /  8.8 / 12.5  16x16  7.7 /  9.4 /  9.7 / 11.5 / 10.9 /  8.5 / 11.6  J 7.06  decay 0.64 s
+   beta x1.3              deficit 8x8  8.7 /  7.2 /  7.5 /  9.1 /  9.0 /  9.4 / 12.5  16x16  8.4 /  6.8 /  7.3 /  8.8 /  8.9 /  8.9 / 12.0  J 5.61  decay 0.38 s
+
+## D1 + free asymmetric DSP (step 2 ii)
+   beta x1.0              deficit 8x8  9.8 /  6.9 /  9.4 /  8.7 /  9.1 / 10.5 / 11.5  16x16  9.1 /  6.8 /  9.7 /  8.2 /  8.7 / 11.1 / 11.9  J 6.12  decay 0.41 s
+   beta x0.7              deficit 8x8 11.0 /  6.9 / 11.1 /  9.8 /  9.9 / 10.2 / 13.5  16x16 10.4 /  7.0 / 10.5 /  9.1 /  9.5 / 10.7 / 13.3  J 6.93  decay 0.58 s
+   beta x1.3              deficit 8x8  8.9 /  6.9 /  8.9 /  7.6 /  9.0 / 11.9 / 11.1  16x16  8.6 /  6.9 /  8.7 /  7.2 /  8.0 / 11.1 / 10.6  J 5.90  decay 0.35 s
+
+## 4 corners + free asymmetric DSP (step 2 ii)
+   beta x1.0              deficit 8x8  5.3 /  2.4 /  2.7 /  4.2 /  5.2 / 11.0 / 10.1  16x16  5.0 /  2.2 /  2.5 /  3.8 /  5.3 / 10.5 / 10.3  J 4.15  decay 0.28 s
+   beta x0.7              deficit 8x8  5.7 /  2.7 /  4.2 /  4.3 /  5.6 / 10.0 / 11.0  16x16  5.9 /  2.5 /  3.8 /  4.1 /  5.0 /  9.8 / 10.9  J 4.85  decay 0.45 s
+   beta x1.3              deficit 8x8  4.1 /  2.1 /  2.2 /  3.8 /  5.5 / 11.7 / 11.0  16x16  4.4 /  2.0 /  2.0 /  3.7 /  5.6 / 11.0 / 10.2  J 3.86  decay 0.24 s
+
+R2: delay error on the delayed boxes, nominal walls
+
+## A1 + free asymmetric DSP (step 2 ii)
+   delay -1 ms            deficit 8x8  7.9 /  8.5 / 11.1 / 10.9 / 10.6 /  9.6 / 10.1  16x16  9.1 /  8.2 / 10.2 / 11.3 / 11.3 /  9.6 /  9.9  J 7.52  decay 0.49 s
+   delay +1 ms            deficit 8x8  8.3 /  8.8 / 10.0 / 11.3 / 11.0 /  8.0 / 13.5  16x16  7.8 /  8.8 /  9.6 / 10.8 / 10.9 /  7.5 / 12.1  J 7.02  decay 0.43 s
+
+## D1 + free asymmetric DSP (step 2 ii)
+   delay -1 ms            deficit 8x8 11.0 /  8.0 / 11.0 /  8.0 /  8.2 / 10.1 / 11.3  16x16 11.3 /  7.6 /  9.8 /  7.8 /  9.3 / 10.0 / 11.5  J 6.74  decay 0.43 s
+   delay +1 ms            deficit 8x8  9.5 /  6.4 / 10.6 /  9.0 /  9.3 / 10.8 / 12.0  16x16  9.6 /  6.6 /  9.8 /  8.5 /  9.1 / 12.0 / 12.5  J 6.37  decay 0.40 s
+
+## 4 corners + free asymmetric DSP (step 2 ii)
+   delay -1 ms            deficit 8x8  3.2 /  1.7 /  3.3 /  5.5 /  6.2 /  9.5 /  9.7  16x16  3.0 /  1.5 /  3.2 /  5.4 /  6.4 /  9.5 / 10.0  J 4.56  decay 0.26 s
+   delay +1 ms            deficit 8x8  6.8 /  3.3 /  3.5 /  3.3 /  4.8 / 11.5 / 11.1  16x16  6.8 /  3.2 /  3.2 /  3.1 /  4.5 / 11.1 / 11.2  J 4.72  decay 0.34 s
+
+## REF-C canceller
+   delay -1 ms            deficit 8x8  2.3 /  4.7 /  7.3 /  9.3 / 11.9 / 15.6 /  8.6  16x16  2.1 /  4.7 /  7.0 /  9.5 / 11.8 / 14.1 /  9.3  J 6.84  decay 0.23 s
+   delay +1 ms            deficit 8x8  6.3 /  4.4 /  7.2 /  9.2 / 13.8 /  9.9 / 10.1  16x16  6.0 /  4.4 /  6.4 /  9.7 / 13.8 / 10.7 / 10.1  J 6.61  decay 0.34 s
+
+R3: source-convention sensitivity, A1 in phase
+   y 0.78, z 0.25 (base)  deficit 8x8  9.9 / 12.4 / 10.7 / 13.2 / 11.4 / 10.5 / 12.1  16x16 11.1 / 11.1 / 12.4 / 12.7 / 11.5 /  9.8 / 11.6  J 9.42  decay 0.50 s
+   y 0.40 (centre nearer  deficit 8x8  9.9 / 13.0 / 10.7 / 12.8 / 10.4 /  9.4 / 10.5  16x16 11.1 / 10.9 / 12.2 / 11.8 / 11.0 / 10.5 / 11.1  J 9.23  decay 0.50 s
+   z 0.49 (mid-box driver deficit 8x8  9.9 / 12.6 / 10.4 / 12.4 / 11.5 /  9.5 / 12.6  16x16 11.0 / 11.2 / 12.4 / 12.4 / 11.3 / 10.0 / 12.0  J 9.28  decay 0.50 s
+
+R4: A1 free 4-box scan with objective = mean seat sd only (25-60 Hz)
+   in-phase mean seat sd 5.70 dB -> best 5.17 dB with box1 x=0.50: pos -6.0 dB 12.5 ms; box2 x=5.74: inv -0.4 dB 8.0 ms; box3 x=1.21: pos -10.5 dB 14.5 ms; box4 x=5.03: inv -0.0 dB 0.5 ms
+   A1 sd-only optimum     deficit 8x8  7.2 /  8.6 / 10.6 / 10.2 /  9.3 /  8.2 / 15.0  16x16  7.1 /  8.4 / 11.4 /  9.6 /  9.8 /  8.2 / 14.7  J 9.19  decay 0.48 s
+   headroom vs 119 dB: +3.4 dB; reference canceller mean seat sd on the same band: 4.65 dB

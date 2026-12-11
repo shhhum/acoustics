@@ -1,0 +1,24 @@
+[S0_study] pos_resolved False: optimum -2.75 dB, 17.75 ms, J 6.148; J at fixed -2.5 dB/17.5 ms 6.171; front-only 9.371; J within 0.1 of optimum for -2.00..-3.75 dB, 17.25..18.00 ms
+   J vs tau at -2.5 dB: 14:8.92 15:8.04 16:7.05 17:6.39 18:6.22 19:6.99 20:7.92 21:8.56
+   front x4 (2/corner)        G@28/30/40/45/50 +11.82/+12.64/+0.08/-0.82/+0.97  worst-decile deficit 9.96/12.21/11.58/13.20/11.47  sd 5.03/5.41/6.18/6.78/6.12
+   canceller -2.5 dB 17.5 ms  G@28/30/40/45/50 +0.76/+0.73/-2.71/-3.41/-3.32  worst-decile deficit 3.07/3.27/7.46/8.79/11.68  sd 1.89/1.93/4.02/5.88/5.96
+[S0_study] pos_resolved True: optimum -2.50 dB, 17.75 ms, J 6.141; J at fixed -2.5 dB/17.5 ms 6.159; front-only 9.424; J within 0.1 of optimum for -2.00..-3.75 dB, 17.25..18.00 ms
+   J vs tau at -2.5 dB: 14:8.91 15:8.04 16:7.04 17:6.38 18:6.21 19:7.00 20:7.95 21:8.58
+   front x4 (2/corner)        G@28/30/40/45/50 +11.95/+12.84/+0.09/-0.82/+0.98  worst-decile deficit 10.08/12.42/11.60/13.22/11.47  sd 5.07/5.47/6.21/6.78/6.13
+   canceller -2.5 dB 17.5 ms  G@28/30/40/45/50 +0.81/+0.81/-2.71/-3.41/-3.32  worst-decile deficit 3.10/3.21/7.48/8.81/11.68  sd 1.91/1.93/4.01/5.86/5.96
+[S1_dims] pos_resolved False: optimum -2.75 dB, 17.75 ms, J 6.262; J at fixed -2.5 dB/17.5 ms 6.307; front-only 9.351; J within 0.1 of optimum for -2.00..-4.00 dB, 17.25..18.00 ms
+   J vs tau at -2.5 dB: 14:8.98 15:8.17 16:7.17 17:6.53 18:6.31 19:7.02 20:7.92 21:8.56
+   front x4 (2/corner)        G@28/30/40/45/50 +11.86/+12.56/+0.05/-0.75/+1.21  worst-decile deficit 9.86/12.24/11.74/13.19/11.50  sd 5.03/5.42/6.20/6.67/6.04
+   canceller -2.5 dB 17.5 ms  G@28/30/40/45/50 +0.73/+0.66/-2.71/-3.34/-3.14  worst-decile deficit 3.13/3.21/7.39/8.93/12.04  sd 1.88/1.92/4.09/5.83/6.01
+[S1_dims] pos_resolved True: optimum -2.75 dB, 17.75 ms, J 6.253; J at fixed -2.5 dB/17.5 ms 6.296; front-only 9.402; J within 0.1 of optimum for -2.00..-3.75 dB, 17.25..18.00 ms
+   J vs tau at -2.5 dB: 14:8.97 15:8.16 16:7.16 17:6.51 18:6.31 19:7.03 20:7.94 21:8.58
+   front x4 (2/corner)        G@28/30/40/45/50 +12.00/+12.76/+0.06/-0.75/+1.22  worst-decile deficit 9.97/12.45/11.82/13.22/11.50  sd 5.07/5.48/6.23/6.67/6.05
+   canceller -2.5 dB 17.5 ms  G@28/30/40/45/50 +0.78/+0.74/-2.71/-3.34/-3.14  worst-decile deficit 3.16/3.27/7.41/8.95/12.07  sd 1.90/1.92/4.09/5.82/6.00
+[S2_dims_open] pos_resolved False: optimum -2.75 dB, 17.75 ms, J 6.262; J at fixed -2.5 dB/17.5 ms 6.307; front-only 9.351; J within 0.1 of optimum for -2.00..-4.00 dB, 17.25..18.00 ms
+   J vs tau at -2.5 dB: 14:8.98 15:8.17 16:7.17 17:6.53 18:6.31 19:7.02 20:7.92 21:8.56
+   front x4 (2/corner)        G@28/30/40/45/50 +11.86/+12.56/+0.05/-0.75/+1.21  worst-decile deficit 9.86/12.24/11.74/13.19/11.50  sd 5.03/5.42/6.20/6.67/6.04
+   canceller -2.5 dB 17.5 ms  G@28/30/40/45/50 +0.73/+0.66/-2.71/-3.34/-3.14  worst-decile deficit 3.13/3.21/7.39/8.93/12.04  sd 1.88/1.92/4.09/5.83/6.01
+[S2_dims_open] pos_resolved True: optimum -2.75 dB, 17.75 ms, J 6.255; J at fixed -2.5 dB/17.5 ms 6.297; front-only 9.398; J within 0.1 of optimum for -2.00..-3.75 dB, 17.25..18.00 ms
+   J vs tau at -2.5 dB: 14:8.97 15:8.17 16:7.16 17:6.51 18:6.31 19:7.03 20:7.94 21:8.57
+   front x4 (2/corner)        G@28/30/40/45/50 +11.99/+12.75/+0.06/-0.75/+1.22  worst-decile deficit 9.96/12.44/11.81/13.22/11.50  sd 5.07/5.48/6.23/6.68/6.05
+   canceller -2.5 dB 17.5 ms  G@28/30/40/45/50 +0.77/+0.73/-2.71/-3.34/-3.14  worst-decile deficit 3.16/3.26/7.41/8.95/12.07  sd 1.89/1.92/4.09/5.82/6.00
