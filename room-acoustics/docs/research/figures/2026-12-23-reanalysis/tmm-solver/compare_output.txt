@@ -1,0 +1,53 @@
+<repo>/room-acoustics/sim/soundroom/wall.py:80: RuntimeWarning: invalid value encountered in divide
+  zn = np.where(np.isfinite(Zn), Zn / air.Z0, 1e9 + 0j)
+control (fabric 1, ply 9, 160 cap): refl 50-300 = 0.270 (recorded 0.269), TL125 = 22.5 dB (recorded 22.6)
+
+MAX |sim - independent| over 20 Hz-10 kHz
+winner           pointwise |dR2| 1.3e-15 rel tau 1.6e-14 | field dR 6.7e-06 dalpha 6.7e-06 dtau 2.3e-06 dTL 0.067 dB @ 9543 Hz | indep. energy closure 2.2e-16 | refl50-300 0.2319 TL125(sim oct) 20.48
+presented160     pointwise |dR2| 1.3e-15 rel tau 1.7e-14 | field dR 6.4e-06 dalpha 6.4e-06 dtau 2.2e-06 dTL 0.009 dB @ 9396 Hz | indep. energy closure 2.2e-16 | refl50-300 0.2442 TL125(sim oct) 20.84
+presented100     pointwise |dR2| 1.3e-15 rel tau 1.6e-14 | field dR 6.4e-06 dalpha 6.4e-06 dtau 2.5e-06 dTL 0.009 dB @ 9396 Hz | indep. energy closure 2.2e-16 | refl50-300 0.2526 TL125(sim oct) 18.64
+ply9             pointwise |dR2| 1.7e-15 rel tau 4.3e-15 | field dR 2.0e-03 dalpha 2.0e-03 dtau 1.9e-04 dTL 0.070 dB @ 9543 Hz | indep. energy closure 4.4e-16 | refl50-300 0.8634 TL125(sim oct) 9.96
+ply6             pointwise |dR2| 1.7e-15 rel tau 4.4e-15 | field dR 2.0e-03 dalpha 2.0e-03 dtau 1.9e-04 dTL 0.009 dB @ 9251 Hz | indep. energy closure 2.2e-16 | refl50-300 0.7670 TL125(sim oct) 7.23
+winner_REVERSED  pointwise |dR2| 1.7e-15 rel tau 1.5e-14 | field dR 6.4e-06 dalpha 6.4e-06 dtau 2.2e-06 dTL 0.068 dB @ 9543 Hz | indep. energy closure 4.4e-16 | refl50-300 0.4990 TL125(sim oct) 25.86
+
+SLAB 100 mm 40/60/100 kg/m3, rigid backing
+40 max dalpha field 6.5e-06 random(90) 4.7e-05
+60 max dalpha field 6.3e-06 random(90) 4.7e-05
+100 max dalpha field 6.1e-06 random(90) 4.7e-05
+
+PLY ALONE: normal TL vs textbook mass law; coincidence
+6 mm: max dev normal 1.4e-14 dB; fc 2824 Hz, fc/sin2(78) 2951, dip min 16.1 dB at 3077 Hz; field@125 7.2 vs normal 11.0
+9 mm: max dev normal 1.4e-14 dB; fc 1882 Hz, fc/sin2(78) 1967, dip min 16.1 dB at 2051 Hz; field@125 9.9 vs normal 14.4
+12 mm: max dev normal 1.4e-14 dB; fc 1412 Hz, fc/sin2(78) 1476, dip min 16.1 dB at 1542 Hz; field@125 12.1 vs normal 16.8
+
+ANGLE LIMIT / COUNT (presented160)
+60 refl20-50 0.635 50-300 0.276 300-1k 0.136 1k-4k 0.195 TL125oct 21.50 TL2k 85.0
+78 refl20-50 0.588 50-300 0.244 300-1k 0.111 1k-4k 0.159 TL125oct 20.84 TL2k 84.7
+85 refl20-50 0.577 50-300 0.244 300-1k 0.113 1k-4k 0.157 TL125oct 20.74 TL2k 84.3
+90 refl20-50 0.576 50-300 0.246 300-1k 0.116 1k-4k 0.160 TL125oct 20.74 TL2k 84.2
+ply6 alone midpoint n=32: max TL err 4.006 dB
+ply6 alone midpoint n=64: max TL err 1.660 dB
+ply6 alone midpoint n=256: max TL err 0.009 dB
+ply6 alone midpoint n=1024: max TL err 0.000 dB
+
+OCTAVE TL: simulator averages dB(f); standard practice averages tau
+winner dB-avg [13.4 15.  20.5 31.6 45.5 60.2] tau-avg [13.4 14.9 19.8 30.1 43.7 58.3]
+presented160 dB-avg [14.8 16.3 20.8 31.4 48.1 67. ] tau-avg [14.8 16.3 20.4 29.7 45.3 64.1]
+presented100 dB-avg [12.4 13.5 18.6 30.7 47.  64.3] tau-avg [12.4 13.5 18.  28.9 44.6 61.8]
+
+ORDER
+winner oct alpha [0.562 0.816 0.917 0.935 0.951] refl50-300 0.232
+winner_REVERSED oct alpha [0.422 0.524 0.547 0.596 0.693] refl50-300 0.499
+['fabric', '30K', '160K', 'plywood']
+winner + documented 15 mm gap behind cap: refl50-300 0.231 ; between 0.227 ; as saved (no gap) 0.232
+
+CHART: csv reflected vs independent R
+160 max|dR| 1.1145114187982585e-05 max|dtau| 6.560241727140981e-06
+100 max|dR| 1.1219701754175415e-05 max|dtau| 5.8646834732931086e-06
+where the energy goes, presented160 (share of incident):
+20-30: refl 0.620 trans 0.035 fabric 0.000 wool40 0.206 cap 0.138 ply 0.0000
+30-50: refl 0.562 trans 0.031 fabric 0.002 wool40 0.284 cap 0.121 ply 0.0000
+50-100: refl 0.401 trans 0.021 fabric 0.012 wool40 0.490 cap 0.077 ply 0.0000
+100-300: refl 0.144 trans 0.005 fabric 0.105 wool40 0.735 cap 0.012 ply 0.0000
+300-1000: refl 0.111 trans 0.000 fabric 0.382 wool40 0.506 cap 0.001 ply 0.0000
+1000-4000: refl 0.159 trans 0.000 fabric 0.507 wool40 0.334 cap 0.000 ply 0.0000

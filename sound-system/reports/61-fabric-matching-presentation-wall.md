@@ -1,5 +1,7 @@
 # 61 — Wall fabric that matches the presented wall (slide 06C); speaker cloth dropped
 
+> **2026-12-23, later:** the full re-analysis (`room-acoustics/docs/research/2026-12-23-wall-reanalysis.md`) confirms the slide's Rs 900 is an artefact of a default, not a design choice. The 600–1,200 window below reproduces the slide; it is not an optimum. With bands weighted equally the target is about 250–450 Pa·s/m (accept 200–600). The fabric target is open until the owner states which bands count.
+
 Date: 2026-12-23. Asked by Andrew Shum; calculation, synthesis and marketplace browsing by Claude Fable 5.2;
 six research agents each followed by an adversarial verifier (workflow `scripts/workflow-fabric-wall-match.js`,
 results `scripts/fabric-wall-match/`). **Calculation and desk research. Nothing measured, no supplier contacted.**

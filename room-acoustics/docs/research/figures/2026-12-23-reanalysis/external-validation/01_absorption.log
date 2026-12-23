@@ -1,0 +1,104 @@
+control (fabric 1, ply 9, 160 cap): refl 50-300 = 0.270 (recorded 0.269), TL125 = 22.5 dB (recorded 22.6)
+Zr check 50x50 m, 200 Hz: [0.999+0.007j 1.179-0.017j] expect [1.    1.212]
+sigma fits: komatsu 53.07*rho^1.571 (sd 0.10 ln) ; catalogue 93.33*rho^1.314 (sd 0.20 ln)
+
+ RWA45 45k 100mm sigma sim/kom/cat kPa: [16.8, np.float64(21.0), np.float64(13.9)]
+     63 meas 0.13 | inf 0.21 | finite 0.36 kom 0.41 cat 0.33 limp 0.32
+    125 meas 0.65 | inf 0.48 | finite 0.96 kom 0.98 cat 0.92 limp 1.09
+    250 meas 1.16 | inf 0.74 | finite 1.23 kom 1.22 cat 1.23 limp 1.30
+    500 meas 1.25 | inf 0.87 | finite 1.12 kom 1.11 cat 1.11 limp 1.13
+   1000 meas 1.06 | inf 0.92 | finite nan kom nan cat nan limp nan
+   2000 meas 1.09 | inf 0.94 | finite nan kom nan cat nan limp nan
+   4000 meas 1.12 | inf 0.96 | finite nan kom nan cat nan limp nan
+
+ RW3 60k 100mm sigma sim/kom/cat kPa: [26.1, np.float64(33.0), np.float64(20.2)]
+     63 meas 0.13 | inf 0.27 | finite 0.45 kom 0.49 cat 0.40 limp 0.43
+    125 meas 0.66 | inf 0.53 | finite 0.98 kom 0.97 cat 0.97 limp 1.25
+    250 meas 1.12 | inf 0.73 | finite 1.19 kom 1.13 cat 1.22 limp 1.27
+    500 meas 1.22 | inf 0.83 | finite 1.09 kom 1.06 cat 1.11 limp 1.10
+   1000 meas 1.02 | inf 0.89 | finite nan kom nan cat nan limp nan
+   2000 meas 1.10 | inf 0.93 | finite nan kom nan cat nan limp nan
+   4000 meas 1.11 | inf 0.95 | finite nan kom nan cat nan limp nan
+
+ RW4 80k 100mm sigma sim/kom/cat kPa: [40.5, np.float64(51.8), np.float64(29.5)]
+     63 meas 0.19 | inf 0.32 | finite 0.52 kom 0.54 cat 0.47 limp 0.60
+    125 meas 0.72 | inf 0.54 | finite 0.93 kom 0.86 cat 0.97 limp 1.30
+    250 meas 1.07 | inf 0.68 | finite 1.06 kom 0.97 cat 1.16 limp 1.14
+    500 meas 1.17 | inf 0.77 | finite 1.02 kom 0.98 cat 1.07 limp 1.04
+   1000 meas 1.05 | inf 0.85 | finite nan kom nan cat nan limp nan
+   2000 meas 1.09 | inf 0.90 | finite nan kom nan cat nan limp nan
+   4000 meas 1.15 | inf 0.94 | finite nan kom nan cat nan limp nan
+
+ RW5 100k 100mm sigma sim/kom/cat kPa: [57.0, np.float64(73.6), np.float64(39.5)]
+     63 meas 0.17 | inf 0.34 | finite 0.54 kom 0.52 cat 0.51 limp 0.78
+    125 meas 0.67 | inf 0.51 | finite 0.83 kom 0.74 cat 0.93 limp 1.22
+    250 meas 1.10 | inf 0.62 | finite 0.94 kom 0.85 cat 1.07 limp 1.01
+    500 meas 1.14 | inf 0.71 | finite 0.96 kom 0.91 cat 1.03 limp 0.98
+   1000 meas 1.01 | inf 0.81 | finite nan kom nan cat nan limp nan
+   2000 meas 1.09 | inf 0.88 | finite nan kom nan cat nan limp nan
+   4000 meas 1.15 | inf 0.93 | finite nan kom nan cat nan limp nan
+
+ RW6 140k 100mm sigma sim/kom/cat kPa: [95.5, np.float64(124.9), np.float64(61.5)]
+     63 meas 0.21 | inf 0.34 | finite 0.48 kom 0.43 cat 0.53 limp 1.05
+    125 meas 0.66 | inf 0.44 | finite 0.64 kom 0.55 cat 0.79 limp 0.94
+    250 meas 0.87 | inf 0.52 | finite 0.76 kom 0.68 cat 0.91 limp 0.83
+    500 meas 1.03 | inf 0.63 | finite 0.85 kom 0.79 cat 0.94 limp 0.88
+   1000 meas 0.96 | inf 0.74 | finite nan kom nan cat nan limp nan
+   2000 meas 1.03 | inf 0.83 | finite nan kom nan cat nan limp nan
+   4000 meas 1.09 | inf 0.90 | finite nan kom nan cat nan limp nan
+
+ RWA45 45k 25mm sigma sim/kom/cat kPa: [16.8, np.float64(21.0), np.float64(13.9)]
+     63 meas 0.01 | inf 0.02 | finite 0.02 kom 0.02 cat 0.02 limp 0.02
+    125 meas 0.08 | inf 0.06 | finite 0.07 kom 0.07 cat 0.08 limp 0.07
+    250 meas 0.26 | inf 0.16 | finite 0.27 kom 0.26 cat 0.28 limp 0.26
+    500 meas 0.59 | inf 0.36 | finite 0.58 kom 0.58 cat 0.58 limp 0.57
+   1000 meas 0.77 | inf 0.59 | finite nan kom nan cat nan limp nan
+   2000 meas 0.95 | inf 0.78 | finite nan kom nan cat nan limp nan
+   4000 meas 1.08 | inf 0.88 | finite nan kom nan cat nan limp nan
+
+ RW3 60k 25mm sigma sim/kom/cat kPa: [26.1, np.float64(33.0), np.float64(20.2)]
+     63 meas 0.01 | inf 0.01 | finite 0.02 kom 0.02 cat 0.02 limp 0.01
+    125 meas 0.07 | inf 0.05 | finite 0.07 kom 0.07 cat 0.07 limp 0.06
+    250 meas 0.26 | inf 0.15 | finite 0.25 kom 0.26 cat 0.26 limp 0.25
+    500 meas 0.63 | inf 0.37 | finite 0.58 kom 0.60 cat 0.57 limp 0.58
+   1000 meas 0.86 | inf 0.63 | finite nan kom nan cat nan limp nan
+   2000 meas 0.98 | inf 0.83 | finite nan kom nan cat nan limp nan
+   4000 meas 1.04 | inf 0.92 | finite nan kom nan cat nan limp nan
+
+ RW5 100k 25mm sigma sim/kom/cat kPa: [57.0, np.float64(73.6), np.float64(39.5)]
+     63 meas 0.04 | inf 0.02 | finite 0.02 kom 0.02 cat 0.02 limp 0.01
+    125 meas 0.08 | inf 0.06 | finite 0.08 kom 0.10 cat 0.07 limp 0.07
+    250 meas 0.29 | inf 0.19 | finite 0.30 kom 0.33 cat 0.26 limp 0.31
+    500 meas 0.70 | inf 0.44 | finite 0.66 kom 0.70 cat 0.61 limp 0.69
+   1000 meas 0.90 | inf 0.72 | finite nan kom nan cat nan limp nan
+   2000 meas 1.02 | inf 0.88 | finite nan kom nan cat nan limp nan
+   4000 meas 1.10 | inf 0.93 | finite nan kom nan cat nan limp nan
+
+ Cladding roll 180mm (density n/s, 30 assumed) sigma sim/kom/cat kPa: [9.0, np.float64(11.1), np.float64(8.1)]
+     63 meas 0.48 | inf 0.43 | finite 0.95 kom 0.98 cat 0.93 limp 1.08
+    125 meas 0.89 | inf 0.70 | finite 1.49 kom 1.46 cat 1.49 limp 1.64
+    250 meas 1.19 | inf 0.86 | finite 1.34 kom 1.33 cat 1.35 limp 1.36
+    500 meas 1.15 | inf 0.92 | finite 1.13 kom 1.12 cat 1.13 limp 1.13
+   1000 meas 1.03 | inf 0.94 | finite nan kom nan cat nan limp nan
+   2000 meas 1.09 | inf 0.95 | finite nan kom nan cat nan limp nan
+   4000 meas 1.17 | inf 0.96 | finite nan kom nan cat nan limp nan
+
+bias / rms 100-630 Hz third octaves: inf, finite, komatsu, catalogue, limp
+RWA45 45k 100mm                                -0.32/0.36  +0.08/0.22  +0.08/0.23  +0.07/0.20  +0.16/0.30
+RW3 60k 100mm                                  -0.30/0.35  +0.09/0.23  +0.05/0.23  +0.10/0.22  +0.21/0.38
+RW4 80k 100mm                                  -0.33/0.36  +0.01/0.18  -0.05/0.18  +0.08/0.18  +0.17/0.38
+RW5 100k 100mm                                 -0.36/0.40  -0.06/0.20  -0.14/0.24  +0.04/0.19  +0.10/0.39
+RW6 140k 100mm                                 -0.33/0.34  -0.11/0.15  -0.18/0.20  +0.03/0.12  +0.03/0.24
+RWA45 45k 25mm                                 -0.12/0.15  -0.01/0.04  -0.01/0.04  +0.00/0.04  -0.01/0.04
+RW3 60k 25mm                                   -0.13/0.17  -0.02/0.05  -0.01/0.04  -0.02/0.05  -0.02/0.04
+RW5 100k 25mm                                  -0.12/0.16  -0.01/0.03  +0.02/0.03  -0.04/0.06  +0.00/0.02
+Cladding roll 180mm (density n/s, 30 assumed)  -0.25/0.31  +0.24/0.41  +0.23/0.39  +0.25/0.41  +0.30/0.51
+mean                                           -0.25/0.31  +0.02/0.20  -0.00/0.21  +0.06/0.20  +0.10/0.31
+
+ASTM C423 (area 6.7 m2 nominal assumed for the finite case)
+Rockboard40 64k 51mm                       meas [0.26, 0.68, 1.12, 1.1, 1.03, 1.04] inf [0.2  0.46 0.73 0.88 0.93 0.95] finite [0.33 0.85 1.07]
+Rockboard40 64k 76mm                       meas [0.63, 0.95, 1.14, 1.01, 1.03, 1.04] inf [0.39 0.66 0.82 0.89 0.92 0.95] finite [0.74 1.18 1.15]
+Rockboard40 64k 102mm                      meas [1.03, 1.07, 1.12, 1.04, 1.07, 1.08] inf [0.54 0.73 0.82 0.88 0.92 0.95] finite [1.03 1.24 1.14]
+Rockboard60 96k 51mm                       meas [0.32, 0.81, 1.06, 1.02, 0.99, 1.04] inf [0.27 0.53 0.73 0.83 0.89 0.93] finite [0.44 0.9  1.05]
+Rockboard60 96k 76mm                       meas [0.78, 0.89, 1.04, 0.98, 1.01, 1.02] inf [0.46 0.63 0.73 0.82 0.89 0.93] finite [0.78 1.03 1.04]
+Safe'n'Sound 40k 76mm (repo doc values)    meas [0.52, 0.96, 1.18, 1.07, 1.05, 1.05] inf [0.3  0.59 0.82 0.92 0.95 0.96] finite [0.61 1.15 1.14]

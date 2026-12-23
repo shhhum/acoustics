@@ -1,0 +1,27 @@
+CONTROL refl 50-300 0.2700 (0.269-0.270)  TL125 22.52 (22.5-22.6)
+PASS rigid-backed 40Kx200 closed form, 5 angles: max err 1.26e-15 (tol 1e-09)
+PASS rigid-backed 160Kx25 closed form, 5 angles: max err 8.40e-16 (tol 1e-09)
+PASS presented 160: |R|^2 vs independent wave-amplitude solver: max err 1.33e-15 (tol 1e-09)
+PASS presented 160: TL dB vs independent solver: max err 8.39e-14 (tol 1e-06)
+   order check: swapping wool layers in the independent solver changes |R|^2 by up to 0.400 -> layers[0] is at the fabric, layers[-1] at the plywood
+PASS presented 100: |R|^2 vs independent wave-amplitude solver: max err 1.22e-15 (tol 1e-09)
+PASS presented 100: TL dB vs independent solver: max err 8.87e-14 (tol 1e-06)
+   order check: swapping wool layers in the independent solver changes |R|^2 by up to 0.230 -> layers[0] is at the fabric, layers[-1] at the plywood
+PASS saved 30x200|160x25: |R|^2 vs independent wave-amplitude solver: max err 1.33e-15 (tol 1e-09)
+PASS saved 30x200|160x25: TL dB vs independent solver: max err 3.52e-14 (tol 1e-06)
+   order check: swapping wool layers in the independent solver changes |R|^2 by up to 0.439 -> layers[0] is at the fabric, layers[-1] at the plywood
+PASS field mass law (0-78 deg) closed-form integral, 256 angles, dB: max err 9.25e-05 (tol 0.01)
+PASS undamped 6 mm plate: TL=0 at fc/sin^2(60): max err 0.00e+00 (tol 1e-06)
+   fc 6 mm = 2824 Hz
+PASS power entering wall = 1-|R|^2: max err 8.88e-16 (tol 1e-09)
+PASS no layer generates power: max err 3.47e-18 (tol 1e-12)
+   heat in plywood              50-300 Hz 0.000  1-4 kHz 0.000
+   heat in rockwool 160 kg/m³   50-300 Hz 0.037  1-4 kHz 0.000
+   heat in rockwool 40 kg/m³    50-300 Hz 0.639  1-4 kHz 0.334
+   heat in fabric               50-300 Hz 0.068  1-4 kHz 0.507
+PASS lossless: |R|^2+|t|^2=1: max err 1.11e-15 (tol 1e-09)
+PASS 200 mm = 8 x 25 mm, reflected: max err 1.11e-16 (tol 1e-10)
+PASS TL invariant under full reversal: max err 2.84e-14 (tol 1e-06)
+   dense layer at fabric instead: refl 50-300 0.501 vs 0.244
+PASS normal TL at 0.01 Hz = 20log(1+R/2rc), dB (no-fabric): max err 3.09e-08 (tol 0.01)
+FAILURES: 0

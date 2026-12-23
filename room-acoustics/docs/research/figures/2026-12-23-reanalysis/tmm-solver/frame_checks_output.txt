@@ -1,0 +1,52 @@
+CHECK 1 soft frame -> limp (20-60 Hz only: the 6x6 product overflows for softer/higher)
+  rigid vs limp: max dR 0.102 max dTL 9.42
+  E=3000 Pa, loss 1: max dR 0.013  max dTL 0.09 dB
+  E=1000 Pa, loss 1: max dR 0.004  max dTL 0.04 dB
+  E=300 Pa, loss 1: max dR 0.001  max dTL 0.02 dB
+CHECK 2 (100-1000 Hz) nearly impermeable stiff Biot slab must equal the thin plate (tests E, shear, oblique terms)
+  max dTL per angle 0/30/60/78: [0.21 0.25 0.45 0.97] dB
+CHECK 3 passivity 20-300 Hz: max(R+tau) for E/3, E, 3E
+  0.33 bonded=True: 0.9161
+  0.33 bonded=False: 0.8707
+  1.00 bonded=True: 0.8710
+  1.00 bonded=False: 0.8521
+  3.00 bonded=True: 0.8806
+  3.00 bonded=False: 0.8504
+SUMMARY octave-band TL (tau averaged) 31.5/63/125/250 ; R 20-50 / 50-300
+presented160
+  rigid     TL  14.8  16.3  20.5  29.7 | R 0.588 0.244 | R150-300 0.106
+  limp      TL   6.5   9.3  16.4  27.4 | R 0.593 0.203 | R150-300 0.098
+  biot E/3  TL   6.6   9.2  18.6  32.7 | R 0.638 0.215 | R150-300 0.099
+  biot E    TL   7.4   9.0  17.0  32.5 | R 0.587 0.235 | R150-300 0.099
+  biot 3E   TL   8.2  10.8  13.6  28.3 | R 0.546 0.242 | R150-300 0.095
+presented100
+  rigid     TL  12.4  13.5  18.0  28.9 | R 0.557 0.252 | R150-300 0.106
+  limp      TL   6.1   8.4  14.9  26.8 | R 0.553 0.209 | R150-300 0.098
+  biot E/3  TL   6.2   8.5  17.0  30.6 | R 0.596 0.221 | R150-300 0.099
+  biot E    TL   6.9   8.4  15.5  30.6 | R 0.552 0.239 | R150-300 0.099
+  biot 3E   TL   7.6  10.3  12.5  26.7 | R 0.520 0.242 | R150-300 0.095
+presented160 fabric Rs300
+  rigid     TL  14.8  16.4  20.8  30.1 | R 0.588 0.269 | R150-300 0.151
+  limp      TL   6.5   9.4  16.8  27.7 | R 0.593 0.223 | R150-300 0.129
+  biot E/3  TL   6.7   9.3  18.9  33.0 | R 0.638 0.233 | R150-300 0.131
+  biot E    TL   7.4   9.1  17.3  32.8 | R 0.588 0.253 | R150-300 0.130
+  biot 3E   TL   8.2  10.9  14.0  28.6 | R 0.547 0.260 | R150-300 0.125
+presented160 fabric Rs100
+  rigid     TL  14.8  16.6  20.9  29.8 | R 0.591 0.295 | R150-300 0.181
+  limp      TL   6.6   9.5  16.8  27.4 | R 0.595 0.240 | R150-300 0.141
+  biot E/3  TL   6.7   9.5  19.0  32.7 | R 0.638 0.251 | R150-300 0.143
+  biot E    TL   7.5   9.3  17.4  32.5 | R 0.589 0.270 | R150-300 0.143
+  biot 3E   TL   8.2  11.1  14.1  28.3 | R 0.548 0.279 | R150-300 0.137
+control A ply9 Rs300
+  rigid     TL  14.7  16.4  21.8  33.0 | R 0.600 0.269 | R150-300 0.152
+  limp      TL   7.0  10.1  18.4  30.3 | R 0.642 0.216 | R150-300 0.130
+  biot E/3  TL   7.2  10.2  20.5  34.7 | R 0.678 0.225 | R150-300 0.131
+  biot E    TL   8.0   9.8  18.9  34.5 | R 0.623 0.248 | R150-300 0.131
+  biot 3E   TL   8.9  11.5  15.2  30.2 | R 0.572 0.259 | R150-300 0.127
+ply 6 alone
+  rigid     TL   1.4   3.5   7.1  11.8 | R 0.272 0.768 | R150-300 0.913
+total-mass law (field ~ normal-5) for 15.6 kg/m2 at 31.5/63/125: [np.float64(6.8), np.float64(12.6), np.float64(18.4)]
+wool 30x200: sigma 9042, sigma*d 1808 Pa.s/m, mass 6.0 kg/m2, frame coupled below f=sigma/(2 pi rho_b) = 48 Hz
+wool 40x200: sigma 14041, sigma*d 2808 Pa.s/m, mass 8.0 kg/m2, frame coupled below f=sigma/(2 pi rho_b) = 56 Hz
+wool 100x25: sigma 57049, sigma*d 1426 Pa.s/m, mass 2.5 kg/m2, frame coupled below f=sigma/(2 pi rho_b) = 91 Hz
+wool 160x25: sigma 117098, sigma*d 2927 Pa.s/m, mass 4.0 kg/m2, frame coupled below f=sigma/(2 pi rho_b) = 116 Hz

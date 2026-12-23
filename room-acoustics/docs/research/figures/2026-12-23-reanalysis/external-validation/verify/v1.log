@@ -1,0 +1,96 @@
+sigma kPa {'sim': [9.0, 14.0, 57.0, 117.1], 'komatsu': [11.1, 17.4, 73.6, 154.0], 'catalogue': [8.1, 11.9, 39.5, 73.3], 'catalogue_no_forum': [7.9, 11.8, 42.7, 82.7], 'uts': [1.9, 4.1, 51.4, 187.0], 'x0.5': [4.5, 7.0, 28.5, 58.5], 'x1.5': [13.6, 21.1, 85.6, 175.6], 'front cat,back kom': [8.1, 11.9, 73.6, 154.0], 'front kom,back cat': [11.1, 17.4, 39.5, 73.3]}
+wall law frame | refl 50-300 1-4k | TL63 TL125 (mean dB)
+presented160 sim                 rigid 0.244 0.159 |  16.3  20.9
+presented160 sim                 limp  0.204 0.160 |   9.4  17.3
+presented160 komatsu             rigid 0.269 0.159 |  18.7  23.4
+presented160 komatsu             limp  0.210 0.161 |   9.1  17.8
+presented160 catalogue           rigid 0.233 0.160 |  13.6  18.4
+presented160 catalogue           limp  0.200 0.161 |   9.4  16.3
+presented160 catalogue_no_forum  rigid 0.231 0.160 |  14.1  18.7
+presented160 catalogue_no_forum  limp  0.201 0.161 |   9.5  16.5
+presented160 uts                 rigid 0.199 0.166 |  15.6  18.2
+presented160 uts                 limp  0.234 0.166 |   9.3  15.7
+presented160 x0.5                rigid 0.204 0.164 |  11.1  15.6
+presented160 x0.5                limp  0.203 0.164 |   9.2  15.0
+presented160 x1.5                rigid 0.296 0.160 |  20.4  25.3
+presented160 x1.5                limp  0.218 0.162 |   8.8  17.9
+presented160 front cat,back kom  rigid 0.225 0.160 |  17.0  21.1
+presented160 front cat,back kom  limp  0.205 0.161 |   9.5  17.4
+presented160 front kom,back cat  rigid 0.277 0.159 |  15.4  20.6
+presented160 front kom,back cat  limp  0.208 0.161 |   9.1  16.7
+presented100 sim                 rigid 0.253 0.159 |  13.5  18.7
+presented100 sim                 limp  0.210 0.160 |   8.5  15.9
+presented100 komatsu             rigid 0.276 0.159 |  15.4  20.6
+presented100 komatsu             limp  0.217 0.161 |   8.3  16.3
+presented100 catalogue           rigid 0.240 0.160 |  11.7  17.1
+presented100 catalogue           limp  0.206 0.161 |   8.4  15.2
+presented100 catalogue_no_forum  rigid 0.239 0.160 |  11.9  17.2
+presented100 catalogue_no_forum  limp  0.207 0.161 |   8.5  15.3
+presented100 uts                 rigid 0.195 0.167 |   9.7  13.8
+presented100 uts                 limp  0.218 0.167 |   8.0  13.6
+presented100 x0.5                rigid 0.213 0.164 |   9.3  14.5
+presented100 x0.5                limp  0.206 0.164 |   8.1  13.9
+presented100 x1.5                rigid 0.302 0.160 |  17.1  22.3
+presented100 x1.5                limp  0.225 0.162 |   8.0  16.5
+presented100 front cat,back kom  rigid 0.233 0.160 |  13.7  18.4
+presented100 front cat,back kom  limp  0.209 0.161 |   8.6  16.0
+presented100 front kom,back cat  rigid 0.283 0.159 |  13.6  19.3
+presented100 front kom,back cat  limp  0.216 0.161 |   8.2  15.6
+winner       sim                 rigid 0.232 0.044 |  14.9  20.5
+winner       sim                 limp  0.211 0.044 |  10.2  18.4
+winner       komatsu             rigid 0.243 0.046 |  16.9  22.2
+winner       komatsu             limp  0.209 0.046 |  10.0  18.8
+winner       catalogue           rigid 0.233 0.044 |  12.8  19.1
+winner       catalogue           limp  0.211 0.044 |  10.0  17.8
+winner       catalogue_no_forum  rigid 0.230 0.043 |  13.1  19.2
+winner       catalogue_no_forum  limp  0.212 0.044 |  10.1  17.9
+winner       uts                 rigid 0.228 0.041 |  15.1  17.9
+winner       uts                 limp  0.265 0.041 |  10.4  16.5
+winner       x0.5                rigid 0.223 0.042 |  11.0  17.0
+winner       x0.5                limp  0.228 0.042 |   9.9  16.7
+winner       x1.5                rigid 0.261 0.048 |  18.3  23.7
+winner       x1.5                limp  0.210 0.048 |   9.7  18.9
+winner       front cat,back kom  rigid 0.224 0.044 |  16.0  20.9
+winner       front cat,back kom  limp  0.216 0.044 |  10.3  18.5
+winner       front kom,back cat  rigid 0.252 0.046 |  13.7  20.4
+winner       front kom,back cat  limp  0.205 0.046 |   9.8  18.0
+wallA        sim                 rigid 0.270 0.049 |  16.5  22.5
+wallA        sim                 limp  0.217 0.049 |  10.3  19.4
+wallA        komatsu             rigid 0.294 0.053 |  18.7  24.6
+wallA        komatsu             limp  0.223 0.053 |  10.0  19.8
+wallA        catalogue           rigid 0.259 0.047 |  13.9  20.7
+wallA        catalogue           limp  0.215 0.047 |  10.3  18.7
+wallA        catalogue_no_forum  rigid 0.257 0.047 |  14.4  20.9
+wallA        catalogue_no_forum  limp  0.215 0.047 |  10.3  18.9
+wallA        uts                 rigid 0.216 0.042 |  15.8  19.5
+wallA        uts                 limp  0.246 0.042 |  10.6  17.8
+wallA        x0.5                rigid 0.231 0.043 |  11.7  18.3
+wallA        x0.5                limp  0.221 0.043 |  10.2  17.6
+wallA        x1.5                rigid 0.321 0.058 |  20.4  26.4
+wallA        x1.5                limp  0.230 0.058 |   9.6  19.8
+wallA        front cat,back kom  rigid 0.249 0.047 |  17.1  22.5
+wallA        front cat,back kom  limp  0.217 0.047 |  10.5  19.5
+wallA        front kom,back cat  rigid 0.302 0.053 |  15.6  22.8
+wallA        front kom,back cat  limp  0.221 0.053 |   9.8  19.0
+
+ranking 4446
+300 0.009 rigid sim best ((30, 200), (160, 25)) 0.232 | 30x200/160x25:#1 0.232 40x200/160x25:#226 0.270 40x200/100x25:#336 0.279 30x225:#129 0.260 40x225:#502 0.291
+300 0.009 rigid komatsu best ((30, 200), (160, 25)) 0.243 | 30x200/160x25:#1 0.243 40x200/160x25:#299 0.295 40x200/100x25:#377 0.302 30x225:#122 0.272 40x225:#541 0.313
+300 0.009 rigid catalogue best ((30, 200), (160, 25)) 0.233 | 30x200/160x25:#1 0.233 40x200/160x25:#196 0.259 40x200/100x25:#319 0.267 30x225:#148 0.256 40x225:#512 0.277
+300 0.009 rigid uts best ((60, 25), (30, 175), (160, 25)) 0.202 | 30x200/160x25:#44 0.227 40x200/160x25:#10 0.216 40x200/100x25:#30 0.224 30x225:#277 0.245 40x225:#297 0.246
+300 0.009 rigid x0.5 best ((60, 25), (30, 175), (160, 25)) 0.217 | 30x200/160x25:#5 0.222 40x200/160x25:#33 0.231 40x200/100x25:#155 0.241 30x225:#264 0.245 40x225:#456 0.252
+300 0.009 limp sim best ((60, 25), (30, 175), (160, 25)) 0.205 | 30x200/160x25:#16 0.213 40x200/160x25:#80 0.219 40x200/100x25:#200 0.225 30x225:#166 0.224 40x225:#430 0.233
+300 0.009 limp komatsu best ((40, 25), (30, 175), (160, 25)) 0.208 | 30x200/160x25:#4 0.212 40x200/160x25:#157 0.225 40x200/100x25:#285 0.231 30x225:#112 0.223 40x225:#476 0.239
+300 0.009 limp catalogue best ((60, 25), (30, 175), (160, 25)) 0.203 | 30x200/160x25:#16 0.212 40x200/160x25:#62 0.217 40x200/100x25:#185 0.223 30x225:#248 0.225 40x225:#444 0.231
+300 0.009 limp uts best ((80, 25), (30, 150), (80, 50)) 0.198 | 30x200/160x25:#1283 0.265 40x200/160x25:#576 0.246 40x200/100x25:#346 0.239 30x225:#608 0.247 40x225:#352 0.239
+300 0.009 limp x0.5 best ((80, 25), (30, 175), (160, 25)) 0.2 | 30x200/160x25:#279 0.228 40x200/160x25:#122 0.221 40x200/100x25:#199 0.226 30x225:#548 0.235 40x225:#415 0.232
+900 0.006 rigid sim best ((30, 200), (160, 25)) 0.208 | 30x200/160x25:#1 0.208 40x200/160x25:#219 0.244 40x200/100x25:#327 0.253 30x225:#112 0.233 40x225:#502 0.265
+900 0.006 rigid komatsu best ((30, 200), (160, 25)) 0.219 | 30x200/160x25:#1 0.219 40x200/160x25:#298 0.268 40x200/100x25:#373 0.276 30x225:#111 0.245 40x225:#548 0.288
+900 0.006 rigid catalogue best ((30, 200), (160, 25)) 0.207 | 30x200/160x25:#1 0.207 40x200/160x25:#184 0.233 40x200/100x25:#310 0.240 30x225:#123 0.229 40x225:#492 0.251
+900 0.006 rigid uts best ((60, 25), (30, 175), (100, 25)) 0.178 | 30x200/160x25:#174 0.209 40x200/160x25:#56 0.200 40x200/100x25:#26 0.195 30x225:#102 0.205 40x225:#257 0.214
+900 0.006 rigid x0.5 best ((60, 25), (30, 175), (160, 25)) 0.191 | 30x200/160x25:#4 0.195 40x200/160x25:#38 0.204 40x200/100x25:#133 0.213 30x225:#174 0.214 40x225:#432 0.224
+900 0.006 limp sim best ((40, 25), (30, 175), (160, 25)) 0.196 | 30x200/160x25:#12 0.200 40x200/160x25:#71 0.206 40x200/100x25:#196 0.212 30x225:#112 0.208 40x225:#434 0.220
+900 0.006 limp komatsu best ((40, 25), (30, 175), (160, 25)) 0.198 | 30x200/160x25:#3 0.200 40x200/160x25:#146 0.213 40x200/100x25:#286 0.219 30x225:#88 0.209 40x225:#501 0.228
+900 0.006 limp catalogue best ((60, 25), (30, 175), (160, 25)) 0.192 | 30x200/160x25:#10 0.197 40x200/160x25:#49 0.202 40x200/100x25:#170 0.208 30x225:#190 0.208 40x225:#453 0.216
+900 0.006 limp uts best ((80, 25), (30, 150), (80, 50)) 0.186 | 30x200/160x25:#1258 0.246 40x200/160x25:#873 0.234 40x200/100x25:#346 0.218 30x225:#143 0.208 40x225:#216 0.211
+900 0.006 limp x0.5 best ((80, 25), (30, 175), (160, 25)) 0.187 | 30x200/160x25:#206 0.208 40x200/160x25:#99 0.204 40x200/100x25:#152 0.206 30x225:#275 0.210 40x225:#331 0.212

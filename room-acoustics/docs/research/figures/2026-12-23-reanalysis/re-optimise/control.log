@@ -1,0 +1,15 @@
+CONTROL refl50-300=0.2700 (0.269-0.270)  TL125=22.52 (22.5-22.6)
+fast vs compute_wall max abs diff: [1.11e-16 2.22e-16 1.11e-16 5.55e-17 5.55e-17 7.60e-04 1.11e-16 5.55e-17]
+150/32 vs 400/64 max abs diff: [2.72e-03 5.59e-03 1.47e-03 1.05e-03 1.21e-04 1.77e-01 2.31e-03 3.60e-03]
+
+Layer order (layers[0] = room side; tmm applies matrices incident side first)
+name                                         ['r30_50', 'r50_100', 'r100_300', 'r300_1k', 'r1k_4k', 'TL31_125', 'r20_30', 'r50_300']
+presented 160 cap                            [ 0.562  0.401  0.144  0.111  0.159 16.705  0.62   0.244]
+presented 160 cap  REVERSED (dense to room)  [ 0.645  0.565  0.46   0.358  0.245 16.49   0.659  0.501]
+presented 100 cap                            [ 0.544  0.42   0.145  0.111  0.159 14.012  0.572  0.253]
+presented 100 cap  REVERSED (dense to room)  [ 0.578  0.48   0.297  0.232  0.195 13.892  0.587  0.369]
+saved winner                                 [ 0.55   0.397  0.126  0.062  0.044 15.456  0.591  0.232]
+saved winner  REVERSED (dense to room)       [ 0.652  0.552  0.465  0.389  0.2   16.121  0.639  0.499]
+wall A (control)                             [ 0.576  0.411  0.179  0.089  0.049 17.02   0.629  0.27 ]
+wall A (control)  REVERSED (dense to room)   [ 0.663  0.56   0.477  0.386  0.199 17.42   0.67   0.51 ]
+saved file == REFS['saved winner']: True

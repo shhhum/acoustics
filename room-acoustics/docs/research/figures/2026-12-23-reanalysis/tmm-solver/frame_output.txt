@@ -1,0 +1,91 @@
+E(30,40,100,160) kPa [16.6, 35.4, 398.0, 1376.4] | frame quarter-wave f, 200 mm: {30: np.float64(29.4), 40: np.float64(37.2)} Hz
+Biot, very stiff+heavy frame vs rigid: max dR 3.3e-05 dTL 0.00 dB
+Biot, E=300 Pa vs limp: max dR 2.5e+00 dTL 54.29 dB
+Biot, E=30 Pa vs limp: max dR 1.3e+00 dTL 816.43 dB
+
+winner: reflected / TL(tau-avg) in bands ((20, 30), (30, 50), (50, 100), (100, 200), (50, 300))
+  rigid            R 0.592 0.551 0.401 0.153 0.233  TL  13.1  13.6  15.3  21.2  18.4
+  limp             R 0.584 0.640 0.411 0.096 0.213  TL   5.6   7.4  10.8  19.2  14.3
+  biot E/3         R 0.616 0.699 0.425 0.092 0.217  TL   5.6   7.4  11.3  22.0  15.1
+  biot E           R 0.584 0.666 0.459 0.091 0.229  TL   6.1   7.7  10.9  21.7  14.6
+  biot 3E          R 0.585 0.572 0.490 0.094 0.242  TL   6.4   9.0  10.7  19.7  14.3
+  biot E unbonded  R 0.563 0.637 0.456 0.095 0.229  TL   5.9   7.5  10.3  19.0  13.8
+
+presented160: reflected / TL(tau-avg) in bands ((20, 30), (30, 50), (50, 100), (100, 200), (50, 300))
+  rigid            R 0.621 0.563 0.404 0.175 0.246  TL  14.5  15.0  16.7  21.6  19.5
+  limp             R 0.570 0.611 0.367 0.109 0.205  TL   5.7   7.2  10.0  18.1  13.4
+  biot E/3         R 0.593 0.671 0.401 0.106 0.217  TL   5.8   7.2  10.0  20.8  13.8
+  biot E           R 0.560 0.608 0.458 0.102 0.237  TL   6.4   8.1   9.5  19.4  13.2
+  biot 3E          R 0.567 0.531 0.466 0.110 0.244  TL   6.6   9.6  10.8  15.4  13.5
+  biot E unbonded  R 0.547 0.594 0.456 0.103 0.237  TL   6.0   7.7   9.0  17.1  12.4
+
+presented100: reflected / TL(tau-avg) in bands ((20, 30), (30, 50), (50, 100), (100, 200), (50, 300))
+  rigid            R 0.572 0.545 0.423 0.178 0.254  TL  12.3  12.6  13.8  19.4  16.8
+  limp             R 0.526 0.575 0.381 0.111 0.211  TL   5.2   6.7   9.0  16.6  12.4
+  biot E/3         R 0.550 0.631 0.414 0.107 0.223  TL   5.4   6.8   9.1  19.1  12.8
+  biot E           R 0.525 0.573 0.465 0.103 0.241  TL   5.9   7.6   8.7  17.8  12.3
+  biot 3E          R 0.537 0.508 0.453 0.120 0.243  TL   6.1   9.0  10.2  14.0  12.8
+  biot E unbonded  R 0.511 0.565 0.466 0.105 0.242  TL   5.5   7.1   8.1  15.7  11.5
+
+RANKING, fabric 300, ply 9, wool 225 mm (R50-300 / R20-50 / TL50-100)
+rigid
+   30x200|160x25              0.233 0.570  15.3
+   30x200|100x25              0.243 0.526  12.8
+   30x225                     0.262 0.483  10.2
+   40x200|160x25              0.271 0.601  16.9
+   40x175|160x50              0.272 0.641  19.3
+   40x200|100x25              0.280 0.577  14.3
+   40x225                     0.292 0.553  11.9
+   60x225                     0.370 0.647  15.9
+   160x25|30x200 (reversed)   0.500 0.646  15.4
+limp
+   30x200|160x25              0.213 0.615  10.8
+   30x200|100x25              0.216 0.577   9.8
+   40x175|160x50              0.218 0.688  11.9
+   40x200|160x25              0.218 0.641  10.9
+   30x225                     0.224 0.529   8.5
+   40x200|100x25              0.224 0.610   9.9
+   40x225                     0.233 0.578   8.9
+   60x225                     0.276 0.645   9.7
+   160x25|30x200 (reversed)   0.352 0.564   8.7
+biot E/3
+   30x200|160x25              0.217 0.662  11.3
+   30x200|100x25              0.221 0.622  10.3
+   40x175|160x50              0.221 0.707  13.4
+   30x225                     0.225 0.554   8.9
+   40x200|160x25              0.228 0.677  11.1
+   40x200|100x25              0.234 0.644  10.2
+   40x225                     0.241 0.600   9.2
+   60x225                     0.304 0.650   9.2
+   160x25|30x200 (reversed)   0.352 0.600   9.3
+biot E
+   30x200|160x25              0.229 0.629  10.9
+   30x200|100x25              0.233 0.591  10.0
+   30x225                     0.237 0.535   8.8
+   40x175|160x50              0.246 0.651  12.5
+   40x200|160x25              0.250 0.623  10.4
+   40x200|100x25              0.254 0.593   9.7
+   40x225                     0.259 0.560   8.8
+   60x225                     0.329 0.595   9.9
+   160x25|30x200 (reversed)   0.363 0.617   9.0
+biot E unbonded
+   30x200|160x25              0.229 0.604  10.3
+   30x200|100x25              0.233 0.571   9.3
+   30x225                     0.240 0.532   8.1
+   40x200|160x25              0.253 0.620   9.8
+   40x175|160x50              0.256 0.657  10.8
+   40x200|100x25              0.258 0.596   9.0
+   40x225                     0.263 0.573   8.2
+   60x225                     0.325 0.627   9.3
+   160x25|30x200 (reversed)   0.364 0.612   8.3
+
+FINITE PANEL (order of magnitude)
+ply 6 mm, 0.4 x 2.9 m stud bay, simply supported: bare f11 66 Hz; carrying 12 kg/m2 of wool 32 Hz
+ply 6 mm, 0.6 x 2.9 m stud bay, simply supported: bare f11 30 Hz; carrying 12 kg/m2 of wool 14 Hz
+ply 9 mm, 0.4 x 2.9 m stud bay, simply supported: bare f11 99 Hz; carrying 12 kg/m2 of wool 55 Hz
+ply 9 mm, 0.6 x 2.9 m stud bay, simply supported: bare f11 45 Hz; carrying 12 kg/m2 of wool 25 Hz
+25 Hz: finite 4 x 2.9 m radiation (Davy 2009 form, from memory) raises TL by 9.8 dB
+31.5 Hz: finite 4 x 2.9 m radiation (Davy 2009 form, from memory) raises TL by 7.8 dB
+63 Hz: finite 4 x 2.9 m radiation (Davy 2009 form, from memory) raises TL by 2.6 dB
+125 Hz: finite 4 x 2.9 m radiation (Davy 2009 form, from memory) raises TL by 0.3 dB
+250 Hz: finite 4 x 2.9 m radiation (Davy 2009 form, from memory) raises TL by 0.0 dB

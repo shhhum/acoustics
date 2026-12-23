@@ -1,0 +1,27 @@
+50 100 Rs900 0.400 Rs400 0.403 Rs300 0.405
+50 300 Rs900 0.243 Rs400 0.260 Rs300 0.268
+100 150 Rs900 0.208 Rs400 0.223 Rs300 0.233
+150 300 Rs900 0.106 Rs400 0.139 Rs300 0.151
+300 1000 Rs900 0.111 Rs400 0.090 Rs300 0.089
+1000 2000 Rs900 0.154 Rs400 0.067 Rs300 0.053
+2000 4000 Rs900 0.165 Rs400 0.062 Rs300 0.045
+4000 8000 Rs900 0.170 Rs400 0.062 Rs300 0.043
+50-300 diff (400-900) for sigma .5,.75,1,1.5,2: [np.float64(0.01), np.float64(0.015), np.float64(0.017), np.float64(0.018), np.float64(0.018)]
+rigid 0.5 0.1 mean5 opt(lo,hi within .005) (200, 100, 400) per-octave (200, 100, 350) r50-300 (600, 200, 2000) 50-4k per-oct (200, 100, 300)
+rigid 0.5 0.3 mean5 opt(lo,hi within .005) (250, 150, 450) per-octave (250, 150, 350) r50-300 (1500, 600, 2000) 50-4k per-oct (250, 150, 350)
+rigid 0.5 0.5 mean5 opt(lo,hi within .005) (300, 200, 450) per-octave (250, 150, 400) r50-300 (1300, 750, 2000) 50-4k per-oct (250, 150, 400)
+rigid 1 0.1 mean5 opt(lo,hi within .005) (300, 150, 550) per-octave (250, 150, 500) r50-300 (2000, 250, 2000) 50-4k per-oct (250, 150, 500)
+rigid 1 0.3 mean5 opt(lo,hi within .005) (300, 150, 550) per-octave (300, 150, 450) r50-300 (2000, 1150, 2000) 50-4k per-oct (300, 150, 450)
+rigid 1 0.5 mean5 opt(lo,hi within .005) (350, 200, 550) per-octave (250, 150, 450) r50-300 (2000, 1500, 2000) 50-4k per-oct (250, 150, 450)
+rigid 2 0.1 mean5 opt(lo,hi within .005) (450, 200, 850) per-octave (400, 200, 750) r50-300 (2000, 250, 2000) 50-4k per-oct (400, 200, 700)
+rigid 2 0.3 mean5 opt(lo,hi within .005) (400, 200, 700) per-octave (350, 150, 600) r50-300 (2000, 1250, 2000) 50-4k per-oct (350, 150, 600)
+rigid 2 0.5 mean5 opt(lo,hi within .005) (400, 200, 650) per-octave (300, 150, 550) r50-300 (2000, 1600, 2000) 50-4k per-oct (300, 100, 500)
+limp 0.5 0.1 mean5 opt(lo,hi within .005) (200, 100, 400) per-octave (150, 100, 350) r50-300 (700, 150, 2000) 50-4k per-oct (150, 100, 300)
+limp 0.5 0.3 mean5 opt(lo,hi within .005) (250, 150, 400) per-octave (200, 100, 350) r50-300 (1300, 500, 2000) 50-4k per-oct (200, 100, 350)
+limp 0.5 0.5 mean5 opt(lo,hi within .005) (300, 150, 450) per-octave (250, 100, 350) r50-300 (1100, 600, 2000) 50-4k per-oct (200, 100, 350)
+limp 1 0.1 mean5 opt(lo,hi within .005) (250, 100, 550) per-octave (250, 100, 450) r50-300 (2000, 300, 2000) 50-4k per-oct (250, 100, 450)
+limp 1 0.3 mean5 opt(lo,hi within .005) (250, 100, 450) per-octave (200, 100, 400) r50-300 (2000, 1150, 2000) 50-4k per-oct (200, 100, 400)
+limp 1 0.5 mean5 opt(lo,hi within .005) (250, 100, 450) per-octave (200, 50, 350) r50-300 (2000, 1350, 2000) 50-4k per-oct (200, 50, 350)
+limp 2 0.1 mean5 opt(lo,hi within .005) (400, 150, 800) per-octave (350, 150, 700) r50-300 (2000, 350, 2000) 50-4k per-oct (350, 150, 650)
+limp 2 0.3 mean5 opt(lo,hi within .005) (250, 50, 550) per-octave (150, 50, 400) r50-300 (2000, 1250, 2000) 50-4k per-oct (150, 50, 400)
+limp 2 0.5 mean5 opt(lo,hi within .005) (150, 50, 400) per-octave (100, 50, 300) r50-300 (2000, 1550, 2000) 50-4k per-oct (50, 50, 250)

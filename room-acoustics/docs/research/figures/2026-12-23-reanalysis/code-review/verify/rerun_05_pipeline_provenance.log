@@ -1,0 +1,28 @@
+CONTROL refl 50-300 0.2700 (0.269-0.270)  TL125 22.52 (22.5-22.6)
+sweep_wall: ply 12 fabric 1 densities [20, 30, 40, 60, 80, 100] | 160 in search: False | ply 9 or 6: False | objective: a_lo+0.5*a_mean, wools split equally
+curves.csv cap 160: max |d refl| 5.0e-06, max |d TL| 5.0e-03 dB
+curves.csv cap 100: max |d refl| 4.9e-06, max |d TL| 5.0e-03 dB
+control (fabric 1, ply 9, 160 cap): refl 50-300 = 0.900 (recorded 0.269), TL125 = 22.5 dB (recorded 22.6)
+control() with a deliberately broken engine (refl 0.9): DID NOT ABORT
+30x200|160x25|g15|ply9: refl 50-300 0.231 TL63-250 22.4 | doc table 0.229 / 23 dB
+30x200|g15|160x25|ply9: refl 50-300 0.227 TL63-250 22.5 | doc: mid gap better by .003-.008
+30x200|160x25|ply9 (saved wall, no gap): refl 50-300 0.232 TL63-250 22.3 | never ranked in doc
+40x200|160x25|ply9: refl 50-300 0.270 TL63-250 24.6 | doc 0.269
+sweep_wall 250 mm best row (doc: 20x237, 0.48/0.84/0.96, mean 0.86, 20 dB):
+
+=== total 250 mm (fabric 1 + wool/gap 237 + ply 12) — 213 stacks ===
+stack (room→venue)            | sd_tot sd_face | a63 a125 a250 a500 a1k a2k | aLo  aMean | TL63-250
+---------------------------------------------------------------------------------------------------
+20x119|20x118                 |   2.8    1.4 | 0.48 0.84 0.96 0.95 0.96 0.96 | 0.76 0.858 |   20 dB
+20x237                        |   2.8    2.8 | 0.48 0.84 0.96 0.95 0.96 0.96 | 0.76 0.858 |   20 dB
+20x119|30x118                 |   4.0    1.4 | 0.48 0.84 0.96 0.96 0.96 0.96 | 0.76 0.857 |   21 dB
+20x119|40x118                 |   5.4    1.4 | 0.48 0.83 0.95 0.96 0.96 0.96 | 0.75 0.856 |   22 dB
+20x119|60x118                 |   8.9    1.4 | 0.48 0.82 0.94 0.96 0.95 0.96 | 0.75 0.853 |   23 dB
+20x106|20x106|gap25@[0]       |   2.5    1.2 | 0.46 0.81 0.96 0.95 0.96 0.96 | 0.74 0.849 |   19 dB
+30x237                        |   5.2    5.2 | 0.49 0.83 0.91 0.93 0.95 0.96 | 0.74 0.846 |   22 dB
+30x119|30x118                 |   5.2    2.6 | 0.49 0.83 0.91 0.93 0.95 0.96 | 0.74 0.846 |   22 dB
+highest low-band TL:
+100x237                       |  32.7   32.7 | aLo 0.51 | TL 39 dB
+100x119|100x118               |  32.7   16.4 | aLo 0.51 | TL 39 dB
+80x119|100x118                |  28.0   11.7 | aLo 0.56 | TL 36 dB
+sigma used at 160 kg/m3 117098; highest density with a measured sigma in repo data/docs: 100 kg/m3
