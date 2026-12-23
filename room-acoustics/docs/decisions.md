@@ -61,3 +61,21 @@ Field-incidence absorption (venue-backed), band means:
 - **Grading vs uniform**: the graded stack wins only above ~250 Hz (0.89 vs 0.84); the uniform 60 kg/m³ slab is as good or better below, because its total resistance (σd/ρc = 9.5) is closer to the 2–4 optimum than the graded stack's 15.5. Total σd matters more than the profile — also as predicted.
 - **Air gap** (100 mm of 45 kg/m³): 63–125 Hz 0.29 → 0.40 and 125–250 Hz 0.66 → 0.77 with a 100 mm gap behind the wool; no change above 250 Hz. The quarter-wave mechanism, quantified.
 - **Isolation (coupled FEM, default scene)**: with three 0.9 × 2 m open doorways (9.3 % of the wall area) and a hard venue, the venue-average level is only 3–6 dB below the room level between 25 and 200 Hz; the statistical model gives −2…+3 dB. The opening cap (TL_max = 10.3 dB) and the venue's own absorption dominate; the wall build is nearly irrelevant to the outside level until the openings are closed.
+
+## 2026-12-06 — 160K vs 100K cap behind 40×200, fabric 3 mm / ply 6 mm (Andrew Shum asked; Claude Fable 5.2 computed)
+
+Presentation curves, `scripts/compare_caps_presentation.py` → `docs/research/figures/2026-12-06-cap-160-vs-100/` (PNG + CSV). Control reproduced first: wall A at fabric 1 / ply 9 gives refl 50–300 = 0.270 (recorded 0.269), TL125 = 22.5 dB (recorded 22.6). Field incidence, venue-backed, band means:
+
+| band (Hz) | refl 160 cap | refl 100 cap | TL 160 | TL 100 |
+|---|---|---|---|---|
+| 20–30 | 0.620 | 0.572 | 14.5 | 12.3 |
+| 30–50 | 0.562 | 0.544 | 15.1 | 12.6 |
+| 50–100 | 0.401 | 0.420 | 16.8 | 14.0 |
+| 100–150 | 0.207 | 0.211 | 20.5 | 18.2 |
+| 150–300 | 0.106 | 0.106 | 28.2 | 27.4 |
+| 300–1k | 0.111 | 0.111 | 50.7 | 49.4 |
+| 1k–4k | 0.159 | 0.159 | 83.4 | 78.5 |
+
+- Cap density is invisible from the room above ~150 Hz; the curves cross at ~50 Hz (100 cap reflects 0.05 less at 20–30 Hz, 160 cap 0.02 less at 50–100 Hz). 160 cap isolates 2–3 dB better below 150 Hz. Same trade as the 2026-09-01 sub-band finding.
+- **Side effect of the 3 mm fabric (not asked, flagged):** with the fabric's σ unchanged, 3 mm means Rs = 900 Pa·s/m (was 300), and reflection above 300 Hz rises from ~0.05–0.09 to 0.11–0.16. Areal mass was left at 0.3 kg/m² as the Wall tab does. Whether the real fabric is 3× as resistive is unverified — needs its datasheet airflow resistance.
+- 6 mm ply vs 9 mm lowers TL by ~2 dB in the low octaves (mass law).
