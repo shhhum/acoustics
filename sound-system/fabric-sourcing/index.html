@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-lang="both">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acoustic fabric sourcing for Taiwan</title>
+<meta name="claude:search" content="A bilingual English and Traditional Chinese sourcing brief on acoustically transparent fabric for a sound room in Taiwan. It lists alternatives to Duvaltex FR701, speaker grille cloth, China import limits and Taiwan fire rules, with a language switch and source links. Also called an acoustic fabric shortlist or 透聲布採購評估.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one reading column, bilingual blocks stacked (English then Chinese), wide tables scroll inside their own box. */
+:root{
+  --bg:#f3f6f5; --surface:#ffffff; --ink:#16211f; --muted:#566662; --line:#d3dbd9; --accent:#0e6a62;
+  --ok:#1c7548; --warn:#8f5a00; --bad:#ad342c; --tint:#e6efed;
+  --font-body:"IBM Plex Sans","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --font-display:"IBM Plex Sans","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#101615; --surface:#182120; --ink:#e5ecea; --muted:#9baba7; --line:#2b3735; --accent:#62c9bd;
+    --ok:#70cf98; --warn:#e3b24d; --bad:#f08b81; --tint:#1f2b29; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#101615; --surface:#182120; --ink:#e5ecea; --muted:#9baba7; --line:#2b3735; --accent:#62c9bd;
+  --ok:#70cf98; --warn:#e3b24d; --bad:#f08b81; --tint:#1f2b29; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.6}
+.wrap{max-width:900px;margin:0 auto;padding:28px 20px 64px;display:flex;flex-direction:column;gap:28px}
+header{display:flex;flex-direction:column;gap:10px}
+h1{font-family:var(--font-display);font-size:1.75rem;line-height:1.25;margin:0;font-weight:600;text-wrap:balance}
+h1 .zh{font-size:1.5rem;font-weight:700}
+h2{font-family:var(--font-display);font-size:1.2rem;line-height:1.3;margin:0 0 4px;font-weight:600;text-wrap:balance;padding-top:6px;border-top:2px solid var(--accent)}
+h3{font-size:1rem;margin:0;font-weight:600}
+p{margin:0;max-width:68ch}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.meta{color:var(--muted);font-size:.9rem}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar span{font-size:.85rem;color:var(--muted)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;font-size:.9rem;padding:6px 14px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--surface);font-weight:600}
+section{display:flex;flex-direction:column;gap:12px}
+.pair{display:flex;flex-direction:column;gap:6px}
+ul{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:8px;max-width:70ch}
+li .zh{display:block;color:var(--ink)}
+.zh{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",var(--font-body)}
+.en,.zh{display:block}
+span.en,span.zh{display:block}
+:root[data-lang="en"] .zh{display:none}
+:root[data-lang="zh"] .en{display:none}
+:root[data-lang="both"] .zh{color:var(--muted)}
+:root[data-lang="both"] h1 .zh,:root[data-lang="both"] h2 .zh{color:var(--ink)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.box.key{border-left:4px solid var(--accent)}
+.box.caution{border-left:4px solid var(--warn)}
+.tablebox{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:.92rem;font-variant-numeric:tabular-nums}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{background:var(--tint);font-weight:600;font-size:.85rem}
+tr:last-child td{border-bottom:0}
+td strong{font-weight:600}
+.chip{display:inline-block;font-size:.75rem;font-weight:600;padding:1px 8px;border-radius:999px;border:1px solid currentColor;white-space:nowrap;margin:2px 4px 2px 0}
+.chip .en,.chip .zh{display:inline}
+:root[data-lang="both"] .chip .zh{color:inherit}
+:root[data-lang="both"] .chip .zh::before{content:" "}
+.chip.ok{color:var(--ok)} .chip.warn{color:var(--warn)} .chip.bad{color:var(--bad)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.85rem;color:var(--muted)}
+ol.src{margin:0;padding-left:1.4em;display:flex;flex-direction:column;gap:6px;font-size:.88rem}
+ol.src a{word-break:break-word}
+footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding-top:14px}
+@media (max-width:520px){h1{font-size:1.45rem}.wrap{padding:20px 16px 48px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1><span class="en">Acoustic fabric sourcing for Taiwan</span><span class="zh">台灣透聲布採購評估</span></h1>
+  <p class="meta"><span class="en">Desk research, 23 December 2026. No supplier was contacted and nothing was measured. Each item was checked against the page it came from by a second reviewer.</span><span class="zh">2026 年 12 月 23 日之網路資料調查。尚未聯絡任何廠商，也未做任何量測。每一項資料皆由第二位審查者回到原始網頁核對。</span></p>
+  <div class="bar" role="group" aria-label="Language">
+    <span>Language 語言</span>
+    <div class="seg">
+      <button type="button" id="lang-both" data-set="both" aria-pressed="true">Both 雙語</button>
+      <button type="button" id="lang-zh" data-set="zh" aria-pressed="false">中文</button>
+      <button type="button" id="lang-en" data-set="en" aria-pressed="false">English</button>
+    </div>
+  </div>
+</header>
+
+<section id="summary">
+  <h2><span class="en">1. What we need and what we found</span><span class="zh">1. 需求與結論</span></h2>
+  <div class="pair">
+    <p class="en">The sound room needs a fabric skin that lets sound pass through. It goes over the rockwool wall absorbers and possibly over the loudspeaker fronts. The reference product is Duvaltex FR701 (formerly Guilford of Maine). Quantity is roughly 30 to 150 m.</p>
+    <p class="zh">聲音室需要一層能讓聲音穿透的布面，包覆岩棉吸音牆，可能也用於喇叭正面。參考產品為 Duvaltex FR701（原 Guilford of Maine）。用量約 30 至 150 公尺。</p>
+  </div>
+  <div class="box key">
+    <ul>
+      <li><span class="en"><strong>No Taiwan seller of Duvaltex was found</strong>, and no local fabric is sold with published acoustic data.</span><span class="zh"><strong>未找到 Duvaltex 的台灣經銷商</strong>，本地也沒有附聲學數據販售的布料。</span></li>
+      <li><span class="en"><strong>Closest match for the walls: Camira Lucia CS</strong> (UK). Its specifications and fire classes are published. It has no Taiwan agent, so it would be ordered direct.</span><span class="zh"><strong>牆面最接近的替代品：Camira Lucia CS</strong>（英國）。規格與防火等級皆有公開資料。台灣無代理商，需直接向原廠訂購。</span></li>
+      <li><span class="en"><strong>For speaker fronts</strong>, two leads: RC Textile, a speaker-fabric mill in New Taipei, and akustikstoff.com in Germany, which publishes measured sound-transmission charts.</span><span class="zh"><strong>喇叭正面</strong>有兩個方向：新北市的喇叭網布工廠 RC Textile，以及德國 akustikstoff.com（每項產品附實測透聲曲線）。</span></li>
+      <li><span class="en"><strong>China is the weakest route.</strong> The one maker with a product page requires a 1,000 m minimum, no seller showed a real test report, and Taiwan bans the import of several kinds of mainland fabric.</span><span class="zh"><strong>中國大陸是最弱的管道。</strong>唯一有產品頁的廠商最低訂購量為 1,000 公尺；沒有任何賣家提供真正的檢驗報告；且台灣禁止多類大陸布料進口。</span></li>
+      <li><span class="en"><strong>Fire rules depend on how the fabric is fixed and how the room is classed.</strong> Neither is settled yet. This is the first thing to confirm.</span><span class="zh"><strong>防火規定取決於布料的固定方式與空間的使用類別。</strong>兩者目前都尚未確認，應優先釐清。</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="benchmark">
+  <h2><span class="en">2. The specification to match</span><span class="zh">2. 需比照的規格</span></h2>
+  <div class="tablebox">
+  <table>
+    <thead><tr>
+      <th><span class="en">Reference fabric</span><span class="zh">參考布料</span></th>
+      <th><span class="en">Fibre</span><span class="zh">纖維</span></th>
+      <th><span class="en">Weight</span><span class="zh">重量</span></th>
+      <th><span class="en">Usable width</span><span class="zh">有效幅寬</span></th>
+      <th><span class="en">Acoustic transparency (maker's figure)</span><span class="zh">透聲率（原廠數據）</span></th>
+      <th><span class="en">Fire classes on the data card</span><span class="zh">規格卡所列防火等級</span></th>
+    </tr></thead>
+    <tbody>
+      <tr><td><strong>Duvaltex FR701</strong> (style 2100)</td><td><span class="en">100% recycled polyester</span><span class="zh">100% 再生聚酯</span></td><td>296 g/m²</td><td>168 cm</td><td>95%</td><td>ASTM E84 Class A; EN 13501-1 B-s1,d0</td></tr>
+      <tr><td><strong>Duvaltex Anchorage</strong> (style 2335)</td><td><span class="en">100% recycled polyester</span><span class="zh">100% 再生聚酯</span></td><td>277 g/m²</td><td>168 cm</td><td>85%</td><td>ASTM E84 Class A; EN 13501-1 B-s1,d0</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="pair">
+    <p class="en">A substitute should be a plain polyester cloth of about 250 to 300 g/m², at least 150 cm wide, with no backing or coating. Neither card gives an airflow-resistance figure, so samples have to be compared by test.</p>
+    <p class="zh">替代品應為素面聚酯布，約 250 至 300 g/m²，幅寬至少 150 公分，無背膠、無塗層。兩份規格卡皆未提供氣流阻抗數據，因此樣布必須以實測比較。</p>
+  </div>
+</section>
+
+<section id="shortlist">
+  <h2><span class="en">3. Shortlist</span><span class="zh">3. 候選清單</span></h2>
+  <div class="legend">
+    <span><span class="chip ok">A</span><span class="en">Specifications read on the maker's page</span><span class="zh">規格已於原廠網頁查證</span></span>
+    <span><span class="chip warn">B</span><span class="en">Way to buy in Taiwan not confirmed</span><span class="zh">在台購買管道尚未確認</span></span>
+    <span><span class="chip bad">C</span><span class="en">No acoustic or fire documents</span><span class="zh">無聲學或防火文件</span></span>
+  </div>
+  <div class="tablebox">
+  <table>
+    <thead><tr>
+      <th><span class="en">Use</span><span class="zh">用途</span></th>
+      <th><span class="en">Fabric and source</span><span class="zh">布料與來源</span></th>
+      <th><span class="en">What is confirmed</span><span class="zh">已確認事項</span></th>
+      <th><span class="en">Open points</span><span class="zh">待確認事項</span></th>
+    </tr></thead>
+    <tbody>
+      <tr>
+        <td><span class="en">Walls</span><span class="zh">牆面</span></td>
+        <td><strong>Camira Lucia CS</strong><span class="en">UK</span><span class="zh">英國</span><span class="chip ok">A</span><span class="chip warn">B</span></td>
+        <td><span class="en">100% Trevira CS (flame-retardant polyester), 265 g/m², 170 cm wide. EN 13501-1 B-s1,d0, DIN 4102 B1, BS 5867-2 Type B. The maker names Lucia among its most sound-transparent fabrics. A German retailer lists Lucia at about €32 per metre.</span><span class="zh">100% Trevira CS（難燃聚酯），265 g/m²，幅寬 170 公分。EN 13501-1 B-s1,d0、DIN 4102 B1、BS 5867-2 Type B。原廠將 Lucia 列為其透聲性最佳的布料之一。德國零售商標價約每公尺 32 歐元。</span></td>
+        <td><span class="en">No Taiwan agent. Ask Camira customer service about direct shipping and the minimum order.</span><span class="zh">台灣無代理。需向 Camira 客服詢問直接出貨與最低訂購量。</span></td>
+      </tr>
+      <tr>
+        <td><span class="en">Walls</span><span class="zh">牆面</span></td>
+        <td><strong>Gerriets Super Canvas CS / Banner Material CS</strong><span class="en">Germany</span><span class="zh">德國</span><span class="chip ok">A</span><span class="chip warn">B</span></td>
+        <td><span class="en">Trevira CS stage fabrics sold as sound transmissible. Super Canvas CS about 298 g/m². Banner Material CS about 149 g/m², 160 cm wide, EN 13501-1 B-s1,d0, about €18 per metre before tax.</span><span class="zh">以 Trevira CS 製成的舞台用布，原廠歸類為可透聲布料。Super Canvas CS 約 298 g/m²。Banner Material CS 約 149 g/m²、幅寬 160 公分、EN 13501-1 B-s1,d0，未稅約每公尺 18 歐元。</span></td>
+        <td><span class="en">No acoustic figures. No Taiwan dealer found; shipping to Taiwan not stated.</span><span class="zh">無聲學數據。未找到台灣經銷商；網頁未說明是否寄送台灣。</span></td>
+      </tr>
+      <tr>
+        <td><span class="en">Walls</span><span class="zh">牆面</span></td>
+        <td><strong><span class="en">Local flame-retardant sheers and light furnishing cloth</span><span class="zh">本地防焰紗與輕質家飾布</span></strong><span class="en">Misong (Zhonghe), Yongle Market stalls, curtain shops</span><span class="zh">米松企業（中和）、永樂市場布行、窗簾店</span><span class="chip bad">C</span></td>
+        <td><span class="en">Sold by the metre at about 150 cm width. Some sellers state Taiwan fire certification.</span><span class="zh">可零碼購買，幅寬約 150 公分。部分店家標示通過台灣防焰認證。</span></td>
+        <td><span class="en">No acoustic data. No certificate number was shown on any page. Several are near-blackout cloths, which are too dense. Each needs a sample test.</span><span class="zh">無聲學數據。網頁皆未顯示證書字號。其中數款為近乎遮光的布料，密度過高。每款都需取樣測試。</span></td>
+      </tr>
+      <tr>
+        <td><span class="en">Walls</span><span class="zh">牆面</span></td>
+        <td><strong><span class="en">Fabric used by local panel makers</span><span class="zh">本地吸音板廠所用表布</span></strong><span class="en">Noiseless (Sanchong, 02-8972-1760), Shing Huann (Taipei, 02-2325-6588)</span><span class="zh">諾音興業（三重，02-8972-1760）、新煥實業（台北，02-2325-6588）</span><span class="chip warn">B</span></td>
+        <td><span class="en">Both make fabric-wrapped absorber panels. Noiseless says the facing can be chosen to meet the Taiwan flame-retardant grade on request.</span><span class="zh">兩家皆製作裱布吸音板。諾音表示表布可依需求選用符合 CNS 防焰一級之材料。</span></td>
+        <td><span class="en">Fabric brand not named. Not known whether they sell the cloth loose. Ask for the test certificate of the actual fabric.</span><span class="zh">未說明布料品牌。是否單獨販售布料不明。需索取實際所用布料之檢驗證明。</span></td>
+      </tr>
+      <tr>
+        <td><span class="en">Speaker fronts</span><span class="zh">喇叭正面</span></td>
+        <td><strong>RC Textile</strong><span class="en">Wugu, New Taipei, 02-8990-3251</span><span class="zh">新北市五股，02-8990-3251</span><span class="chip warn">B</span></td>
+        <td><span class="en">A mill that makes speaker grille fabrics for manufacturers, knitted and woven.</span><span class="zh">專為音響廠商生產喇叭網布的工廠，有針織與梭織系列。</span></td>
+        <td><span class="en">No published weights, widths, acoustic data or prices. Whether it sells 30 to 150 m to a small buyer is unknown.</span><span class="zh">未公開重量、幅寬、聲學數據與價格。是否接受 30 至 150 公尺的小量訂單不明。</span></td>
+      </tr>
+      <tr>
+        <td><span class="en">Speaker fronts</span><span class="zh">喇叭正面</span></td>
+        <td><strong>akustikstoff.com</strong><span class="en">Germany; Standard and FR (flame-retardant) cloth</span><span class="zh">德國；標準款與 FR 難燃款</span><span class="chip ok">A</span><span class="chip warn">B</span></td>
+        <td><span class="en">Knitted polyester. Standard: about 200 g/m², 150 cm, about €22 per metre. FR: about 215 g/m², 160 cm, about €42 per metre, French M1 fire class. Each product page shows measured transmission charts.</span><span class="zh">針織聚酯。標準款約 200 g/m²、150 公分、約每公尺 22 歐元。FR 款約 215 g/m²、160 公分、約每公尺 42 歐元，法國 M1 防火等級。每項產品頁皆附實測透聲曲線。</span></td>
+        <td><span class="en">Taiwan is not in the shop's shipping list; the shop says to write and ask.</span><span class="zh">網站寄送國家清單中沒有台灣；店家表示可來信詢問。</span></td>
+      </tr>
+      <tr>
+        <td><span class="en">Speaker fronts</span><span class="zh">喇叭正面</span></td>
+        <td><strong><span class="en">Unbranded speaker cloth</span><span class="zh">無品牌喇叭網布</span></strong><span class="en">Coupang, Shopee</span><span class="zh">酷澎、蝦皮</span><span class="chip bad">C</span></td>
+        <td><span class="en">About NT$240 to 440 per metre at roughly 1.5 m width. No minimum.</span><span class="zh">幅寬約 1.5 公尺，每公尺約新台幣 240 至 440 元。無最低訂購量。</span></td>
+        <td><span class="en">No fire or acoustic information. Colour consistency across a large order is unknown.</span><span class="zh">無防火或聲學資訊。大量訂購時色差是否一致不明。</span></td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="pair">
+    <p class="en">Also checked and not usable as found: Kvadrat (a Taipei showroom, O&amp;D, says it is the agent, but Kvadrat publishes no sound-transparent panel line), Vescom (Taiwan distributor listed, but its acoustic fabrics are sound-absorbing curtains), and Gabriel, Création Baumann, Carnegie, Maharam, Texaa and Svensson (no Taiwan contact found).</p>
+    <p class="zh">另外查過但目前不適用者：Kvadrat（台北甌達傢飾自稱為代理，但 Kvadrat 並無公開的透聲板材布系列）、Vescom（原廠名單列有台灣經銷商，但其聲學布為吸音窗簾）、以及 Gabriel、Création Baumann、Carnegie、Maharam、Texaa、Svensson（皆未找到台灣聯絡窗口）。</p>
+  </div>
+</section>
+
+<section id="china">
+  <h2><span class="en">4. Importing from mainland China</span><span class="zh">4. 自中國大陸進口</span></h2>
+  <h3><span class="en">Suppliers</span><span class="zh">供應商</span></h3>
+  <ul>
+    <li><span class="en"><strong>No like-for-like maker was found.</strong> No Chinese seller page showed acoustic data, and none showed a test report with a lab name and report number for a sound-transparent fabric.</span><span class="zh"><strong>未找到規格對等的廠商。</strong>沒有任何大陸賣家網頁提供聲學數據，也沒有任何一家針對透聲布出示載有實驗室名稱與報告編號的檢驗報告。</span></li>
+    <li><span class="en"><strong>Begoodtex (Shaoxing), product BG-297:</strong> 100% flame-retardant polyester, 350 g/m², 150 cm wide. Minimum order 1,000 m; free samples if the buyer pays shipping. The page also calls it a blackout fabric, which suggests it is too dense to pass sound.</span><span class="zh"><strong>Begoodtex（紹興）BG-297：</strong>100% 難燃聚酯，350 g/m²，幅寬 150 公分。最低訂購量 1,000 公尺；可免費索樣，運費自付。網頁同時稱其為遮光布，顯示其可能過於緻密而不透聲。</span></li>
+    <li><span class="en"><strong>Fumao Fabric (Keqiao):</strong> describes acoustic fabrics in blog posts only. No product page, weight, width, price or report.</span><span class="zh"><strong>Fumao Fabric（柯橋）：</strong>僅在部落格文章中介紹聲學布，沒有產品頁、重量、幅寬、價格或報告。</span></li>
+    <li><span class="en"><strong>1688 speaker mesh:</strong> two listings at CNY 11 to 20 per yard with minimums of 1 to 5 yards. The only fire claim is a word in the title.</span><span class="zh"><strong>1688 喇叭網布：</strong>兩筆商品每碼人民幣 11 至 20 元，最低 1 至 5 碼。防火資訊僅有標題中的一個詞。</span></li>
+    <li><span class="en"><strong>"B1" means different things.</strong> Sellers quote it under two different Chinese standards and one German standard. None of them is a Taiwan standard.</span><span class="zh"><strong>「B1」含義不一。</strong>賣家所稱的 B1 分屬兩種中國標準與一種德國標準，皆非台灣標準。</span></li>
+  </ul>
+  <h3><span class="en">Whether it can enter Taiwan</span><span class="zh">能否輸入台灣</span></h3>
+  <div class="box caution">
+    <div class="pair">
+      <p class="en">Taiwan does not allow some mainland-made fabrics to be imported at all. Which rule applies depends on how the fabric is made. The table shows the status of each tariff code in the Trade Administration's lookup on 23 December 2026. Which code customs gives a particular fabric is not confirmed; a customs broker should check before any order.</p>
+      <p class="zh">台灣對部分大陸製布料完全不准輸入，適用與否取決於布料的織法。下表為 2026 年 12 月 23 日於國際貿易署查詢系統查得之各稅則號別狀態。海關對實際布料如何歸類尚未確認，下單前應請報關行查核。</p>
+    </div>
+  </div>
+  <div class="tablebox">
+  <table>
+    <thead><tr>
+      <th><span class="en">Fabric type</span><span class="zh">布料類型</span></th>
+      <th><span class="en">Tariff code</span><span class="zh">稅則號別</span></th>
+      <th><span class="en">From mainland China</span><span class="zh">自大陸輸入</span></th>
+    </tr></thead>
+    <tbody>
+      <tr><td><span class="en">Woven, dyed, at least 85% textured polyester filament</span><span class="zh">梭織、染色，聚酯加工絲含量 85% 以上</span></td><td>5407.52</td><td><span class="chip ok"><span class="en">Permitted</span><span class="zh">准許</span></span></td></tr>
+      <tr><td><span class="en">Woven, at least 85% other polyester filament</span><span class="zh">梭織，其他聚酯絲含量 85% 以上</span></td><td>5407.61.90, 5407.69.90</td><td><span class="chip ok"><span class="en">Permitted</span><span class="zh">准許</span></span></td></tr>
+      <tr><td><span class="en">Woven, at least 85% polyester staple (the FR701 type)</span><span class="zh">梭織，聚酯棉含量 85% 以上（FR701 屬此類）</span></td><td>5512.19</td><td><span class="chip ok"><span class="en">Permitted</span><span class="zh">准許</span></span></td></tr>
+      <tr><td><span class="en">Woven from yarns of different colours, or printed, textured polyester filament</span><span class="zh">梭織，異色紗或印花，聚酯加工絲</span></td><td>5407.53, 5407.54</td><td><span class="chip bad"><span class="en">Not permitted</span><span class="zh">不准輸入</span></span></td></tr>
+      <tr><td><span class="en">Polyester and cotton blends under 85% polyester</span><span class="zh">聚酯棉混紡，聚酯含量未達 85%</span></td><td>5513, 5514</td><td><span class="chip bad"><span class="en">Not permitted</span><span class="zh">不准輸入</span></span></td></tr>
+      <tr><td><span class="en">Weft-knitted synthetic fabric (most stretch speaker cloth)</span><span class="zh">緯編合成纖維針織布（多數彈性喇叭網布）</span></td><td>6006.31 – 6006.34</td><td><span class="chip bad"><span class="en">Not permitted</span><span class="zh">不准輸入</span></span></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul>
+    <li><span class="en"><strong>Small-quantity exemption:</strong> news reports describe a rule that lets small amounts of mainland goods in without a permit, up to NT$32,000 in value and 40 kg where pieces cannot be counted. We did not read the official text. At 300 g/m² and 150 cm width, 40 kg is about 88 m (our calculation).</span><span class="zh"><strong>少量輸入規定：</strong>新聞報導提及一項「輸入少量大陸物品准許免辦輸入許可證」之規定，完稅價格新台幣 32,000 元以內、無法計件者 40 公斤以內。我們未讀到官方條文。以 300 g/m²、幅寬 150 公分計算，40 公斤約為 88 公尺（自行估算）。</span></li>
+    <li><span class="en"><strong>Duty:</strong> a freight forwarder's site gives 10% for these codes. This was not confirmed on a government page.</span><span class="zh"><strong>關稅：</strong>某貨運承攬業者網站列為 10%，尚未於政府網頁查證。</span></li>
+  </ul>
+</section>
+
+<section id="fire">
+  <h2><span class="en">5. Taiwan fire rules</span><span class="zh">5. 台灣防火規定</span></h2>
+  <div class="pair">
+    <p class="en">Two separate sets of rules could apply. Which one does depends on how the fabric is installed.</p>
+    <p class="zh">可能適用的規定有兩套，適用何者取決於布料的安裝方式。</p>
+  </div>
+  <div class="tablebox">
+  <table>
+    <thead><tr>
+      <th></th>
+      <th><span class="en">Flame-retardant label</span><span class="zh">防焰標示</span></th>
+      <th><span class="en">Interior finish grade</span><span class="zh">室內裝修材料耐燃等級</span></th>
+    </tr></thead>
+    <tbody>
+      <tr>
+        <td><strong><span class="en">Law</span><span class="zh">法源</span></strong></td>
+        <td><span class="en">Fire Services Act, article 11</span><span class="zh">消防法第 11 條</span></td>
+        <td><span class="en">Building Technical Regulations, article 88</span><span class="zh">建築技術規則建築設計施工編第 88 條</span></td>
+      </tr>
+      <tr>
+        <td><strong><span class="en">Covers</span><span class="zh">適用對象</span></strong></td>
+        <td><span class="en">Carpets, curtains, stage and studio drapes, display boards. Fabric hung along a wall like a drape counts.</span><span class="zh">地毯、窗簾、舞台或攝影棚用布幕、展示用廣告板。沿牆懸掛如布幕之布料亦屬之。</span></td>
+        <td><span class="en">Materials fixed to walls and ceilings, including sound-absorbing material exposed to the room. Fabric pasted or bonded to a wall or board counts.</span><span class="zh">固著於牆面與天花板之材料，包括暴露於室內之吸音材料。張貼或貼合於牆面或板材之布料屬之。</span></td>
+      </tr>
+      <tr>
+        <td><strong><span class="en">Where</span><span class="zh">適用場所</span></strong></td>
+        <td><span class="en">Buildings of 11 or more storeys, underground buildings, and listed premises. Bars, clubs, KTV and assembly halls are listed at any size; restaurants and cafés from 300 m².</span><span class="zh">地面樓層達 11 層以上建築物、地下建築物及指定場所。酒吧、俱樂部、KTV、集會堂不論面積皆列入；餐廳、咖啡廳為 300 平方公尺以上。</span></td>
+        <td><span class="en">Depends on the building's use class, floor, windows and fire equipment. Grades run from 1 (strictest) to 3.</span><span class="zh">依建築物使用類組、樓層、有無窗戶及消防設備而定。等級分為耐燃一級（最嚴）至三級。</span></td>
+      </tr>
+      <tr>
+        <td><strong><span class="en">Test</span><span class="zh">試驗</span></strong></td>
+        <td><span class="en">45-degree burner test. Fabric up to 450 g/m² is tested as thin fabric. At least 2 m² of sample.</span><span class="zh">45 度燃燒試驗。450 g/m² 以下屬薄纖維製品。試樣至少 2 平方公尺。</span></td>
+        <td><span class="en">Heat-release test (cone calorimeter, CNS 14705-1).</span><span class="zh">發熱性試驗（圓錐量熱儀，CNS 14705-1）。</span></td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+  <ul>
+    <li><span class="en"><strong>Fabric stretched on a frame over an absorber is not covered by any ruling we found.</strong> The rulings deal only with fabric that is hung or fabric that is bonded. The local fire bureau or the building authority needs to say which applies.</span><span class="zh"><strong>以框架繃在吸音材上的布料，我們未找到任何解釋函涵蓋。</strong>現有函釋僅處理「懸掛」與「貼合」兩種情形，需由當地消防局或建管單位認定適用何者。</span></li>
+    <li><span class="en"><strong>A foreign certificate does not give a Taiwan label.</strong> Only a business certified in Taiwan (maker, importer, treater or installer) can draw labels, the fabric must pass a test at a registered Taiwan lab, and labels cannot be passed on to another party. The certification rules do not mention accepting foreign reports.</span><span class="zh"><strong>國外證書不等於台灣防焰標示。</strong>僅有在台取得防焰性能認證之業者（製造、進口販賣、防焰處理或裁剪施工業）可領用標示；布料須經登錄之台灣試驗機構試驗合格；標示不得轉讓他人。認證辦法未提及採認國外報告。</span></li>
+    <li><span class="en"><strong>Certifying as an importer is a company-level process,</strong> with quality-control equipment, an on-site inspection and testing of every imported batch. It is not practical for a single small order.</span><span class="zh"><strong>以進口商身分取得認證屬公司層級之程序，</strong>需具備品管設備、接受實地調查，且每批進口皆須試驗，對單次小量訂購並不實際。</span></li>
+    <li><span class="en"><strong>Published test fee:</strong> the government building research lab lists NT$4,000 per set for the 45-degree test and NT$12,000 per set for the heat-release test. Whether that lab's result can be used for the label was not confirmed.</span><span class="zh"><strong>公開試驗費用：</strong>內政部建築研究所實驗室列出 45 度燃燒試驗每組新台幣 4,000 元、發熱性試驗每組 12,000 元。該實驗室之結果能否用於申請標示尚未確認。</span></li>
+    <li><span class="en"><strong>Penalty</strong> for the manager of a covered business premises that uses unlabelled items: NT$20,000 to 300,000.</span><span class="zh"><strong>罰則：</strong>適用場所之營業場所管理權人未使用附有防焰標示之物品，處新台幣 2 萬元以上 30 萬元以下罰鍰。</span></li>
+    <li><span class="en"><strong>Not established:</strong> how this room is classed. A private room in a low-rise building that is not run as a listed use appears to fall outside the label rule, but a room run as a club, bar or performance space would fall inside it.</span><span class="zh"><strong>尚未確定：</strong>本空間的使用類別。位於低樓層建築、非作指定用途之私人空間，看來不在防焰標示規定範圍內；但若作為俱樂部、酒吧或表演空間使用，則在範圍內。</span></li>
+  </ul>
+</section>
+
+<section id="next">
+  <h2><span class="en">6. Suggested next steps</span><span class="zh">6. 建議後續步驟</span></h2>
+  <ol style="margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px;max-width:70ch">
+    <li><span class="en"><strong>Confirm the fire classification first.</strong> Ask the architect or the local fire bureau how the room is classed and whether stretched fabric is treated as a hung item or as interior finish. This decides which fabrics are allowed.</span><span class="zh"><strong>先確認防火分類。</strong>請建築師或當地消防局認定本空間之使用類別，以及繃框布料屬懸掛物品或室內裝修材料。此結果決定可用之布料。</span></li>
+    <li><span class="en"><strong>Ask the two local panel makers</strong> which facing fabric they use, whether they sell it loose, and for its test certificate.</span><span class="zh"><strong>詢問兩家本地吸音板廠</strong>所用表布為何、是否單獨販售，並索取檢驗證明。</span></li>
+    <li><span class="en"><strong>Request samples</strong> of Camira Lucia CS, the two Gerriets fabrics, RC Textile cloth and two or three local flame-retardant sheers.</span><span class="zh"><strong>索取樣布：</strong>Camira Lucia CS、兩款 Gerriets 布料、RC Textile 網布，以及兩至三款本地防焰紗。</span></li>
+    <li><span class="en"><strong>Test the samples.</strong> Blowing through the cloth only rules out dense fabrics. To compare the rest, measure a speaker with and without each sample in front of it.</span><span class="zh"><strong>測試樣布。</strong>對著布吹氣只能排除過密的布料；要比較其餘樣布，需量測喇叭前方有無覆蓋樣布時的差異。</span></li>
+    <li><span class="en"><strong>Treat China as a fallback.</strong> Use it only for a plain dyed woven polyester, after a customs broker confirms the tariff code and the seller supplies a full test report.</span><span class="zh"><strong>中國大陸作為備案。</strong>僅考慮素面染色梭織聚酯布，且須先由報關行確認稅則號別、賣家提供完整檢驗報告。</span></li>
+  </ol>
+</section>
+
+<section id="limits">
+  <h2><span class="en">7. Limits of this research</span><span class="zh">7. 本調查的限制</span></h2>
+  <ul>
+    <li><span class="en">The search tool is based in the United States. Several Taiwanese and Chinese shop pages (Shopee, Ruten, Taobao, Alibaba) could not be opened, so local sellers are under-covered. "Not found" means not found in this search.</span><span class="zh">搜尋工具位於美國，多個台灣與大陸的購物網頁（蝦皮、露天、淘寶、阿里巴巴）無法開啟，因此本地賣家的涵蓋不足。「未找到」僅表示本次搜尋未找到。</span></li>
+    <li><span class="en">Prices are from web pages on the research date and exclude shipping, duty and tax unless stated.</span><span class="zh">價格取自調查當日之網頁，除另有說明外，不含運費、關稅與稅金。</span></li>
+    <li><span class="en">The fire rulings on hung and bonded fabric date from 1998 and 2005. We could not confirm on an official page that they still stand after the 2023 certification rules.</span><span class="zh">關於懸掛與貼合布料之函釋為 1998 年與 2005 年所發布。2023 年認證辦法施行後是否仍然有效，未能於官方網頁查證。</span></li>
+    <li><span class="en">This is not legal advice. The fire authority's answer governs.</span><span class="zh">本文件非法律意見，應以消防主管機關之答覆為準。</span></li>
+  </ul>
+</section>
+
+<section id="sources">
+  <h2><span class="en">8. Sources</span><span class="zh">8. 資料來源</span></h2>
+  <ol class="src">
+    <li><a href="https://dkej26xa18ccf.cloudfront.net/documents/products/Digital-cards/Duvaltex-FR701-2100-digital-card.pdf">Duvaltex FR701 data card</a></li>
+    <li><a href="https://content.camirafabrics.com/media/czxnjmlt/acoustic-brochure-uk.pdf">Camira acoustic brochure</a> · <a href="https://www.camirafabrics.com/us/find-my-rep">Camira representatives</a></li>
+    <li><a href="https://www.gerriets.com/us-en/shop/textile/acoustic-fabrics/sound-transmissible-fabrics/">Gerriets sound-transmissible fabrics</a></li>
+    <li><a href="https://www.akustikstoff.com/en/">akustikstoff.com</a> · <a href="https://www.akustikstoff.com/en/Payment-and-Shipping:_:1.html">shipping countries</a></li>
+    <li><a href="https://www.rctex.com/contact">RC Textile</a></li>
+    <li><a href="https://www.noiseless101.com.tw/Product-Item_61790.html">諾音興業 傢飾布吸音板</a> · <a href="https://www.shinghuann.com.tw/products_detail/6.htm">新煥實業 吸音裱布板</a></li>
+    <li><a href="https://www.misong.com.tw/product/fireproof">米松企業 防火系列</a> · <a href="https://www.tcma.gov.taipei/News_Photo.aspx?n=D1233752AB0AECA9&amp;sms=91CE6F530C818C27">永樂市場布行名單</a></li>
+    <li><a href="https://begoodtex.com/product/flame-retardant-acoustic-fabric-350gsm-150cm/">Begoodtex BG-297</a> · <a href="https://fumaofabric.com/?p=2131">Fumao Fabric</a></li>
+    <li><a href="https://fbfh.trade.gov.tw/fh/ap/queryCCCRegFormf.do">國際貿易署 貨品輸入規定查詢</a> · <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=Q0040002">臺灣地區與大陸地區貿易許可辦法</a></li>
+    <li><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120001">消防法</a> · <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120073">防焰性能認證實施辦法</a> · <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120074">防焰性能試驗標準</a></li>
+    <li><a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&amp;flno=88">建築技術規則建築設計施工編第 88 條</a></li>
+    <li><a href="https://www.fire.taichung.gov.tw/df_ufiles/h/防焰解釋性規定.pdf">防焰解釋性規定彙編（臺中市政府消防局）</a></li>
+    <li><a href="https://www.lab.abri.gov.tw/cp.aspx?n=20785">內政部建築研究所 實驗室收費標準</a></li>
+  </ol>
+</section>
+
+<footer>
+  <span class="en">Prepared 23 December 2026 with AI-assisted research (Claude). Supplier details are from public web pages.</span>
+  <span class="zh">2026 年 12 月 23 日以 AI（Claude）輔助調查編寫。廠商資料取自公開網頁。</span>
+</footer>
+
+</div>
+<script>
+(function(){
+  var root=document.documentElement, btns=document.querySelectorAll('.seg button');
+  function set(v){
+    root.setAttribute('data-lang',v);
+    root.setAttribute('lang', v==='en'?'en':'zh-Hant');
+    btns.forEach(function(b){b.setAttribute('aria-pressed', b.getAttribute('data-set')===v?'true':'false');});
+    try{localStorage.setItem('fabric-lang',v);}catch(e){}
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){set(b.getAttribute('data-set'));});});
+  try{var s=localStorage.getItem('fabric-lang'); if(s==='en'||s==='zh'||s==='both') set(s);}catch(e){}
+})();
+</script>
+</body>
+</html>

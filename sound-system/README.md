@@ -638,3 +638,35 @@ synthesis by Claude. **Nothing measured.**
    only; 20–30 m/s "chuffing" thresholds unsupported; whether the rockwool wall acts as a mirror; air blast
    along the room wall (hard cheek panel suggested, untested); plywood thickness assumed 18 mm with 36 mm
    baffle and top.
+
+## Addendum 11 (2026-12-23) — acoustically transparent fabric: no Taiwan stockist of Duvaltex; Camira Lucia CS closest; China limited by an import ban; fire rule depends on fixing and room class
+
+Owner's questions (2026-12-23): the best Duvaltex alternative obtainable in Taiwan, then suppliers in mainland
+China and the fire-testing concern. Nine research agents, each followed by an adversarial fact-checker; report
+`reports/54-acoustic-fabric-sourcing.md`; scripts `scripts/workflow-fabric-taiwan.js`,
+`scripts/workflow-fabric-china.js`; raw agent returns in `scripts/fabric/`; bilingual page for the design agency
+`fabric-sourcing/index.html`. Lead synthesis by Claude. **Desk research only: nothing measured, no supplier
+contacted; the search tool could not open several Taiwanese and Chinese shop pages.**
+
+1. **No Taiwan stockist of Duvaltex / Guilford of Maine and no local fabric with published acoustic data.**
+   Benchmark: FR701 is 100 % polyester, 296 g/m², 168 cm, maker-stated 95 % transparency.
+2. **Walls:** Camira Lucia CS (Trevira CS, 265 g/m², 170 cm, EN 13501-1 B-s1,d0) is the closest documented
+   substitute; no Taiwan agent. Gerriets Trevira CS stage fabrics are a second import. Local curtain-trade
+   flame-retardant cloth is available by the metre but undocumented acoustically and often too dense.
+3. **Speaker fronts:** RC Textile (New Taipei mill, no published specs) or akustikstoff.com (measured charts,
+   Taiwan not in its shipping list). Marketplace cloth is ≈ NT$240–440 per metre with no documents.
+4. **China:** only one maker with a product page (Begoodtex BG-297, 1,000 m minimum, described as blackout);
+   no seller showed a lab report for a transparent fabric. **Taiwan bans several mainland fabric constructions
+   (MW0):** yarn-dyed or printed textured-polyester wovens, polyester–cotton blends and all weft-knit synthetic
+   fabric. Dyed woven polyester (5407.52, 5407.61.90, 5407.69.90, 5512.19) is permitted. Customs classification
+   of a real fabric is not established. A small-quantity exemption (≤ NT$32,000, 40 kg) is reported in the
+   press; official text not read.
+5. **Fire:** the flame label (Fire Services Act art. 11) covers curtains and stage drapes in listed premises;
+   fabric bonded to a wall is interior finish under Building Technical Regulations art. 88. **Fabric stretched
+   on a frame is addressed by no ruling found.** Only Taiwan-certified businesses may draw labels, after a
+   Taiwan lab test; a foreign certificate does not substitute. The room's use class is not established.
+6. **Negative results and reviewer corrections** are in report 54 §6–7 (notably: the researcher's "no
+   small-quantity import route" was refuted; the "foreign certificates not accepted" ruling is narrower than
+   usually quoted).
+7. **Housekeeping:** Addenda 9 and 10 (commits a52671f, 26696e0) were pushed after PR #10 was merged and never
+   reached main; they are carried into main by the same PR as this addendum.
