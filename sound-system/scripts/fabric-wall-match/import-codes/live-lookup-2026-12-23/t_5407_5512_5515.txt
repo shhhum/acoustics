@@ -1,0 +1,65 @@
+# query time on page: 2026-12-23 23:03:15
+5407.10.00.10-5 | 防彈梭織物，高強力尼龍或其他聚醯胺紗製 Ballistic woven fabrics obtained from high tenacity yarn of nylon or other polyamides | 081/01/01 | MW0 / | 
+5407.10.00.90-8 | 其他高強力尼龍或其他聚醯胺或聚酯紗製之梭織物 Other woven fabrics obtained from high tenacity filament yarn of nylon or other polyamides, or of polyesters | 081/01/01 | MW0 / | 
+5407.20.00.00-5 | 合成紡織材料製扁條或類似物之梭織物 Woven fabrics obtained from strips or the like of synthetic textile materials | 078/01/01 | MP1 / | 
+5407.30.00.00-3 | 第十一類註九之織物 Fabrics specified in Note 9 to Section XI | 078/01/01 | MW0 / | 
+5407.41.10.00-8 | 其他本色（未漂白）梭織物，含尼龍或其他聚醯胺絲重量在８５﹪及以上者 Other grey (unbleached) woven fabrics, containing 85% or more by weight of filaments of nylon or other polyamides | 078/01/01 |  | 
+5407.41.20.00-6 | 其他漂白梭織物，含尼龍或其他聚醯胺絲重量在８５﹪及以上者 Other bleached woven fabrics, containing 85% or more by weight of filaments of nylon or other polyamides | 078/01/01 |  | 
+5407.42.00.00-9 | 其他染色梭織物，含尼龍或其他聚醯胺絲重量在８５﹪及以上者 Other dyed woven fabrics, containing 85% or more by weight of filaments of nylon or other polyamides | 078/01/01 |  | 
+5407.43.00.00-8 | 其他異色紗織成之梭織物，含尼龍或其他聚醯胺絲重量在８５﹪及以上者 Other woven fabrics, of yarns of different colours, containing 85% or more by weight of filaments of nylon or other polyamides | 078/01/01 |  | 
+5407.44.00.00-7 | 其他印花梭織物，含尼龍或其他聚醯胺絲重量在８５﹪及以上者 Other printed woven fabrics, containing 85% or more by weight of filaments of nylon or other polyamides | 078/01/01 | MW0 / | 
+5407.51.10.00-5 | 其他本色（未漂白）梭織物，含聚酯加工絲重量在８５﹪及以上者 Other grey (unbleached) woven fabrics, containing 85% or more by weight of textured polyester filaments | 078/01/01 |  | 
+5407.51.20.00-3 | 其他漂白梭織物，含聚酯加工絲重量在８５﹪及以上者 Other bleached woven fabrics, containing 85% or more by weight of textured polyester filaments | 078/01/01 |  | 
+5407.52.00.00-6 | 其他染色梭織物，含聚酯加工絲重量在８５﹪及以上者 Other dyed woven fabrics, containing 85% or more by weight of textured polyester filaments | 078/01/01 |  | 
+5407.53.00.00-5 | 其他異色紗織成之梭織物，含聚酯加工絲重量在８５﹪及以上者 Other woven fabrics, of yarns of different colours, containing 85% or more by weight of textured polyester filaments | 078/01/01 | MW0 / | 
+5407.54.00.00-4 | 其他印花梭織物，含聚酯加工絲重量在８５﹪及以上者 Other printed woven fabrics, containing 85% or more by weight of textured polyester filaments | 078/01/01 | MW0 / | 
+5407.61.10.00-3 | 其他本色（未漂白）梭織物，含聚酯非加工絲重量在８５％及以上者 Other woven fabrics, grey (unbleached), containing 85% or more by weight of non-textured polyester filaments | 104/07/03 |  | 
+5407.61.90.00-6 | 其他梭織物，含聚酯非加工絲重量在８５％及以上者 Other woven fabrics, containing 85% or more by weight of non-textured polyester filaments | 104/07/03 |  | 
+5407.69.10.00-5 | 其他本色（未漂白）梭織物，含聚酯絲重量在８５﹪及以上者 Other woven fabrics, grey (unbleached), containing 85% or more by weight of polyester filaments | 086/06/01 |  | 
+5407.69.90.00-8 | 其他梭織物，含聚酯絲重量在８５﹪及以上者 Other woven fabrics, containing 85% or more by weight of polyester filaments | 086/06/01 |  | 
+5407.71.10.00-1 | 其他本色（未漂白）梭織物，含合成纖維絲重量在８５﹪及以上者 Other woven fabrics, containing 85% or more by weight of synthetic filaments, grey (unbleached) | 078/01/01 |  | 
+5407.71.21.00-8 | 水溶布（聚乙烯醇合成纖維布） Water soluble clothes (synthetic fibres of polyvinyl alcohol) | 084/07/21 |  | 
+5407.71.29.00-0 | 其他漂白梭織物，含合成纖維絲重量在８５﹪及以上者 Other woven fabrics, containing 85% or more by weight of synthetic filaments, bleached | 084/07/21 |  | 
+5407.72.10.00-0 | 水溶布（聚乙烯醇合成纖維布） Water soluble clothes (synthetic fibres of polyvinyl alcohol) | 084/07/21 | MW0 / | 
+5407.72.90.00-3 | 其他染色梭織物，含合成纖維絲重量在８５﹪及以上者 Other woven fabrics, containing 85% or more by weight of synthetic filaments, dyed | 084/07/21 | MW0 / | 
+5407.73.00.00-1 | 其他異色紗織成之梭織物，含合成纖維絲重量在８５﹪及以上者 Other woven fabrics, containing 85% or more by weight of synthetic filaments, of yarns of different colours | 078/01/01 | MW0 / | 
+5407.74.00.00-0 | 其他印花梭織物，含合成纖維絲重量在８５﹪及以上者 Other woven fabrics, containing 85% or more by weight of synthetic filaments, printed | 078/01/01 | MW0 / | 
+5407.81.10.00-9 | 其他本色（未漂白）梭織物，含合成纖維絲重量未達８５﹪，主要或單獨與棉花混製成者 Other grey (unbleached) woven fabrics, containing less than 85% by weight of synthetic filaments, mixed mainly or solely with cotton | 078/01/01 | MW0 / | 
+5407.81.20.00-7 | 其他漂白梭織物，含合成纖維絲重量未達８５﹪，主要或單獨與棉花混製成者 Other bleached woven fabrics, containing less than 85% by weight of synthetic fillaments, mixed mainly or solely with cotton | 078/01/01 | MW0 / | 
+5407.82.00.00-0 | 其他染色梭織物，含合成纖維絲重量未達８５﹪，主要或單獨與棉花混製成者 Other dyed woven fabrics, containing less than 85% by weight of synthetic filaments, mixed mainly or solely with cotton | 078/01/01 |  | 
+5407.83.00.00-9 | 其他異色紗織成之梭織物，含合成纖維絲重量未達８５﹪，主要或單獨與棉花混製成者 Other woven fabrics, containing less than 85% by weight of synthetic filaments, of yarns of different colours, mixed mainly or solely withcotton | 078/01/01 | MW0 / | 
+5407.84.00.00-8 | 其他印花梭織物，含合成纖維絲重量未達８５﹪，主要或單獨與棉花混製成者 Other printed woven fabrics, containing less than 85% by weight of synthetic filaments, mixed mainly or solely with cotton | 078/01/01 | MW0 / | 
+5407.91.10.00-7 | 合成纖維絲製之其他本色（未漂白）梭織物 Other woven fabrics, grey (unbleached), of synthetic filaments | 078/01/01 | MW0 / | 
+5407.91.20.00-5 | 合成纖維絲製其他漂白梭織物 Other woven fabrics, bleached, of synthetic filaments | 078/01/01 | MW0 / | 
+5407.92.00.00-8 | 合成纖維絲製其他染色梭織物 Other woven fabrics, dyed, of synthetic filaments | 078/01/01 |  | 
+5407.93.00.00-7 | 合成纖維絲製其他異色紗織成之梭織物 Other woven fabrics, of yarns of different colours, of synthetic filaments | 078/01/01 | MW0 / | 
+5407.94.00.00-6 | 合成纖維絲製其他印花梭織物 Other woven fabrics, printed, of synthetic filaments | 078/01/01 | MW0 / | 
+5512.11.10.00-6 | 含聚酯纖維棉重量在８５﹪及以上之本色（未漂白）梭織物 Woven fabrics, containing 85% or more by weight of polyester staple fibres, grey (unbleached) | 078/01/01 |  | 
+5512.11.20.00-4 | 含聚酯纖維棉重量在８５﹪及以上之漂白梭織物 Woven fabrics, containing 85% or more by weight of polyester staple fibres, bleached | 078/01/01 |  | 
+5512.19.00.00-0 | 含聚酯纖維棉重量在８５﹪及以上之其他梭織物 Other woven fabrics, containing 85% or more by weight of polyester staple fibres | 078/01/01 |  | 
+5512.21.10.00-4 | 含聚丙烯腈或改質聚丙烯腈纖維棉重量在８５﹪及以上之本色（未漂白）梭織物 Woven fabrics, containing 85% or more by weight of acrylic or modacrylic staple fibres, grey (unbleached) | 078/01/01 | MW0 / | 
+5512.21.20.00-2 | 含聚丙烯腈或改質聚丙烯腈纖維棉重量在８５﹪及以上之漂白梭織物 Woven fabrics, containing 85% or more by weight of acrylic or modacrylic staple fibres, bleached | 078/01/01 | MW0 / | 
+5512.29.00.00-8 | 含聚丙烯腈或改質聚丙烯腈纖維棉重量在８５﹪及以上之其他梭織物 Other woven fabrics, containing 85% or more by weight of acrylic or modacrylic staple fibres | 078/01/01 | MW0 / | 
+5512.91.10.00-9 | 含其他合成纖維棉重量在８５﹪及以上之本色（未漂白）梭織物 Woven fabrics, containing 85% by weight of other synthetic staple fibres, grey (unbleached) | 078/01/01 | MW0 / | 
+5512.91.20.00-7 | 含其他合成纖維棉重量在８５﹪及以上之漂白梭織物 Woven fabrics, containing 85% by weight of other synthetic staple fibres, bleached | 078/01/01 | MW0 / | 
+5512.99.00.00-3 | 含其他合成纖維棉重量在８５﹪及以上之其他梭織物 Other woven fabrics, containing 85% or more by weight of other synthetic staple fibres | 078/01/01 |  | 
+5515.11.10.00-3 | 其他本色（未漂白）聚酯纖維棉梭織物，主要或單獨與黏液嫘縈纖維棉混製者 Other grey (unbleached) woven fabrics of polyester staple fibres, mixed mainly or solely with viscose rayon staple fibres | 078/01/01 | MW0 / | 
+5515.11.90.00-6 | 其他聚酯纖維棉梭織物，主要或單獨與黏液嫘縈纖維棉混製者 Other woven fabrics of polyester staple fibres, mixed mainly or solely with viscose rayon staple fibres | 078/01/01 | MW0 / | 
+5515.12.10.00-2 | 其他本色（未漂白）聚酯纖維棉梭織物，主要或單獨與人造纖維絲混製者 Other grey (unbleached) woven fabrics of polyester staple fibres, mixed mainly or solely with man-made filaments | 078/01/01 | MW0 / | 
+5515.12.90.00-5 | 其他聚酯纖維棉梭織物，主要或單獨與人造纖維絲混製者 Other woven fabrics of polyester staple fibres, mixed mainly or solely with man-made filaments | 078/01/01 | MW0 / | 
+5515.13.10.00-1 | 其他本色（未漂白）聚酯纖維棉梭織物，主要或單獨與羊毛或動物細毛混製者 Other grey (unbleached) woven fabrics of polyester staple fibres, mixed mainly or solely with wool or fine animal hair | 078/01/01 | MW0 / | 
+5515.13.90.00-4 | 其他聚酯纖維棉梭織物，主要或單獨與羊毛或動物細毛混製者 Other woven fabrics of polyester staple fibres, mixed mainly or solely with wool or fine animal hair | 078/01/01 | MW0 / | 
+5515.19.10.00-5 | 其他本色（未漂白）聚酯纖維棉梭織物 Other grey (unbleached) woven fabrics of polyester staple fibres | 078/01/01 | MW0 / | 
+5515.19.90.00-8 | 其他聚酯纖維棉梭織物 Other woven fabrics of polyester staple fibres | 078/01/01 | MW0 / | 
+5515.21.10.00-1 | 其他本色（未漂白）聚丙烯腈或改質聚丙烯腈纖維棉梭織物，主要或單獨與人造纖維絲混製者 Other grey (unbleached) woven fabrics of acrylic or modacrylic staple fibres, mixed mainly or solely with man-made filaments | 078/01/01 | MW0 / | 
+5515.21.90.00-4 | 其他聚丙烯腈或改質聚丙烯腈纖維棉梭織物，主要或單獨與人造纖維絲混製者 Other woven fabrics of acrylic or modacrylic staple fibres, mixed mainly or solely with man-made filaments | 078/01/01 | MW0 / | 
+5515.22.10.00-0 | 其他本色（未漂白）聚丙烯腈或改質聚丙烯腈纖維棉梭織物，主要或單獨與羊毛或動物細毛混製者 Other grey (unbleached) woven fabrics of acrylic or modacrylic staple fibres, mixed mainly or solely with wool or fine animal hair | 078/01/01 |  | 
+5515.22.90.00-3 | 其他聚丙烯腈或改質聚丙烯腈纖維棉梭織物，主要或單獨與羊毛或動物細毛混製者 Other woven fabrics of acrylic or modacrylic staple fibres, mixed mainly or solely with wool or fine animal hair | 078/01/01 | MW0 / | 
+5515.29.10.00-3 | 其他本色（未漂白）聚丙烯腈或改質聚丙烯腈纖維棉梭織物 Other grey (unbleached) woven fabrics of acrylic or modacrylic staple fibres | 078/01/01 |  | 
+5515.29.90.00-6 | 其他聚丙烯腈或改質聚丙烯腈纖維棉梭織物 Other woven fabrics of acrylic or modacrylic staple fibres | 078/01/01 | MW0 / | 
+5515.91.10.00-6 | 其他本色（未漂白）合成纖維棉梭織物，主要或單獨與人造纖維絲混製者 Other grey (unbleached) woven fabrics of synthetic staple fibres, mixed mainly or solely with man-made filaments | 078/01/01 | MW0 / | 
+5515.91.90.00-9 | 其他合成纖維棉梭織物，主要或單獨與人造纖維絲混製者 Other woven fabrics of synthetic staple fibres, mixed or solely with man-made filaments | 078/01/01 | MW0 / | 
+5515.99.21.00-5 | 其他本色（未漂白）合成纖維棉梭織物，主要或單獨與羊毛或動物細毛混製者 Other grey (unbleached) woven fabrics of synthetic staple fibres, mixed mainly or solely with wool or fine animal hair | 098/01/01 | MW0 / | 
+5515.99.29.00-7 | 其他本色（未漂白）合成纖維棉梭織物 Other grey (unbleached) woven fabrics of synthetic staple fibres | 098/01/01 | MW0 / | 
+5515.99.91.00-0 | 其他合成纖維棉梭織物，主要或單獨與羊毛或動物細毛混製者 Other woven fabrics of synthetic staple fibres, mixed mainly or solely with wool or fine animal hair | 098/01/01 | MW0 / | 
+5515.99.99.00-2 | 其他合成纖維棉梭織物 Other woven fabrics of synthetic staple fibres | 098/01/01 | MW0 / | 

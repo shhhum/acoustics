@@ -688,3 +688,23 @@ Claude. **Calculation and desk research; nothing measured.**
    anchors: Kvadrat Valenna 47, Gerriets Banner Material CS 72, Gerriets Super Canvas CS 212.5.
 5. **Reviewer corrections and open points** in report 60 §3–4, including an unconfirmed layer order in the
    project wall file and the absence of any measured insertion loss paired with a measured Rs.
+
+## Addendum 13 (2026-12-23) — wall fabric matched to the presented wall: Rs ≈ 900 (600–1,200) Pa·s/m; speaker cloth dropped; felt does not match
+
+Owner (2026-12-23): no fabric for the speakers; find fabric matching the wall on slide 06C; Chinese sites may be
+browsed in the owner's Chrome. Record in `reports/61-fabric-matching-presentation-wall.md`; sweep script in
+`room-acoustics/scripts/sweep_fabric_presentation_wall.py`; research and verifier notes in
+`scripts/fabric-wall-match/`. **Calculation and desk research; nothing measured.**
+
+1. **The slide's wall assumes a facing of 900 Pa·s/m at 0.3 kg/m².** This contradicts Addendum 12's wall limit
+   (≤ 200–300), which is superseded for the purpose of matching the slide.
+2. **On this wall fabric resistance is a trade:** more absorption at 100–300 Hz, less above 1 kHz. Window to
+   match the slide: 600–1,200 Pa·s/m, 250–350 g/m². Screening: 83–108 mm/s at 100 Pa (converted, uncertain).
+3. **Published fabrics in the window:** Svensson Sense 623, Kvadrat Punkto 631, Remix Flow 722, Melu Acoustic 747
+   (all ~300 cm, inherently FR polyester, curtain fabrics); wool Alle 868 and Steelcut Trio 3 910 (140 cm, heavy).
+4. **Negative: 3 mm PET felt at 0.3 kg/m² is ~95–210 Pa·s/m** and does not match; no ~3 mm fabric in the window found.
+5. **China:** no seller publishes any airflow figure; listings and prices recorded; felt, nonwoven and ≥ 85 %
+   polyester woven may be imported, blends and weft knits may not; the small-quantity exemption is now confirmed
+   from the official notice (CIF ≤ NT$32,000, ≤ 40 kg).
+6. **Taiwan:** TTRI tests air permeability for NT$1,200 per sample; no ISO 9053 lab found in the region.
+

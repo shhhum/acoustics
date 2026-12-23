@@ -1,0 +1,57 @@
+# query time on page: 2026-12-23 23:03:22
+5903.10.10.00-4 | ＰＶＣ合成皮 PVC synthetic leather | 078/01/01 |  | 
+5903.10.20.00-2 | 其他用聚氯乙烯浸漬、塗佈、被覆或黏合之棉紡織物，但第５９０２節所列者除外 Other fabrics of cotton, impregnated, coated, covered or laminated with polyvinyl chloride, other than those of heading No. 59.02 | 078/01/01 |  | 
+5903.10.30.00-0 | 其他用聚氯乙烯浸漬、塗佈、被覆或黏合之人造纖維織物，但第５９０２節所列者除外 Other fabrics of man-made fibres, impregnated, coated, covered or laminated with polyvinyl chloride, other than those of heading No. 59.02 | 078/01/01 |  | 
+5903.10.90.00-7 | 其他用聚氯乙烯浸漬、塗佈、被覆或黏合之其他紡織材料織物，但第５９０２節所列者除外 Other fabrics of other textile materials, impregnated, coated, covered or laminated with polyvinyl chloride, other than those of heading No. 59.02 | 078/01/01 |  | 
+5903.20.10.00-2 | ＰＵ合成皮 PU synthetic leather | 078/01/01 |  | 
+5903.20.20.00-0 | 其他用聚胺基甲酸乙酯浸漬、塗佈、被覆或黏合之棉紡織物，但第５９０２節所列者除外 Other fabrics of cotton, impregnated, coated, covered or laminated with polyurethane, other than those of heading No 59.02 | 078/01/01 |  | 
+5903.20.30.00-8 | 其他用聚胺基甲酸乙酯浸漬、塗佈、被覆或黏合之人造纖維紡織物，但第５９０２節所列者除外 Other fabrics of man-made fibres, impregnated, coated, covered or laminated with polyurethane, other than those of heading No. 59.02 | 078/01/01 |  | 
+5903.20.90.00-5 | 其他用聚胺基甲酸乙酯浸漬、塗佈、被覆或黏合之其他紡織材料製紡織物，但第５９０２節所列者除外 Other fabrics of other textile materials, impregnated, coated, covered or laminated with polyurethane, other than those of heading No. 59.02 | 078/01/01 |  | 
+5903.90.10.00-7 | 其他合成皮 Other synthetic leather | 078/01/01 |  | 
+5903.90.20.00-5 | 其他用其他塑膠浸漬、塗佈、被覆或黏合之棉紡織物，但第５９０２節所列者除外 Other fabrics of cotton, impregnated, coated, covered or laminated with other plastics, other than those of heading No. 59.02 | 078/01/01 |  | 
+5903.90.30.00-3 | 其他用其他塑膠浸漬、塗佈、被覆或黏合之人造纖維紡織物，但第５９０２節所列者除外 Other fabrics of man-made fibres, impregnated, coated, covered or laminated with other plastics, other than those of heading No. 59.02 | 078/01/01 |  | 
+5903.90.90.00-0 | 其他用其他塑膠浸漬、塗佈、被覆或黏合之其他紡織材料製紡織物，但第５９０２節所列者除外 Other fabrics of other textile materials, impregnated, coated, covered or laminated with other plastics, other than those of heading No. 59.02 | 078/01/01 |  | 
+5905.00.10.00-4 | 絲製紡織壁布 Textile wall coverings, of silk | 078/01/01 | C02 / | 
+5905.00.90.00-7 | 其他紡織材料製紡織壁布 Textile wall coverings, of other textile materials | 078/01/01 | C02 / | 
+6005.21.10.00-6 | 棉製未漂白經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Warp knit fabrics (including those made on galloon knitting machines) of cotton, unbleached, other than those of headings 60.01 to 60.04 | 092/12/19 |  | 
+6005.21.20.00-4 | 棉製漂白經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Warp knit fabrics (including those made on galloon knitting machines) of cotton, bleached, other than those of headings 60.01 to 60.04 | 092/12/19 | MW0 / | 
+6005.22.00.00-7 | 棉製染色經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Warp knit fabrics (including those made on galloon knitting machines) of cotton, dyed, other than those of headings 60.01 to 60.04 | 092/12/19 | MW0 / | 
+6005.23.00.00-6 | 棉製異色紗織成經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Warp knit fabrics (including those made on galloon knitting machines) of cotton, of yarns of different colors, other than those of headings 60.01 to 60.04 | 092/12/19 | MW0 / | 
+6005.24.00.00-5 | 棉製印花經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Warp knit fabrics (including those made on galloon knitting machines) of cotton, printed, other than those of headings 60.01 to 60.04 | 092/12/19 | MW0 / | 
+6005.35.10.00-0 | 本章目註ㄧ所述之織物，屬合成纖維製未漂白經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Fabrics specified in Subheading Note 1 to this Chapter, warp knit fabrics (including those made on galloon knitting machines) of synthetic fibres, unbleached, other than those of headings 60.01 to 60.04 | 106/01/01 |  | 
+6005.35.90.10-1 | 其他本章目註ㄧ所述之織物，屬合成纖維製漂白經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Other fabrics specified in Subheading Note 1 to this Chapter, warp knit fabrics (including those made on galloon knitting machines) of synthetic fibres, bleached, other than those of headings 60.01 to 60.04 | 106/01/01 |  | 
+6005.35.90.20-9 | 其他本章目註ㄧ所述之織物，屬合成纖維製染色經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Other fabrics specified in Subheading Note 1 to this Chapter, warp knit fabrics (including those made on galloon knitting machines) of synthetic fibres, dyed, other than those of headings 60.01 to 60.04 | 106/01/01 |  | 
+6005.35.90.30-7 | 其他本章目註ㄧ所述之織物，屬合成纖維製異色紗織成經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Other fabrics specified in Subheading Note 1 to this Chapter, warp knit fabrics (including those made on galloon knitting machines) of synthetic fibres, of yarns of different colors, other than those of headings 60.01 to 60.04 | 106/01/01 | MW0 / | 
+6005.35.90.40-5 | 其他本章目註ㄧ所述之織物，屬合成纖維製印花經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Other fabrics specified in Subheading Note 1 to this Chapter, warp knit fabrics (including those made on galloon knitting machines) of synthetic fibres, printed, other than those of headings 60.01 to 60.04 | 106/01/01 | MW0 / | 
+6005.36.10.00-9 | 其他合成纖維製未漂白經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Other warp knit fabrics (including those made on galloon knitting machines) of synthetic fibres, unbleached, other than those of headings 60.01 to 60.04 | 106/01/01 |  | 
+6005.36.20.00-7 | 其他合成纖維製漂白經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Other warp knit fabrics (including those made on galloon knitting machines) of synthetic fibres, bleached, other than those of headings 60.01 to 60.04 | 106/01/01 |  | 
+6005.37.00.00-0 | 其他合成纖維製染色經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Other warp knit fabrics (including those made on galloon knitting machines) of synthetic fibres, dyed, other than those of headings 60.01 to 60.04 | 106/01/01 |  | 
+6005.38.00.00-9 | 其他合成纖維製異色紗織成經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Other warp knit fabrics (including those made on galloon knitting machines) of synthetic fibres, of yarns of different colors, other than those of headings 60.01 to 60.04 | 106/01/01 | MW0 / | 
+6005.39.00.00-8 | 其他合成纖維製印花經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Other warp knit fabrics (including those made on galloon knitting machines) of synthetic fibres, printed, other than those of headings 60.01 to 60.04 | 106/01/01 | MW0 / | 
+6005.41.10.00-2 | 再生纖維製未漂白經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Warp knit fabrics, (including those made on galloon knitting machines), of artificial fibres, unbleached, other than those of headings 60.01 to 60.04 | 092/12/19 | MW0 / | 
+6005.41.20.00-0 | 再生纖維製漂白經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Warp knit fabrics (including those made on galloon knitting machines) of artificial fibres, bleached, other than those of headings 60.01 to 60.04 | 092/12/19 | MW0 / | 
+6005.42.00.00-3 | 再生纖維製染色經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Warp knit fabrics (including those made on galloon knitting machines), of artificial fibres, dyed, other than those of headings 60.01 to 60.04 | 092/12/19 | MW0 / | 
+6005.43.00.00-2 | 再生纖維製異色紗織成經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Warp knit fabrics (including those made on galloon knitting machines), of artificial fibres, of yarns of different colors, other than those of headings 60.01 to 60.04 | 092/12/19 | MW0 / | 
+6005.44.00.00-1 | 再生纖維製印花經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Warp knit fabrics (including those made on galloon knitting machines), of artificial fibres, printed, other than those of headings 60.01 to 60.04 | 092/12/19 | MW0 / | 
+6005.90.10.00-2 | 絲製經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Warp knit fabrics (including those made on galloon knitting machines) of silk, other than those of headings 60.01 to 60.04 | 092/12/19 |  | 
+6005.90.20.00-0 | 羊毛或動物細毛製經編織物（包括在裝飾織物機上作成者）第６００１至６００４節除外 Warp knit fabrics (including those made on galloon knitting machines), of wool or fine animal hair, other than those of headings 60.01 to 60.04. | 098/01/01 | MW0 / | 
+6005.90.91.00-4 | 其他紡織材料製經編織物，未漂白者（包括在裝飾織物機上作成者），第６００１至６００４節除外 Warp knit fabrics (including those made on galloon knitting machines) of other textile materials, unbleached, other than those of headings 60.01 to 60.04 | 092/12/19 | MW0 / | 
+6005.90.99.00-6 | 其他紡織材料製經編織物（包括在裝飾織物機上作成者），第６００１至６００４節除外 Other warp knit fabrics (including those made on galloon knitting machines) of other textile materials, other than those of headings 60.01 to 60.04 | 092/12/19 | MW0 / | 
+6006.10.00.00-0 | 羊毛或動物細毛製其他針織品或鉤針織品 Other knitted or crocheted fabrics, of wool or fine animal hair | 092/12/19 | MW0 / | 
+6006.21.10.00-5 | 棉製未漂白其他針織品或鉤針織品 Other knitted or crocheted fabrics of cotton, unbleached | 092/12/19 | MW0 / | 
+6006.21.20.00-3 | 棉製漂白其他針織品或鉤針織品 Other knitted or crocheted fabrics of cotton, bleached | 092/12/19 | MW0 / | 
+6006.22.00.00-6 | 棉製染色其他針織品或鉤針織品 Other knitted or crocheted fabrics of cotton, dyed | 092/12/19 | MW0 / | 
+6006.23.00.00-5 | 棉製異色紗織成其他針織品或鉤針織品 Other knitted or crocheted fabrics of cotton, of yarns of different colors | 092/12/19 | MW0 / | 
+6006.24.00.00-4 | 棉製印花其他針織品或鉤針織品 Other knitted or crocheted fabrics of cotton, printed | 092/12/19 | MW0 / | 
+6006.31.10.00-3 | 合成纖維製未漂白其他針織品或鉤針織品 Other knitted or crocheted fabrics of synthetic fibres, unbleached | 092/12/19 | MW0 / | 
+6006.31.20.00-1 | 合成纖維製漂白其他針織品或鉤針織品 Other knitted or crocheted fabrics of synthetic fibres, bleached | 092/12/19 | MW0 / | 
+6006.32.00.00-4 | 合成纖維製染色其他針織品或鉤針織品 Other knitted or crocheted fabrics of synthetic fibres, dyed | 092/12/19 | MW0 / | 
+6006.33.00.00-3 | 合成纖維製異色紗織成其他針織品或鉤針織品 Other knitted or crocheted fabrics of synthetic fibres, of yarns of different colors | 092/12/19 | MW0 / | 
+6006.34.00.00-2 | 合成纖維製印花其他針織品或鉤針織品 Other knitted or crocheted fabrics of synthetic fibres, printed | 092/12/19 | MW0 / | 
+6006.41.10.00-1 | 再生纖維製未漂白其他針織品或鉤針織品 Other knitted or crocheted fabrics of artificial fibres, unbleached | 092/12/19 | MW0 / | 
+6006.41.20.00-9 | 再生纖維製漂白其他針織品或鉤針織品 Other knitted or crocheted fabrics of artificial fibres, bleached | 092/12/19 | MW0 / | 
+6006.42.00.00-2 | 再生纖維製染色其他針織品或鉤針織品 Other knitted or crocheted fabrics of artificial fibres, dyed | 092/12/19 | MW0 / | 
+6006.43.00.00-1 | 再生纖維製異色紗織成其他針織品或鉤針織品 Other knitted or crocheted fabrics of artificial fibres, of yarns of different colors | 092/12/19 | MW0 / | 
+6006.44.00.00-0 | 再生纖維製印花其他針織品或鉤針織品 Other knitted or crocheted fabrics of artificial fibres, printed | 092/12/19 | MW0 / | 
+6006.90.10.00-1 | 絲製其他針織品或鉤針織品 Other knitted or crocheted fabrics of silk | 092/12/19 |  | 
+6006.90.90.00-4 | 其他紡織材料製其他針織品或鉤針織品 Other knitted or crocheted fabrics of other textile materials | 092/12/19 | MW0 / | 
