@@ -79,3 +79,13 @@ Presentation curves, `scripts/compare_caps_presentation.py` → `docs/research/f
 - Cap density is invisible from the room above ~150 Hz; the curves cross at ~50 Hz (100 cap reflects 0.05 less at 20–30 Hz, 160 cap 0.02 less at 50–100 Hz). 160 cap isolates 2–3 dB better below 150 Hz. Same trade as the 2026-09-01 sub-band finding.
 - **Side effect of the 3 mm fabric (not asked, flagged):** with the fabric's σ unchanged, 3 mm means Rs = 900 Pa·s/m (was 300), and reflection above 300 Hz rises from ~0.05–0.09 to 0.11–0.16. Areal mass was left at 0.3 kg/m² as the Wall tab does. Whether the real fabric is 3× as resistive is unverified — needs its datasheet airflow resistance.
 - 6 mm ply vs 9 mm lowers TL by ~2 dB in the low octaves (mass law).
+
+## 2026-12-23 — Which fabric the slide-06C wall assumes; fabric sweep on that wall (Andrew Shum asked; Claude Fable 5.2 computed)
+
+`scripts/sweep_fabric_presentation_wall.py` → `docs/research/figures/2026-12-23-fabric-on-presentation-wall/fabric_sweep.csv`. Both controls reproduced first (wall A 0.270 / 22.5 dB; slide wall band means to three decimals).
+
+- The slide's curves assume a facing of **Rs = 900 Pa·s/m, 0.3 kg/m²** (3 mm × default 300 kPa·s/m²).
+- Fabric Rs is irrelevant below 100 Hz and to TL (≤ 0.3 dB). Between Rs 200 and 900, reflection falls at 150–300 Hz (0.166 → 0.106) and rises at 1–4 kHz (0.037 → 0.159): a trade, not a monotonic rule.
+- Matching window Rs 600–1200 at 0.25–0.35 kg/m². At Rs 900 areal mass matters (0.1 → 1.0 kg/m²: 300–1k band 0.053 → 0.179).
+- Thickness has no role beyond Rs and mass. Model only; nothing measured. Sourcing consequences in `sound-system/reports/61-fabric-matching-presentation-wall.md`.
+

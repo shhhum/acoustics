@@ -1,0 +1,24 @@
+# query time on page: 2026-12-23 23:02:43
+5602.10.00.00-0 | 針軋氈呢及經針縫纖維製之織物，不論是否經浸漬、塗佈、被覆或黏合者 Needleloom felt and stitch-bonded fibre fabrics, whether or not impregnated, coated, covered or laminated | 104/07/03 |  | 
+5602.21.00.00-7 | 其他氈呢，羊毛或動物細毛製，未經浸漬、塗佈、被覆或黏合者 Other felt, not impregnated, coated, covered or laminated, of wool or fine animal hair | 078/01/01 |  | 
+5602.29.00.00-9 | 其他紡織材料製氈呢，未經浸漬、塗佈、被覆或黏合者 Other felt, not impregnated, coated, covered or laminated, of other textile materials | 078/01/01 |  | 
+5602.90.10.00-1 | 油毛氈 Asphalt roofing felt | 078/01/01 |  | 
+5602.90.20.00-9 | 經浸製屋頂用氈呢墊片 Felt disc, impregnated for roof | 078/01/01 |  | 
+5602.90.30.00-7 | 氈套 Felt sheathing | 078/01/01 |  | 
+5602.90.90.00-4 | 其他氈呢，經浸漬、塗佈、被覆或黏合者 Other felt, impregnated, coated, covered or laminated | 078/01/01 |  | 
+5603.11.10.00-6 | 專供絕緣用者 For insulating use only | 092/12/19 |  | 
+5603.11.90.00-9 | 其他不織布，不論是否經浸漬、塗佈、被覆或黏合者 Other nonwoven fabrics, whether or not impregnated, coated, covered or laminated | 086/06/01 |  | 
+5603.12.10.00-5 | 專供絕緣用者 For insulating use only | 092/12/19 |  | 
+5603.12.90.00-8 | 其他不織布，不論是否經浸漬、塗佈、被覆或黏合者 Other nonwoven fabrics, whether or not impregnated, coated, covered or laminated | 086/06/01 |  | 
+5603.13.10.00-4 | 專供絕緣用者 For insulating use only | 092/12/19 |  | 
+5603.13.90.00-7 | 其他不織布，不論是否經浸漬、塗佈、被覆或黏合者 Other nonwoven fabrics, whether or not impregnated, coated, covered or laminated | 086/06/01 |  | 
+5603.14.10.00-3 | 專供絕緣用者 For insulating use only | 092/12/19 |  | 
+5603.14.90.00-6 | 其他不織布，不論是否經浸漬、塗佈、被覆或黏合者 Other nonwoven fabrics, whether or not impregnated, coated, covered or laminated | 086/06/01 |  | 
+5603.91.10.00-9 | 專供絕緣用者 For insulating use only | 092/12/19 |  | 
+5603.91.90.00-2 | 其他不織布，不論是否經浸漬、塗佈、被覆或黏合者 Other nonwoven fabrics, whether or not impregnated, coated, covered or laminated | 086/06/01 |  | 
+5603.92.10.00-8 | 專供絕緣用者 For insulating use only | 092/12/19 |  | 
+5603.92.90.00-1 | 其他不織布，不論是否經浸漬、塗佈、被覆或黏合者 Other nonwoven fabrics, whether or not impregnated, coated, covered or laminated | 086/06/01 |  | 
+5603.93.10.00-7 | 專供絕緣用者 For insulating use only | 092/12/19 |  | 
+5603.93.90.00-0 | 其他不織布，不論是否經浸漬、塗佈、被覆或黏合者 Other nonwoven fabrics, whether or not impregnated, coated, covered or laminated | 086/06/01 |  | 
+5603.94.10.00-6 | 專供絕緣用者 For insulating use only | 092/12/19 |  | 
+5603.94.90.00-9 | 其他不織布，不論是否經浸漬、塗佈、被覆或黏合者 Other nonwoven fabrics, whether or not impregnated, coated, covered or laminated | 086/06/01 |  | 

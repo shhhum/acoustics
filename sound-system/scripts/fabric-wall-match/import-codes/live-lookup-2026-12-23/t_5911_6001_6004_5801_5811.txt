@@ -1,0 +1,45 @@
+# query time on page: 2026-12-23 23:03:28
+5801.10.00.00-9 | 羊毛或動物細毛製圈絨梭織物及毛絨花紗梭織物 Woven pile fabrics and chenille fabrics, of wool or fine animal hair | 078/01/01 | MW0 / | 
+5801.21.00.00-6 | 棉製未切緯線圈絨梭織物 Uncut weft pile fabrics, of cotton | 078/01/01 |  | 
+5801.22.00.00-5 | 棉製已切燈芯絨 Cut corduroy, of cotton | 078/01/01 |  | 
+5801.23.00.00-4 | 棉製其他緯線圈絨梭織物 Other weft pile fabrics, of cotton | 078/01/01 |  | 
+5801.26.00.00-1 | 棉製毛絨花紗梭織物 Chenille fabrics, of cotton | 078/01/01 | MW0 / | 
+5801.27.10.00-8 | 棉製未切經線圈絨梭織物 Warp pile fabrics, 'epingle' (uncut), of cotton | 102/11/29 | MW0 / | 
+5801.27.20.00-6 | 棉製已切經線圈絨梭織物 Warp pile fabrics, cut, of cotton | 102/11/29 | MW0 / | 
+5801.31.00.00-4 | 人造纖維製未切緯線圈絨梭織物 Uncut weft pile fabrics, of man-made fibres | 078/01/01 | MW0 / | 
+5801.32.00.00-3 | 人造纖維製已切燈芯絨 Cut corduroy, of man-made fibres | 078/01/01 | MW0 / | 
+5801.33.00.00-2 | 人造纖維製其他緯線圈絨梭織物 Other weft pile fabrics, of man-made fibres | 078/01/01 | MW0 / | 
+5801.36.00.00-9 | 人造纖維製毛絨花紗梭織物 Chenille fabrics, of man-made fibres | 078/01/01 | MW0 / | 
+5801.37.10.00-6 | 人造纖維製未切經線圈絨梭織物 Warp pile fabrics, 'epingle' (uncut), of man-made fibres | 102/11/29 | MW0 / | 
+5801.37.20.00-4 | 人造纖維製已切經線圈絨梭織物 Warp pile fabrics, cut, of man-made fibres | 102/11/29 | MW0 / | 
+5801.90.10.00-0 | 絲製圈絨梭織物及毛絨花紗梭織物 Woven pile fabrics and chenille fabrics, of silk | 078/01/01 |  | 
+5801.90.20.00-8 | 其他植物纖維（棉除外）製圈絨梭織物及毛絨花紗梭織物 Woven pile fabrics and chenille fabrics, of other vegetable fibres, other than cotton | 078/01/01 | MW0 / | 
+5801.90.90.00-3 | 其他紡織材料製圈絨梭織物及毛絨花紗梭織物 Woven pile fabrics and chenille fabrics, of other textile materials | 078/01/01 | MW0 / | 
+5811.00.10.00-7 | 以一層或一層以上之紡織材料與襯墊經縫合或其他方法組合而成之成幅絲製褥墊紡織產品 Quilted textile products in the piece, composed of one or more layers of textile materials assembled with padding by stitching or otherwise, of silk | 078/01/01 | MW0 / | 
+5811.00.20.00-5 | 以一層或一層以上之紡織材料與襯墊經縫合或其他方法組合而成之成幅羊毛或動物細毛製褥墊紡織產品 Quilted textile products in the piece, composed of one or more layers of textile materials assembled with padding by stitching or otherwise, of woolor fine animal hair | 078/01/01 | MW0 / | 
+5811.00.30.00-3 | 以一層或一層以上之紡織材料與襯墊經縫合或其他方法組合而成之成幅棉製褥墊紡織產品 Quilted textile products in the piece, composed of one or more layers of textile materials assembled with padding by stitching or otherwise, ofcotton | 078/01/01 | MW0 / | 
+5811.00.40.00-1 | 以一層或一層以上之紡織材料與襯墊經縫合或其他方法組合而成之成幅人造纖維製褥墊紡織產品 Quilted textile products in the piece, composed of one or more layers of textile materials assembled with padding by stitching or otherwise, of man-made fibres | 078/01/01 | MW0 / | 
+5811.00.90.00-0 | 以一層或一層以上之紡織材料與襯墊經縫合或其他方法組合而成之成幅其他紡織材料製褥墊紡織產品 Quilted textile products in the piece, composed of one or more layers of textile materials assembled with padding by stitching or otherwise, ofother textile materials | 078/01/01 |  | 
+5911.10.11.00-3 | 以橡膠浸漬之絲製天鵝絨製成之窄幅織物，用於覆蓋織軸（經軸）者 Narrow fabrics made of silk velvet, impregnated with rubber, for covering weaving spindles (weaving beams) | 086/06/01 |  | 
+5911.10.12.00-2 | 以橡膠浸漬之羊毛或動物細毛製天鵝絨製成之窄幅織物，用於覆蓋織軸（經軸）者 Narrow fabrics made of wool or fine animal hair velvet, impregnated with rubber, for covering weaving spindles (weaving beams) | 086/06/01 |  | 
+5911.10.19.00-5 | 以橡膠浸漬之其他紡織材料製天鵝絨製成之窄幅織物，用於覆蓋織軸（經軸）者 Narrow fabrics made of other textile materials velvet, impregnated with rubber, for covering weaving spindles (weaving beams) | 086/06/01 |  | 
+5911.10.20.00-2 | 紡織物、氈呢及呢襯裡紡織物等以橡膠、皮革或其他材料塗佈、被覆或黏合，作針布之用者，及其他技術上用之類似織物 Textile fabrics, felt and felt-lined woven fabrics, coated, covered or laminated with rubber, leather or other material, of a kind used for cardclothing, and similar fabrics of a kind used for other technicalpurposes | 086/06/01 |  | 
+5911.20.00.00-4 | 篩孔布，不論已否製成 Bolting cloth, whether or not made up | 078/01/01 |  | 
+5911.31.00.00-1 | 循環或頭尾有環扣相結合之紡織物及氈呢，每平方公尺重量未達６５０公克，用於造紙或類似機器（例如：紙漿或石棉–水泥機器用） Textile fabrics and felts, weighing less than 650 g/square meter, endless or fitted with linking devices, of a kind used in paper-making or similarmachines (for example, for pulp or asbestos-cement) | 078/01/01 |  | 
+5911.32.00.00-0 | 循環或頭尾有環扣相結合之紡織物及氈呢，每平方公尺重量在６５０公克及以上，用於造紙或類似機器（例如：紙漿或石棉–水泥機器用） Textile fabrics and felts, weighing 650 g/square meter or more, endless or fitted with linking devices, of a kind used in paper-making or similar machines (for example, for pulp or asbestos-cement) | 078/01/01 |  | 
+5911.40.00.00-0 | 用於榨油機或類似機器之濾布或擠搾用布，包括人髮製成者 Filtering or straining cloth of a kind used in oil presses or the like, including that of human hair | 112/06/23 |  | 
+5911.90.10.00-7 | 供製造半導體晶圓用之自黏性圓形研磨墊，屬紡織產品或製品者 Self-adhesive circular polishing pads of a kind used for the manufacture of semiconductor wafers | 105/05/20 |  | 
+5911.90.90.00-0 | 其他工業用之紡織產品或製品 Other textile products and articles for technical uses | 105/05/20 |  | 
+6001.10.10.00-3 | 人造纖維製長絨織物 Long pile fabrics, of man-made fibres | 078/01/01 |  | 
+6001.10.90.00-6 | 其他紡織材料製長絨織物 Long pile fabrics, of other textile materials | 078/01/01 | MW0 / | 
+6001.21.00.00-2 | 棉製針織或鉤針織毛圈織物 Looped pile fabrics, knitted or crocheted, of cotton | 078/01/01 | MW0 / | 
+6001.22.00.00-1 | 人造纖維製針織或鉤針織毛圈織物 Looped pile fabrics, knitted or crocheted, of man-made fibres | 078/01/01 |  | 
+6001.29.10.00-2 | 羊毛或動物細毛製針織或鉤針織毛圈織物 Looped pile fabrics, knitted or crocheted, of wool or fine animal hair | 078/01/01 | MW0 / | 
+6001.29.90.00-5 | 其他紡織材料製針織或鉤針織毛圈織物 Looped pile fabrics, knitted or crocheted, of other textile materials | 078/01/01 | MW0 / | 
+6001.91.00.00-7 | 棉製其他針織或鉤針織圈絨織物 Other pile fabrics, knitted or crocheted, of cotton | 078/01/01 | MW0 / | 
+6001.92.00.00-6 | 人造纖維製其他針織或鉤針織圈絨織物 Other pile fabrics, knitted or crocheted, of man-made fibres | 078/01/01 |  | 
+6001.99.00.00-9 | 其他紡織材料製其他針織或鉤針織圈絨織物 Other pile fabrics, knitted or crocheted, of other textile materials | 078/01/01 | MW0 / | 
+6004.10.10.00-0 | 絲製針織品或鉤針織品，寬度超過３０公分且含彈性紗重量在５％及以上，但不含橡膠線者，第６００１節除外 Knitted or crocheted fabrics, of a width exceeding 30cm, containing by weight 5% or more of elastomeric yarn but not containing rubber thread, of silk, other than those of heading 60.01 | 092/12/19 |  | 
+6004.10.90.00-3 | 其他紡織材料製針織品或鉤針織品，寬度超過３０公分且含彈性紗重量在５％及以上，但不含橡膠線者，第６００１節除外 Knitted or crocheted fabrics, of a width exceeding 30cm, containing by weight 5% or more of elastomeric yarn but not containing rubber thread, of other textile materials, other than those of heading 60.01 | 092/12/19 | MW0 / | 
+6004.90.10.00-3 | 絲製其他針織品或鉤針織品，寬度超過３０公分者，第６００１節除外 Other knitted or crocheted fabrics, of a width exceeding 30 cm, of silk, other than those of heading 60.01 | 092/12/19 |  | 
+6004.90.90.00-6 | 其他紡織材料製其他針織品或鉤針織品，寬度超過３０公分者，第６００１節除外 Other knitted or crocheted fabrics, of a width exceeding 30cm, of other textile materials, other than those of heading 60.01 | 092/12/19 |  | 

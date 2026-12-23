@@ -1,5 +1,7 @@
 # 60 — Fabric skin: brand-neutral specification template (synthesis)
 
+> **2026-12-23, later the same day:** the wall limits in §2 (target ≤ 200, accept ≤ 300, reject > 400) are superseded by report 61 for the purpose of matching the wall presented on slide 06C, whose curves assume Rs = 900 Pa·s/m. The owner also needs no loudspeaker cloth. See `61-fabric-matching-presentation-wall.md`.
+
 Date: 2026-12-23. Lead synthesis by Claude (Fable 5.2) of reports 55 (literature), 56 (published products),
 57 (calculation), 58 (physics review, independent code), 59 (practical review). Owner: shhhum.
 Owner's request (2026-12-23): *"i just named duvaltex randomly — can you find most optimum specs for the fabric

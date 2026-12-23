@@ -1,0 +1,47 @@
+Z0 413.21279999999996
+== fabric alone over rigid-backed air cavity D, at quarter-wave frequency (cot=0): Z=Rs||jwm (Pieren 2012 form, as written in Tang 2018 eq.5)
+D=50mm f=1716Hz Rs=200: |Z|/Z0=0.48 Re(Z)/Z0=0.48 alpha=0.878
+D=50mm f=1716Hz Rs=300: |Z|/Z0=0.72 Re(Z)/Z0=0.72 alpha=0.972
+D=50mm f=1716Hz Rs=600: |Z|/Z0=1.43 Re(Z)/Z0=1.40 alpha=0.961
+D=50mm f=1716Hz Rs=900: |Z|/Z0=2.10 Re(Z)/Z0=2.02 alpha=0.856
+D=50mm f=1716Hz Rs=1200: |Z|/Z0=2.72 Re(Z)/Z0=2.55 alpha=0.755
+D=50mm f=1716Hz Rs=1800: |Z|/Z0=3.81 Re(Z)/Z0=3.33 alpha=0.601
+D=100mm f=858Hz Rs=200: |Z|/Z0=0.48 Re(Z)/Z0=0.48 alpha=0.873
+D=100mm f=858Hz Rs=300: |Z|/Z0=0.71 Re(Z)/Z0=0.70 alpha=0.964
+D=100mm f=858Hz Rs=600: |Z|/Z0=1.36 Re(Z)/Z0=1.28 alpha=0.944
+D=100mm f=858Hz Rs=900: |Z|/Z0=1.90 Re(Z)/Z0=1.66 alpha=0.837
+D=100mm f=858Hz Rs=1200: |Z|/Z0=2.33 Re(Z)/Z0=1.87 alpha=0.736
+D=100mm f=858Hz Rs=1800: |Z|/Z0=2.91 Re(Z)/Z0=1.95 alpha=0.582
+== free-field normal-incidence insertion loss of a limp resistive sheet: IL=20log10|1+Z/(2 Z0)|
+250 Rs200:1.6dB Rs300:2.1dB Rs600:2.4dB Rs900:2.4dB Rs1200:2.2dB Rs1800:2.0dB
+500 Rs200:1.8dB Rs300:2.5dB Rs600:3.8dB Rs900:4.4dB Rs1200:4.6dB Rs1800:4.7dB
+1000 Rs200:1.9dB Rs300:2.6dB Rs600:4.5dB Rs900:5.7dB Rs1200:6.6dB Rs1800:7.6dB
+2000 Rs200:1.9dB Rs300:2.7dB Rs600:4.7dB Rs900:6.2dB Rs1200:7.4dB Rs1800:9.2dB
+4000 Rs200:1.9dB Rs300:2.7dB Rs600:4.7dB Rs900:6.4dB Rs1200:7.7dB Rs1800:9.8dB
+8000 Rs200:1.9dB Rs300:2.7dB Rs600:4.7dB Rs900:6.4dB Rs1200:7.8dB Rs1800:10.0dB
+fixed (non-moving) sheet limit: Rs200:1.9dB Rs300:2.7dB Rs600:4.7dB Rs900:6.4dB Rs1200:7.8dB Rs1800:10.0dB
+== static rig: tube ID -> flow and dp at Rs=900 (and 600/1200)
+ID=50mm A=19.6cm2 v=0.5mm/s q=0.06 L/min dp600=0.30 dp900=0.45 dp1200=0.60 Pa ; SDP810-125 err at 900: 20.8%
+ID=50mm A=19.6cm2 v=5.0mm/s q=0.59 L/min dp600=3.00 dp900=4.50 dp1200=6.00 Pa ; SDP810-125 err at 900: 4.8%
+ID=50mm A=19.6cm2 v=10.0mm/s q=1.18 L/min dp600=6.00 dp900=9.00 dp1200=12.00 Pa ; SDP810-125 err at 900: 3.9%
+ID=50mm A=19.6cm2 v=20.0mm/s q=2.36 L/min dp600=12.00 dp900=18.00 dp1200=24.00 Pa ; SDP810-125 err at 900: 3.4%
+ID=50mm A=19.6cm2 v=50.0mm/s q=5.89 L/min dp600=30.00 dp900=45.00 dp1200=60.00 Pa ; SDP810-125 err at 900: 3.2%
+ID=75mm A=44.2cm2 v=0.5mm/s q=0.13 L/min dp600=0.30 dp900=0.45 dp1200=0.60 Pa ; SDP810-125 err at 900: 20.8%
+ID=75mm A=44.2cm2 v=5.0mm/s q=1.33 L/min dp600=3.00 dp900=4.50 dp1200=6.00 Pa ; SDP810-125 err at 900: 4.8%
+ID=75mm A=44.2cm2 v=10.0mm/s q=2.65 L/min dp600=6.00 dp900=9.00 dp1200=12.00 Pa ; SDP810-125 err at 900: 3.9%
+ID=75mm A=44.2cm2 v=20.0mm/s q=5.30 L/min dp600=12.00 dp900=18.00 dp1200=24.00 Pa ; SDP810-125 err at 900: 3.4%
+ID=75mm A=44.2cm2 v=50.0mm/s q=13.25 L/min dp600=30.00 dp900=45.00 dp1200=60.00 Pa ; SDP810-125 err at 900: 3.2%
+ID=100mm A=78.5cm2 v=0.5mm/s q=0.24 L/min dp600=0.30 dp900=0.45 dp1200=0.60 Pa ; SDP810-125 err at 900: 20.8%
+ID=100mm A=78.5cm2 v=5.0mm/s q=2.36 L/min dp600=3.00 dp900=4.50 dp1200=6.00 Pa ; SDP810-125 err at 900: 4.8%
+ID=100mm A=78.5cm2 v=10.0mm/s q=4.71 L/min dp600=6.00 dp900=9.00 dp1200=12.00 Pa ; SDP810-125 err at 900: 3.9%
+ID=100mm A=78.5cm2 v=20.0mm/s q=9.42 L/min dp600=12.00 dp900=18.00 dp1200=24.00 Pa ; SDP810-125 err at 900: 3.4%
+ID=100mm A=78.5cm2 v=50.0mm/s q=23.56 L/min dp600=30.00 dp900=45.00 dp1200=60.00 Pa ; SDP810-125 err at 900: 3.2%
+ID=150mm A=176.7cm2 v=0.5mm/s q=0.53 L/min dp600=0.30 dp900=0.45 dp1200=0.60 Pa ; SDP810-125 err at 900: 20.8%
+ID=150mm A=176.7cm2 v=5.0mm/s q=5.30 L/min dp600=3.00 dp900=4.50 dp1200=6.00 Pa ; SDP810-125 err at 900: 4.8%
+ID=150mm A=176.7cm2 v=10.0mm/s q=10.60 L/min dp600=6.00 dp900=9.00 dp1200=12.00 Pa ; SDP810-125 err at 900: 3.9%
+ID=150mm A=176.7cm2 v=20.0mm/s q=21.21 L/min dp600=12.00 dp900=18.00 dp1200=24.00 Pa ; SDP810-125 err at 900: 3.4%
+ID=150mm A=176.7cm2 v=50.0mm/s q=53.01 L/min dp600=30.00 dp900=45.00 dp1200=60.00 Pa ; SDP810-125 err at 900: 3.2%
+== nonlinearity bias within rig range, dp/v = a + b v
+b 150 v=0mm/s:+0.0% v=5mm/s:+0.1% v=10mm/s:+0.2% v=20mm/s:+0.3% v=50mm/s:+0.8%
+b 1000 v=0mm/s:+0.1% v=5mm/s:+0.6% v=10mm/s:+1.1% v=20mm/s:+2.2% v=50mm/s:+5.6%
+b 3000 v=0mm/s:+0.2% v=5mm/s:+1.7% v=10mm/s:+3.3% v=20mm/s:+6.7% v=50mm/s:+16.7%
