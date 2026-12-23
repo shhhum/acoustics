@@ -1,0 +1,20 @@
+PASSED   baseline | 
+SURVIVED fabric default sigma x10 | 
+SURVIVED fabric Rs ignores thickness | 
+caught   fabric areal mass default 0.3->0.03 | FAILED tests/test_isolation.py::test_openings_dominate_over_heavy_wall
+caught   fabric R and mass in series not parallel | FAILED tests/test_tmm.py::test_graded_ordering_low_sigma_first_is_better_broadband
+caught   fabric dropped from stack | FAILED tests/test_isolation.py::test_openings_dominate_over_heavy_wall
+SURVIVED plate bending sign flipped | 
+SURVIVED plate bending dropped | 
+SURVIVED oblique kz ignores angle | 
+caught   Paris weight sin2t -> sin t | FAILED tests/test_golden_jsx.py::test_random_incidence_alpha_matches_jsx_locally_reacting
+SURVIVED field limit 78->60 deg | 
+SURVIVED oblique air impedance 1/cos dropped in TL | 
+caught   wool order reversed in build_layers | FAILED tests/test_tmm.py::test_graded_ordering_low_sigma_first_is_better_broadband
+caught   sigma exponent 1.53->1.40 | FAILED tests/test_isolation.py::test_openings_dominate_over_heavy_wall
+SURVIVED sigma at 160 kg/m3 halved | 
+caught   Lambda'/Lambda 2->1 | FAILED tests/test_isolation.py::test_openings_dominate_over_heavy_wall
+SURVIVED octave average returns first sample | 
+SURVIVED sigma-d warning threshold 6->60 | 
+SURVIVED fabric warning removed | 
+caught   transmitted energy x0.1 | FAILED tests/test_tmm.py::test_energy_budget_conserves_and_matches_alpha

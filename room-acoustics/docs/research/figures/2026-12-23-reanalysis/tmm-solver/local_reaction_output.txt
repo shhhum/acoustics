@@ -1,0 +1,4 @@
+20-50 Hz: reflected true 0.588, locally reacting 0.585 | TL field 14.8, normal-incidence 2-port 18.3
+50-100 Hz: reflected true 0.402, locally reacting 0.409 | TL field 16.7, normal-incidence 2-port 19.4
+100-300 Hz: reflected true 0.145, locally reacting 0.147 | TL field 23.2, normal-incidence 2-port 25.2
+300-1000 Hz: reflected true 0.110, locally reacting 0.105 | TL field 43.3, normal-incidence 2-port 45.0

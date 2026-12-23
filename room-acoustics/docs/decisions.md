@@ -89,3 +89,14 @@ Presentation curves, `scripts/compare_caps_presentation.py` → `docs/research/f
 - Matching window Rs 600–1200 at 0.25–0.35 kg/m². At Rs 900 areal mass matters (0.1 → 1.0 kg/m²: 300–1k band 0.053 → 0.179).
 - Thickness has no role beyond Rs and mass. Model only; nothing measured. Sourcing consequences in `sound-system/reports/61-fabric-matching-presentation-wall.md`.
 
+## 2026-12-23 — Full re-analysis of the wall simulator and the chosen build (Andrew Shum asked; six Opus 5.6 audits + six verifiers; synthesis Claude Fable 5.2)
+
+Record: `docs/research/2026-12-23-wall-reanalysis.md`. Model output only; nothing measured.
+
+- **Code is correct** (three independent re-implementations agree to rounding error; layer order confirmed: `layers[0]` faces the room).
+- **The fabric was never optimised.** Rs 300 was a default; Rs 900 on the slide is default resistivity x 3 mm. Plywood 6 mm has no recorded reason. The selecting sweep was never committed; `scripts/reanalysis-2026-12-23/provenance/02_sweeps.py` now reproduces it.
+- **Robust:** light low-resistivity wool to the room, dense layer never at the fabric, deeper is better; the presented wall is near the best possible with 40/160 kg/m3 wool.
+- **Not established:** the dense cap as an absorption gain (it costs 20-50 Hz; its case is isolation); 160 vs 100; any TL below ~125 Hz (rigid-frame assumption; treat as +-5-10 dB).
+- **Retraction:** the low-frequency TL values in the 2026-12-06 entry and on the presentation chart must not be quoted as expected performance. The 2026-12-23 entry's "matching window Rs 600-1200" reproduces the slide and is not an optimum; equal band weighting gives about 250-450 (accept 200-600).
+- Open: owner's band weighting, origin of 6 mm ply / 3 mm fabric, supplier airflow resistivity, batt fixing, stud spacing, whether doorways close.
+

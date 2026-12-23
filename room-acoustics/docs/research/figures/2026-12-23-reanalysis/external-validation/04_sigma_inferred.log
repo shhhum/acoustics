@@ -1,0 +1,8 @@
+RWA45 45k 100mm    best 8k (rms 0.17; within +.02 rms: 4-12k) | sim 17k komatsu 21k catalogue 14k
+RW3 60k 100mm      best 7k (rms 0.16; within +.02 rms: 4-11k) | sim 26k komatsu 33k catalogue 20k
+RW4 80k 100mm      best 6k (rms 0.11; within +.02 rms: 4-10k) | sim 41k komatsu 52k catalogue 29k
+RW5 100k 100mm     best 6k (rms 0.11; within +.02 rms: 4-10k) | sim 57k komatsu 74k catalogue 40k
+RW6 140k 100mm     best 69k (rms 0.11; within +.02 rms: 56-86k) | sim 95k komatsu 125k catalogue 62k
+RWA45 45k 25mm     best 33k (rms 0.03; within +.02 rms: 10-48k) | sim 17k komatsu 21k catalogue 14k
+RW3 60k 25mm       best 42k (rms 0.03; within +.02 rms: 15-60k) | sim 26k komatsu 33k catalogue 20k
+RW5 100k 25mm      best 65k (rms 0.02; within +.02 rms: 48-80k) | sim 57k komatsu 74k catalogue 40k

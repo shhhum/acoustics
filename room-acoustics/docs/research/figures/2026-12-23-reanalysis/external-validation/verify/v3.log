@@ -1,0 +1,24 @@
+RWA45 45k 100mm                                  max |table-PDF| 0.0 of 10 full pages
+RW3 60k 100mm                                    max |table-PDF| 0.0 of 10 full pages
+RW4 80k 100mm                                    max |table-PDF| 0.0 of 10 full pages
+RW5 100k 100mm                                   max |table-PDF| 0.0 of 10 full pages
+RW6 140k 100mm                                   max |table-PDF| 0.0 of 10 full pages
+RWA45 45k 25mm                                   max |table-PDF| 0.0 of 10 full pages
+RW3 60k 25mm                                     max |table-PDF| 0.0 of 10 full pages
+RW5 100k 25mm                                    max |table-PDF| 0.0 of 10 full pages
+Cladding roll 180mm (density n/s, 30 assumed)    max |table-PDF| 0.0 of 10 full pages
+
+60 mm roll measured {50: np.float64(0.02), 63: np.float64(0.09), 80: np.float64(0.2), 100: np.float64(0.17), 125: np.float64(0.23), 160: np.float64(0.42), 200: np.float64(0.54), 250: np.float64(0.76), 315: np.float64(0.92), 400: np.float64(1.03), 500: np.float64(1.04), 630: np.float64(1.07)}
+assumed 30 finite [0.06 0.09 0.15 0.24 0.36 0.54 0.71 0.85 0.92 0.94 0.93 0.93] bias +0.03 rms 0.11
+assumed 40 finite [0.06 0.09 0.15 0.24 0.36 0.55 0.73 0.89 0.97 0.99 0.99 0.98] bias +0.06 rms 0.11
+
+walls, sigma cap at 160 = 88.4k, at 100 = 70.6k; front from sim / Komatsu / catalogue
+sim        presented160  rigid 0.248 TL63 15.1 TL125 19.8 | limp 0.203 TL63 9.4 TL125 16.9
+sim        presented100  rigid 0.250 TL63 14.2 TL125 19.2 | limp 0.211 TL63 8.5 TL125 16.1
+sim        winner        rigid 0.236 TL63 13.8 TL125 19.9 | limp 0.209 TL63 10.1 TL125 18.1
+komatsu    presented160  rigid 0.274 TL63 16.1 TL125 21.2 | limp 0.208 TL63 9.1 TL125 17.0
+komatsu    presented100  rigid 0.277 TL63 15.3 TL125 20.5 | limp 0.217 TL63 8.3 TL125 16.3
+komatsu    winner        rigid 0.250 TL63 14.4 TL125 20.7 | limp 0.206 TL63 9.9 TL125 18.2
+catalogue  presented160  rigid 0.231 TL63 14.4 TL125 18.9 | limp 0.201 TL63 9.5 TL125 16.7
+catalogue  presented100  rigid 0.233 TL63 13.5 TL125 18.3 | limp 0.209 TL63 8.6 TL125 15.9
+catalogue  winner        rigid 0.230 TL63 13.5 TL125 19.4 | limp 0.212 TL63 10.2 TL125 18.0

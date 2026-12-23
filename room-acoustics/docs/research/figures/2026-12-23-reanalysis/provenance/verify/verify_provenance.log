@@ -1,0 +1,75 @@
+CONTROL wall A 0.2700
+
+1. ladder, band means of reflected (rigid | limp) and TL125-band(88-177) dB
+  saved                              0.569 0.232 0.062 0.044 TL63 14.9 TL125 20.5  ||limp 0.616 0.211 0.062 0.044 TL63 10.2 TL125 18.4
+  front40                            0.600 0.270 0.089 0.049 TL63 16.5 TL125 22.5  ||limp 0.642 0.217 0.087 0.049 TL63 10.3 TL125 19.4
+  +Rs900                             0.600 0.245 0.111 0.159 TL63 16.3 TL125 22.2  ||limp 0.642 0.198 0.117 0.160 TL63 10.2 TL125 19.1
+  presented                          0.588 0.244 0.111 0.159 TL63 16.3 TL125 20.9  ||limp 0.593 0.204 0.117 0.160 TL63 9.4 TL125 17.3
+  presented, 9 ply Rs300 only front  0.589 0.269 0.089 0.049 TL63 16.4 TL125 21.2  ||limp 0.594 0.223 0.087 0.049 TL63 9.5 TL125 17.6
+  presented 100cap                   0.557 0.253 0.111 0.159 TL63 13.5 TL125 18.7  ||limp 0.554 0.210 0.117 0.160 TL63 8.5 TL125 15.9
+  presented no cap                   0.520 0.265 0.111 0.159 TL63 10.7 TL125 17.0  ||limp 0.511 0.219 0.117 0.160 TL63 7.5 TL125 14.5
+  A-build no cap Rs300 p9            0.553 0.291 0.089 0.049 TL63 11.4 TL125 20.4  ||limp 0.578 0.231 0.087 0.049 TL63 8.4 TL125 17.7
+  30 no cap Rs300 p9                 0.484 0.260 0.062 0.044 TL63 9.6 TL125 18.4  ||limp 0.530 0.222 0.063 0.044 TL63 7.9 TL125 16.6
+
+2. rank of saved / A in 686 stacks, and 40/160 winner, for each fabric Rs, ply, frame
+  rigid Rs    0 m0.3 ply 9: best 30x200|160x25          0.2847  saved #1 0.2847  A #64 0.3113 | 40/160 best 40x200|160x25 0.3113, 2nd 40x175|160x50 0.3140, nocap 0.3321
+  rigid Rs  300 m0.3 ply 9: best 30x200|160x25          0.2319  saved #1 0.2319  A #116 0.2700 | 40/160 best 40x200|160x25 0.2700, 2nd 40x175|160x50 0.2707, nocap 0.2907
+  rigid Rs  900 m0.3 ply 9: best 30x200|160x25          0.2124  saved #1 0.2124  A #113 0.2453 | 40/160 best 40x200|160x25 0.2453, 2nd 40x175|160x50 0.2459, nocap 0.2664
+  rigid Rs  900 m0.9 ply 9: best 30x200|160x25          0.1981  saved #1 0.1981  A #178 0.2409 | 40/160 best 40x175|160x50 0.2389, 2nd 40x200|160x25 0.2409, nocap 0.2610
+  rigid Rs 1500 m0.3 ply 9: best 30x200|160x25          0.2092  saved #1 0.2092  A #102 0.2391 | 40/160 best 40x200|160x25 0.2391, 2nd 40x175|160x50 0.2398, nocap 0.2603
+  rigid Rs  300 m0.3 ply12: best 30x200|160x25          0.2344  saved #1 0.2344  A #118 0.2701 | 40/160 best 40x200|160x25 0.2701, 2nd 40x175|160x50 0.2707, nocap 0.2883
+  rigid Rs  900 m0.3 ply 6: best 30x200|160x25          0.2078  saved #1 0.2078  A #114 0.2441 | 40/160 best 40x200|160x25 0.2441, 2nd 40x175|160x50 0.2455, nocap 0.2648
+  limp  Rs    0 m0.3 ply 9: best 40x200|160x25          0.2453  saved #23 0.2540  A #1 0.2453 | 40/160 best 40x200|160x25 0.2453, 2nd 40x175|160x50 0.2476, nocap 0.2587
+  limp  Rs  300 m0.3 ply 9: best 30x200|160x25          0.2123  saved #1 0.2123  A #29 0.2188 | 40/160 best 40x175|160x50 0.2186, 2nd 40x200|160x25 0.2188, nocap 0.2326
+  limp  Rs  900 m0.3 ply 9: best 40x175|100x25|160x25   0.1996  saved #4 0.1997  A #7 0.2002 | 40/160 best 40x175|160x50 0.1996, 2nd 40x200|160x25 0.2002, nocap 0.2139
+  limp  Rs  900 m0.9 ply 9: best 30x175|60x25|160x25    0.1952  saved #4 0.1952  A #174 0.2135 | 40/160 best 40x175|160x50 0.2102, 2nd 40x150|160x75 0.2123, nocap 0.2277
+  limp  Rs 1500 m0.3 ply 9: best 40x175|100x25|160x25   0.1939  saved #17 0.1975  A #5 0.1944 | 40/160 best 40x175|160x50 0.1940, 2nd 40x200|160x25 0.1944, nocap 0.2082
+  limp  Rs  300 m0.3 ply12: best 30x200|160x25          0.2090  saved #1 0.2090  A #13 0.2126 | 40/160 best 40x200|160x25 0.2126, 2nd 40x175|160x50 0.2130, nocap 0.2243
+  limp  Rs  900 m0.3 ply 6: best 30x200|160x25          0.2000  saved #1 0.2000  A #30 0.2055 | 40/160 best 40x175|160x50 0.2049, 2nd 40x200|160x25 0.2055, nocap 0.2197
+
+3. variable leftover gap (wool <= full, gap = remainder >= 15, any interface incl. behind fabric) - auditor only tried 15 mm
+  six densities cavity 190: 3760 stacks; best 30x150|g15|160x25 0.2818; best full-wool 30x150|g15|160x25 0.2818; best with less wool 30x100|g40|40x25|160x25 0.3048 (#105)
+  six densities cavity 240: 8379 stacks; best g15|30x200|160x25 0.2258; best full-wool g15|30x200|160x25 0.2258; best with less wool 30x125|g40|40x50|160x25 0.2390 (#71)
+  six densities cavity 225: 6453 stacks; best 30x200|160x25 0.2319; best full-wool 30x200|160x25 0.2319; best with less wool 30x150|g25|40x25|160x25 0.2457 (#24)
+  40/160 cavity 190: 80 stacks; best g15|40x150|160x25 0.3029; best full-wool g15|40x150|160x25 0.3029; best with less wool 40x125|g40|160x25 0.3224 (#6)
+  40/160 cavity 240: 133 stacks; best g15|40x200|160x25 0.2627; best full-wool g15|40x200|160x25 0.2627; best with less wool g40|40x175|160x25 0.2663 (#3)
+  40/160 cavity 225: 115 stacks; best 40x200|160x25 0.2700; best full-wool 40x200|160x25 0.2700; best with less wool g25|40x175|160x25 0.2737 (#3)
+
+4. PAIRED sigma Monte Carlo (factor U[.5,1.5], N=1500, own seed)
+  common rigid: presented-saved -0.013/+0.012/+0.032 P(<0)=0.28; A-saved +0.012/+0.038/+0.058 P(<0)=0.00; A-B -0.004/-0.001/+0.002 P(<0)=0.62; A-A100 -0.010/-0.009/-0.006 P(<0)=1.00; A-nocap -0.022/-0.021/-0.016 P(<0)=1.00; saved-nocap30 -0.028/-0.027/-0.025 P(<0)=1.00
+  common limp: presented-saved -0.022/-0.009/+0.006 P(<0)=0.75; A-saved -0.005/+0.005/+0.019 P(<0)=0.31; A-B -0.004/-0.000/+0.003 P(<0)=0.54; A-A100 -0.006/-0.005/-0.004 P(<0)=1.00; A-nocap -0.014/-0.013/-0.011 P(<0)=1.00; saved-nocap30 -0.011/-0.010/-0.007 P(<0)=1.00
+  independent rigid: presented-saved -0.045/+0.009/+0.066 P(<0)=0.42; A-saved -0.021/+0.034/+0.092 P(<0)=0.16; A-B -0.012/-0.001/+0.002 P(<0)=0.56; A-A100 -0.017/-0.008/+0.001 P(<0)=0.93; A-nocap -0.031/-0.020/-0.010 P(<0)=1.00; saved-nocap30 -0.032/-0.027/-0.017 P(<0)=1.00
+  independent limp: presented-saved -0.023/-0.005/+0.006 P(<0)=0.80; A-saved -0.009/+0.008/+0.019 P(<0)=0.19; A-B -0.007/+0.001/+0.004 P(<0)=0.44; A-A100 -0.007/-0.006/-0.001 P(<0)=0.98; A-nocap -0.016/-0.014/-0.006 P(<0)=1.00; saved-nocap30 -0.016/-0.010/-0.001 P(<0)=0.96
+
+5. lever sizes on wall A, 50-300 | 20-50 | 1-4k (Rs) 
+  Rs 0: 0.3117 | 0.6086 | 0.0371
+  Rs 100: 0.2962 | 0.6018 | 0.0321
+  Rs 300: 0.2700 | 0.5999 | 0.0490
+  Rs 600: 0.2527 | 0.5997 | 0.1011
+  Rs 900: 0.2453 | 0.5998 | 0.1595
+  Rs 1500: 0.2392 | 0.5998 | 0.2645
+  Rs 900 with areal mass .9: [0.582, 0.24, 0.176, 0.168]
+  40x225: 0.2908 | 0.5534
+  40x200|60x25: 0.2865 | 0.5605
+  40x200|100x25: 0.2786 | 0.5765
+  40x200|160x25: 0.2700 | 0.5999
+  40x175|160x50: 0.2706 | 0.6404
+  40x150|160x75: 0.2822 | 0.6784
+
+6. objective band, both frames (six densities / 40-160), Rs300 ply9 and Rs900 ply6
+  rigid Rs300 ply9 20-50: best6 30x225 0.485 saved 0.568 | best40/160 40x225 0.554 A 0.599 A100 0.576 nocap 0.554
+  rigid Rs300 ply9 20-300: best6 30x200|40x25 0.333 saved 0.345 | best40/160 40x225 0.378 A 0.381 A100 0.378 nocap 0.378
+  rigid Rs300 ply9 30-300: best6 30x200|160x25 0.302 saved 0.302 | best40/160 40x200|160x25 0.338 A 0.338 A100 0.342 nocap 0.351
+  rigid Rs300 ply9 50-300: best6 30x200|160x25 0.232 saved 0.232 | best40/160 40x200|160x25 0.270 A 0.270 A100 0.279 nocap 0.291
+  rigid Rs900 ply6 20-50: best6 30x225 0.431 saved 0.554 | best40/160 40x225 0.520 A 0.587 A100 0.556 nocap 0.520
+  rigid Rs900 ply6 20-300: best6 30x225 0.298 saved 0.324 | best40/160 40x225 0.349 A 0.360 A100 0.354 nocap 0.349
+  rigid Rs900 ply6 30-300: best6 30x200|80x25 0.276 saved 0.280 | best40/160 40x200|160x25 0.314 A 0.314 A100 0.316 nocap 0.321
+  rigid Rs900 ply6 50-300: best6 30x200|160x25 0.208 saved 0.208 | best40/160 40x200|160x25 0.244 A 0.244 A100 0.253 nocap 0.265
+  limp  Rs300 ply9 20-50: best6 30x225 0.531 saved 0.616 | best40/160 40x225 0.578 A 0.641 A100 0.610 nocap 0.578
+  limp  Rs300 ply9 20-300: best6 30x225 0.324 saved 0.346 | best40/160 40x225 0.347 A 0.360 A100 0.353 nocap 0.347
+  limp  Rs300 ply9 30-300: best6 30x225 0.298 saved 0.306 | best40/160 40x225 0.314 A 0.315 A100 0.314 nocap 0.314
+  limp  Rs300 ply9 50-300: best6 30x200|160x25 0.213 saved 0.213 | best40/160 40x175|160x50 0.219 A 0.219 A100 0.225 nocap 0.233
+  limp  Rs900 ply6 20-50: best6 30x225 0.446 saved 0.558 | best40/160 40x225 0.511 A 0.593 A100 0.553 nocap 0.511
+  limp  Rs900 ply6 20-300: best6 30x225 0.286 saved 0.318 | best40/160 40x225 0.316 A 0.334 A100 0.325 nocap 0.316
+  limp  Rs900 ply6 30-300: best6 30x225 0.266 saved 0.284 | best40/160 40x225 0.289 A 0.295 A100 0.291 nocap 0.289
+  limp  Rs900 ply6 50-300: best6 30x200|160x25 0.200 saved 0.200 | best40/160 40x175|160x50 0.206 A 0.206 A100 0.212 nocap 0.220
