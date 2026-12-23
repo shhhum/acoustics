@@ -1,0 +1,6 @@
+Miki sigma=10000: max rel diff Zc 6.67e-04, k 0.00e+00
+Miki sigma=20000: max rel diff Zc 7.07e-04, k 0.00e+00
+Miki sigma=40000: max rel diff Zc 7.33e-04, k 0.00e+00
+JCA rho=30 sigma=9042: max rel diff Zc 2.00e-04, k 2.00e-04
+JCA rho=60 sigma=26111: max rel diff Zc 1.73e-04, k 1.73e-04
+JCA rho=160 sigma=117098: max rel diff Zc 1.75e-04, k 1.75e-04

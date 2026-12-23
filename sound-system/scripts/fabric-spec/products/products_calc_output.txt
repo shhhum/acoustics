@@ -1,0 +1,48 @@
+fabric                                             Rs  Rs/rc  ILmax  IL100   IL1k  IL10k
+Kvadrat/Kinnasand Twister              <10 (below rig range)  0.024   0.10   0.10   0.10   0.10
+Kvadrat Twin Stripe (light stripe)                 11  0.027   0.11   0.11   0.11   0.11
+Gerriets Sheer Muslin CO                         12.5  0.030   0.13   0.12   0.13   0.13
+Gerriets Megastretch 450                         34.5  0.084   0.36   0.27   0.35   0.36
+Kvadrat Valenna                                    47  0.114   0.48   0.40   0.48   0.48
+Gerriets Banner Material CS                        72  0.174   0.73   0.47   0.72   0.73
+Gerriets Theatre linen Kandel                      79  0.191   0.79   0.68   0.79   0.79
+Gerriets Tristan filled cloth                     107  0.259   1.06   0.64   1.05   1.06
+Gabriel Focus Royal                               166  0.402   1.59   1.25   1.59   1.59
+Gabriel Cura Screen                               172  0.416   1.64   0.81   1.63   1.64
+Gerriets Super Canvas CS                        212.5  0.515   1.99   0.99   1.97   1.99
+Kvadrat Rhythm                                    221  0.535   2.06   0.63   2.01   2.06
+Gerriets Gerra CS                                 250  0.605   2.30   0.92   2.26   2.30
+Kvadrat Fiord 2                                   484  1.172   4.01   1.01   3.89   4.00
+Kvadrat Punkto                          631 (592-660)  1.528   4.93   0.84   4.68   4.93
+Gabriel Crisp                           720 (696-740)  1.743   5.44   0.75   5.09   5.44
+Kvadrat Twin Stripe (dense stripe)     957 (827-1116)  2.317   6.68   0.39   5.62   6.67
+Kvadrat Relate                                   2241  5.426  11.39   0.26   7.17  11.31
+
+Rs that gives a given upper-bound IL:  Rs = 2*Z0*(10^(IL/20)-1)
+  IL 0.25 dB -> Rs     24 Pa s/m
+  IL 0.50 dB -> Rs     49 Pa s/m
+  IL 1.00 dB -> Rs    101 Pa s/m
+  IL 2.00 dB -> Rs    214 Pa s/m
+  IL 3.00 dB -> Rs    341 Pa s/m
+
+oz/lin yd -> g/m2 check (66 in usable width)
+  FR701 2100: 16.0 oz/lin yd -> 296 g/m2
+  Anchorage 2335: 15.2 oz/lin yd -> 281 g/m2
+
+Texaa Aeria ISO 9237 permeability -> apparent Rs (test pressure NOT stated on sheet)
+  Aeria MR: 2096 l/m2/s -> Rs <= 48 (if 100 Pa) / 95 (if 200 Pa) Pa s/m
+  Aeria GMR: 6596 l/m2/s -> Rs <= 15 (if 100 Pa) / 30 (if 200 Pa) Pa s/m
+
+Particle velocity at level vs ISO 9053-1 test velocity (0.5 mm/s): u_peak = p_peak / Z0
+  94 dB peak: p =    1.0 Pa, u =     2.4 mm/s  (    5 x test velocity)
+  110 dB peak: p =    6.3 Pa, u =    15.3 mm/s  (   31 x test velocity)
+  120 dB peak: p =   20.0 Pa, u =    48.4 mm/s  (   97 x test velocity)
+  130 dB peak: p =   63.2 Pa, u =   153.1 mm/s  (  306 x test velocity)
+
+Camira ISO 10534-2: alpha with fabric minus bare 100 mm melamine
+    125 Hz  Cara +0.073   Carlow +0.040   (Lucia CS on foam = 0.35)
+    250 Hz  Cara +0.054   Carlow +0.066   (Lucia CS on foam = 0.73)
+    500 Hz  Cara +0.024   Carlow +0.026   (Lucia CS on foam = 0.93)
+   1000 Hz  Cara -0.009   Carlow -0.029   (Lucia CS on foam = 0.92)
+   2000 Hz  Cara +0.009   Carlow -0.011   (Lucia CS on foam = 0.98)
+   4000 Hz  Cara -0.018   Carlow -0.040   (Lucia CS on foam = 0.95)
