@@ -1,0 +1,89 @@
+== 0. outline ==
+front face 705.0, dividing wall 1031.7, plan area 0.5055 m2, outer volume 492.9 L
+inner plan 0.4371 m2, internal height 921, gross internal 402.6 L   (report 50/51: 402.6)
+inner end-face width 180.1 (report 50: 180)
+
+== 1. driver, datasheet values re-fetched: OD 547, bolt circle 527, cut-out 508, depth 261, flange+gasket 16, 16 L, 18.5 kg; 8 holes (retailer listings) ==
+behind the outer baffle face 245; behind the inner baffle face 209
+bolt centre to cut-out edge 9.5; flange beyond bolt centre 10.0
+
+== 2. PRIMARY P-128S ==
+end face 231 = 18 + 128 + 18 + 67   (report: 18+128+18+67)
+pocket partition-to-baffle at the end-face inner plane x=1210: 34.1  (report: 34); at the outer plane x=1228: 16.1
+baffle end grain showing on the plane x=1228 (if the baffle is run through and bevelled 45 deg): y 180.1..231 = 50.9 wide
+driver centre t=352.5: flange to each outer baffle edge 79.0 / 79.0; cut-out to outer edge 98.5; z: flange to bottom 205.0, to top 223.0
+  motor dia 230: rear corner at x=887 y=225.7 -> clearance to partition 61.7 mm; with an 18 mm strap/slider on the box side 43.7
+  motor dia 250: rear corner at x=894 y=218.6 -> clearance to partition 54.6 mm; with an 18 mm strap/slider on the box side 36.6
+  motor dia 280: rear corner at x=905 y=208.0 -> clearance to partition 44.0 mm; with an 18 mm strap/slider on the box side 26.0
+  motor dia 300: rear corner at x=912 y=200.9 -> clearance to partition 36.9 mm; with an 18 mm strap/slider on the box side 18.9
+  motor 300 and driver moved 55 towards the dividing wall: 75.8
+  port length 400: inner end x=828; to dividing wall 464, to baffle inner face 294
+  port length 490: inner end x=738; to dividing wall 401, to baffle inner face 358
+  port length 550: inner end x=678; to dividing wall 358, to baffle inner face 400
+  port length 650: inner end x=578; to dividing wall 287, to baffle inner face 471
+  port length 700: inner end x=528; to dividing wall 252, to baffle inner face 506
+driver hole centre in plan (979,480); hole spans z 224.5..732.5
+  reach to strip joint (x=828): plan 350; to the same at z=40 or z=915: 561
+  reach to inner end at 490 (x=738): plan 397; to the same at z=40 or z=915: 592
+  reach to inner end at 700 (x=528): plan 551; to the same at z=40 or z=915: 704
+  reach to the acute inner corner (43,18): 1043  (arm from shoulder ~650-700)
+max height of an 18 mm strip that can be tilted upright inside 921 (thickness direction): 920.8; rotated in its own plane, 50 wide 919.6, 100 wide 915.6, 250 wide 886.4
+a partition housed 6 mm top and bottom is 933 high: cannot be fitted after the top is glued
+strap 120 wide over strip joints: 50+100 -> joints at 0 and 50 from the fixed partition: covered (35 lap each side). 50+100+100 (650) -> joints at 0, 50, 150: span 150 + 2x35 lap = 220 > 120: NOT covered by one 120 strap
+
+== 3. FALLBACK F8-106S ==
+slot t 18.0..124.0; partition to 142.0; cut-out edge at t=167.5; ply between mouth and driver hole 43.5 (of which 18 is backed by the partition edge; free 25.5)
+bolt at 9 o'clock: centre t=158.0, 34.0 from the mouth edge, 16.0 from the partition face (T-nut flange radius ~10)
+bolts straddling (8 holes, +-22.5 deg): centre t=178.1, 36.1 from the partition face
+flange edge to mouth edge 24.0; flange to outer baffle edge 10.0; cut-out to outer baffle corner 29.5; outer bolt centre to corner 20.0
+cut-out edge (t=675.5, d=36) to the end-face panel inner face 28.3  (report: 28)
+inner port end (t=142, d=420) to wall-side panel 314 (report 314); to corner panel 278 (report 278)
+corner panel width at d=698: 290 (report 290); void closed 38.8 L + panel 4.8 L (report 45)
+baffle left attached to the dividing wall beside the mouths: top rail 36 mm, shelf nose 18 mm, bottom rail 0 (the bottom panel edge only)
+motor (250) to partition 154.5
+
+== 4. door ==
+caliper widths resting on each side (wall-side, end face, front, dividing wall): [729.5, 1228.0, 1031.7, 868.3]
+narrowest 729.5 < 970: passes upright; height 975 + 25 feet = 1000 > 970, so it cannot go through lying on a side panel
+bar handles standing proud would add to the 729.5: recessed handles only; spare width (970-729.5) = 240.5
+
+== 5. top box (0.70 wide x 0.717 deep, centred on the pair, front flush) ==
+base depth behind the front face at t=350: 681.7 -> top is 35.3 proud in d  (README: 35)
+top's rear corner in the room frame: (470.0,-25.0) -> 25.0 mm BEYOND the wall plane (y=0) unless the base stands that far off both walls or the top is chamfered
+top's side wall line t=350 runs in plan from (977,482) to (495,0); driver axis is t=352.5 (2.5 mm away)
+  it crosses the channel zone (y 18..146) between x=513 and x=641; the port occupies x >= 738 at 490 (>= 528 at 700)
+  free span of the 36 mm sub top under that line: baffle inner face (d=36) to wall-side panel inner face (d=656) = 620
+  82 kg top [R]: a quarter of it (201 N) spread along that line, on a 150 mm strip of 36 mm ply alone, simply supported: sag 0.12 mm (plate action and the dividing wall make it smaller)
+
+== 6. mass and feet (one half, primary) ==
+shell 61.4 kg, partition 5.5, shelf 0.6, braces (5 L) 3.4, driver 18.5, hardware 3.0 -> about 92 kg per half
+plan centroid (699,252); centre of mass about (757,274) [estimate]
+  foot A acute corner: (190, 70)
+  foot B wall/end, under the partition line: (1175, 155)
+  foot C baffle/end corner: (1150, 265)
+  foot D baffle/dividing-wall corner: (745, 660)
+  distance from the centre of mass to each edge of the foot polygon (A-B, B-C, C-D, D-A): [155, 381, 268, 273] (all same sign = inside: True )
+  the port floor is x 738..1228, y 18..146: feet B is placed under the partition/glue-block line so no insert enters the port
+
+== 7. unbraced panel modes (hand formula; E 9 GPa, 680 kg/m3; simply supported .. about 1.9x that if rigidly glued) ==
+  wall-side panel, part not backed by the port (x 43..738): 96 Hz
+  dividing wall: 68 Hz
+  dividing wall with a mid-height brace: 178 Hz
+  wall-side panel with a mid-height brace: 207 Hz
+  bottom (roughly 0.70 x 0.95 equivalent): 94 Hz
+  partition without shelf (strip, 921 span): 35 Hz
+  partition with shelf (strip, 451.5 span): 146 Hz
+  baffle 36 mm (ignoring the hole): 192 Hz
+mid-height window brace behind the motor (d >= 280): right triangle with legs 502 -> 0.126 m2; half cut away, 18 mm: 1.1 L
+post 44x44x921: 1.8 L; acute-corner fillet (60 mm legs along both panels, 45 deg wedge) 1.2 L; allowance in the design 10.1 L
+
+== 8. baffle outer edge at the mouth (primary) ==
+  partition edge alone, 150 mm strip of 18 mm ply, span 451.5 (shelf to top): 0.45 mm peak at 3883 Pa (hand estimate, simply supported)
+  with a full-height glued block making a 60 x 52 solid section, span 451.5: 0.05 mm peak at 3883 Pa (hand estimate, simply supported)
+  same block but NO shelf, span 921: 0.81 mm peak at 3883 Pa (hand estimate, simply supported)
+  peak force on the baffle at full drive: 1709 N on the wood + cone reaction (designer's 3.9 kPa)
+
+== 9. hardware ==
+recessed bar handle cup depth 65-90 typical vs port channel clear width 128 behind the wall-side panel for x >= 528..738: a cup there would block the port -> no handles in the wall-side panel beyond x = 528
+closed strip pocket 34 wide at the end face, designer fills it with a block: an NL4 chassis socket (24 hole, 26x31 flange, ~45-55 behind) would sit 17 mm from the port mouth edge -> not there
+NL4 in the baffle at t=610, z=100: 458 from the driver centre, 184 outside the flange

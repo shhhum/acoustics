@@ -1,0 +1,11 @@
+1. recorded rectangular port, one change at a time (tuning in Hz):
+   as designed (lumped, k_in 0.85, k_out 0.60, L 651)                    34.0
+   + port air treated as a duct (distributed)                            33.0
+   + mouth on the floor (k_out 1.165 computed)                           31.1
+   + sharp 90 deg bend acts 0.44 x 177 = 78 mm shorter than centre-line  32.5
+   + second box's mouth alongside (k_out 1.49)                           31.4
+2. two identical ports, 0.053454 m2 each: physical length of EACH for a true 34 Hz
+   study convention (k 1.45), lumped -> 730; distributed                                      670 mm   (one port of 0.1069 m2: 600 mm)
+   realistic A: mouths on the floor, far apart (k_in 0.85, k_out 1.15)                        599 mm   (one port of 0.1069 m2: 500 mm)
+   realistic B: mouths on the floor close together / beside wall (k_in 1.0, k_out 1.55)       531 mm   (one port of 0.1069 m2: 405 mm)
+   realistic C: inner port of four in a stack pair (k_in 1.0, k_out 1.9)                      487 mm   (one port of 0.1069 m2: 343 mm)

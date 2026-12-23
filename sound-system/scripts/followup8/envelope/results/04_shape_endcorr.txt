@@ -1,0 +1,42 @@
+checks:
+  circle r=1 (expect k 0.8488)                                               S 3.1394 m2  d_out   848 mm  k 0.849
+  square (expect d = 0.4732 sqrt(S), k 0.8387)                               S 1.0000 m2  d_out   473 mm  k 0.839
+  604x177 closed form: d 141.7 mm
+
+mouth shapes, all S = 0.1069 m2, in a large face, nothing else nearby (k_out; study assumed 0.6):
+  rectangle 604x177 (the recorded slot)                                      S 0.1069 m2  d_out   141 mm  k 0.765
+  square 327x327                                                             S 0.1069 m2  d_out   155 mm  k 0.839
+  tall slot 170x629                                                          S 0.1069 m2  d_out   140 mm  k 0.759
+  right-isosceles triangle, legs 462 mm (45/45/90)                           S 0.1069 m2  d_out   148 mm  k 0.803
+  isosceles triangle, 45 deg apex, height 508, base 421 mm                   S 0.1069 m2  d_out   149 mm  k 0.810
+  trapezium 400 / 200 wide x 356 high (one side at 45-ish slope)             S 0.1069 m2  d_out   153 mm  k 0.830
+
+same mouths sitting ON THE FLOOR (floor = mirror):
+  rectangle 604x177 on the floor (the recorded design as built)              S 0.1069 m2  d_out   215 mm  k 1.165
+  square 327x327 on the floor                                                S 0.1069 m2  d_out   213 mm  k 1.153
+  right-isosceles triangle, one leg on the floor                             S 0.1069 m2  d_out   210 mm  k 1.137
+
+mouth on the SHORT END FACE (face only ~0.19 m wide inside; wall 18 mm from the mouth edge; floor):
+  tall slot 170x629 on floor, beside the wall (floor + wall + corner images) S 0.1069 m2  d_out   269 mm  k 1.456
+  tall slot 170x315 (0.0535 m2) on floor, beside the wall                    S 0.0535 m2  d_out   204 mm  k 1.560
+
+two identical ports of 0.0535 m2 (231x231) in one face, in phase, clear gap g between them (no floor):
+  one 231x231 alone                                                          S 0.0535 m2  d_out   109 mm  k 0.839
+  two 231x231, gap 36 mm (each port)                                         S 0.0535 m2  d_out   144 mm  k 1.101
+  two 231x231, gap 100 mm (each port)                                        S 0.0535 m2  d_out   136 mm  k 1.044
+  two 231x231, gap 300 mm (each port)                                        S 0.0535 m2  d_out   126 mm  k 0.964
+  two 231x231, gap 600 mm (each port)                                        S 0.0535 m2  d_out   120 mm  k 0.918
+
+stack pair: the two halves' mouths next to each other across the dividing wall (plane x = 0), on the floor:
+  each half 300x356 mouth, 30 mm from the dividing plane (pair driven together) S 0.1069 m2  d_out   294 mm  k 1.591
+      same mouth with only ONE half present: d 209 mm -> tuning with the pair is 32.54 Hz if the single half was 34.00 Hz
+  each half 604x177 mouth, 30 mm from the dividing plane (pair driven together) S 0.1069 m2  d_out   274 mm  k 1.486
+      same mouth with only ONE half present: d 215 mm -> tuning with the pair is 32.95 Hz if the single half was 34.00 Hz
+  each half 300x356 mouth, 350 mm from the dividing plane (pair driven together) S 0.1069 m2  d_out   242 mm  k 1.314
+      same mouth with only ONE half present: d 209 mm -> tuning with the pair is 33.40 Hz if the single half was 34.00 Hz
+
+four ports in the stack pair (two 231x231 per half on the floor; per half one near the dividing plane, one 400 mm further out):
+  inner port                                                                 S 0.0535 m2  d_out   250 mm  k 1.915
+  outer port                                                                 S 0.0535 m2  d_out   206 mm  k 1.579
+
+what the recorded design's 'k_out = 0.6' means on the floor: computed d_out for 604x177 on the floor is 215 mm against the assumed 111 mm -> with L = 651 mm the lumped tuning would be 32.2 Hz, not 34.0 (before the distributed-port effect).

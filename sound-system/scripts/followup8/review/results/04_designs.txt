@@ -1,0 +1,75 @@
+REFERENCE - rectangular box, 300 L, 604 x 177 slot, port as a duct with the study's end corrections, trimmed to 34.0 Hz
+  rectangular: L 600 mm, L_eff 868 mm, net 300 L -> box tuning 34.00 Hz (impedance dip reads 33.69; slug formula 34.98); peak speed 17.0 m/s inner / 18.7 mouth at 33.3 Hz; cone 14.1 mm
+  (report 51: 600 mm, 17.0 m/s inner, 18.7 mouth, cone 14.1 mm)
+  the slot's own outside end correction, mouth on the floor: uniform-piston closed form 142 mm in a plain wall, 215 mm with the floor as a mirror; the study assumed 0.6 r = 111 mm
+
+PRIMARY P-128S (2 x 128 x 451.5 mm, end face).  3-D flow results, L_eff = cavity + channel + outside + tail (mm):
+  P_pair           port 496: 115 + 499 + 176 + 57 = 847   (outside total 233)
+  P_pair_L592      port 592: 122 + 593 + 176 + 57 = 948   (outside total 233)
+  P_pair_R192      port 496: 115 + 499 + 151 + 76 = 841   (outside total 227)
+  P_pair_top       port 496: 115 + 499 + 180 + 57 = 851   (outside total 237)
+  P_alone          port 496: 115 + 499 + 171 + 29 = 814   (outside total 200)
+  P_pair_setback   port 496: 115 + 498 + 135 + 57 = 806   (outside total 193)
+  P_alone_free     port 496: 115 + 498 + 104 + 11 = 729   (outside total 116)
+  report 51 for comparison (490 mm): inside 610 (= 490 + 120), outside 269-291, total about 890.  Mine at 490: inside 608, outside 233.
+  growth of L_eff per mm of port: 1.053
+  distant-mirror loss at 34 Hz (estimate): pair 42 mm, one half driven 18 mm
+  AS DIMENSIONED IN REPORT 51 (490 mm, 313 L).  Report: 34.0 Hz pair / 35.0 alone / 37.4 extreme; 16.2-16.6 m/s inner, 17.9-18.4 mouth; cone 14.3 mm
+  pair, hard corner, static: L 490 mm, L_eff 841 mm, net 313 L -> box tuning 35.04 Hz (impedance dip reads 34.65; slug formula 36.17); peak speed 16.7 m/s inner / 18.4 mouth at 34.4 Hz; cone 14.6 mm; level re reference 30/34/40 Hz -0.95/+0.04/+0.80 dB
+  pair, hard corner, wave: L 490 mm, L_eff 799 mm, net 313 L -> box tuning 36.02 Hz (impedance dip reads 35.55; slug formula 37.11); peak speed 17.3 m/s inner / 18.9 mouth at 35.3 Hz; cone 15.0 mm; level re reference 30/34/40 Hz -1.96/-0.46/+1.47 dB
+  one half driven (other closed), static: L 490 mm, L_eff 808 mm, net 313 L -> box tuning 35.82 Hz (impedance dip reads 35.36; slug formula 36.91); peak speed 17.1 m/s inner / 18.8 mouth at 35.1 Hz; cone 14.9 mm; level re reference 30/34/40 Hz -1.75/-0.33/+1.33 dB
+  one half driven (other closed), wave: L 490 mm, L_eff 789 mm, net 313 L -> box tuning 36.26 Hz (impedance dip reads 35.76; slug formula 37.33); peak speed 17.4 m/s inner / 19.1 mouth at 35.6 Hz; cone 15.0 mm; level re reference 30/34/40 Hz -2.21/-0.61/+1.62 dB
+  pair, walls 160 mm behind (rockwool = air), static: L 490 mm, L_eff 799 mm, net 313 L -> box tuning 36.02 Hz (impedance dip reads 35.54; slug formula 37.10); peak speed 17.3 m/s inner / 18.9 mouth at 35.3 Hz; cone 15.0 mm; level re reference 30/34/40 Hz -1.96/-0.45/+1.46 dB
+  pair, walls 160 mm behind (rockwool = air), wave: L 490 mm, L_eff 757 mm, net 313 L -> box tuning 37.08 Hz (impedance dip reads 36.51; slug formula 38.12); peak speed 17.8 m/s inner / 19.5 mouth at 36.4 Hz; cone 15.3 mm; level re reference 30/34/40 Hz -3.03/-1.26/+2.12 dB
+  one half on a floor in the open (no walls, no partner): L 490 mm, L_eff 722 mm, net 313 L -> box tuning 38.02 Hz (impedance dip reads 37.38; slug formula 39.03); peak speed 18.3 m/s inner / 19.9 mouth at 37.3 Hz; cone 15.5 mm; level re reference 30/34/40 Hz -3.96/-2.12/+2.59 dB
+  LENGTH THAT GIVES 34.0 Hz (box tuning):
+  pair, hard corner, static: L 555 mm, L_eff 910 mm, net 304 L -> box tuning 34.00 Hz (impedance dip reads 33.70; slug formula 35.28); peak speed 15.8 m/s inner / 17.6 mouth at 33.3 Hz; cone 14.2 mm; level re reference 30/34/40 Hz +0.11/+0.20/+0.09 dB
+  pair, hard corner, wave: L 613 mm, L_eff 929 mm, net 296 L -> box tuning 34.00 Hz (impedance dip reads 33.69; slug formula 35.37); peak speed 15.6 m/s inner / 17.6 mouth at 33.3 Hz; cone 14.1 mm; level re reference 30/34/40 Hz +0.10/+0.15/+0.09 dB
+  one half driven (other closed), static: L 601 mm, L_eff 925 mm, net 298 L -> box tuning 34.00 Hz (impedance dip reads 33.69; slug formula 35.35); peak speed 15.6 m/s inner / 17.6 mouth at 33.3 Hz; cone 14.1 mm; level re reference 30/34/40 Hz +0.10/+0.16/+0.09 dB
+  one half driven (other closed), wave: L 627 mm, L_eff 934 mm, net 295 L -> box tuning 34.00 Hz (impedance dip reads 33.69; slug formula 35.39); peak speed 15.5 m/s inner / 17.5 mouth at 33.3 Hz; cone 14.1 mm; level re reference 30/34/40 Hz +0.10/+0.14/+0.09 dB
+  pair, walls 160 mm behind (rockwool = air), static: L 613 mm, L_eff 929 mm, net 296 L -> box tuning 34.00 Hz (impedance dip reads 33.69; slug formula 35.37); peak speed 15.6 m/s inner / 17.6 mouth at 33.3 Hz; cone 14.1 mm; level re reference 30/34/40 Hz +0.10/+0.15/+0.09 dB
+  pair, walls 160 mm behind (rockwool = air), wave: L 673 mm, L_eff 950 mm, net 288 L -> box tuning 34.00 Hz (impedance dip reads 33.69; slug formula 35.46); peak speed 15.3 m/s inner / 17.5 mouth at 33.3 Hz; cone 14.1 mm; level re reference 30/34/40 Hz +0.09/+0.10/+0.09 dB
+  TRIM TABLE (pair in the hard corner): length -> tuning static / wave  (report 51's central estimate in brackets)
+    400: 36.8 / 37.9   [35.4]   net 325 L
+    440: 36.0 / 37.0   [34.8]   net 320 L
+    490: 35.1 / 36.0   [34.0]   net 313 L
+    540: 34.2 / 35.1   [33.3]   net 306 L
+    590: 33.5 / 34.4   [32.6]   net 300 L
+    640: 32.9 / 33.6   [32.0]   net 293 L
+    690: 32.3 / 33.0   [31.4]   net 286 L
+  first pipe resonance of the port (490 mm): bare c/2L 350 Hz; with the low-frequency end masses as extra length c/2L_eff 215 Hz; duct with mass-loaded ends (inside 118, outside 191 mm) 225 Hz; with only the local end air (inside 118, outside 116 mm = free-standing value) 243 Hz
+  what each neighbour is worth at 490 mm (box tuning, static unless stated):
+    room walls + corner (one half, open floor -> one half in the hard corner): 38.0 -> 35.8 Hz
+    the other half driven too: 35.8 -> 35.0 Hz static; 36.3 -> 36.0 Hz with the wave estimate
+    hard wall 160 mm further back (transparent rockwool): 35.0 -> 36.0 Hz
+    floor (closed form, 128 x 921 slot in a plain wall, lower edge 43 mm above a rigid floor): 131 -> 154 mm, +23 mm = -0.47 Hz
+
+FALLBACK F8-106S + corner panel (2 x 106 x 451.5 mm, front face at the dividing wall).  3-D flow results:
+  F_pair           port 424: 126 + 426 + 166 + 50 = 768   (outside total 216)
+  F_pair_L530      port 530: 159 + 530 + 166 + 50 = 905   (outside total 216)
+  F_alone_nowall   port 424: 126 + 424 + 99 + 6 = 656   (outside total 106)
+  report 51 for comparison (420 mm): inside about 551, outside 252-273.  Mine at 420: inside 548, outside 216.  Growth per mm 1.293
+  distant-mirror loss at 34 Hz (estimate): 31 mm
+  AS DIMENSIONED IN REPORT 51 (420 mm, 288 L).  Report: 34.1 Hz pair / 36.7 alone / 37.5 open floor; 18.7-19.2 m/s inner, 20.2-20.7 mouth
+  pair, hard corner, static: L 420 mm, L_eff 762 mm, net 289 L -> box tuning 35.16 Hz (impedance dip reads 34.73; slug formula 35.98); peak speed 19.4 m/s inner / 20.9 mouth at 34.4 Hz; cone 14.5 mm; level re reference 30/34/40 Hz -1.33/-0.53/+0.53 dB
+  pair, hard corner, wave: L 420 mm, L_eff 731 mm, net 289 L -> box tuning 35.94 Hz (impedance dip reads 35.45; slug formula 36.75); peak speed 20.0 m/s inner / 21.4 mouth at 35.2 Hz; cone 14.8 mm; level re reference 30/34/40 Hz -2.11/-0.89/+1.03 dB
+  one half on a floor in the open (no walls, no partner): L 420 mm, L_eff 651 mm, net 289 L -> box tuning 38.22 Hz (impedance dip reads 37.54; slug formula 38.94); peak speed 21.4 m/s inner / 22.8 mouth at 37.5 Hz; cone 15.4 mm; level re reference 30/34/40 Hz -4.30/-2.63/+2.19 dB
+  LENGTH THAT GIVES 34.0 Hz:
+  pair, hard corner, static: L 468 mm, L_eff 824 mm, net 283 L -> box tuning 34.00 Hz (impedance dip reads 33.67; slug formula 34.94); peak speed 18.4 m/s inner / 20.0 mouth at 33.3 Hz; cone 14.0 mm; level re reference 30/34/40 Hz -0.25/-0.37/-0.22 dB
+      inner end of the partition then 280 mm from the wall-side panel, 230 mm from the corner panel (rule in report 51: at least 106)
+  pair, hard corner, wave: L 499 mm, L_eff 833 mm, net 280 L -> box tuning 34.00 Hz (impedance dip reads 33.67; slug formula 34.97); peak speed 18.2 m/s inner / 19.9 mouth at 33.3 Hz; cone 14.0 mm; level re reference 30/34/40 Hz -0.26/-0.40/-0.22 dB
+      inner end of the partition then 258 mm from the wall-side panel, 199 mm from the corner panel (rule in report 51: at least 106)
+  first pipe resonance (420 mm): bare c/2L 408 Hz; c/2L_eff 235 Hz; mass-loaded ends 249 Hz
+
+REPORT 50's 5a AS DIMENSIONED (1 x 116 x 921, 669 mm, 296 L) with my primary-channel air masses (width effect ignored):
+  pair, hard corner, static: L 669 mm, L_eff 1029 mm, net 296 L -> box tuning 31.00 Hz (impedance dip reads 30.92; slug formula 32.31); peak speed 14.4 m/s inner / 16.4 mouth at 30.5 Hz; cone 12.9 mm; level re reference 30/34/40 Hz +2.16/-1.05/-1.83 dB
+  pair, hard corner, wave: L 669 mm, L_eff 988 mm, net 296 L -> box tuning 31.70 Hz (impedance dip reads 31.58; slug formula 32.99); peak speed 15.0 m/s inner / 17.0 mouth at 31.2 Hz; cone 12.9 mm; level re reference 30/34/40 Hz +1.86/-0.63/-1.41 dB
+  (report 51: 30.5 Hz)
+
+SENSITIVITY of the primary's peak speed (490 mm, pair/wave):
+    as above: 17.3 m/s inner
+    box-loss Q 7: 16.1 m/s inner
+    box-loss Q 15: 20.6 m/s inner
+    no cable resistance: 17.6 m/s inner
+    driver set from Fs/Qes/Qms/Vas: 17.2 m/s inner
+    without the port's radiation resistance: 18.3 m/s inner

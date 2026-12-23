@@ -1,0 +1,24 @@
+CONTROL - rectangular box, recorded simulator run vs the model used in this folder
+  tuning from A 0.106908 m2 and L 651.2 mm (0.85r + 0.6r, lumped): 34.000 Hz   recorded 34.0
+  length for 34 Hz: 651.2 mm   recorded 651.2
+  pipe resonance c/2L: 263.4 Hz   recorded 263.4
+  box-loss Q re-fitted to the recorded box impedance: 8.35 (envelope engineer: 8.35); rms error 0.012 dB
+  81.75 V (= sqrt(2025 W x 3.3 ohm))   high-pass 27 Hz: port peak 16.05 m/s at 33.4 Hz; cone max 12.74 mm
+  81.75 V (= sqrt(2025 W x 3.3 ohm))   high-pass 24 Hz: port peak 16.89 m/s at 33.1 Hz; cone max 15.68 mm
+  true 90 V                            high-pass 27 Hz: port peak 17.68 m/s at 33.4 Hz; cone max 14.02 mm
+  true 90 V                            high-pass 24 Hz: port peak 18.60 m/s at 33.1 Hz; cone max 17.27 mm
+  recorded run: port peak 16.02 m/s at 33.1 Hz; cone max 12.73 mm
+  curve match at 81.75 V, 20-120 Hz: level within 0.17 dB, port speed within 0.42 %
+  curve match at 90 V: level off by up to 1.01 dB, port speed by 10.6 %
+  -> CONTROL REPRODUCES at 81.75 V (16.05 vs 16.02 m/s); at a true 90 V the same port gives 17.7 m/s (report 49's finding; same model code, re-run here).
+  cross-check with a separately written lumped formula (report 50's, with Q 8.35 and 0.1 ohm cable): 16.05 m/s at 81.75 V, 17.67 at 90 V
+  report 50's own control read 20.2 m/s because it used 90 V, Q 10, no cable resistance and the 24 Hz high-pass: 20.2 m/s here -> its 19 % gap is explained by those four inputs (voltage alone is 10 %), not by a model fault
+
+CONTRADICTION CHECK - how does port speed depend on net volume? (area 0.1068 m2, tuning held at 34 Hz, true 90 V, 27 Hz high-pass)
+  report 50 scaled speed by (V/300)^0.67; report 49 says +/-20 L changes it by under 1 %
+  260 L: 16.16 m/s
+  280 L: 16.94 m/s
+  300 L: 17.68 m/s
+  320 L: 18.38 m/s
+  340 L: 19.04 m/s
+  fitted exponent +0.61 (report 50 used +0.67).  -> report 50 is right and report 49's 'under 1 %' is WRONG: +/-20 L moves the speed by about +/-4 %. A bigger box at the same tuning and port area runs its port FASTER.

@@ -1,0 +1,21 @@
+{
+ "case": "F_pair",
+ "h": 0.017666666666666667,
+ "A_grid": 0.09737866666666668,
+ "L_port": 0.53,
+ "Leff_inR": 0.8550950617619522,
+ "tail": 0.04959454768543354,
+ "Leff": 0.9046896094473857,
+ "cav": 0.15868031514629424,
+ "chan": 0.5299406439155039,
+ "out": 0.16647410270015406,
+ "V_cav": 0.31152787948148153,
+ "log": [
+  "F_pair: grid (147, 206, 147), h 17.67 mm, cavity 311.5 L, port area (grid) 0.0974 m2, length 530 mm",
+  "    it 0 rel.res 1.08e+01  E 0.036459  0s",
+  "    it 200 rel.res 1.58e+00  E 8.758141  17s",
+  "    it 400 rel.res 1.67e-02  E 8.781132  32s",
+  "    it 600 rel.res 1.22e-05  E 8.781133  43s",
+  "F_pair: iterations 743; L_eff inside R = 855.1 mm (cavity 158.7 + channel 529.9 + outside 166.5); tail 49.6 -> TOTAL 904.7 mm"
+ ]
+}

@@ -1,0 +1,6 @@
+F_pair: grid (147, 206, 147), h 17.67 mm, cavity 311.5 L, port area (grid) 0.0974 m2, length 530 mm
+    it 0 rel.res 1.08e+01  E 0.036459  0s
+    it 200 rel.res 1.58e+00  E 8.758141  17s
+    it 400 rel.res 1.67e-02  E 8.781132  32s
+    it 600 rel.res 1.22e-05  E 8.781133  43s
+F_pair: iterations 743; L_eff inside R = 855.1 mm (cavity 158.7 + channel 529.9 + outside 166.5); tail 49.6 -> TOTAL 904.7 mm

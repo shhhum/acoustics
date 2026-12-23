@@ -1,0 +1,12 @@
+check straight duct: equivalent length 5.9688 widths, exact 5.9688
+
+90 deg bend, duct width h in both arms (lengths in units of h):
+  sharp bend, square outer corner                 : equivalent length - centre-line length = -0.438 h
+  outer corner cut off at 45 deg, 50 %            : equivalent length - centre-line length = -0.425 h
+  outer corner cut off at 45 deg, 100 % (mitre)   : equivalent length - centre-line length = -0.253 h
+
+180 deg fold round a divider (lane width h, divider 0.1 h, turn-round gap g):
+  gap 0.50 h: equivalent length - centre-line length = -0.145 h   (equivalent length of the whole turn beyond the divider tip: 1.448 h)
+  gap 0.75 h: equivalent length - centre-line length = -0.630 h   (equivalent length of the whole turn beyond the divider tip: 1.214 h)
+  gap 1.00 h: equivalent length - centre-line length = -0.978 h   (equivalent length of the whole turn beyond the divider tip: 1.116 h)
+  gap 1.50 h: equivalent length - centre-line length = -1.542 h   (equivalent length of the whole turn beyond the divider tip: 1.052 h)

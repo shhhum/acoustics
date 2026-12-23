@@ -1,0 +1,20 @@
+(a) Report 50's control gap (it read 20.2 m/s where the simulator recorded 16.6-17.3): same box with report 50's inputs
+    90 V, loss Q 10, no cable resistance, 24 Hz high-pass: 20.24 m/s (report 50: 20.2; report 51 says its inputs explain it)
+    same with the 27 Hz high-pass: 19.25 m/s (report 50: 19.2)
+
+(b) Report 49's rule 'peak speed = 1.89 / A at a true 90 V' (300 L, 34 Hz, lumped):
+    0.0700 m2: 27.00 m/s; 1.89/A = 27.00
+    0.0900 m2: 21.00 m/s; 1.89/A = 21.00
+    0.1069 m2: 17.68 m/s; 1.89/A = 17.68
+    0.1200 m2: 15.75 m/s; 1.89/A = 15.75
+
+(c) Partition without a shelf (18 mm birch, E 9 GPa [G], 680 kg/m3 [G], Poisson 0.3 [G]):
+    as report 51 did it - a strip spanning 921 mm between top and bottom, edges free to rotate: 37 Hz (report: 35)
+    as it is built - held along top, bottom AND the end-face edge, inner end free, 472 mm deep (Rayleigh estimate, mode sin(pi y/a) x/b): 59 Hz; rigidly glued edges would be higher still
+    as it is built - held along top, bottom AND the end-face edge, inner end free, 672 mm deep (Rayleigh estimate, mode sin(pi y/a) x/b): 49 Hz; rigidly glued edges would be higher still
+    -> report 51's '35-80 Hz' is a conservative strip figure; about 50-60 Hz upward is the better hand estimate. Still inside the working band: the shelf is worth having.
+
+(d) Small's vent criterion, as given by a secondary source (trueaudio.com 'vent Q&A' page, fetched 2026-12-11; the 1973 paper itself is paywalled and was NOT read):
+    listening tests -> keep vent air speed near 5 % of the speed of sound (17.2 m/s at 343 m/s) for a smooth vent with well-rounded edges;
+    design formula S_v >= 0.8 fB VD (SI), said to hold the speed to about 4.5 % (15.4 m/s).
+    this box: 0.8 x 34 x 2.52 L -> 0.0685 m2; primary 0.1156 (1.69 x), fallback 0.0957 (1.40 x), rectangular 0.1069 (1.56 x)

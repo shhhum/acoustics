@@ -1,0 +1,9 @@
+{
+ "sharp bend, square outer corner": -0.4379071826980052,
+ "outer corner cut off at 45 deg, 50 %": -0.4253486451979871,
+ "outer corner cut off at 45 deg, 100 % (mitre)": -0.2530963721389039,
+ "ufold g=0.5": -0.14531679799217123,
+ "ufold g=0.75": -0.6297301602909275,
+ "ufold g=1.0": -0.9777319579075048,
+ "ufold g=1.5": -1.5418907303900333
+}

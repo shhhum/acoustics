@@ -1,0 +1,36 @@
+grid convergence, family P, w 0.116, L 0.50:
+  h 6 mm: Leff_in 627.7 mm  -> inner end correction 127.7 mm
+  h 4 mm: Leff_in 617.8 mm  -> inner end correction 117.8 mm
+  h 3 mm: Leff_in 613.9 mm  -> inner end correction 113.9 mm
+  h 2 mm: Leff_in 617.7 mm  -> inner end correction 117.7 mm
+
+family P (end-face mouth, channel along the wall-side panel):
+  w 110  L 350: Leff_in 463.9  d_in 113.9 mm  (0.63 r of the full-height slot)
+  w 110  L 500: Leff_in 610.6  d_in 110.6 mm  (0.62 r of the full-height slot)
+  w 110  L 650: Leff_in 773.0  d_in 123.0 mm  (0.68 r of the full-height slot)
+  w 116  L 350: Leff_in 467.2  d_in 117.2 mm  (0.64 r of the full-height slot)
+  w 116  L 500: Leff_in 613.9  d_in 113.9 mm  (0.62 r of the full-height slot)
+  w 116  L 650: Leff_in 777.3  d_in 127.3 mm  (0.69 r of the full-height slot)
+  w 122  L 350: Leff_in 470.3  d_in 120.3 mm  (0.64 r of the full-height slot)
+  w 122  L 500: Leff_in 617.0  d_in 117.0 mm  (0.62 r of the full-height slot)
+  w 122  L 650: Leff_in 781.5  d_in 131.5 mm  (0.70 r of the full-height slot)
+  w 128  L 350: Leff_in 473.2  d_in 123.2 mm  (0.64 r of the full-height slot)
+  w 128  L 500: Leff_in 619.9  d_in 119.9 mm  (0.62 r of the full-height slot)
+  w 128  L 650: Leff_in 785.4  d_in 135.4 mm  (0.70 r of the full-height slot)
+
+family F8 (front-face slot against the dividing wall):
+  w 100  L 300: Leff_in 416.1  d_in 116.1 mm
+  w 100  L 450: Leff_in 579.5  d_in 129.5 mm
+  w 100  L 600: Leff_in 768.6  d_in 168.6 mm
+  w 106  L 300: Leff_in 419.6  d_in 119.6 mm
+  w 106  L 450: Leff_in 584.0  d_in 134.0 mm
+  w 106  L 600: Leff_in 776.6  d_in 176.6 mm
+
+family F11 (front-face mouth at the outer end, 45-degree turn, along the wall-side panel); s = length of the angled partition:
+  w 110  s 100 (h 3 mm): duct length (plan area / w) 561.4  Leff_in 455.6  d_in -105.9 mm; knee at d 247
+  w 110  s 250 (h 3 mm): duct length (plan area / w) 712.5  Leff_in 603.5  d_in -109.0 mm; knee at d 247
+  w 110  s 400 (h 3 mm): duct length (plan area / w) 861.4  Leff_in 768.3  d_in -93.1 mm; knee at d 247
+  w 116  s 100 (h 3 mm): duct length (plan area / w) 533.7  Leff_in 458.7  d_in -75.0 mm; knee at d 238
+  w 116  s 250 (h 3 mm): duct length (plan area / w) 685.2  Leff_in 605.5  d_in -79.7 mm; knee at d 238
+  w 116  s 250 (h 2 mm): duct length (plan area / w) 683.1  Leff_in 605.6  d_in -77.5 mm; knee at d 238
+  w 116  s 400 (h 3 mm): duct length (plan area / w) 836.7  Leff_in 770.9  d_in -65.8 mm; knee at d 238

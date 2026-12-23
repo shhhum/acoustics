@@ -1,0 +1,8 @@
+F_alone_nowall: grid (294, 294, 147), h 17.67 mm, cavity 323.8 L, port area (grid) 0.0974 m2, length 424 mm
+    it 0 rel.res 1.10e+01  E 0.036294  0s
+    it 200 rel.res 1.09e+00  E 6.650796  61s
+    it 400 rel.res 5.82e-02  E 6.673651  111s
+    it 600 rel.res 1.26e-03  E 6.673685  139s
+    it 800 rel.res 1.09e-05  E 6.673685  162s
+    it 1000 rel.res 4.47e-07  E 6.673685  188s
+F_alone_nowall: iterations 1053; L_eff inside R = 649.9 mm (cavity 126.0 + channel 424.5 + outside 99.4); tail 6.2 -> TOTAL 656.1 mm

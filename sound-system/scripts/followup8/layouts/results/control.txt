@@ -1,0 +1,10 @@
+CONTROL 1 - Helmholtz length of the rectangular box's slot
+  my estimate: 0.650 m   recorded: 0.650-0.651 m   (fb back-check with L=0.650: 34.01 Hz, recorded 34)
+CONTROL 2 - peak port air speed at 90 Vrms, 24 Hz BW4 high-pass, 300 L / 34 Hz / 0.1068 m2
+  my lumped model: 20.2 m/s peak at 33.2 Hz (volume velocity 2.16 m3/s)
+  recorded: simulator 16.6-17.3 m/s; report 13 notes the lumped pre-sizing needed ~18 %% more area than the simulator
+  -> lumped/simulator ratio here: 1.19.  Simulator figure is used for all scaling below (U_pk = 1.816 m3/s).
+  (same model with the 27 Hz BW4 high-pass the README now specifies: 19.2 m/s at 33.4 Hz)
+  sensitivity: net volume 280 L -> lumped 19.3 m/s
+  sensitivity: net volume 300 L -> lumped 20.2 m/s
+  sensitivity: net volume 320 L -> lumped 21.1 m/s

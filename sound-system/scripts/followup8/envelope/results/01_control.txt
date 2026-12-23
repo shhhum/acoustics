@@ -1,0 +1,21 @@
+recorded: A 0.106908 m2, L 0.6512 m, Fb 34, pipe res 263.4 Hz
+own model lumped Fb from A,L with 0.85r+0.6r end corrections: 34.000 Hz (recorded 34)
+own length_for_fb(34): 0.6512 m (recorded 0.6512); c/2L = 263.4 Hz (recorded 263.4)
+fitted box loss QL = 8.35 (rms error of box impedance 0.012 dB over 15-300 Hz)
+  SPL (splPhysical)            max |diff| 20-120 Hz: 1.005 dB
+  cone excursion               max |diff| 20-120 Hz: 10.360 %
+  port air speed               max |diff| 20-120 Hz: 10.557 %
+  box pressure                 max |diff| 20-120 Hz: 10.464 %
+  electrical impedance         max |diff| 20-120 Hz: 3.010 %
+own model, 27 Hz high-pass: port peak 17.68 m/s at 33.4 Hz; x max 14.02 mm at 26.9 Hz; SPL 30/35/40/50/60 = 123.8/129.1/128.8/127.5/127.4
+own model, 24 Hz high-pass: port peak 18.60 m/s at 33.1 Hz; x max 17.27 mm at 25.5 Hz; SPL 30/35/40/50/60 = 124.7/129.4/128.9/127.5/127.4
+recorded, 27 Hz high-pass: port peak 16.02 m/s at 33.1 Hz; x max 12.73 mm; SPL 30/35/40/50/60 = 122.9/128.2/127.9/126.6/126.5
+recorded (report 13, 24 Hz high-pass, first table): 16.6-17.3 m/s across the nine boxes
+
+voltage test: own model at sqrt(2025 W x 3.3 ohm) = 81.75 Vrms instead of 90 Vrms
+  SPL (dB diff)        max |diff| 20-120 Hz: 0.170
+  cone excursion %     max |diff| 20-120 Hz: 0.240
+  port air speed %     max |diff| 20-120 Hz: 0.419
+  own model at 81.75 V, 27 Hz high-pass: port peak 16.05 m/s at 33.4 Hz (recorded 16.02 at 33.1; live re-run 16.04 at 33.5); x max 12.74 mm (recorded 12.73)
+  own model at 81.75 V, 24 Hz high-pass: port peak 16.89 m/s (report 13: 16.6-17.3 m/s)
+  simulator's own values at 33.2 Hz: force available Bl*I*sqrt2 = 701 N peak; force its motion needs |Zm*u| + Sd*p_box <= 638 N -> its current figure (which gives 90 V) and its motion figures do not belong to the same voltage; ratio 0.909 (81.75/90 = 0.908)

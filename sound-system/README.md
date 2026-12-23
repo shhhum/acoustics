@@ -565,3 +565,108 @@ coverage model, two adversarial reviewers); reports 44–48, scripts `scripts/fo
    2.20 vs 2.14–2.16); sealed triangle 0.50 m² not 0.52. Unmodelled: the open pocket behind a rectangular stack
    at 45° is a quarter-wave well near 35–40 Hz; soffits, recess and cabinet shadow are not in the reflection
    models.
+
+## Addendum 9 (2026-12-11) — owner's decision: five-sided ("trapezoidal") corner sub base at 45°; port layout for it is NOT yet designed
+
+- **Decision (owner, 2026-12-11):** "let's go with the trapezoidal sub design" — option (a) of Addendum 8 item 7:
+  the five-sided corner base at exactly 45°, built as two mirror-image halves. Footprint, corner at the origin
+  and walls along the axes (m): (0,0) → (1.228,0) → (1.228,0.231) → (0.231,1.228) → (0,1.228); front face
+  1.41 m; split along the diagonal to the face midpoint (0.7295,0.7295), 1.032 m from the corner. Each half is
+  a four-sided box with sides 1.228 / 0.231 / 0.705 / 1.032 m and angles 90° / 135° / 90° / 45°, 0.975 m tall,
+  plan area 0.5055 m² — the same outer volume (≈ 493 L) as one 705 × 717 × 975 mm box.
+- **Volume accounting (lead's hand calculation, estimates):** outer ≈ 493 L; plywood ≈ 90 L (the perimeter is
+  ~12 % longer than the rectangle's, so ~6 L more wood than the audited rectangular box: 408 L inside → ~402 L);
+  port and shelf ≈ 78 L; driver 17 L (estimate carried from the first pass); bracing ≈ 10 L; working air ≈ 298 L
+  against the 304 L audited for the rectangular box. Not audited by a second party.
+- **Open problem — the port must be redesigned for this shape.** The rectangular box's 604 × 177 mm floor slot,
+  ~0.7 m long, does not fit: the depth behind the front face falls from 1.03 m at the dividing wall to 0.33 m
+  at the outer end, so a full-width slot of that length runs into the wall-side panel. Candidates (none
+  modelled): a narrower, taller port against the dividing wall; a folded port; a smaller-area shorter port
+  (higher air speed). Tuning (34 Hz), port air speed and net volume need re-checking before any cut list.
+- Also still open from Addenda 7–8: the provisional 2 dB low-mid drive-voltage finding (control not yet re-run);
+  HTML report, Mandarin PNGs and the Blender model do not yet show this decision.
+
+## Addendum 10 (2026-12-11) — port for the five-sided sub half: two stacked slots on the short end face; the same drive-voltage error found in the sub runs
+
+Owner's question (2026-12-11): the rectangular box's port does not fit the five-sided half — "can it be two
+ports instead of one?" Five agents (acoustic envelope, layout enumeration, designer, two adversarial
+reviewers); reports 49–53, scripts `scripts/followup8/`, workflow `scripts/workflow-followup8.js`. Lead
+synthesis by Claude. **Nothing measured.**
+
+1. **Answer: yes — and what fixes the fit is moving the port, not splitting it.** Two identical ports of the
+   same total area behave as one (same air speed and loss; each needs to be a little longer). Two ports of
+   different length do NOT work: flow divides by length, the short one runs fast (e.g. 27.6 vs 7.8 m/s) and a
+   −10 dB hole appears near 88 Hz — keep effective lengths within ±10 %.
+2. **Recommended design ("P-128S", report 51 as corrected by reports 52/53).** A channel 128 mm wide running
+   back along the wall-side panel, opening on the short 0.23 m end face, divided at mid-height by a structural
+   shelf into **two stacked openings of 128 × 451.5 mm** (0.1156 m² total — slightly more than the rectangular
+   box's 0.107 m²). The front face stays uncut apart from the driver hole.
+   - **Length: 555–615 mm for 34 Hz** (up to ~675 mm if the room's rockwool wall beside the mouth is
+     acoustically transparent). Report 51's 490 mm would tune to 35–36 Hz — corrected by the physics review.
+     Build the fixed partition at 500 mm with a sliding extension board reaching 750 mm; first trial 650–700 mm.
+   - Net air 296–304 L; peak port air speed 15.6–15.8 m/s against 17.0 m/s for the rectangular box on the same
+     basis (true 90 V); response within −0.1 / +0.4 dB of the rectangular design, 25–120 Hz.
+   - **Trim on the first box** by impedance sweep (multimeter + resistor method in report 51): target the dip
+     at 33.7 Hz with both halves in place in the corner and driven. The wall beside the mouth shifts tuning by
+     about −2.2 Hz; it is the main uncertainty (±1.5 Hz overall).
+   - **Before cutting:** measure the real driver's motor diameter (not published; 250 mm assumed gives 55 mm
+     clearance to the partition, 300 mm gives 37 mm, less the 18 mm strap).
+3. **Fallback ("F8-106S"):** two stacked 106 × 451.5 mm slots on the front face at the dividing wall, 470–500 mm
+   long, 280–283 L, 18.2–18.4 m/s (7–8 % faster than the rectangular box); cuts the baffle loose from the
+   dividing wall and leaves a 44 L closed void. Use only if the end face is unusable.
+4. **Builder's corrections (report 53):** top glued from the start, trim through the driver hole (reach works
+   to ~600 mm of port); one sliding extension board, not strips; a 45° glue wedge holds the baffle's outer
+   edge and is structural; seal and fillet the acute 45° corner before closing (unreachable after); a
+   mid-height window brace behind the motor plus a post (bare panels resonate at 68–96 Hz, hand formula); about
+   92 kg per half; passes a 0.97 m door upright only (729.5 mm); recessed handles, none over the port; one NL4
+   low on the baffle. **Unaddressed clash:** the top box standing 35 mm proud means 25 mm beyond the wall
+   plane — chamfer the top box or stand the base 25 mm off both walls (which moves the port mouth to 43 mm from
+   the wall and must then be included in the tuning trim).
+5. **Negative results:** front-face ports beside the driver all run faster (19–21 m/s); slant-cut floor slot
+   21–30 m/s at its short side; folded/hairpin ports tune 29–31 Hz and use 107–125 L; round tubes fail
+   (4 × 150 mm: 27 m/s); above ~0.12 m² no length tunes this box to 34 Hz; sealed loses 5–10 dB at 28–40 Hz;
+   passive radiators need 3–4 drones with no face for them.
+6. **Pipeline finding in the SUB runs — PROVISIONAL, same mechanism as Addendum 7 item 6.** The recorded
+   rectangular-box control (34 Hz, 651.2 mm, 16.02 m/s, 12.73 mm) reproduces only at 81.75 V, not the 90 V
+   stated: the simulator converts "2025 W" using the 3.3 Ω coil resistance, and its recorded run is internally
+   inconsistent (electrical outputs at 90 V, mechanical at 81.75 V). Three independent models agree. At a true
+   90 V the recorded port runs 17.7 m/s and the cone reaches 14.0 mm (not 12.7 mm). **Sub excursion and port
+   speed figures in earlier addenda and the HTML are therefore ~10 % low; not yet corrected there.** Also:
+   the recorded 651 mm port would in practice tune near 31–32.5 Hz because real end corrections are longer
+   than the convention used; driver datasheet values are 547 mm diameter and 18.5 kg (study used 553 mm, 16 kg).
+7. **Unsupported / open:** port air-speed criterion (Small 1973, ~5 % of sound speed) confirmed at second hand
+   only; 20–30 m/s "chuffing" thresholds unsupported; whether the rockwool wall acts as a mirror; air blast
+   along the room wall (hard cheek panel suggested, untested); plywood thickness assumed 18 mm with 36 mm
+   baffle and top.
+
+## Addendum 11 (2026-12-23) — acoustically transparent fabric: no Taiwan stockist of Duvaltex; Camira Lucia CS closest; China limited by an import ban; fire rule depends on fixing and room class
+
+Owner's questions (2026-12-23): the best Duvaltex alternative obtainable in Taiwan, then suppliers in mainland
+China and the fire-testing concern. Nine research agents, each followed by an adversarial fact-checker; report
+`reports/54-acoustic-fabric-sourcing.md`; scripts `scripts/workflow-fabric-taiwan.js`,
+`scripts/workflow-fabric-china.js`; raw agent returns in `scripts/fabric/`; bilingual page for the design agency
+`fabric-sourcing/index.html`. Lead synthesis by Claude. **Desk research only: nothing measured, no supplier
+contacted; the search tool could not open several Taiwanese and Chinese shop pages.**
+
+1. **No Taiwan stockist of Duvaltex / Guilford of Maine and no local fabric with published acoustic data.**
+   Benchmark: FR701 is 100 % polyester, 296 g/m², 168 cm, maker-stated 95 % transparency.
+2. **Walls:** Camira Lucia CS (Trevira CS, 265 g/m², 170 cm, EN 13501-1 B-s1,d0) is the closest documented
+   substitute; no Taiwan agent. Gerriets Trevira CS stage fabrics are a second import. Local curtain-trade
+   flame-retardant cloth is available by the metre but undocumented acoustically and often too dense.
+3. **Speaker fronts:** RC Textile (New Taipei mill, no published specs) or akustikstoff.com (measured charts,
+   Taiwan not in its shipping list). Marketplace cloth is ≈ NT$240–440 per metre with no documents.
+4. **China:** only one maker with a product page (Begoodtex BG-297, 1,000 m minimum, described as blackout);
+   no seller showed a lab report for a transparent fabric. **Taiwan bans several mainland fabric constructions
+   (MW0):** yarn-dyed or printed textured-polyester wovens, polyester–cotton blends and all weft-knit synthetic
+   fabric. Dyed woven polyester (5407.52, 5407.61.90, 5407.69.90, 5512.19) is permitted. Customs classification
+   of a real fabric is not established. A small-quantity exemption (≤ NT$32,000, 40 kg) is reported in the
+   press; official text not read.
+5. **Fire:** the flame label (Fire Services Act art. 11) covers curtains and stage drapes in listed premises;
+   fabric bonded to a wall is interior finish under Building Technical Regulations art. 88. **Fabric stretched
+   on a frame is addressed by no ruling found.** Only Taiwan-certified businesses may draw labels, after a
+   Taiwan lab test; a foreign certificate does not substitute. The room's use class is not established.
+6. **Negative results and reviewer corrections** are in report 54 §6–7 (notably: the researcher's "no
+   small-quantity import route" was refuted; the "foreign certificates not accepted" ruling is narrower than
+   usually quoted).
+7. **Housekeeping:** Addenda 9 and 10 (commits a52671f, 26696e0) were pushed after PR #10 was merged and never
+   reached main; they are carried into main by the same PR as this addendum.
