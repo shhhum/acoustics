@@ -670,3 +670,21 @@ contacted; the search tool could not open several Taiwanese and Chinese shop pag
    usually quoted).
 7. **Housekeeping:** Addenda 9 and 10 (commits a52671f, 26696e0) were pushed after PR #10 was merged and never
    reached main; they are carried into main by the same PR as this addendum.
+
+## Addendum 12 (2026-12-23) — fabric skin specification template: airflow resistance governs; two fabrics; walls ≤ 200–300, speakers ≤ 50 Pa·s/m
+
+Owner (2026-12-23): Duvaltex was named arbitrarily; find the optimum specification to use as a template.
+Three studies and two adversarial reviews (reports 55–59), synthesis in `reports/60-fabric-spec-template.md`,
+scripts in `scripts/fabric-spec/`, bilingual page updated (`fabric-sourcing/index.html`). Lead synthesis by
+Claude. **Calculation and desk research; nothing measured.**
+
+1. **Specific airflow resistance (ISO 9053-1) is the parameter; weight is not.** Loss in front of a speaker
+   ≈ 20·log10(1 + Rs/826): 0.5 dB at 49 Pa·s/m, 1 dB at 101, 3 dB at 341.
+2. **Two fabrics.** Wall facing: ≤ 200 target, ≤ 300 accept, > 400 reject, fabric plus scrim. Speaker cloth:
+   ≤ 50, verified only by the owner's insertion-loss test (four layers ≤ 1.9 dB, 1–10 kHz). No cloth over ports.
+3. **Rest of the template** (fibre, construction, weight, width, abrasion, fastness, fire, supply) and the
+   construction notes (black scrim, re-tensionable fixing, tougher lower band) are in report 60 §2.
+4. **Duvaltex's "95 % transparency" is an absorption test**; neither Duvaltex nor Camira publishes Rs. Published
+   anchors: Kvadrat Valenna 47, Gerriets Banner Material CS 72, Gerriets Super Canvas CS 212.5.
+5. **Reviewer corrections and open points** in report 60 §3–4, including an unconfirmed layer order in the
+   project wall file and the absence of any measured insertion loss paired with a measured Rs.
